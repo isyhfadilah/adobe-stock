@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "render": "node scripts/render_batch01.mjs"
+    "render": "node scripts/render_batch01.mjs",
+    "commit": "node scripts/commit.mjs"
   },
   "devDependencies": {
     "ffmpeg-static": "^5.2.0",
