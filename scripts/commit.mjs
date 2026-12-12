@@ -1,10 +1,4 @@
 import { execFileSync } from 'node:child_process';
-import { createInterface } from 'node:readline/promises';
-import { stdin, stdout } from 'node:process';
-
-const allowedTypes = new Set([
-  'build', 'chore', 'ci', 'docs', 'feat', 'fix', 'perf', 'refactor', 'revert', 'style', 'test',
-]);
 
 function git(args, options = {}) {
   return execFileSync('git', args, {
@@ -96,11 +90,6 @@ function makeMessage(changes, diff) {
   return `${type}${scope ? `(${scope})` : ''}: ${subject}`;
 }
 
-function isValidMessage(message) {
-  const match = message.match(/^([a-z]+)(?:\(([a-z0-9._/-]+)\))?!?: (.+)$/);
-  return Boolean(match && allowedTypes.has(match[1]) && match[3].trim().length >= 8 && !/[.!?]$/.test(match[3].trim()));
-}
-
 async function main() {
   let root;
   try {
@@ -114,9 +103,11 @@ async function main() {
   let changes;
   let diff;
   try {
+    // Stage tracked and untracked changes so `bun commit` is a complete, one-step flow.
+    gitInRepo(root, ['add', '-A']);
     changes = parseChanges(gitInRepo(root, ['diff', '--cached', '--name-status', '-z']));
     if (changes.length === 0) {
-      console.error('Tidak ada perubahan yang di-stage. Pilih file dengan `git add`, lalu jalankan `bun commit` lagi.');
+      console.error('Tidak ada perubahan untuk di-commit.');
       process.exitCode = 1;
       return;
     }
@@ -128,32 +119,9 @@ async function main() {
     return;
   }
 
-  let message = makeMessage(changes, diff);
-  const readline = createInterface({ input: stdin, output: stdout });
-  try {
-    console.log(`Usulan commit: ${message}`);
-    console.log(`${changes.length} file di-stage. Ketik Enter untuk commit, e untuk edit pesan, atau q untuk batal.`);
-    const answer = (await readline.question('Pilihan: ')).trim();
-    if (answer && !['e', 'q'].includes(answer.toLowerCase())) {
-      console.error('Pilihan tidak dikenali; commit dibatalkan.');
-      process.exitCode = 1;
-      return;
-    }
-    if (answer.toLowerCase() === 'q') {
-      console.log('Commit dibatalkan.');
-      return;
-    }
-    if (answer.toLowerCase() === 'e') {
-      message = (await readline.question('Pesan commit: ')).trim();
-      if (!isValidMessage(message)) {
-        console.error('Pesan tidak valid. Gunakan format Conventional Commit, contoh: feat(scope): add clear summary');
-        process.exitCode = 1;
-        return;
-      }
-    }
-  } finally {
-    readline.close();
-  }
+  const message = makeMessage(changes, diff);
+  console.log(`Commit otomatis: ${message}`);
+  console.log(`${changes.length} file di-stage.`);
 
   try {
     gitInRepo(root, ['commit', '-m', message], { stdio: 'inherit' });
