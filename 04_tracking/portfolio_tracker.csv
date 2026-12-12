@@ -1,10 +1,23 @@
 Batch,Filename,Type,Niche,Upload_Date,Status,Reject_Reason,Downloads,Notes
-Batch_01,V01_luxury_gold_silk_waves_4k.mp4,Video (4K 30fps Motion Graphics),Luxury Gold Silk Background,2026-11-28,Submitted,,0,3840x2160 30fps 10s seamless loop no audio
-Batch_01,V02_pastel_aurora_glass_gradient_4k.mp4,Video (4K 30fps Motion Graphics),Pastel Aurora Glass Background,2026-11-28,Submitted,,0,3840x2160 30fps 10s seamless loop no audio
-Batch_01,V03_corporate_blue_digital_network_4k.mp4,Video (4K 30fps Motion Graphics),Corporate Blue Tech Network,2026-11-28,Submitted,,0,3840x2160 30fps 10s seamless loop no audio
+Batch_01,V01_luxury_gold_silk_waves_4k.mp4,Video (4K 30fps Motion Graphics),Luxury Gold Silk Background,2026-11-28,Approved,,0,3840x2160 30fps 10s seamless loop no audio
+Batch_01,V02_pastel_aurora_glass_gradient_4k.mp4,Video (4K 30fps Motion Graphics),Pastel Aurora Glass Background,2026-11-28,Approved,,0,3840x2160 30fps 10s seamless loop no audio
+Batch_01,V03_corporate_blue_digital_network_4k.mp4,Video (4K 30fps Motion Graphics),Corporate Blue Tech Network,2026-11-28,Approved,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_02,V04_ramadan_emerald_gold_crescent_4k.mp4,Video (4K 30fps Motion Graphics),Ramadan Emerald Gold Seasonal,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_02,V05_lunar_new_year_red_gold_waves_4k.mp4,Video (4K 30fps Motion Graphics),Lunar New Year Red Gold Seasonal,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_02,V06_clean_white_silver_corporate_waves_4k.mp4,Video (4K 30fps Motion Graphics),Clean White Silver Corporate Waves,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_03,V07_ramadan_royal_blue_gold_mandala_4k.mp4,Video (4K 30fps Motion Graphics),Ramadan Royal Blue Gold Mandala,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_03,V08_eid_cream_pearl_gold_arch_4k.mp4,Video (4K 30fps Motion Graphics),Eid Cream Pearl Gold Arch,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
 Batch_03,V09_golden_light_rays_bokeh_loop_4k.mp4,Video (4K 30fps Motion Graphics),Golden Light Rays Bokeh Dual-Use,,Ready_To_Upload,,0,3840x2160 30fps 10s seamless loop no audio
+Batch_04,V10_business_growth_chart_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Business Growth Bar Chart Infographic,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_04,V11_clean_ui_analytics_rings_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Clean White UI Analytics Rings,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_04,V12_minimalist_geometric_kinetic_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Minimalist Bauhaus Geometric Kinetic,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_05,V13_stock_market_candlestick_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Stock Market Candlestick Chart,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_05,V14_medical_heartbeat_ecg_pulse_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Medical Heartbeat ECG Monitor,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_05,V15_ai_neural_loading_orb_lottie_4k.mp4,Video (4K 30fps Lottie JSON),AI Neural Core HUD Rings,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_05,V16_ecommerce_delivery_progress_lottie_4k.mp4,Video (4K 30fps Lottie JSON),4-Step Workflow Milestone Checkmarks,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_05,V17_valentine_soft_pink_bokeh_rings_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Valentine Soft Pink Bokeh Rings,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_06,V18_christmas_snowflakes_gold_ornaments_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Christmas Snowflakes & Gold Ornaments,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_06,V19_new_year_fireworks_gold_confetti_lottie_4k.mp4,Video (4K 30fps Lottie JSON),New Year Fireworks & Gold Confetti,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_06,V20_ramadan_burgundy_gold_lanterns_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Ramadan Burgundy & Gold Lanterns,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_06,V21_eid_sage_green_ivory_geometric_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Eid Mubarak Sage Green & Ivory Geometric,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio
+Batch_06,V22_lunar_new_year_vector_lanterns_lottie_4k.mp4,Video (4K 30fps Lottie JSON),Lunar New Year Red Lanterns & Gold Clouds,,Ready_To_Upload,,0,Lottie JSON + 3840x2160 30fps 10s seamless loop no audio

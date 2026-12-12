@@ -9,6 +9,7 @@
   },
   "devDependencies": {
     "ffmpeg-static": "^5.2.0",
+    "lottie-web": "^5.13.0",
     "puppeteer-core": "^23.11.1"
   }
 }
