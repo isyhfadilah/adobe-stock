@@ -13,6 +13,12 @@ function gitInRepo(root, args, options = {}) {
   return git(['-c', `safe.directory=${root}`, ...args], { cwd: root, ...options });
 }
 
+const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
+
+function workingTreeState(root) {
+  return gitInRepo(root, ['status', '--porcelain', '-z']);
+}
+
 function parseChanges(raw) {
   const fields = raw.split('\0').filter(Boolean);
   const changes = [];
@@ -90,6 +96,35 @@ function makeMessage(changes, diff) {
   return `${type}${scope ? `(${scope})` : ''}: ${subject}`;
 }
 
+async function commitChanges(root) {
+  let changes;
+  let diff;
+  try {
+    // Stage tracked and untracked changes so `bun commit` is a complete, one-step flow.
+    gitInRepo(root, ['add', '-A']);
+    changes = parseChanges(gitInRepo(root, ['diff', '--cached', '--name-status', '-z']));
+    if (changes.length === 0) return false;
+    diff = gitInRepo(root, ['diff', '--cached', '--no-ext-diff', '--unified=0']);
+    gitInRepo(root, ['diff', '--cached', '--check']);
+  } catch (error) {
+    console.error(error.stderr?.toString() || error.message);
+    return false;
+  }
+
+  const message = makeMessage(changes, diff);
+  console.log(`Commit otomatis: ${message}`);
+  console.log(`${changes.length} file di-stage.`);
+
+  try {
+    gitInRepo(root, ['commit', '-m', message], { stdio: 'inherit' });
+    console.log('Menunggu perubahan berikutnya. Tekan Ctrl+C untuk berhenti.');
+    return true;
+  } catch (error) {
+    console.error(error.stderr?.toString() || error.message);
+    return false;
+  }
+}
+
 async function main() {
   let root;
   try {
@@ -100,33 +135,28 @@ async function main() {
     return;
   }
 
-  let changes;
-  let diff;
+  console.log('Pemantau commit aktif. Tekan Ctrl+C untuk berhenti.');
+  let lastState;
+  let changedAt = 0;
   try {
-    // Stage tracked and untracked changes so `bun commit` is a complete, one-step flow.
-    gitInRepo(root, ['add', '-A']);
-    changes = parseChanges(gitInRepo(root, ['diff', '--cached', '--name-status', '-z']));
-    if (changes.length === 0) {
-      console.error('Tidak ada perubahan untuk di-commit.');
-      process.exitCode = 1;
-      return;
+    while (true) {
+      const state = workingTreeState(root);
+      if (state !== lastState) {
+        lastState = state;
+        changedAt = Date.now();
+      }
+
+      if (state && Date.now() - changedAt >= 2000) {
+        await commitChanges(root);
+        lastState = undefined;
+        changedAt = 0;
+      }
+
+      await sleep(1000);
     }
-    diff = gitInRepo(root, ['diff', '--cached', '--no-ext-diff', '--unified=0']);
-    gitInRepo(root, ['diff', '--cached', '--check']);
   } catch (error) {
     console.error(error.stderr?.toString() || error.message);
     process.exitCode = 1;
-    return;
-  }
-
-  const message = makeMessage(changes, diff);
-  console.log(`Commit otomatis: ${message}`);
-  console.log(`${changes.length} file di-stage.`);
-
-  try {
-    gitInRepo(root, ['commit', '-m', message], { stdio: 'inherit' });
-  } catch (error) {
-    process.exitCode = error.status ?? 1;
   }
 }
 
