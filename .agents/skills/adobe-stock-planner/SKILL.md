@@ -30,10 +30,14 @@ Use this skill to design high-converting, low-competition Adobe Stock video batc
 
 ## Procedure
 
-1. Read [portfolio_tracker.csv](../../../04_tracking/portfolio_tracker.csv) to check current batch number (`Batch_XX`), asset IDs (`VXX`), and covered themes.
-2. Propose **3–5 distinct video concepts** specifying for each:
+1. **Audit Current Portfolio**: Read [portfolio_tracker.csv](../../../04_tracking/portfolio_tracker.csv) to check current batch number (`Batch_XX`), asset IDs (`VXX`), covered themes, and any rejected/approved patterns.
+2. **Live Market & Trend Research**: Use `search_web` to check:
+   - Upcoming global holidays, cultural events, and commercial campaigns **2–3 months from the current date**.
+   - Current Adobe Stock / stock-video visual trends and high-demand buyer needs (e.g., Reels/Shorts 9:16 demand, corporate/AI/ESG themes, utility overlays).
+   - High-intent long-tail keyword angles with lower competition than generic broad terms.
+3. **Propose 3–5 Distinct Video Concepts**: Specify for each:
    - Asset ID & filename (`VXX_<slug>_4k.mp4` or `_vertical_4k.mp4`)
    - Aspect ratio (`16:9` 3840×2160 or `9:16` 2160×3840)
    - Production engine (`adobe-stock-3d-video` for cinematic 3D/shaders/bokeh OR `adobe-stock-lottie-video` for crisp vector infographics/UI)
-   - Target buyer use case & Adobe Stock Category ID (`3` Business, `8` Graphic Resources, `15` Culture and Religion, `16` Science, `19` Technology)
-3. Once approved by the user, save/update the plan in `01_planning/` and hand off to `adobe-stock-3d-video` or `adobe-stock-lottie-video`.
+   - Target buyer use case, primary long-tail keyword angle, & Adobe Stock Category ID (`3` Business, `8` Graphic Resources, `15` Culture and Religion, `16` Science, `19` Technology)
+4. **Handoff**: Once approved by the user, save/update the plan in `01_planning/` and hand off to `adobe-stock-3d-video` or `adobe-stock-lottie-video`.
