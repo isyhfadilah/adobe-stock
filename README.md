@@ -7,6 +7,11 @@ Sistem kerja produksi rutin **10–15 aset komersial/minggu** (~2–3 jam/minggu
 ---
 
 ## Struktur Folder
+- `.agents/skills/` — 4 Skill modular otomatis yang dibaca oleh agent di workspace ini:
+  - `adobe-stock-planner` — Riset niche Blue Ocean, kalender musiman, & perencanaan batch (16:9 & 9:16).
+  - `adobe-stock-3d-video` — Render video Cinematic 3D WebGL2/Canvas 4K (seamless loop, 0 audio).
+  - `adobe-stock-lottie-video` — Generate Lottie JSON v5.12 + render 4K vector infographic/UI MP4.
+  - `adobe-stock-qc-metadata` — QC visual & FFmpeg, generate CSV resmi Adobe Stock (`, ` & Category ID), update tracker, & convert CSV multi-platform.
 - `01_planning/` — Roadmap 30 hari, kalender musiman, dan batch prompt siap pakai.
 - `02_production/` — Tempat menaruh hasil gambar/video per batch untuk QC sebelum upload.
 - `03_metadata_csv/` — File CSV metadata siap upload massal ke Adobe Stock Contributor.
