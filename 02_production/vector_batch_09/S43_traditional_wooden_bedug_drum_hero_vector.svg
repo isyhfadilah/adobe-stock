@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s43_wood_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C87E4B"/>
+      <stop offset="35%" stop-color="#9B562B"/>
+      <stop offset="75%" stop-color="#6F3918"/>
+      <stop offset="100%" stop-color="#4A230D"/>
+    </linearGradient>
+    <linearGradient id="s43_stand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B2D13"/>
+      <stop offset="50%" stop-color="#8A4B24"/>
+      <stop offset="100%" stop-color="#48220D"/>
+    </linearGradient>
+    <linearGradient id="s43_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC88"/>
+      <stop offset="50%" stop-color="#D4A039"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+    <radialGradient id="s43_leather" cx="42%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="68%" stop-color="#F1DFC2"/>
+      <stop offset="100%" stop-color="#CCA876"/>
+    </radialGradient>
+  </defs>
+
+  <g id="hero_traditional_bedug_drum">
+    <!-- Ornate Wooden Top Crossbeam & Suspension Chains -->
+    <g id="bedug_stand_frame">
+      <!-- Left & Right A-Frame Carved Pillars -->
+      <path d="M 795 1745 L 1015 365 L 1095 365 L 895 1745 Z" fill="url(#s43_stand)" stroke="#2E180A" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M 2205 1745 L 1985 365 L 1905 365 L 2105 1745 Z" fill="url(#s43_stand)" stroke="#2E180A" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Lower Cross Tie-Beam -->
+      <rect x="815" y="1515" width="1370" height="68" rx="18" fill="url(#s43_stand)" stroke="#2E180A" stroke-width="10"/>
+      <!-- Carved Top Arch Beam -->
+      <path d="M 865 365 C 865 265, 2135 265, 2135 365 L 2135 425 L 865 425 Z" fill="url(#s43_stand)" stroke="#2E180A" stroke-width="10" stroke-linejoin="round"/>
+      <polygon points="1552.0,355.0 1520.3,363.4 1536.8,391.8 1508.4,375.3 1500.0,407.0 1491.6,375.3 1463.2,391.8 1479.7,363.4 1448.0,355.0 1479.7,346.6 1463.2,318.2 1491.6,334.7 1500.0,303.0 1508.4,334.7 1536.8,318.2 1520.3,346.6" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="5"/>
+      <!-- Solid Hex Suspension Ropes (Zero Gradient Stroke on Vertical Lines!) -->
+      <line x1="1275" y1="425" x2="1275" y2="545" stroke="#C89635" stroke-width="18"/>
+      <line x1="1765" y1="425" x2="1765" y2="565" stroke="#C89635" stroke-width="18"/>
+      <!-- Decorative Emerald & Gold Tassels Hanging Freely from Outer Beam Ends -->
+      <line x1="895" y1="425" x2="895" y2="565" stroke="#C89635" stroke-width="9"/>
+      <path d="M 895 555 L 925 665 L 865 665 Z" fill="#1D6A54" stroke="#2E180A" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="895" cy="560" r="18" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="5"/>
+      <line x1="2105" y1="425" x2="2105" y2="565" stroke="#C89635" stroke-width="9"/>
+      <path d="M 2105 555 L 2135 665 L 2075 665 Z" fill="#1D6A54" stroke="#2E180A" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="2105" cy="560" r="18" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="5"/>
+    </g>
+
+    <!-- Main Wooden Bedug Barrel -->
+    <g id="bedug_wooden_barrel">
+      <path d="M 1065 525 C 1415 445, 1745 485, 2025 575 C 2135 765, 2135 1005, 2025 1195 C 1745 1285, 1415 1325, 1065 1245 Z" fill="url(#s43_wood_v)" stroke="#2E180A" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Stave Wood Grain Lines -->
+      <path d="M 1225 695 C 1545 665, 1815 685, 2065 725" fill="none" stroke="#4A230D" stroke-width="6" opacity="0.7"/>
+      <path d="M 1255 885 C 1565 885, 1825 885, 2095 885" fill="none" stroke="#4A230D" stroke-width="6" opacity="0.7"/>
+      <path d="M 1225 1075 C 1545 1105, 1815 1085, 2065 1045" fill="none" stroke="#4A230D" stroke-width="6" opacity="0.7"/>
+      <!-- Carved Brass Hoops Around Barrel -->
+      <path d="M 1345 492 C 1425 755, 1425 1015, 1345 1278" fill="none" stroke="#D4A039" stroke-width="32"/>
+      <path d="M 1345 492 C 1425 755, 1425 1015, 1345 1278" fill="none" stroke="#2E180A" stroke-width="6"/>
+      <path d="M 1765 518 C 1845 755, 1845 1015, 1765 1252" fill="none" stroke="#D4A039" stroke-width="32"/>
+      <path d="M 1765 518 C 1845 755, 1845 1015, 1765 1252" fill="none" stroke="#2E180A" stroke-width="6"/>
+      <!-- Emerald Diamond Ornament on Barrel Center -->
+      <polygon points="1575,785 1665,885 1575,985 1485,885" fill="#1D6A54" stroke="#F7DC88" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="1617.0,885.0 1591.6,891.9 1604.7,914.7 1581.9,901.6 1575.0,927.0 1568.1,901.6 1545.3,914.7 1558.4,891.9 1533.0,885.0 1558.4,878.1 1545.3,855.3 1568.1,868.4 1575.0,843.0 1581.9,868.4 1604.7,855.3 1591.6,878.1" fill="#F7DC88"/>
+    </g>
+
+    <!-- Front Taut Parchment Leather Drumhead -->
+    <g id="bedug_leather_drumhead">
+      <ellipse cx="1070" cy="885" rx="225" ry="375" fill="#5B2D13" stroke="#2E180A" stroke-width="11"/>
+      <ellipse cx="1070" cy="885" rx="175" ry="305" fill="url(#s43_leather)" stroke="#2E180A" stroke-width="9"/>
+      <ellipse cx="1070" cy="885" rx="135" ry="242" fill="none" stroke="#C89635" stroke-width="5" stroke-dasharray="16 12"/>
+      <circle cx="1265.0" cy="885.0" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1250.2" cy="1013.2" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1207.9" cy="1121.9" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1144.6" cy="1194.5" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1070.0" cy="1220.0" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="995.4" cy="1194.5" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="932.1" cy="1121.9" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="889.8" cy="1013.2" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="875.0" cy="885.0" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="889.8" cy="756.8" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="932.1" cy="648.1" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="995.4" cy="575.5" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1070.0" cy="550.0" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1144.6" cy="575.5" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1207.9" cy="648.1" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+<circle cx="1250.2" cy="756.8" r="13" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="4"/>
+
+    </g>
+
+    <!-- Wooden Bedug Mallet (Tabuh) Resting Horizontally Below -->
+    <g id="bedug_mallet" transform="translate(1500, 1645) rotate(-4)">
+      <rect x="-325" y="-22" width="565" height="44" rx="20" fill="url(#s43_wood_v)" stroke="#2E180A" stroke-width="9"/>
+      <ellipse cx="265" cy="0" rx="74" ry="52" fill="url(#s43_leather)" stroke="#2E180A" stroke-width="9"/>
+      <rect x="175" y="-28" width="28" height="56" rx="8" fill="url(#s43_gold)" stroke="#2E180A" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

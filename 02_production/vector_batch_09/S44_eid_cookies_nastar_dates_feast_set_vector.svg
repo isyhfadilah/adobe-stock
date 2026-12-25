@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s44_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC88"/>
+      <stop offset="50%" stop-color="#D4A039"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+    <linearGradient id="s44_nastar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9D571"/>
+      <stop offset="100%" stop-color="#CE8B28"/>
+    </linearGradient>
+    <linearGradient id="s44_plate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D9E6DF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C3D6CC"/>
+    </linearGradient>
+  </defs>
+
+    <g id="item_1_nastar_jar_cloth" transform="translate(550, 540)">
+      <rect x="-145" y="-95" width="290" height="310" rx="52" fill="#F3F8F9" stroke="#2B211B" stroke-width="8"/>
+      <circle cx="-65" cy="145" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="-65" cy="139" r="5" fill="#4A2914"/>
+<circle cx="0" cy="152" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="0" cy="146" r="5" fill="#4A2914"/>
+<circle cx="65" cy="145" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="65" cy="139" r="5" fill="#4A2914"/>
+<circle cx="-92" cy="85" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="-92" cy="79" r="5" fill="#4A2914"/>
+<circle cx="-30" cy="92" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="-30" cy="86" r="5" fill="#4A2914"/>
+<circle cx="32" cy="92" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="32" cy="86" r="5" fill="#4A2914"/>
+<circle cx="92" cy="85" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="92" cy="79" r="5" fill="#4A2914"/>
+<circle cx="-60" cy="28" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="-60" cy="22" r="5" fill="#4A2914"/>
+<circle cx="0" cy="32" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="0" cy="26" r="5" fill="#4A2914"/>
+<circle cx="60" cy="28" r="35" fill="url(#s44_nastar)" stroke="#2B211B" stroke-width="5"/><circle cx="60" cy="22" r="5" fill="#4A2914"/>
+      <path d="M -112 -45 L -112 165" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+      <!-- Scalloped Cloth Topper -->
+      <path d="M -125 -165 L 125 -165 L 145 -85 Q 110 -55 75 -85 Q 38 -55 0 -85 Q -38 -55 -75 -85 Q -110 -55 -145 -85 Z" fill="#C9684F" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+      <line x1="-118" y1="-115" x2="118" y2="-115" stroke="#F7DC88" stroke-width="10"/>
+    </g>
+
+    <g id="item_2_kastengel_cheese_jar" transform="translate(1500, 540)">
+      <rect x="-145" y="-95" width="290" height="310" rx="44" fill="#F3F8F9" stroke="#2B211B" stroke-width="8"/>
+      <!-- Stacked Kastengel Cheese Bars -->
+      <g>
+        <rect x="-105" y="135" width="95" height="44" rx="10" fill="#E8AE44" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="8" y="135" width="95" height="44" rx="10" fill="#F2C45A" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="-105" y="82" width="95" height="44" rx="10" fill="#F2C45A" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="8" y="82" width="95" height="44" rx="10" fill="#E8AE44" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="-105" y="28" width="95" height="44" rx="10" fill="#E8AE44" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="8" y="28" width="95" height="44" rx="10" fill="#F2C45A" stroke="#2B211B" stroke-width="5.5"/>
+        <rect x="-55" y="-26" width="110" height="44" rx="10" fill="#F7D57E" stroke="#2B211B" stroke-width="5.5"/>
+        <!-- Grated Cheese Sprinkles -->
+        <line x1="-82" y1="152" x2="-35" y2="152" stroke="#FFF4C2" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <line x1="28" y1="98" x2="78" y2="98" stroke="#FFF4C2" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <line x1="-82" y1="45" x2="-35" y2="45" stroke="#FFF4C2" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+      </g>
+      <rect x="-118" y="-158" width="236" height="62" rx="16" fill="url(#s44_gold)" stroke="#2B211B" stroke-width="8"/>
+      <circle cx="0" cy="-175" r="22" fill="url(#s44_gold)" stroke="#2B211B" stroke-width="7"/>
+    </g>
+
+    <g id="item_3_putri_salju_bowl" transform="translate(2450, 560)">
+      <!-- Crescent Cookies Piled in Bowl -->
+      <path d="M -135 5 C -145 -85, -35 -115, 5 -45 C -35 -65, -85 -45, -75 15 Z" fill="#FAF7F0" stroke="#2B211B" stroke-width="6.5" stroke-linejoin="round"/>
+      <path d="M 135 5 C 145 -85, 35 -115, -5 -45 C 35 -65, 85 -45, 75 15 Z" fill="#FFFFFF" stroke="#2B211B" stroke-width="6.5" stroke-linejoin="round"/>
+      <path d="M -75 -55 C -45 -155, 75 -155, 95 -55 C 45 -95, -25 -95, -75 -55 Z" fill="#FFFFFF" stroke="#2B211B" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Powdered Sugar Dots -->
+      <circle cx="-45" cy="-115" r="5" fill="#D4C9B8"/>
+      <circle cx="35" cy="-105" r="6" fill="#D4C9B8"/>
+      <circle cx="0" cy="-75" r="5" fill="#D4C9B8"/>
+      <!-- Sage Ceramic Bowl -->
+      <path d="M -195 -5 L 195 -5 C 195 145, 115 205, 0 205 C -115 205, -195 145, -195 -5 Z" fill="#6E9478" stroke="#2B211B" stroke-width="8" stroke-linejoin="round"/>
+      <rect x="-205" y="-22" width="410" height="32" rx="14" fill="#8EB096" stroke="#2B211B" stroke-width="7"/>
+      <path d="M -155 75 Q 0 115 155 75" fill="none" stroke="#F7DC88" stroke-width="8" stroke-linecap="round"/>
+      <rect x="-78" y="195" width="156" height="28" rx="10" fill="#4D6E55" stroke="#2B211B" stroke-width="7"/>
+    </g>
+
+    <g id="item_4_medjool_dates_bowl" transform="translate(550, 1480)">
+      <!-- Piled Medjool Dates -->
+      <ellipse cx="-85" cy="-25" rx="58" ry="34" transform="rotate(-24 -85 -25)" fill="#6E3524" stroke="#2B211B" stroke-width="6.5"/>
+      <ellipse cx="85" cy="-25" rx="58" ry="34" transform="rotate(24 85 -25)" fill="#582618" stroke="#2B211B" stroke-width="6.5"/>
+      <ellipse cx="0" cy="-42" rx="62" ry="36" fill="#7D3E2B" stroke="#2B211B" stroke-width="6.5"/>
+      <ellipse cx="-42" cy="-82" rx="56" ry="32" transform="rotate(-12 -42 -82)" fill="#8B4834" stroke="#2B211B" stroke-width="6.5"/>
+      <ellipse cx="45" cy="-78" rx="54" ry="32" transform="rotate(14 45 -78)" fill="#6E3524" stroke="#2B211B" stroke-width="6.5"/>
+      <!-- Footed Brass Chalice Bowl -->
+      <path d="M -195 -10 L 195 -10 C 175 115, 95 145, 0 145 C -95 145, -175 115, -195 -10 Z" fill="url(#s44_gold)" stroke="#2B211B" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -32 145 L 32 145 L 95 225 L -95 225 Z" fill="url(#s44_gold)" stroke="#2B211B" stroke-width="8" stroke-linejoin="round"/>
+      <rect x="-112" y="212" width="224" height="28" rx="12" fill="#9A6C1E" stroke="#2B211B" stroke-width="7"/>
+    </g>
+
+    <g id="item_5_pistachio_baklava_plate" transform="translate(1500, 1485)">
+      <ellipse cx="0" cy="115" rx="225" ry="68" fill="url(#s44_plate)" stroke="#2B211B" stroke-width="8"/>
+      <ellipse cx="0" cy="108" rx="168" ry="44" fill="none" stroke="#8EB096" stroke-width="4.5"/>
+      <!-- Back Baklava Piece -->
+      <g transform="translate(-58, -18) scale(0.9)">
+        <polygon points="-110,10 0,-62 110,10 0,82" fill="#F2BE54" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+        <polygon points="-110,10 0,82 0,138 -110,66" fill="#C9832B" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+        <polygon points="110,10 0,82 0,138 110,66" fill="#9E621B" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+      </g>
+      <!-- Front Hero Baklava Piece -->
+      <g transform="translate(38, 12)">
+        <polygon points="-115,10 0,-65 115,10 0,85" fill="#F7CE68" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+        <polygon points="-115,10 0,85 0,145 -115,70" fill="#D48E33" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+        <polygon points="115,10 0,85 0,145 115,70" fill="#A66A20" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+        <!-- Phyllo Layer Lines -->
+        <line x1="-110" y1="30" x2="0" y2="105" stroke="#7A4810" stroke-width="4"/>
+        <line x1="-110" y1="50" x2="0" y2="125" stroke="#7A4810" stroke-width="4"/>
+        <line x1="110" y1="30" x2="0" y2="105" stroke="#5E3508" stroke-width="4"/>
+        <line x1="110" y1="50" x2="0" y2="125" stroke="#5E3508" stroke-width="4"/>
+        <!-- Crushed Green Pistachio Topping -->
+        <circle cx="0" cy="8" r="22" fill="#7FA665" stroke="#2B211B" stroke-width="4"/>
+        <circle cx="-26" cy="14" r="12" fill="#5C8544"/>
+        <circle cx="26" cy="14" r="12" fill="#5C8544"/>
+      </g>
+    </g>
+
+    <g id="item_6_lapis_legit_cake" transform="translate(2450, 1485)">
+      <ellipse cx="0" cy="115" rx="225" ry="68" fill="url(#s44_plate)" stroke="#2B211B" stroke-width="8"/>
+      <!-- Top Golden Crust Perspective -->
+      <polygon points="-125,-85 -55,-145 195,-145 125,-85" fill="#B5652A" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Right Side Perspective -->
+      <polygon points="125,-85 195,-145 195,48 125,108" fill="#8C481C" stroke="#2B211B" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Front Layered Face -->
+      <rect x="-125" y="-85" width="250" height="193" fill="#F2C15A"/>
+      <rect x="-125" y="-85" width="250" height="12" fill="#7A3E1A"/><rect x="-125" y="-61" width="250" height="12" fill="#F2C15A"/><rect x="-125" y="-37" width="250" height="12" fill="#7A3E1A"/><rect x="-125" y="-13" width="250" height="12" fill="#F2C15A"/><rect x="-125" y="11" width="250" height="12" fill="#7A3E1A"/><rect x="-125" y="35" width="250" height="12" fill="#F2C15A"/><rect x="-125" y="59" width="250" height="12" fill="#7A3E1A"/><rect x="-125" y="83" width="250" height="12" fill="#F2C15A"/>
+      <rect x="-125" y="-85" width="250" height="193" fill="none" stroke="#2B211B" stroke-width="8"/>
+      <!-- Mint Leaf Garnish on Top -->
+      <g transform="translate(15.0,-118.0) rotate(-45.0)">
+    <path d="M 0 0 C -22.0 -19.5, -18.7 -50.7, 0 -65.0 C 18.7 -50.7, 22.0 -19.5, 0 0 Z" fill="#5C8D6D" stroke="#2B211B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -52.0" fill="none" stroke="#2B211B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(15.0,-118.0) rotate(45.0)">
+    <path d="M 0 0 C -22.0 -19.5, -18.7 -50.7, 0 -65.0 C 18.7 -50.7, 22.0 -19.5, 0 0 Z" fill="#7EA68A" stroke="#2B211B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -52.0" fill="none" stroke="#2B211B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    </g>
+</svg>

@@ -314,9 +314,11 @@ function buildS37() {
   }
 
   let tiles = '';
-  for (let row = 0; row < 4; row++) {
-    for (let col = 0; col < 6; col++) {
-      tiles += singleTile(col * 500, row * 500) + '\n';
+  // Half-drop brick seamless pattern: exact 1000x500 repeating unit (3x4 across 3000x2000)
+  for (let col = 0; col < 6; col++) {
+    const yShift = col % 2 === 1 ? 250 : 0;
+    for (let row = -1; row < 4; row++) {
+      tiles += singleTile(col * 500, row * 500 + yShift) + '\n';
     }
   }
 
@@ -473,7 +475,10 @@ function buildS39() {
       <stop offset="0%" stop-color="#EDF2F5"/>
       <stop offset="55%" stop-color="#B8C5CE"/>
       <stop offset="100%" stop-color="#75848F"/>
-    </linearGradient>`;
+    </linearGradient>
+    <clipPath id="s39_basket_clip">
+      <path d="M -215 -10 L 215 -10 L 165 215 C 155 245, -155 245, -165 215 Z"/>
+    </clipPath>`;
 
   // Item 1: Terracotta Pot with Blooming Tulips
   const item1 = `
@@ -580,14 +585,17 @@ function buildS39() {
       ${daisySvg(75, -70, 44, 8, '#F2B8B2', '#E5AE3C', '#2B3A30', 4)}
       ${tulipSvg(0, -95, 1.15, '#E05F45', '#B2402A', '#2B3A30')}
       <!-- Basket Body -->
-      <path d="M -215 -10 L 215 -10 L 165 215 C 155 245, -155 245, -165 215 Z" fill="url(#s39_wicker)" stroke="#2B3A30" stroke-width="8" stroke-linejoin="round"/>
-      <!-- Woven Horizontal & Vertical Strands -->
-      <line x1="-200" y1="60" x2="200" y2="60" stroke="#7A5222" stroke-width="6"/>
-      <line x1="-186" y1="130" x2="186" y2="130" stroke="#7A5222" stroke-width="6"/>
-      <line x1="-172" y1="195" x2="172" y2="195" stroke="#7A5222" stroke-width="6"/>
-      <line x1="-100" y1="-10" x2="-80" y2="235" stroke="#7A5222" stroke-width="6"/>
-      <line x1="0" y1="-10" x2="0" y2="238" stroke="#7A5222" stroke-width="6"/>
-      <line x1="100" y1="-10" x2="80" y2="235" stroke="#7A5222" stroke-width="6"/>
+      <path d="M -215 -10 L 215 -10 L 165 215 C 155 245, -155 245, -165 215 Z" fill="url(#s39_wicker)"/>
+      <!-- Woven Horizontal & Vertical Strands (clipped cleanly inside body) -->
+      <g clip-path="url(#s39_basket_clip)">
+        <line x1="-220" y1="60" x2="220" y2="60" stroke="#7A5222" stroke-width="6"/>
+        <line x1="-220" y1="130" x2="220" y2="130" stroke="#7A5222" stroke-width="6"/>
+        <line x1="-220" y1="195" x2="220" y2="195" stroke="#7A5222" stroke-width="6"/>
+        <line x1="-100" y1="-10" x2="-80" y2="245" stroke="#7A5222" stroke-width="6"/>
+        <line x1="0" y1="-10" x2="0" y2="245" stroke="#7A5222" stroke-width="6"/>
+        <line x1="100" y1="-10" x2="80" y2="245" stroke="#7A5222" stroke-width="6"/>
+      </g>
+      <path d="M -215 -10 L 215 -10 L 165 215 C 155 245, -155 245, -165 215 Z" fill="none" stroke="#2B3A30" stroke-width="8" stroke-linejoin="round"/>
       <!-- Scalloped Linen Rim -->
       <path d="M -228 -22 L 228 -22 L 228 22 Q 190 52 152 22 Q 114 52 76 22 Q 38 52 0 22 Q -38 52 -76 22 Q -114 52 -152 22 Q -190 52 -228 22 Z" fill="#FAF3E8" stroke="#2B3A30" stroke-width="7" stroke-linejoin="round"/>
     </g>`;
@@ -671,7 +679,7 @@ function buildS40() {
   }
 
   const body = `
-  <g id="hero_woven_easter_basket">
+  <g id="hero_woven_easter_basket" transform="translate(0, -90)">
     <!-- Braided Arch Handle -->
     <g id="braided_basket_handle">
       <path d="M 945 1045 C 945 215, 2055 215, 2055 1045" fill="none" stroke="#6E481D" stroke-width="76" stroke-linecap="round"/>
@@ -727,7 +735,7 @@ function buildS40() {
     </g>
 
     <!-- Sculpted Terracotta Silk Bow Tied on Right Handle -->
-    <g id="handle_silk_bow" transform="translate(2015, 760) rotate(22)">
+    <g id="handle_silk_bow" transform="translate(1945, 585) rotate(36)">
       <path d="M -10 15 C -55 95, -95 165, -115 235 L -55 205 L -25 245 C -15 165, 5 95, 10 25 Z" fill="url(#s40_ribbon)" stroke="#3D2610" stroke-width="6.5" stroke-linejoin="round"/>
       <path d="M 15 15 C 65 95, 115 165, 145 225 L 85 205 L 65 245 C 45 165, 25 95, 5 25 Z" fill="url(#s40_ribbon)" stroke="#3D2610" stroke-width="6.5" stroke-linejoin="round"/>
       <path d="M -15 -5 C -115 -95, -215 -35, -195 35 C -175 95, -85 75, -15 18 Z" fill="url(#s40_ribbon)" stroke="#3D2610" stroke-width="7" stroke-linejoin="round"/>
