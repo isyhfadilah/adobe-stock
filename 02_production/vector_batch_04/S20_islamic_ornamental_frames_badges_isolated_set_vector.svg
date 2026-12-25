@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="f_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="f_em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="f_navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="f_burg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9f1239"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </linearGradient>
+  </defs>
+
+  <g id="frame_1_khatam_emerald" transform="translate(580,540)">
+    <polygon points="295.0,0.0 207.9,86.1 208.6,208.6 86.1,207.9 0.0,295.0 -86.1,207.9 -208.6,208.6 -207.9,86.1 -295.0,0.0 -207.9,-86.1 -208.6,-208.6 -86.1,-207.9 -0.0,-295.0 86.1,-207.9 208.6,-208.6 207.9,-86.1" fill="url(#f_em)" stroke="url(#f_gold)" stroke-width="12"/>
+    <polygon points="260.0,0.0 182.9,75.8 183.8,183.8 75.8,182.9 0.0,260.0 -75.8,182.9 -183.8,183.8 -182.9,75.8 -260.0,0.0 -182.9,-75.8 -183.8,-183.8 -75.8,-182.9 -0.0,-260.0 75.8,-182.9 183.8,-183.8 182.9,-75.8" fill="none" stroke="#fef08a" stroke-width="5"/>
+    <circle cx="0" cy="0" r="168" fill="#ffffff" stroke="url(#f_gold)" stroke-width="8"/>
+  </g>
+
+  <g id="frame_2_moorish_arch_label" transform="translate(1500,540)">
+    <path d="M -235 280 L -235 -30 Q -235 -195 0 -295 Q 235 -195 235 -30 L 235 280 Z" fill="url(#f_navy)" stroke="url(#f_gold)" stroke-width="12"/>
+    <path d="M -198 245 L -198 -22 Q -198 -162 0 -248 Q 198 -162 198 -22 L 198 245 Z" fill="#ffffff" stroke="url(#f_gold)" stroke-width="7"/>
+    <polygon points="32.0,-295.0 12.9,-289.6 22.6,-272.4 5.4,-282.1 0.0,-263.0 -5.4,-282.1 -22.6,-272.4 -12.9,-289.6 -32.0,-295.0 -12.9,-300.4 -22.6,-317.6 -5.4,-307.9 -0.0,-327.0 5.4,-307.9 22.6,-317.6 12.9,-300.4" fill="url(#f_gold)"/>
+  </g>
+
+  <g id="frame_3_burgundy_seal" transform="translate(2420,540)">
+    <polygon points="290.0,0.0 240.3,47.8 267.9,111.0 203.7,136.1 205.1,205.1 136.1,203.7 111.0,267.9 47.8,240.3 0.0,290.0 -47.8,240.3 -111.0,267.9 -136.1,203.7 -205.1,205.1 -203.7,136.1 -267.9,111.0 -240.3,47.8 -290.0,0.0 -240.3,-47.8 -267.9,-111.0 -203.7,-136.1 -205.1,-205.1 -136.1,-203.7 -111.0,-267.9 -47.8,-240.3 -0.0,-290.0 47.8,-240.3 111.0,-267.9 136.1,-203.7 205.1,-205.1 203.7,-136.1 267.9,-111.0 240.3,-47.8" fill="url(#f_burg)" stroke="url(#f_gold)" stroke-width="10"/>
+    <circle cx="0" cy="0" r="218" fill="none" stroke="#fef08a" stroke-width="5" stroke-dasharray="14 10"/>
+    <circle cx="0" cy="0" r="192" fill="#fffdf7" stroke="url(#f_gold)" stroke-width="8"/>
+  </g>
+
+  <g id="frame_4_arabesque_banner" transform="translate(580,1460)">
+    <path d="M -310 0 L -245 -150 L 245 -150 L 310 0 L 245 150 L -245 150 Z" fill="#0f766e" stroke="url(#f_gold)" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M -272 0 L -218 -118 L 218 -118 L 272 0 L 218 118 L -218 118 Z" fill="#ffffff" stroke="url(#f_gold)" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="-282.0,0.0 -298.9,4.6 -290.2,19.8 -305.4,11.1 -310.0,28.0 -314.6,11.1 -329.8,19.8 -321.1,4.6 -338.0,0.0 -321.1,-4.6 -329.8,-19.8 -314.6,-11.1 -310.0,-28.0 -305.4,-11.1 -290.2,-19.8 -298.9,-4.6" fill="url(#f_gold)"/>
+    <polygon points="338.0,0.0 321.1,4.6 329.8,19.8 314.6,11.1 310.0,28.0 305.4,11.1 290.2,19.8 298.9,4.6 282.0,0.0 298.9,-4.6 290.2,-19.8 305.4,-11.1 310.0,-28.0 314.6,-11.1 329.8,-19.8 321.1,-4.6" fill="url(#f_gold)"/>
+  </g>
+
+  <g id="frame_5_circular_lace" transform="translate(1500,1460)">
+    <circle cx="0" cy="0" r="275" fill="none" stroke="#92400e" stroke-width="14"/>
+    <polygon points="275.0,0.0 214.4,57.5 238.2,137.5 157.0,157.0 137.5,238.2 57.5,214.4 0.0,275.0 -57.5,214.4 -137.5,238.2 -157.0,157.0 -238.2,137.5 -214.4,57.5 -275.0,0.0 -214.4,-57.5 -238.2,-137.5 -157.0,-157.0 -137.5,-238.2 -57.5,-214.4 -0.0,-275.0 57.5,-214.4 137.5,-238.2 157.0,-157.0 238.2,-137.5 214.4,-57.5" fill="none" stroke="url(#f_gold)" stroke-width="8"/>
+    <circle cx="0" cy="0" r="215" fill="#fffbeb" stroke="#92400e" stroke-width="8"/>
+    <circle cx="0" cy="0" r="194" fill="none" stroke="url(#f_gold)" stroke-width="4" stroke-dasharray="10 8"/>
+  </g>
+
+  <g id="frame_6_luxury_square" transform="translate(2420,1460)">
+    <rect x="-245" y="-245" width="490" height="490" rx="28" fill="#1e293b" stroke="url(#f_gold)" stroke-width="12"/>
+    <rect x="-210" y="-210" width="420" height="420" rx="18" fill="#ffffff" stroke="url(#f_gold)" stroke-width="7"/>
+    <polygon points="-211.0,-245.0 -231.1,-239.3 -221.0,-221.0 -239.3,-231.1 -245.0,-211.0 -250.7,-231.1 -269.0,-221.0 -258.9,-239.3 -279.0,-245.0 -258.9,-250.7 -269.0,-269.0 -250.7,-258.9 -245.0,-279.0 -239.3,-258.9 -221.0,-269.0 -231.1,-250.7" fill="url(#f_gold)"/>
+    <polygon points="279.0,-245.0 258.9,-239.3 269.0,-221.0 250.7,-231.1 245.0,-211.0 239.3,-231.1 221.0,-221.0 231.1,-239.3 211.0,-245.0 231.1,-250.7 221.0,-269.0 239.3,-258.9 245.0,-279.0 250.7,-258.9 269.0,-269.0 258.9,-250.7" fill="url(#f_gold)"/>
+    <polygon points="-211.0,245.0 -231.1,250.7 -221.0,269.0 -239.3,258.9 -245.0,279.0 -250.7,258.9 -269.0,269.0 -258.9,250.7 -279.0,245.0 -258.9,239.3 -269.0,221.0 -250.7,231.1 -245.0,211.0 -239.3,231.1 -221.0,221.0 -231.1,239.3" fill="url(#f_gold)"/>
+    <polygon points="279.0,245.0 258.9,250.7 269.0,269.0 250.7,258.9 245.0,279.0 239.3,258.9 221.0,269.0 231.1,250.7 211.0,245.0 231.1,239.3 221.0,221.0 239.3,231.1 245.0,211.0 250.7,231.1 269.0,221.0 258.9,239.3" fill="url(#f_gold)"/>
+  </g>
+</svg>

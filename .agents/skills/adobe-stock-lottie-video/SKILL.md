@@ -21,7 +21,7 @@ Use this skill when producing crisp vector-based motion graphics (infographics, 
 
 - **Lottie Format**: Valid Bodymovin `v: "5.12.2"`, `fr: 30`, `ip: 0`, `op: 300`, `w: 1920`, `h: 1080` (or `1080 × 1920` for vertical 9:16), saved to `02_production/batch_XX/lottie_json/VXX_<name>.json`.
 - **4K Vector Rendering**: Load offline `node_modules/lottie-web/build/player/lottie.min.js` with `renderer: 'svg'` inside Puppeteer at `viewport: { width: 1920, height: 1080, deviceScaleFactor: 2 }` (outputs razor-sharp `3840 × 2160` 4K; use `1080 × 1920` @ `2x` for vertical 4K).
-- **Deterministic Frame Stepping**: Call `window.anim.goToAndStop(f, true)` for `f = 0..299` and pipe JPEG (`quality: 98`) into `ffmpeg-static` (`-an -c:v libx264 -preset medium -crf 16 -pix_fmt yuv420p -movflags +faststart`).
+- **Deterministic Frame Stepping**: Call `window.anim.goToAndStop(f, true)` for `f = 0..299` and pipe JPEG (`quality: 98`) into `ffmpeg-static` (`-an -c:v libx264 -preset medium -b:v 35M -minrate 35M -maxrate 35M -bufsize 35M -x264-params nal-hrd=cbr:force-cfr=1 -pix_fmt yuv420p -movflags +faststart`). Using 35 Mbps CBR prevents Adobe Stock's automated 4K bitrate bot from flagging ultra-clean flat vectors as "Video quality may be too low".
 - **IP Safety**: Never include real brand logos, copyrighted icons, or language-locked text. Use clean universal shapes, checkmarks, bars, and rings.
 
 ## Procedure

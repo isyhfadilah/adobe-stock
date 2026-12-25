@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s30_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="s30_ruby" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="s30_cobalt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="s30_emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="s30_violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <radialGradient id="s30_disco" cx="38%" cy="35%" r="62%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#cbd5e1"/>
+      <stop offset="72%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <clipPath id="s30_hat_clip">
+      <path d="M 540 240 L 760 770 Q 540 845 320 770 Z"/>
+    </clipPath>
+    <clipPath id="s30_disco_clip">
+      <circle cx="1500" cy="1510" r="245"/>
+    </clipPath>
+  </defs>
+
+  <!-- 1. Festive Striped Party Hat with Gold Pom-Pom (Top-Left) -->
+  <g id="element_1_party_hat">
+    <path d="M 540 240 L 760 770 Q 540 845 320 770 Z" fill="url(#s30_cobalt)" stroke="#1e3a8a" stroke-width="10" stroke-linejoin="round"/>
+    <g clip-path="url(#s30_hat_clip)">
+      <path d="M 280 420 L 800 320 L 800 390 L 280 490 Z" fill="url(#s30_gold)" stroke="#854d0e" stroke-width="4"/>
+      <path d="M 280 585 L 800 485 L 800 555 L 280 655 Z" fill="url(#s30_ruby)" stroke="#881337" stroke-width="4"/>
+      <path d="M 280 745 L 800 645 L 800 715 L 280 815 Z" fill="url(#s30_gold)" stroke="#854d0e" stroke-width="4"/>
+    </g>
+    <path d="M 540 240 L 760 770 Q 540 845 320 770 Z" fill="none" stroke="#1e3a8a" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Scalloped Gold Rim Trim -->
+    <circle cx="350" cy="778" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="426" cy="798" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="502" cy="808" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="578" cy="808" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="654" cy="798" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <circle cx="730" cy="778" r="32" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <!-- Fluffy Star Pom-Pom on Top -->
+    <polygon points="540.0,149.0 552.4,178.6 578.0,159.2 573.9,191.1 605.8,187.0 586.4,212.6 616.0,225.0 586.4,237.4 605.8,263.0 573.9,258.9 578.0,290.8 552.4,271.4 540.0,301.0 527.6,271.4 502.0,290.8 506.1,258.9 474.2,263.0 493.6,237.4 464.0,225.0 493.6,212.6 474.2,187.0 506.1,191.1 502.0,159.2 527.6,178.6" fill="url(#s30_gold)" stroke="#78350f" stroke-width="7"/>
+    <circle cx="540" cy="225" r="30" fill="#fef9c3"/>
+  </g>
+
+  <!-- 2. Metallic Foil Balloons Trio (Top-Center) -->
+  <g id="element_2_foil_balloons">
+    <!-- Balloon Strings -->
+    <path d="M 1345 645 Q 1370 765 1485 845" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 1665 655 Q 1630 770 1515 845" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 1500 492 Q 1520 680 1500 845" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <!-- Left Ruby Round Balloon -->
+    <ellipse cx="1340" cy="485" rx="126" ry="152" fill="url(#s30_ruby)" stroke="#881337" stroke-width="9"/>
+    <path d="M 1275 405 Q 1295 365 1335 365" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+    <polygon points="1325,636 1355,636 1345,658 1335,658" fill="#be123c" stroke="#881337" stroke-width="4"/>
+    <!-- Right Cobalt Round Balloon -->
+    <ellipse cx="1665" cy="495" rx="126" ry="152" fill="url(#s30_cobalt)" stroke="#1e3a8a" stroke-width="9"/>
+    <path d="M 1600 415 Q 1620 375 1660 375" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+    <polygon points="1650,646 1680,646 1670,668 1660,668" fill="#2563eb" stroke="#1e3a8a" stroke-width="4"/>
+    <!-- Center Gold Foil Star Balloon -->
+    <polygon points="1500.0,195.0 1550.5,320.4 1685.5,329.7 1581.8,416.6 1614.6,547.8 1500.0,476.0 1385.4,547.8 1418.2,416.6 1314.5,329.7 1449.5,320.4" fill="url(#s30_gold)" stroke="#78350f" stroke-width="9" stroke-linejoin="round"/>
+    <polygon points="1500.0,265.0 1530.6,347.9 1618.9,351.4 1549.5,406.1 1573.5,491.1 1500.0,442.0 1426.5,491.1 1450.5,406.1 1381.1,351.4 1469.4,347.9" fill="#fef9c3" opacity="0.38"/>
+    <polygon points="1486,474 1514,474 1506,498 1494,498" fill="#d97706" stroke="#78350f" stroke-width="4"/>
+    <!-- Ribbon Knot -->
+    <circle cx="1500" cy="845" r="18" fill="url(#s30_gold)" stroke="#78350f" stroke-width="5"/>
+  </g>
+
+  <!-- 3. Luxury Celebration Gift Box with Satin Bow (Top-Right) -->
+  <g id="element_3_gift_box">
+    <!-- Box Body -->
+    <rect x="2225" y="455" width="470" height="370" rx="22" fill="url(#s30_emerald)" stroke="#064e3b" stroke-width="10"/>
+    <!-- Vertical Gold Ribbon on Box -->
+    <rect x="2420" y="455" width="80" height="370" fill="url(#s30_gold)" stroke="#78350f" stroke-width="7"/>
+    <!-- Horizontal Gold Ribbon on Box -->
+    <rect x="2225" y="605" width="470" height="68" fill="url(#s30_gold)" stroke="#78350f" stroke-width="7"/>
+    <!-- Box Lid -->
+    <rect x="2195" y="365" width="530" height="108" rx="20" fill="url(#s30_emerald)" stroke="#064e3b" stroke-width="10"/>
+    <rect x="2420" y="365" width="80" height="108" fill="url(#s30_gold)" stroke="#78350f" stroke-width="7"/>
+    <!-- Sculpted Satin Bow Loops -->
+    <path d="M 2460 365 C 2365 215, 2235 245, 2265 345 C 2285 385, 2395 375, 2460 365 Z" fill="url(#s30_ruby)" stroke="#881337" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 2460 365 C 2555 215, 2685 245, 2655 345 C 2635 385, 2525 375, 2460 365 Z" fill="url(#s30_ruby)" stroke="#881337" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="2460" cy="355" r="36" fill="url(#s30_gold)" stroke="#78350f" stroke-width="7"/>
+  </g>
+
+  <!-- 4. Celebratory Party Horn Trumpet with Streamers (Bottom-Left) -->
+  <g id="element_4_party_horn">
+    <g transform="translate(510, 1525) rotate(-32)">
+      <!-- Mouthpiece -->
+      <rect x="-320" y="-28" width="90" height="56" rx="16" fill="url(#s30_gold)" stroke="#78350f" stroke-width="8"/>
+      <!-- Horn Body -->
+      <path d="M -230 -24 L 220 -132 L 220 132 L -230 24 Z" fill="url(#s30_violet)" stroke="#4c1d95" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Decorative Gold Bands -->
+      <polygon points="-110,-52 -55,-65 -55,65 -110,52" fill="url(#s30_gold)" stroke="#78350f" stroke-width="5"/>
+      <polygon points="45,-90 105,-104 105,104 45,90" fill="url(#s30_gold)" stroke="#78350f" stroke-width="5"/>
+      <!-- Bell Rim -->
+      <ellipse cx="220" cy="0" rx="44" ry="132" fill="#4c1d95" stroke="#fef08a" stroke-width="10"/>
+      <ellipse cx="220" cy="0" rx="22" ry="92" fill="#1e1b4b"/>
+    </g>
+    <!-- Sound Blast & Stars -->
+    <path d="M 735 1320 Q 810 1245 875 1275" fill="none" stroke="#e11d48" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 760 1385 Q 845 1355 895 1410" fill="none" stroke="#059669" stroke-width="12" stroke-linecap="round"/>
+    <polygon points="785.0,1159.0 793.8,1182.9 819.2,1183.9 799.3,1199.6 806.2,1224.1 785.0,1210.0 763.8,1224.1 770.7,1199.6 750.8,1183.9 776.2,1182.9" fill="url(#s30_gold)" stroke="#78350f" stroke-width="4"/>
+    <polygon points="885.0,1312.0 892.1,1330.3 911.6,1331.3 896.4,1343.7 901.5,1362.7 885.0,1352.0 868.5,1362.7 873.6,1343.7 858.4,1331.3 877.9,1330.3" fill="url(#s30_cobalt)" stroke="#1e3a8a" stroke-width="4"/>
+  </g>
+
+  <!-- 5. Hanging Mirror Disco Ball (Bottom-Center) -->
+  <g id="element_5_disco_ball">
+    <!-- Vertical Chain (Solid Stroke — Never Gradient!) -->
+    <line x1="1500" y1="1125" x2="1500" y2="1245" stroke="#475569" stroke-width="12" stroke-dasharray="18 10"/>
+    <rect x="1468" y="1235" width="64" height="36" rx="10" fill="url(#s30_gold)" stroke="#78350f" stroke-width="6"/>
+    <!-- Mirror Sphere -->
+    <circle cx="1500" cy="1510" r="245" fill="url(#s30_disco)" stroke="#0f172a" stroke-width="10"/>
+    <g clip-path="url(#s30_disco_clip)">
+      <rect x="1363" y="1373" width="54" height="54" fill="#ffffff" opacity="0.88"/>
+      <rect x="1417" y="1373" width="54" height="54" fill="#fef08a" opacity="0.88"/>
+      <rect x="1471" y="1427" width="54" height="54" fill="#ffffff" opacity="0.88"/>
+      <rect x="1363" y="1481" width="54" height="54" fill="#e0f2fe" opacity="0.88"/>
+      <rect x="1525" y="1481" width="54" height="54" fill="#ffffff" opacity="0.88"/>
+      <rect x="1417" y="1535" width="54" height="54" fill="#fef08a" opacity="0.88"/>
+      <rect x="1579" y="1373" width="54" height="54" fill="#e0f2fe" opacity="0.88"/>
+      <rect x="1579" y="1535" width="54" height="54" fill="#ffffff" opacity="0.88"/>
+      <rect x="1471" y="1589" width="54" height="54" fill="#cbd5e1" opacity="0.88"/>
+      <line x1="1255" y1="1260" x2="1255" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1309" y1="1260" x2="1309" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1363" y1="1260" x2="1363" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1417" y1="1260" x2="1417" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1471" y1="1260" x2="1471" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1525" y1="1260" x2="1525" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1579" y1="1260" x2="1579" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1633" y1="1260" x2="1633" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1687" y1="1260" x2="1687" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1741" y1="1260" x2="1741" y2="1760" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1265" x2="1750" y2="1265" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1319" x2="1750" y2="1319" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1373" x2="1750" y2="1373" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1427" x2="1750" y2="1427" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1481" x2="1750" y2="1481" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1535" x2="1750" y2="1535" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1589" x2="1750" y2="1589" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1643" x2="1750" y2="1643" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1697" x2="1750" y2="1697" stroke="#1e293b" stroke-width="5"/>
+      <line x1="1250" y1="1751" x2="1750" y2="1751" stroke="#1e293b" stroke-width="5"/>
+
+    </g>
+    <circle cx="1500" cy="1510" r="245" fill="none" stroke="#0f172a" stroke-width="10"/>
+    <!-- Reflected Light Sparkles -->
+    <path d="M 1225 1303.0 Q 1225 1345 1267.0 1345 Q 1225 1345 1225 1387.0 Q 1225 1345 1183.0 1345 Q 1225 1345 1225 1303.0 Z" fill="url(#s30_gold)" stroke="#78350f" stroke-width="4"/>
+    <path d="M 1780 1367.0 Q 1780 1415 1828.0 1415 Q 1780 1415 1780 1463.0 Q 1780 1415 1732.0 1415 Q 1780 1415 1780 1367.0 Z" fill="url(#s30_gold)" stroke="#78350f" stroke-width="4"/>
+    <path d="M 1755 1661.0 Q 1755 1695 1789.0 1695 Q 1755 1695 1755 1729.0 Q 1755 1695 1721.0 1695 Q 1755 1695 1755 1661.0 Z" fill="#38bdf8" stroke="#1e3a8a" stroke-width="3.5"/>
+  </g>
+
+  <!-- 6. New Year Sparkler Wand (Bottom-Right) -->
+  <g id="element_6_sparkler_wand">
+    <!-- Wire Stick & Coated Tip -->
+    <line x1="2215" y1="1765" x2="2540" y2="1365" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+    <line x1="2385" y1="1555" x2="2540" y2="1365" stroke="#92400e" stroke-width="24" stroke-linecap="round"/>
+    <!-- Glowing Sparkler Starburst -->
+    <line x1="2576.0" y1="1365.0" x2="2765.0" y2="1365.0" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2789.0" cy="1365.0" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2573.3" y1="1378.8" x2="2683.2" y2="1424.3" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2565.5" y1="1390.5" x2="2699.1" y2="1524.1" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2716.1" cy="1541.1" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2553.8" y1="1398.3" x2="2599.3" y2="1508.2" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2540.0" y1="1401.0" x2="2540.0" y2="1590.0" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2540.0" cy="1614.0" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2526.2" y1="1398.3" x2="2480.7" y2="1508.2" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2514.5" y1="1390.5" x2="2380.9" y2="1524.1" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2363.9" cy="1541.1" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2506.7" y1="1378.8" x2="2396.8" y2="1424.3" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2504.0" y1="1365.0" x2="2315.0" y2="1365.0" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2291.0" cy="1365.0" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2506.7" y1="1351.2" x2="2396.8" y2="1305.7" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2514.5" y1="1339.5" x2="2380.9" y2="1205.9" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2363.9" cy="1188.9" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2526.2" y1="1331.7" x2="2480.7" y2="1221.8" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2540.0" y1="1329.0" x2="2540.0" y2="1140.0" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2540.0" cy="1116.0" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2553.8" y1="1331.7" x2="2599.3" y2="1221.8" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+    <line x1="2565.5" y1="1339.5" x2="2699.1" y2="1205.9" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="2716.1" cy="1188.9" r="11" fill="#fde047" stroke="#92400e" stroke-width="3.5"/>
+    <line x1="2573.3" y1="1351.2" x2="2683.2" y2="1305.7" stroke="#f59e0b" stroke-width="7" stroke-linecap="round"/>
+
+    <polygon points="2540.0,1289.0 2551.5,1337.3 2593.7,1311.3 2567.7,1353.5 2616.0,1365.0 2567.7,1376.5 2593.7,1418.7 2551.5,1392.7 2540.0,1441.0 2528.5,1392.7 2486.3,1418.7 2512.3,1376.5 2464.0,1365.0 2512.3,1353.5 2486.3,1311.3 2528.5,1337.3" fill="#fef08a" stroke="#b45309" stroke-width="5"/>
+    <circle cx="2540" cy="1365" r="28" fill="#ffffff" stroke="#d97706" stroke-width="5"/>
+  </g>
+
+</svg>

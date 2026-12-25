@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <radialGradient id="s03_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f8f6f0"/>
+      <stop offset="65%" stop-color="#ece7dc"/>
+      <stop offset="100%" stop-color="#ddd5c5"/>
+    </radialGradient>
+    <linearGradient id="s03_gunmetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4b535e"/>
+      <stop offset="35%" stop-color="#323840"/>
+      <stop offset="72%" stop-color="#23282e"/>
+      <stop offset="100%" stop-color="#171b20"/>
+    </linearGradient>
+    <linearGradient id="s03_gunmetal_h" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58616e"/>
+      <stop offset="25%" stop-color="#3a414a"/>
+      <stop offset="75%" stop-color="#252a30"/>
+      <stop offset="100%" stop-color="#1a1e23"/>
+    </linearGradient>
+    <linearGradient id="s03_copper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8c4a27"/>
+      <stop offset="25%" stop-color="#df8c5c"/>
+      <stop offset="50%" stop-color="#f6b58a"/>
+      <stop offset="78%" stop-color="#b86538"/>
+      <stop offset="100%" stop-color="#6e371a"/>
+    </linearGradient>
+    <linearGradient id="s03_shackle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c858f"/>
+      <stop offset="30%" stop-color="#e5ebf0"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="80%" stop-color="#9aa3ad"/>
+      <stop offset="100%" stop-color="#5d656e"/>
+    </linearGradient>
+  </defs>
+
+  <g id="studio_ivory_bg">
+    <rect width="3000" height="2000" fill="url(#s03_bg)"/>
+    <!-- Subtle architectural wood-door seam line -->
+    <line x1="1500" y1="0" x2="1500" y2="2000" stroke="#b8ae9c" stroke-width="4" opacity="0.55"/>
+    <line x1="1505" y1="0" x2="1505" y2="2000" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+  </g>
+
+  <!-- HINGED STEEL DOOR HASP -->
+  <g id="door_hasp">
+    <!-- Left Mounting Plate -->
+    <rect x="516.0" y="506.0" width="564.0" height="524.0" rx="53.2" fill="#383024" opacity="0.024"/>
+    <rect x="520.0" y="508.3" width="550.0" height="510.0" rx="49.0" fill="#383024" opacity="0.036"/>
+    <rect x="524.0" y="510.7" width="536.0" height="496.0" rx="44.8" fill="#383024" opacity="0.049"/>
+    <rect x="528.0" y="513.0" width="522.0" height="482.0" rx="40.6" fill="#383024" opacity="0.061"/>
+    <rect x="532.0" y="515.3" width="508.0" height="468.0" rx="36.4" fill="#383024" opacity="0.073"/>
+    <rect x="536.0" y="517.7" width="494.0" height="454.0" rx="32.2" fill="#383024" opacity="0.085"/>
+
+    <rect x="540" y="520" width="480" height="440" rx="28" fill="url(#s03_gunmetal)" stroke="#687280" stroke-width="4"/>
+    <rect x="558" y="538" width="444" height="404" rx="18" fill="none" stroke="#15181c" stroke-width="2.5" opacity="0.7"/>
+    <!-- 4 Hex-Head Bolts -->
+    <g transform="translate(635,615)">
+      <circle r="38.8" fill="#1c2128" opacity="0.55"/>
+      <circle r="34.0" fill="#3d444d" stroke="#636c76" stroke-width="2.7"/>
+      <path d="M -24.5 -11.9 A 27.2 27.2 0 0 1 23.1 -14.3" fill="none" stroke="#636c76" stroke-width="3.4" opacity="0.8"/>
+      <g transform="rotate(15)">
+        <rect x="-19.0" y="-3.2" width="38.1" height="6.5" rx="2.3" fill="#2a2f36"/>
+        <rect x="-3.2" y="-19.0" width="6.5" height="38.1" rx="2.3" fill="#2a2f36"/>
+      </g>
+    </g>
+    <g transform="translate(915,615)">
+      <circle r="38.8" fill="#1c2128" opacity="0.55"/>
+      <circle r="34.0" fill="#3d444d" stroke="#636c76" stroke-width="2.7"/>
+      <path d="M -24.5 -11.9 A 27.2 27.2 0 0 1 23.1 -14.3" fill="none" stroke="#636c76" stroke-width="3.4" opacity="0.8"/>
+      <g transform="rotate(-22)">
+        <rect x="-19.0" y="-3.2" width="38.1" height="6.5" rx="2.3" fill="#2a2f36"/>
+        <rect x="-3.2" y="-19.0" width="6.5" height="38.1" rx="2.3" fill="#2a2f36"/>
+      </g>
+    </g>
+    <g transform="translate(635,865)">
+      <circle r="38.8" fill="#1c2128" opacity="0.55"/>
+      <circle r="34.0" fill="#3d444d" stroke="#636c76" stroke-width="2.7"/>
+      <path d="M -24.5 -11.9 A 27.2 27.2 0 0 1 23.1 -14.3" fill="none" stroke="#636c76" stroke-width="3.4" opacity="0.8"/>
+      <g transform="rotate(-18)">
+        <rect x="-19.0" y="-3.2" width="38.1" height="6.5" rx="2.3" fill="#2a2f36"/>
+        <rect x="-3.2" y="-19.0" width="6.5" height="38.1" rx="2.3" fill="#2a2f36"/>
+      </g>
+    </g>
+    <g transform="translate(915,865)">
+      <circle r="38.8" fill="#1c2128" opacity="0.55"/>
+      <circle r="34.0" fill="#3d444d" stroke="#636c76" stroke-width="2.7"/>
+      <path d="M -24.5 -11.9 A 27.2 27.2 0 0 1 23.1 -14.3" fill="none" stroke="#636c76" stroke-width="3.4" opacity="0.8"/>
+      <g transform="rotate(30)">
+        <rect x="-19.0" y="-3.2" width="38.1" height="6.5" rx="2.3" fill="#2a2f36"/>
+        <rect x="-3.2" y="-19.0" width="6.5" height="38.1" rx="2.3" fill="#2a2f36"/>
+      </g>
+    </g>
+
+    <!-- Right Hinged Hasp Strap -->
+    <rect x="1035.0" y="560.0" width="1344.0" height="424.0" rx="59.2" fill="#383024" opacity="0.026"/>
+    <rect x="1038.3" y="561.7" width="1330.0" height="410.0" rx="55.0" fill="#383024" opacity="0.039"/>
+    <rect x="1041.7" y="563.3" width="1316.0" height="396.0" rx="50.8" fill="#383024" opacity="0.051"/>
+    <rect x="1045.0" y="565.0" width="1302.0" height="382.0" rx="46.6" fill="#383024" opacity="0.064"/>
+    <rect x="1048.3" y="566.7" width="1288.0" height="368.0" rx="42.4" fill="#383024" opacity="0.077"/>
+    <rect x="1051.7" y="568.3" width="1274.0" height="354.0" rx="38.2" fill="#383024" opacity="0.090"/>
+
+    <path d="M 1055 570 L 2180 570 Q 2315 570 2315 740 Q 2315 910 2180 910 L 1055 910 Z" fill="url(#s03_gunmetal_h)" stroke="#6c7685" stroke-width="4"/>
+    <!-- Raised Ribbing along Strap -->
+    <rect x="1145" y="635" width="760" height="44" rx="22" fill="#464f5c" stroke="#1c2127" stroke-width="3"/>
+    <rect x="1145" y="801" width="760" height="44" rx="22" fill="#464f5c" stroke="#1c2127" stroke-width="3"/>
+
+    <!-- Center Hinge Knuckle -->
+    <rect x="995" y="535" width="90" height="410" rx="18" fill="url(#s03_copper)" stroke="#5c2d14" stroke-width="4"/>
+    <line x1="998" y1="670" x2="1082" y2="670" stroke="#4a220e" stroke-width="5"/>
+    <line x1="998" y1="810" x2="1082" y2="810" stroke="#4a220e" stroke-width="5"/>
+
+    <!-- Staple Slot & Raised Steel U-Staple -->
+    <rect x="2005" y="655" width="175" height="170" rx="22" fill="#111418" stroke="#5d6673" stroke-width="4"/>
+    <rect x="2048" y="625" width="88" height="230" rx="44" fill="url(#s03_shackle)" stroke="#4c535c" stroke-width="4"/>
+    <rect x="2074" y="685" width="36" height="110" rx="18" fill="#181c21"/>
+  </g>
+
+  <!-- HEAVY-DUTY GUNMETAL & COPPER PADLOCK -->
+  <g id="padlock">
+    <!-- Padlock Drop Shadow -->
+    <rect x="1725.0" y="1070.0" width="778.0" height="718.0" rx="93.4" fill="#383024" opacity="0.024"/>
+    <rect x="1728.6" y="1072.1" width="764.0" height="704.0" rx="89.2" fill="#383024" opacity="0.036"/>
+    <rect x="1732.1" y="1074.3" width="750.0" height="690.0" rx="85.0" fill="#383024" opacity="0.048"/>
+    <rect x="1735.7" y="1076.4" width="736.0" height="676.0" rx="80.8" fill="#383024" opacity="0.059"/>
+    <rect x="1739.3" y="1078.6" width="722.0" height="662.0" rx="76.6" fill="#383024" opacity="0.071"/>
+    <rect x="1742.9" y="1080.7" width="708.0" height="648.0" rx="72.4" fill="#383024" opacity="0.083"/>
+    <rect x="1746.4" y="1082.9" width="694.0" height="634.0" rx="68.2" fill="#383024" opacity="0.095"/>
+
+
+    <!-- Hardened Steel U-Shackle looping through Staple -->
+    <path d="M 1915 1110 L 1915 920 A 175 175 0 0 1 2265 920 L 2265 1110" fill="none" stroke="#495059" stroke-width="76" stroke-linecap="round"/>
+    <path d="M 1915 1110 L 1915 920 A 175 175 0 0 1 2265 920 L 2265 1110" fill="none" stroke="url(#s03_shackle)" stroke-width="62" stroke-linecap="round"/>
+    <path d="M 1906 1085 L 1906 920 A 184 184 0 0 1 2090 736" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.65"/>
+    <!-- Front Staple Bridge Interlocking Over Top of Shackle -->
+    <path d="M 2048 708 L 2048 812 A 44 44 0 0 0 2136 812 L 2136 708 Z" fill="url(#s03_shackle)" stroke="#4c535c" stroke-width="4"/>
+    <line x1="2050" y1="712" x2="2134" y2="712" stroke="#181c21" stroke-width="4" opacity="0.45"/>
+
+    <!-- Padlock Armor Body -->
+    <rect x="1750" y="1085" width="680" height="620" rx="64" fill="url(#s03_gunmetal)" stroke="#687280" stroke-width="5"/>
+    <!-- Inner Chamfered Armor Panel -->
+    <rect x="1786" y="1122" width="608" height="546" rx="44" fill="none" stroke="#4f5866" stroke-width="3.5"/>
+
+    <!-- Twin Brushed Copper Security Bands -->
+    <rect x="1750" y="1195" width="680" height="56" fill="url(#s03_copper)" stroke="#5c2d14" stroke-width="3"/>
+    <rect x="1750" y="1540" width="680" height="56" fill="url(#s03_copper)" stroke="#5c2d14" stroke-width="3"/>
+
+    <!-- Center Recessed Brass/Copper Keyhole Escutcheon -->
+    <circle cx="2090" cy="1395" r="106" fill="#181c21" stroke="#687280" stroke-width="4"/>
+    <circle cx="2090" cy="1395" r="82" fill="url(#s03_copper)" stroke="#5c2d14" stroke-width="4"/>
+    <circle cx="2090" cy="1376" r="24" fill="#111418"/>
+    <path d="M 2076 1388 L 2104 1388 L 2112 1450 L 2068 1450 Z" fill="#111418"/>
+
+    <!-- Corner Armor Rivets -->
+    <circle cx="1822" cy="1152" r="14" fill="#8b95a3" stroke="#181c21" stroke-width="3"/>
+    <circle cx="2358" cy="1152" r="14" fill="#8b95a3" stroke="#181c21" stroke-width="3"/>
+    <circle cx="1822" cy="1638" r="14" fill="#8b95a3" stroke="#181c21" stroke-width="3"/>
+    <circle cx="2358" cy="1638" r="14" fill="#8b95a3" stroke="#181c21" stroke-width="3"/>
+  </g>
+
+</svg>

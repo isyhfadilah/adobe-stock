@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s26_bottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="22%" stop-color="#065f46"/>
+      <stop offset="42%" stop-color="#10b981"/>
+      <stop offset="58%" stop-color="#047857"/>
+      <stop offset="85%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="s26_gold_h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#784b0a"/>
+      <stop offset="24%" stop-color="#f5d576"/>
+      <stop offset="46%" stop-color="#fff8d6"/>
+      <stop offset="70%" stop-color="#c99228"/>
+      <stop offset="100%" stop-color="#613d08"/>
+    </linearGradient>
+    <linearGradient id="s26_gold_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#d99b26"/>
+      <stop offset="100%" stop-color="#784b0a"/>
+    </linearGradient>
+    <linearGradient id="s26_cork" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c4a1d"/>
+      <stop offset="35%" stop-color="#d6a36c"/>
+      <stop offset="68%" stop-color="#b57c44"/>
+      <stop offset="100%" stop-color="#5c3512"/>
+    </linearGradient>
+    <linearGradient id="s26_glass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.55"/>
+      <stop offset="22%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.45"/>
+      <stop offset="82%" stop-color="#cbd5e1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="s26_bubbly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="45%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="s26_label" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="60%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+
+  <g id="hero_champagne_toast">
+    <!-- Celebratory Gold Spray Arcs & Stars -->
+    <g id="celebration_sparkles">
+      <path d="M 1352 530 Q 1420 385 1530 265" fill="none" stroke="#d97706" stroke-width="7" stroke-linecap="round" stroke-dasharray="18 16"/>
+      <path d="M 1368 542 Q 1475 435 1615 355" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 18"/>
+      <path d="M 1335 515 Q 1355 365 1430 225" fill="none" stroke="#ca8a04" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 16"/>
+      <path d="M 1685 369.0 Q 1685 425 1741.0 425 Q 1685 425 1685 481.0 Q 1685 425 1629.0 425 Q 1685 425 1685 369.0 Z" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="4"/>
+      <path d="M 1920 412.0 Q 1920 480 1988.0 480 Q 1920 480 1920 548.0 Q 1920 480 1852.0 480 Q 1920 480 1920 412.0 Z" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="4.5"/>
+      <path d="M 2295 566.0 Q 2295 610 2339.0 610 Q 2295 610 2295 654.0 Q 2295 610 2251.0 610 Q 2295 610 2295 566.0 Z" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="3.5"/>
+      <path d="M 720 592.0 Q 720 640 768.0 640 Q 720 640 720 688.0 Q 720 640 672.0 640 Q 720 640 720 592.0 Z" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="3.5"/>
+      <polygon points="1175.0,277.0 1184.4,302.1 1211.1,303.3 1190.2,319.9 1197.3,345.7 1175.0,331.0 1152.7,345.7 1159.8,319.9 1138.9,303.3 1165.6,302.1" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="3.5"/>
+      <polygon points="2180.0,386.0 2188.2,408.7 2212.3,409.5 2193.3,424.3 2200.0,447.5 2180.0,434.0 2160.0,447.5 2166.7,424.3 2147.7,409.5 2171.8,408.7" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="3.5"/>
+      <polygon points="840.0,430.0 847.1,450.3 868.5,450.7 851.4,463.7 857.6,484.3 840.0,472.0 822.4,484.3 828.6,463.7 811.5,450.7 832.9,450.3" fill="url(#s26_gold_v)" stroke="#784b0a" stroke-width="3.5"/>
+      <!-- Curled celebratory ribbons -->
+      <path d="M 650 1180 C 610 1060, 710 990, 685 880 C 665 800, 760 760, 795 720" fill="none" stroke="#d97706" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 2345 1120 C 2395 1010, 2295 940, 2345 840 C 2380 770, 2450 740, 2475 700" fill="none" stroke="#059669" stroke-width="14" stroke-linecap="round"/>
+    </g>
+
+    <!-- Popping Champagne Cork -->
+    <g id="popping_cork" transform="translate(1570, 220) rotate(28)">
+      <path d="M -38 -18 L 38 -18 L 30 48 L -30 48 Z" fill="url(#s26_cork)" stroke="#451a03" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M -48 -18 C -52 -58, 52 -58, 48 -18 Z" fill="url(#s26_cork)" stroke="#451a03" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="-42" y="-22" width="84" height="12" rx="4" fill="url(#s26_gold_h)" stroke="#451a03" stroke-width="3"/>
+      <!-- Cork motion lines -->
+      <line x1="-18" y1="68" x2="-24" y2="115" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+      <line x1="0" y1="72" x2="0" y2="130" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+      <line x1="18" y1="68" x2="24" y2="115" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Fizzy Bubbles -->
+    <g id="champagne_bubbles">
+      <circle cx="1385" cy="475" r="22" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1378.0" cy="468.0" r="6.2" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1425" cy="410" r="16" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1419.9" cy="404.9" r="4.5" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1340" cy="425" r="14" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1335.5" cy="420.5" r="3.9" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1465" cy="345" r="25" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1457.0" cy="337.0" r="7.0" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1395" cy="340" r="18" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1389.2" cy="334.2" r="5.0" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1510" cy="275" r="19" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1503.9" cy="268.9" r="5.3" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1445" cy="255" r="14" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1440.5" cy="250.5" r="3.9" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1545" cy="215" r="22" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1538.0" cy="208.0" r="6.2" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1360" cy="385" r="11" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1356.5" cy="381.5" r="3.1" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1475" cy="425" r="13" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1470.8" cy="420.8" r="3.6" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1565" cy="315" r="16" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1559.9" cy="309.9" r="4.5" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1500" cy="360" r="12" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1496.2" cy="356.2" r="3.4" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1895" cy="760" r="14" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1890.5" cy="755.5" r="3.9" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1935" cy="710" r="18" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1929.2" cy="704.2" r="5.0" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1970" cy="665" r="12" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1966.2" cy="661.2" r="3.4" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1860" cy="690" r="11" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1856.5" cy="686.5" r="3.1" fill="#ffffff" opacity="0.9"/>
+      <circle cx="2015" cy="735" r="15" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="2010.2" cy="730.2" r="4.2" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1915" cy="620" r="13" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1910.8" cy="615.8" r="3.6" fill="#ffffff" opacity="0.9"/>
+      <circle cx="1995" cy="605" r="16" fill="url(#s26_bubbly)" stroke="#854d0e" stroke-width="3.5"/>
+      <circle cx="1989.9" cy="599.9" r="4.5" fill="#ffffff" opacity="0.9"/>
+    </g>
+
+    <!-- Luxury Emerald & Gold Champagne Bottle (tilted dynamically) -->
+    <g id="champagne_bottle" transform="translate(1055, 1140) rotate(26)">
+      <!-- Bottle Main Body & Neck -->
+      <path d="M -42 -665 L 42 -665 L 54 -435 C 62 -325, 178 -265, 182 -115 L 182 545 C 182 588, 152 612, 108 612 L -108 612 C -152 612, -182 588, -182 545 L -182 -115 C -178 -265, -62 -325, -54 -435 Z" fill="url(#s26_bottle)" stroke="#022c22" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Glossy Bottle Highlights -->
+      <path d="M -132 -95 C -126 -215, -52 -275, -36 -395 L -14 -395 C -28 -275, -94 -215, -98 -95 L -98 515 L -132 515 Z" fill="#ffffff" opacity="0.22"/>
+      <rect x="112" y="-85" width="24" height="585" rx="12" fill="#a7f3d0" opacity="0.16"/>
+
+      <!-- Gold Foil Neck Sleeve -->
+      <path d="M -44 -655 L 44 -655 L 58 -405 C 66 -352, 92 -315, 112 -278 L -112 -278 C -92 -315, -66 -352, -58 -405 Z" fill="url(#s26_gold_h)" stroke="#613d08" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Bottle Lip Ring -->
+      <rect x="-52" y="-678" width="104" height="32" rx="12" fill="url(#s26_gold_h)" stroke="#613d08" stroke-width="6"/>
+      <!-- Gold Neck Collar Medallion -->
+      <path d="M -116 -278 L 116 -278 L 128 -228 L 0 -196 L -128 -228 Z" fill="#78350f" stroke="#fef08a" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="0.0,-266.0 3.8,-251.2 17.0,-259.0 9.2,-245.8 24.0,-242.0 9.2,-238.2 17.0,-225.0 3.8,-232.8 0.0,-218.0 -3.8,-232.8 -17.0,-225.0 -9.2,-238.2 -24.0,-242.0 -9.2,-245.8 -17.0,-259.0 -3.8,-251.2" fill="url(#s26_gold_v)" stroke="#451a03" stroke-width="2.5"/>
+
+      <!-- Front Prestige Label (Zero Text — Pure Geometric Crest) -->
+      <rect x="-136" y="-55" width="272" height="340" rx="18" fill="url(#s26_label)" stroke="#85580f" stroke-width="8"/>
+      <rect x="-118" y="-37" width="236" height="304" rx="10" fill="none" stroke="#c99228" stroke-width="4"/>
+      <!-- Geometric Vintage Crest on Label -->
+      <circle cx="0" cy="72" r="64" fill="#064e3b" stroke="#c99228" stroke-width="6"/>
+      <polygon points="0.0,26.0 6.9,55.4 32.5,39.5 16.6,65.1 46.0,72.0 16.6,78.9 32.5,104.5 6.9,88.6 0.0,118.0 -6.9,88.6 -32.5,104.5 -16.6,78.9 -46.0,72.0 -16.6,65.1 -32.5,39.5 -6.9,55.4" fill="url(#s26_gold_v)" stroke="#fef08a" stroke-width="2.5"/>
+      <rect x="-78" y="168" width="156" height="14" rx="7" fill="#064e3b"/>
+      <rect x="-54" y="198" width="108" height="10" rx="5" fill="#b45309"/>
+      <rect x="-34" y="222" width="68" height="8" rx="4" fill="#c99228"/>
+      <!-- Bottom Punt Shadow -->
+      <path d="M -140 582 Q 0 548 140 582" fill="none" stroke="#065f46" stroke-width="8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Left Clinking Crystal Champagne Flute -->
+    <g id="champagne_flute_left" transform="translate(1735, 1285) rotate(13)">
+      <!-- Base -->
+      <ellipse cx="0" cy="440" rx="115" ry="26" fill="url(#s26_glass)" stroke="#334155" stroke-width="7"/>
+      <ellipse cx="0" cy="434" rx="88" ry="15" fill="#ffffff" opacity="0.55"/>
+      <!-- Stem -->
+      <path d="M -14 105 L 14 105 L 18 432 L -18 432 Z" fill="url(#s26_glass)" stroke="#334155" stroke-width="6"/>
+      <!-- Liquid Champagne inside Bowl -->
+      <path d="M -82 -260 L 82 -260 L 66 -10 C 56 76, 26 105, 0 105 C -26 105, -56 76, -66 -10 Z" fill="url(#s26_bubbly)"/>
+      <!-- Foam Rim -->
+      <ellipse cx="0" cy="-260" rx="82" ry="18" fill="#fef9c3" stroke="#ca8a04" stroke-width="4"/>
+      <!-- Rising Micro-Bubbles Inside Glass -->
+      <circle cx="-18" cy="25" r="7" fill="#ffffff" opacity="0.85"/>
+      <circle cx="14" cy="-35" r="9" fill="#ffffff" opacity="0.85"/>
+      <circle cx="-8" cy="-110" r="8" fill="#ffffff" opacity="0.85"/>
+      <circle cx="22" cy="-175" r="10" fill="#ffffff" opacity="0.85"/>
+      <circle cx="-24" cy="-205" r="7" fill="#ffffff" opacity="0.85"/>
+      <!-- Outer Crystal Flute Bowl -->
+      <path d="M -94 -430 L 94 -430 L 72 -5 C 62 85, 28 116, 0 116 C -28 116, -62 85, -72 -5 Z" fill="url(#s26_glass)" fill-opacity="0.35" stroke="#1e293b" stroke-width="8" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-430" rx="94" ry="20" fill="none" stroke="#1e293b" stroke-width="7"/>
+      <!-- Glass Specular Shine -->
+      <path d="M -68 -405 L -52 -20 C -46 38, -28 70, -14 82" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.82"/>
+    </g>
+
+    <!-- Right Clinking Crystal Champagne Flute -->
+    <g id="champagne_flute_right" transform="translate(2125, 1285) rotate(-13)">
+      <!-- Base -->
+      <ellipse cx="0" cy="440" rx="115" ry="26" fill="url(#s26_glass)" stroke="#334155" stroke-width="7"/>
+      <ellipse cx="0" cy="434" rx="88" ry="15" fill="#ffffff" opacity="0.55"/>
+      <!-- Stem -->
+      <path d="M -14 105 L 14 105 L 18 432 L -18 432 Z" fill="url(#s26_glass)" stroke="#334155" stroke-width="6"/>
+      <!-- Liquid Champagne inside Bowl -->
+      <path d="M -82 -260 L 82 -260 L 66 -10 C 56 76, 26 105, 0 105 C -26 105, -56 76, -66 -10 Z" fill="url(#s26_bubbly)"/>
+      <!-- Foam Rim -->
+      <ellipse cx="0" cy="-260" rx="82" ry="18" fill="#fef9c3" stroke="#ca8a04" stroke-width="4"/>
+      <!-- Rising Micro-Bubbles Inside Glass -->
+      <circle cx="16" cy="20" r="7" fill="#ffffff" opacity="0.85"/>
+      <circle cx="-18" cy="-45" r="9" fill="#ffffff" opacity="0.85"/>
+      <circle cx="12" cy="-120" r="8" fill="#ffffff" opacity="0.85"/>
+      <circle cx="-22" cy="-185" r="10" fill="#ffffff" opacity="0.85"/>
+      <circle cx="24" cy="-215" r="7" fill="#ffffff" opacity="0.85"/>
+      <!-- Outer Crystal Flute Bowl -->
+      <path d="M -94 -430 L 94 -430 L 72 -5 C 62 85, 28 116, 0 116 C -28 116, -62 85, -72 -5 Z" fill="url(#s26_glass)" fill-opacity="0.35" stroke="#1e293b" stroke-width="8" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-430" rx="94" ry="20" fill="none" stroke="#1e293b" stroke-width="7"/>
+      <!-- Glass Specular Shine -->
+      <path d="M -68 -405 L -52 -20 C -46 38, -28 70, -14 82" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" opacity="0.82"/>
+    </g>
+
+    <!-- Clink Starburst at Glass Contact Point -->
+    <g id="clink_burst">
+      <line x1="1930" y1="810" x2="1930" y2="735" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+      <line x1="1875" y1="825" x2="1820" y2="775" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+      <line x1="1985" y1="825" x2="2040" y2="775" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 1930 823.0 Q 1930 865 1972.0 865 Q 1930 865 1930 907.0 Q 1930 865 1888.0 865 Q 1930 865 1930 823.0 Z" fill="#fef08a" stroke="#92400e" stroke-width="4"/>
+    </g>
+  </g>
+
+</svg>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <radialGradient id="s07_bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#faf6ee"/>
+      <stop offset="65%" stop-color="#efe8da"/>
+      <stop offset="100%" stop-color="#dfd5c3"/>
+    </radialGradient>
+    <linearGradient id="s07_copper_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c3e1d"/>
+      <stop offset="22%" stop-color="#e39262"/>
+      <stop offset="40%" stop-color="#ffd0b0"/>
+      <stop offset="65%" stop-color="#b96436"/>
+      <stop offset="88%" stop-color="#87431f"/>
+      <stop offset="100%" stop-color="#5c2b12"/>
+    </linearGradient>
+    <linearGradient id="s07_copper_h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3e1d"/>
+      <stop offset="24%" stop-color="#e39262"/>
+      <stop offset="42%" stop-color="#ffd0b0"/>
+      <stop offset="68%" stop-color="#b96436"/>
+      <stop offset="100%" stop-color="#5c2b12"/>
+    </linearGradient>
+    <linearGradient id="s07_brass_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c5612"/>
+      <stop offset="20%" stop-color="#f2d27a"/>
+      <stop offset="38%" stop-color="#fff0bc"/>
+      <stop offset="66%" stop-color="#c99835"/>
+      <stop offset="90%" stop-color="#8c6318"/>
+      <stop offset="100%" stop-color="#5e400b"/>
+    </linearGradient>
+    <linearGradient id="s07_red_handle" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="26%" stop-color="#ef4444"/>
+      <stop offset="45%" stop-color="#fca5a5"/>
+      <stop offset="65%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="s07_steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="35%" stop-color="#e2e8f0"/>
+      <stop offset="70%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <g id="warm_studio_bg">
+    <rect width="3000" height="2000" fill="url(#s07_bg)"/>
+  </g>
+
+  <!-- SOFT CONTACT SHADOWS -->
+  <g id="shadows" opacity="0.14">
+    <rect x="280" y="965" width="1660" height="190" rx="28" fill="#423322"/>
+    <path d="M 1920 1055 A 360 360 0 0 1 2280 1415 L 2280 1720" fill="none" stroke="#423322" stroke-width="195" stroke-linecap="butt"/>
+  </g>
+
+  <!-- COPPER PIPE ASSEMBLY -->
+  <g id="copper_pipes">
+    <!-- Left Horizontal Copper Pipe -->
+    <rect x="260" y="935" width="540" height="190" fill="url(#s07_copper_v)" stroke="#5c2b12" stroke-width="4"/>
+    <!-- Left Open Pipe End Rim -->
+    <ellipse cx="260" cy="1030" rx="26" ry="95" fill="#7c3e1d" stroke="#5c2b12" stroke-width="4"/>
+    <ellipse cx="260" cy="1030" rx="14" ry="72" fill="#2d1508"/>
+
+    <!-- Middle Copper Pipe Segment -->
+    <rect x="1500" y="935" width="420" height="190" fill="url(#s07_copper_v)" stroke="#5c2b12" stroke-width="4"/>
+
+    <!-- 90-Degree Swept Copper Elbow Bend -->
+    <path d="M 1915 1030 A 350 350 0 0 1 2265 1380" fill="none" stroke="#5c2b12" stroke-width="202"/>
+    <path d="M 1915 1030 A 350 350 0 0 1 2265 1380" fill="none" stroke="url(#s07_copper_v)" stroke-width="194"/>
+    <!-- Specular Curved Highlight on Elbow -->
+    <path d="M 1920 990 A 390 390 0 0 1 2305 1375" fill="none" stroke="#ffd8bc" stroke-width="26" opacity="0.55" stroke-linecap="round"/>
+
+    <!-- Elbow Entry & Exit Flared Solder Collars -->
+    <rect x="1875" y="916" width="68" height="228" rx="14" fill="url(#s07_copper_v)" stroke="#5c2b12" stroke-width="4"/>
+    <rect x="2151" y="1352" width="228" height="68" rx="14" fill="url(#s07_copper_h)" stroke="#5c2b12" stroke-width="4"/>
+
+    <!-- Vertical Downward Copper Pipe Tail -->
+    <rect x="2170" y="1420" width="190" height="310" fill="url(#s07_copper_h)" stroke="#5c2b12" stroke-width="4"/>
+    <ellipse cx="2265" cy="1730" rx="95" ry="26" fill="#7c3e1d" stroke="#5c2b12" stroke-width="4"/>
+    <ellipse cx="2265" cy="1730" rx="72" ry="14" fill="#2d1508"/>
+  </g>
+
+  <!-- SATIN BRASS BALL VALVE -->
+  <g id="brass_ball_valve">
+    <!-- Left Hex Compression Nut -->
+    <rect x="780" y="880" width="145" height="300" rx="18" fill="url(#s07_brass_v)" stroke="#5e400b" stroke-width="4"/>
+    <line x1="784" y1="955" x2="921" y2="955" stroke="#5e400b" stroke-width="3.5" opacity="0.65"/>
+    <line x1="784" y1="1105" x2="921" y2="1105" stroke="#5e400b" stroke-width="3.5" opacity="0.65"/>
+
+    <!-- Right Hex Compression Nut -->
+    <rect x="1375" y="880" width="145" height="300" rx="18" fill="url(#s07_brass_v)" stroke="#5e400b" stroke-width="4"/>
+    <line x1="1379" y1="955" x2="1516" y2="955" stroke="#5e400b" stroke-width="3.5" opacity="0.65"/>
+    <line x1="1379" y1="1105" x2="1516" y2="1105" stroke="#5e400b" stroke-width="3.5" opacity="0.65"/>
+
+    <!-- Central Forged Brass Valve Body -->
+    <rect x="925" y="852" width="450" height="356" rx="46" fill="url(#s07_brass_v)" stroke="#5e400b" stroke-width="4.5"/>
+    <!-- Machined Body Center Seam -->
+    <line x1="1250" y1="855" x2="1250" y2="1205" stroke="#5e400b" stroke-width="4" opacity="0.55"/>
+    <line x1="1256" y1="855" x2="1256" y2="1205" stroke="#fff3c7" stroke-width="3" opacity="0.65"/>
+
+    <!-- Top Valve Stem Tower & Packing Nut -->
+    <rect x="1070" y="690" width="160" height="170" rx="12" fill="url(#s07_brass_v)" stroke="#5e400b" stroke-width="4"/>
+    <rect x="1048" y="640" width="204" height="62" rx="10" fill="url(#s07_brass_v)" stroke="#5e400b" stroke-width="4"/>
+    <line x1="1100" y1="644" x2="1100" y2="698" stroke="#5e400b" stroke-width="3" opacity="0.6"/>
+    <line x1="1200" y1="644" x2="1200" y2="698" stroke="#5e400b" stroke-width="3" opacity="0.6"/>
+
+    <!-- Steel Valve Stem & Lock Nut -->
+    <rect x="1115" y="555" width="70" height="85" fill="url(#s07_steel)" stroke="#334155" stroke-width="3.5"/>
+    <rect x="1095" y="510" width="110" height="48" rx="8" fill="url(#s07_steel)" stroke="#334155" stroke-width="3.5"/>
+
+    <!-- Steel Lever Bracket Arm -->
+    <path d="M 1085 572 L 1365 572 L 1435 524 L 1435 588 L 1355 630 L 1085 630 Z" fill="url(#s07_steel)" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Crimson-Red Vinyl-Coated Lever Handle -->
+    <rect x="1390" y="485" width="690" height="106" rx="53" fill="url(#s07_red_handle)" stroke="#7f1d1d" stroke-width="4.5"/>
+    <!-- Specular Vinyl Highlight -->
+    <rect x="1425" y="508" width="620" height="18" rx="9" fill="#ffffff" opacity="0.38"/>
+    <!-- Pivot Bolt Cap -->
+    <circle cx="1150" cy="600" r="22" fill="#e2e8f0" stroke="#334155" stroke-width="3.5"/>
+  </g>
+
+</svg>

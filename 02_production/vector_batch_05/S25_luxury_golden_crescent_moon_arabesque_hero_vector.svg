@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s25_gold_d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8d6"/>
+      <stop offset="28%" stop-color="#f5c94e"/>
+      <stop offset="62%" stop-color="#c4891e"/>
+      <stop offset="100%" stop-color="#7c4e09"/>
+    </linearGradient>
+    <linearGradient id="s25_sapphire" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="s25_em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <radialGradient id="s25_lamp_glow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </radialGradient>
+  </defs>
+
+  <g id="hero_filigree_crescent_moon">
+    <!-- Outer Sculpted Beveled Gold Crescent Body -->
+    <path d="M 1835 280 A 790 790 0 1 0 1835 1720 A 625 625 0 1 1 1835 280 Z" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="11" stroke-linejoin="round"/>
+
+    <!-- Recessed Royal Sapphire Enamel Inlay Channel centered inside Gold Crescent -->
+    <path d="M 1785 352 A 735 735 0 1 0 1785 1648 A 618 618 0 1 1 1785 352 Z" transform="translate(42, 0)" fill="url(#s25_sapphire)" stroke="#fef08a" stroke-width="6"/>
+
+    <!-- Ornate Jewels & 8-Point Gold Stars along Crescent Spine -->
+    <g id="crescent_filigree_jewels" transform="translate(38, 0)">
+
+      <circle cx="1092.8" cy="1452.3" r="30" fill="url(#s25_em)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="1114.4,1452.3 1101.7,1456.0 1108.1,1467.6 1096.5,1461.2 1092.8,1473.9 1089.1,1461.2 1077.5,1467.6 1083.9,1456.0 1071.2,1452.3 1083.9,1448.6 1077.5,1437.0 1089.1,1443.4 1092.8,1430.7 1096.5,1443.4 1108.1,1437.0 1101.7,1448.6" fill="url(#s25_gold_d)"/>
+      <circle cx="976.4" cy="1327.2" r="42" fill="url(#s25_sapphire)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="1006.6,1327.2 988.8,1332.3 997.8,1348.6 981.5,1339.6 976.4,1357.4 971.3,1339.6 955.0,1348.6 964.0,1332.3 946.2,1327.2 964.0,1322.1 955.0,1305.8 971.3,1314.8 976.4,1297.0 981.5,1314.8 997.8,1305.8 988.8,1322.1" fill="url(#s25_gold_d)"/>
+      <circle cx="898.1" cy="1172.6" r="54" fill="url(#s25_em)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="937.0,1172.6 914.1,1179.2 925.6,1200.1 904.7,1188.6 898.1,1211.5 891.5,1188.6 870.6,1200.1 882.1,1179.2 859.2,1172.6 882.1,1166.0 870.6,1145.1 891.5,1156.6 898.1,1133.7 904.7,1156.6 925.6,1145.1 914.1,1166.0" fill="url(#s25_gold_d)"/>
+      <circle cx="865.0" cy="1000.0" r="66" fill="url(#s25_sapphire)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="912.5,1000.0 884.5,1008.1 898.6,1033.6 873.1,1019.5 865.0,1047.5 856.9,1019.5 831.4,1033.6 845.5,1008.1 817.5,1000.0 845.5,991.9 831.4,966.4 856.9,980.5 865.0,952.5 873.1,980.5 898.6,966.4 884.5,991.9" fill="url(#s25_gold_d)"/>
+      <circle cx="898.1" cy="827.4" r="54" fill="url(#s25_em)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="937.0,827.4 914.1,834.0 925.6,854.9 904.7,843.4 898.1,866.3 891.5,843.4 870.6,854.9 882.1,834.0 859.2,827.4 882.1,820.8 870.6,799.9 891.5,811.4 898.1,788.5 904.7,811.4 925.6,799.9 914.1,820.8" fill="url(#s25_gold_d)"/>
+      <circle cx="976.4" cy="672.8" r="42" fill="url(#s25_sapphire)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="1006.6,672.8 988.8,677.9 997.8,694.2 981.5,685.2 976.4,703.0 971.3,685.2 955.0,694.2 964.0,677.9 946.2,672.8 964.0,667.7 955.0,651.4 971.3,660.4 976.4,642.6 981.5,660.4 997.8,651.4 988.8,667.7" fill="url(#s25_gold_d)"/>
+      <circle cx="1092.8" cy="547.7" r="30" fill="url(#s25_em)" stroke="#fff8d6" stroke-width="5"/>
+      <polygon points="1114.4,547.7 1101.7,551.4 1108.1,563.0 1096.5,556.6 1092.8,569.3 1089.1,556.6 1077.5,563.0 1083.9,551.4 1071.2,547.7 1083.9,544.0 1077.5,532.4 1089.1,538.8 1092.8,526.1 1096.5,538.8 1108.1,532.4 1101.7,544.0" fill="url(#s25_gold_d)"/>
+    </g>
+
+    <!-- Pearl Studs along Outer Gold Rim -->
+    <g id="outer_pearls" transform="translate(32, 0)">
+      <circle cx="1085.1" cy="1615.1" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="948.6" cy="1496.5" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="844.9" cy="1348.3" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="780.0" cy="1179.5" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="758.0" cy="1000.0" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="780.0" cy="820.5" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="844.9" cy="651.7" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="948.6" cy="503.5" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+      <circle cx="1085.1" cy="384.9" r="10" fill="#fff8d6" stroke="#7c4e09" stroke-width="2.5"/>
+
+    </g>
+
+    <!-- HANGING JEWELED MINI LANTERN FROM UPPER CRESCENT HORN -->
+    <g id="hanging_jewel_lantern">
+      <!-- Beaded Gold Chain anchored cleanly at upper crescent horn (1792, 290) -->
+      <line x1="1792" y1="286" x2="1792" y2="695" stroke="#c4891e" stroke-width="9" stroke-dasharray="16 10"/>
+      <circle cx="1792" cy="435" r="14" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="3.5"/>
+      <circle cx="1792" cy="565" r="14" fill="url(#s25_em)" stroke="#fef08a" stroke-width="3.5"/>
+
+      <!-- Detailed Mini Lantern -->
+      <g transform="translate(1792, 700)">
+        <circle cx="0" cy="0" r="22" fill="none" stroke="#c4891e" stroke-width="8"/>
+        <path d="M 0 22 L 18 68 Q 92 104 110 165 L -110 165 Q -92 104 -18 68 Z" fill="url(#s25_sapphire)" stroke="#fef08a" stroke-width="6"/>
+        <rect x="-128" y="165" width="256" height="28" rx="10" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="5"/>
+        <polygon points="-104,193 104,193 84,415 -84,415" fill="url(#s25_lamp_glow)" stroke="#613d08" stroke-width="8"/>
+        <!-- Moorish Window Arch -->
+        <path d="M -56 415 L -56 285 Q -56 226 0 208 Q 56 226 56 285 L 56 415" fill="none" stroke="#1e3a8a" stroke-width="8"/>
+        <polygon points="28.0,315.0 11.1,319.6 19.8,334.8 4.6,326.1 0.0,343.0 -4.6,326.1 -19.8,334.8 -11.1,319.6 -28.0,315.0 -11.1,310.4 -19.8,295.2 -4.6,303.9 -0.0,287.0 4.6,303.9 19.8,295.2 11.1,310.4" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+        <rect x="-102" y="415" width="204" height="28" rx="10" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="5"/>
+        <polygon points="-76,443 76,443 34,502 -34,502" fill="url(#s25_em)" stroke="#fef08a" stroke-width="5"/>
+        <path d="M 0 502 L 16 552 L 0 595 L -16 552 Z" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="4"/>
+      </g>
+    </g>
+
+    <!-- SCULPTED BEVELED 8-POINT ACCENT STARS -->
+    <g id="accent_stars">
+      <line x1="1545" y1="392" x2="1545" y2="695" stroke="#c4891e" stroke-width="7"/>
+      <polygon points="1619.0,760.0 1572.7,771.5 1597.3,812.3 1556.5,787.7 1545.0,834.0 1533.5,787.7 1492.7,812.3 1517.3,771.5 1471.0,760.0 1517.3,748.5 1492.7,707.7 1533.5,732.3 1545.0,686.0 1556.5,732.3 1597.3,707.7 1572.7,748.5" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="5"/>
+      <polygon points="1578.3,773.8 1556.3,771.3 1558.8,793.3 1545.0,776.0 1531.2,793.3 1533.7,771.3 1511.7,773.8 1529.0,760.0 1511.7,746.2 1533.7,748.7 1531.2,726.7 1545.0,744.0 1558.8,726.7 1556.3,748.7 1578.3,746.2 1561.0,760.0" fill="url(#s25_em)" stroke="#fef08a" stroke-width="3"/>
+
+      <polygon points="2127.0,865.0 2087.2,874.2 2108.8,908.8 2074.2,887.2 2065.0,927.0 2055.8,887.2 2021.2,908.8 2042.8,874.2 2003.0,865.0 2042.8,855.8 2021.2,821.2 2055.8,842.8 2065.0,803.0 2074.2,842.8 2108.8,821.2 2087.2,855.8" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="5"/>
+      <polygon points="2037.0,1185.0 2009.8,1191.1 2024.7,1214.7 2001.1,1199.8 1995.0,1227.0 1988.9,1199.8 1965.3,1214.7 1980.2,1191.1 1953.0,1185.0 1980.2,1178.9 1965.3,1155.3 1988.9,1170.2 1995.0,1143.0 2001.1,1170.2 2024.7,1155.3 2009.8,1178.9" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="4"/>
+      <polygon points="1594.0,1235.0 1572.0,1240.0 1584.0,1259.0 1565.0,1247.0 1560.0,1269.0 1555.0,1247.0 1536.0,1259.0 1548.0,1240.0 1526.0,1235.0 1548.0,1230.0 1536.0,1211.0 1555.0,1223.0 1560.0,1201.0 1565.0,1223.0 1584.0,1211.0 1572.0,1230.0" fill="url(#s25_gold_d)" stroke="#613d08" stroke-width="4"/>
+    </g>
+  </g>
+
+</svg>

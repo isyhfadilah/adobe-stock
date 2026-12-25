@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <radialGradient id="s14_bg" cx="50%" cy="52%" r="68%">
+      <stop offset="0%" stop-color="#f6faf6"/>
+      <stop offset="65%" stop-color="#e3f0e5"/>
+      <stop offset="100%" stop-color="#cde0d0"/>
+    </radialGradient>
+    <linearGradient id="s14_leaf_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f7d4d"/>
+      <stop offset="100%" stop-color="#1b5230"/>
+    </linearGradient>
+    <linearGradient id="s14_leaf_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86cf72"/>
+      <stop offset="100%" stop-color="#4ba14e"/>
+    </linearGradient>
+    <linearGradient id="s14_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+  </defs>
+
+  <g id="sage_editorial_bg">
+    <rect width="3000" height="2000" fill="url(#s14_bg)"/>
+    <!-- Subtle Geometric Islamic Border Frame -->
+    <rect x="95" y="95" width="2810" height="1810" rx="34" fill="none" stroke="#2f7d4d" stroke-width="4" opacity="0.35"/>
+    <rect x="120" y="120" width="2760" height="1760" rx="26" fill="none" stroke="url(#s14_gold)" stroke-width="2.5" opacity="0.65"/>
+  </g>
+
+  <!-- FESTIVE HANGING GOLD GARLAND CURVES -->
+  <g id="garland_ribbons" fill="none" stroke="url(#s14_gold)" stroke-width="6">
+    <path d="M 120 260 Q 800 540 1500 220 Q 2200 540 2880 260"/>
+    <path d="M 120 310 Q 800 590 1500 270 Q 2200 590 2880 310" stroke-width="2.5" stroke-dasharray="12 10" opacity="0.7"/>
+  </g>
+
+  <!-- HANGING WOVEN KETUPAT SYMMETRICAL TRIO (Left & Right) -->
+  <g id="ketupat_garland">
+    <!-- Left pair -->
+    <line x1="480" y1="365" x2="480" y2="515" stroke="#d49e1c" stroke-width="5" stroke-dasharray="9 6"/>
+    <g transform="translate(480,695) rotate(-8)">
+      <!-- Top Hanging Ribbon Loop -->
+      <path d="M -14 -118.8 L 0 -189.7 L 14 -118.8" fill="none" stroke="url(#s14_gold)" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Bottom Twin Palm-Leaf Tails -->
+      <path d="M -12 112.2 Q -48 173.3 -72 211.2 L -44 221.1 Q -24 178.2 0 122.1 Z" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="3"/>
+      <path d="M 12 112.2 Q 48 173.3 72 211.2 L 44 221.1 Q 24 178.2 0 122.1 Z" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="3"/>
+      <!-- Rotated 45-degree Woven Diamond Body -->
+      <g transform="rotate(45)">
+        <rect x="-88.5" y="-88.5" width="177.0" height="177.0" rx="14" fill="#144025"/>
+        <rect x="-82.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-82.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-82.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+
+      </g>
+    </g>
+    <line x1="870" y1="398" x2="870" y2="605" stroke="#d49e1c" stroke-width="5" stroke-dasharray="9 6"/>
+    <g transform="translate(870,745) rotate(6)">
+      <!-- Top Hanging Ribbon Loop -->
+      <path d="M -14 -92.2 L 0 -147.2 L 14 -92.2" fill="none" stroke="url(#s14_gold)" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Bottom Twin Palm-Leaf Tails -->
+      <path d="M -12 87.0 Q -48 134.4 -72 163.8 L -44 171.5 Q -24 138.2 0 94.7 Z" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="3"/>
+      <path d="M 12 87.0 Q 48 134.4 72 163.8 L 44 171.5 Q 24 138.2 0 94.7 Z" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="3"/>
+      <!-- Rotated 45-degree Woven Diamond Body -->
+      <g transform="rotate(45)">
+        <rect x="-70.0" y="-70.0" width="140.0" height="140.0" rx="14" fill="#144025"/>
+        <rect x="-64.0" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-64.0" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-64.0" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+
+      </g>
+    </g>
+
+    <!-- Right pair -->
+    <line x1="2520" y1="365" x2="2520" y2="515" stroke="#d49e1c" stroke-width="5" stroke-dasharray="9 6"/>
+    <g transform="translate(2520,695) rotate(8)">
+      <!-- Top Hanging Ribbon Loop -->
+      <path d="M -14 -118.8 L 0 -189.7 L 14 -118.8" fill="none" stroke="url(#s14_gold)" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Bottom Twin Palm-Leaf Tails -->
+      <path d="M -12 112.2 Q -48 173.3 -72 211.2 L -44 221.1 Q -24 178.2 0 122.1 Z" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="3"/>
+      <path d="M 12 112.2 Q 48 173.3 72 211.2 L 44 221.1 Q 24 178.2 0 122.1 Z" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="3"/>
+      <!-- Rotated 45-degree Woven Diamond Body -->
+      <g transform="rotate(45)">
+        <rect x="-88.5" y="-88.5" width="177.0" height="177.0" rx="14" fill="#144025"/>
+        <rect x="-82.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="-82.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-82.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="-27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-82.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-27.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="27.5" y="27.5" width="52.0" height="52.0" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+
+      </g>
+    </g>
+    <line x1="2130" y1="398" x2="2130" y2="605" stroke="#d49e1c" stroke-width="5" stroke-dasharray="9 6"/>
+    <g transform="translate(2130,745) rotate(-6)">
+      <!-- Top Hanging Ribbon Loop -->
+      <path d="M -14 -92.2 L 0 -147.2 L 14 -92.2" fill="none" stroke="url(#s14_gold)" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Bottom Twin Palm-Leaf Tails -->
+      <path d="M -12 87.0 Q -48 134.4 -72 163.8 L -44 171.5 Q -24 138.2 0 94.7 Z" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="3"/>
+      <path d="M 12 87.0 Q 48 134.4 72 163.8 L 44 171.5 Q 24 138.2 0 94.7 Z" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="3"/>
+      <!-- Rotated 45-degree Woven Diamond Body -->
+      <g transform="rotate(45)">
+        <rect x="-70.0" y="-70.0" width="140.0" height="140.0" rx="14" fill="#144025"/>
+        <rect x="-64.0" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="-64.0" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-64.0" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="-21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-64.0" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="-21.3" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_dark)" stroke="#144025" stroke-width="2.5"/>
+        <rect x="21.3" y="21.3" width="39.7" height="39.7" rx="5" fill="url(#s14_leaf_light)" stroke="#144025" stroke-width="2.5"/>
+
+      </g>
+    </g>
+  </g>
+
+  <!-- TOP CENTER SCULPTED GOLD CRESCENT & STARS -->
+  <g id="center_crescent">
+    <line x1="1500" y1="220" x2="1500" y2="305" stroke="#d49e1c" stroke-width="5"/>
+    <path d="M 1572 308 A 145 145 0 1 0 1572 572 A 116 116 0 1 1 1572 308 Z" fill="url(#s14_gold)" stroke="#854d0e" stroke-width="3.5"/>
+    <polygon points="1619.0,440.0 1597.9,445.4 1609.0,464.0 1590.4,452.9 1585.0,474.0 1579.6,452.9 1561.0,464.0 1572.1,445.4 1551.0,440.0 1572.1,434.6 1561.0,416.0 1579.6,427.1 1585.0,406.0 1590.4,427.1 1609.0,416.0 1597.9,434.6" fill="url(#s14_gold)"/>
+    <polygon points="1242.0,320.0 1228.3,323.4 1235.6,335.6 1223.4,328.3 1220.0,342.0 1216.6,328.3 1204.4,335.6 1211.7,323.4 1198.0,320.0 1211.7,316.6 1204.4,304.4 1216.6,311.7 1220.0,298.0 1223.4,311.7 1235.6,304.4 1228.3,316.6" fill="url(#s14_gold)" opacity="0.8"/>
+    <polygon points="1802.0,320.0 1788.3,323.4 1795.6,335.6 1783.4,328.3 1780.0,342.0 1776.6,328.3 1764.4,335.6 1771.7,323.4 1758.0,320.0 1771.7,316.6 1764.4,304.4 1776.6,311.7 1780.0,298.0 1783.4,311.7 1795.6,304.4 1788.3,316.6" fill="url(#s14_gold)" opacity="0.8"/>
+  </g>
+
+  <!-- BOTTOM CORNER BOTANICAL GEOMETRIC MEDALLIONS (Clean Lower-Center Copy Space) -->
+  <g id="bottom_accents">
+    <polygon points="286.0,1770.0 254.0,1779.9 269.6,1809.6 239.9,1794.0 230.0,1826.0 220.1,1794.0 190.4,1809.6 206.0,1779.9 174.0,1770.0 206.0,1760.1 190.4,1730.4 220.1,1746.0 230.0,1714.0 239.9,1746.0 269.6,1730.4 254.0,1760.1" fill="url(#s14_leaf_dark)" opacity="0.85"/>
+    <polygon points="257.7,1781.5 239.2,1779.2 241.5,1797.7 230.0,1783.0 218.5,1797.7 220.8,1779.2 202.3,1781.5 217.0,1770.0 202.3,1758.5 220.8,1760.8 218.5,1742.3 230.0,1757.0 241.5,1742.3 239.2,1760.8 257.7,1758.5 243.0,1770.0" fill="url(#s14_gold)"/>
+    <polygon points="2826.0,1770.0 2794.0,1779.9 2809.6,1809.6 2779.9,1794.0 2770.0,1826.0 2760.1,1794.0 2730.4,1809.6 2746.0,1779.9 2714.0,1770.0 2746.0,1760.1 2730.4,1730.4 2760.1,1746.0 2770.0,1714.0 2779.9,1746.0 2809.6,1730.4 2794.0,1760.1" fill="url(#s14_leaf_dark)" opacity="0.85"/>
+    <polygon points="2797.7,1781.5 2779.2,1779.2 2781.5,1797.7 2770.0,1783.0 2758.5,1797.7 2760.8,1779.2 2742.3,1781.5 2757.0,1770.0 2742.3,1758.5 2760.8,1760.8 2758.5,1742.3 2770.0,1757.0 2781.5,1742.3 2779.2,1760.8 2797.7,1758.5 2783.0,1770.0" fill="url(#s14_gold)"/>
+  </g>
+
+</svg>

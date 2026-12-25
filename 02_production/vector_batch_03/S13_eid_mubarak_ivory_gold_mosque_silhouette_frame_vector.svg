@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <radialGradient id="s13_bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="65%" stop-color="#f5efe3"/>
+      <stop offset="100%" stop-color="#e8dcc8"/>
+    </radialGradient>
+    <linearGradient id="s13_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c36b"/>
+      <stop offset="35%" stop-color="#c99532"/>
+      <stop offset="70%" stop-color="#a1711a"/>
+      <stop offset="100%" stop-color="#dfc06e"/>
+    </linearGradient>
+    <linearGradient id="s13_dome_soft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4cfa5"/>
+      <stop offset="100%" stop-color="#cfb27c"/>
+    </linearGradient>
+    <linearGradient id="s13_dome_front" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4af5a"/>
+      <stop offset="55%" stop-color="#b58429"/>
+      <stop offset="100%" stop-color="#8b6116"/>
+    </linearGradient>
+  </defs>
+
+  <g id="ivory_paper_bg">
+    <rect width="3000" height="2000" fill="url(#s13_bg)"/>
+    <!-- Subtle Large Concentric Halo behind Copy Space -->
+    <circle cx="1500" cy="760" r="560" fill="none" stroke="url(#s13_gold)" stroke-width="2" opacity="0.22"/>
+    <circle cx="1500" cy="760" r="520" fill="none" stroke="url(#s13_gold)" stroke-width="1.2" stroke-dasharray="10 10" opacity="0.28"/>
+  </g>
+
+  <!-- LUXURY DOUBLE-LINE GEOMETRIC BORDER FRAME -->
+  <g id="luxury_frame">
+    <rect x="110" y="110" width="2780" height="1780" fill="none" stroke="url(#s13_gold)" stroke-width="6"/>
+    <rect x="136" y="136" width="2728" height="1728" fill="none" stroke="url(#s13_gold)" stroke-width="2.2" opacity="0.7"/>
+    <!-- Geometric Corner Ornaments -->
+    <polygon points="231.0,195.0 208.9,200.7 220.5,220.5 200.7,208.9 195.0,231.0 189.3,208.9 169.5,220.5 181.1,200.7 159.0,195.0 181.1,189.3 169.5,169.5 189.3,181.1 195.0,159.0 200.7,181.1 220.5,169.5 208.9,189.3" fill="url(#s13_gold)"/>
+    <polygon points="2841.0,195.0 2818.9,200.7 2830.5,220.5 2810.7,208.9 2805.0,231.0 2799.3,208.9 2779.5,220.5 2791.1,200.7 2769.0,195.0 2791.1,189.3 2779.5,169.5 2799.3,181.1 2805.0,159.0 2810.7,181.1 2830.5,169.5 2818.9,189.3" fill="url(#s13_gold)"/>
+    <!-- Top Center Delicate Crescent & Star -->
+    <path d="M 1538 228 A 56 56 0 1 0 1538 332 A 44 44 0 1 1 1538 228 Z" fill="url(#s13_gold)"/>
+    <polygon points="1558.0,280.0 1548.5,282.7 1553.3,291.3 1544.7,286.5 1542.0,296.0 1539.3,286.5 1530.7,291.3 1535.5,282.7 1526.0,280.0 1535.5,277.3 1530.7,268.7 1539.3,273.5 1542.0,264.0 1544.7,273.5 1553.3,268.7 1548.5,277.3" fill="url(#s13_gold)"/>
+  </g>
+
+  <!-- LAYERED ARCHITECTURAL MOSQUE SKYLINE (Bottom Third, Clean Copy Space Above) -->
+  <g id="mosque_skyline_back" opacity="0.55">
+    <g>
+      <rect x="468" y="1339" width="44" height="525" fill="url(#s13_dome_soft)"/>
+      <!-- Balcony ring -->
+      <rect x="458.32" y="1379" width="63.36" height="18" rx="6" fill="url(#s13_gold)"/>
+      <rect x="461.4" y="1499" width="57.2" height="16" rx="5" fill="url(#s13_gold)"/>
+      <!-- Pointed Spire Cap -->
+      <path d="M 468 1339 Q 468 1286 490 1244 Q 512 1286 512 1339 Z" fill="url(#s13_dome_soft)"/>
+      <!-- Spire Finial -->
+      <line x1="490" y1="1244" x2="490" y2="1202" stroke="#c99532" stroke-width="5"/>
+      <circle cx="490" cy="1222" r="7" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <rect x="2488" y="1339" width="44" height="525" fill="url(#s13_dome_soft)"/>
+      <!-- Balcony ring -->
+      <rect x="2478.32" y="1379" width="63.36" height="18" rx="6" fill="url(#s13_gold)"/>
+      <rect x="2481.4" y="1499" width="57.2" height="16" rx="5" fill="url(#s13_gold)"/>
+      <!-- Pointed Spire Cap -->
+      <path d="M 2488 1339 Q 2488 1286 2510 1244 Q 2532 1286 2532 1339 Z" fill="url(#s13_dome_soft)"/>
+      <!-- Spire Finial -->
+      <line x1="2510" y1="1244" x2="2510" y2="1202" stroke="#c99532" stroke-width="5"/>
+      <circle cx="2510" cy="1222" r="7" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <path d="M 645 1680 C 631 1549.5, 758.75 1488.75, 820 1455 C 881.25 1488.75, 1009 1549.5, 995 1680 Z" fill="url(#s13_dome_soft)"/>
+      <line x1="820" y1="1455" x2="820" y2="1387" stroke="#c99532" stroke-width="6"/>
+      <circle cx="820" cy="1423" r="10" fill="url(#s13_gold)"/>
+      <path d="M 832 1369 A 22 22 0 1 0 832 1407 A 17 17 0 1 1 832 1369 Z" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <path d="M 2005 1680 C 1991 1549.5, 2118.75 1488.75, 2180 1455 C 2241.25 1488.75, 2369 1549.5, 2355 1680 Z" fill="url(#s13_dome_soft)"/>
+      <line x1="2180" y1="1455" x2="2180" y2="1387" stroke="#c99532" stroke-width="6"/>
+      <circle cx="2180" cy="1423" r="10" fill="url(#s13_gold)"/>
+      <path d="M 2192 1369 A 22 22 0 1 0 2192 1407 A 17 17 0 1 1 2192 1369 Z" fill="url(#s13_gold)"/>
+    </g>
+    <rect x="440" y="1660" width="2120" height="204" fill="url(#s13_dome_soft)"/>
+  </g>
+
+  <g id="mosque_skyline_front">
+    <g>
+      <rect x="692" y="1239" width="56" height="625" fill="url(#s13_dome_front)"/>
+      <!-- Balcony ring -->
+      <rect x="679.68" y="1279" width="80.64" height="18" rx="6" fill="url(#s13_gold)"/>
+      <rect x="683.6" y="1399" width="72.8" height="16" rx="5" fill="url(#s13_gold)"/>
+      <!-- Pointed Spire Cap -->
+      <path d="M 692 1239 Q 692 1186 720 1144 Q 748 1186 748 1239 Z" fill="url(#s13_dome_front)"/>
+      <!-- Spire Finial -->
+      <line x1="720" y1="1144" x2="720" y2="1102" stroke="#c99532" stroke-width="5"/>
+      <circle cx="720" cy="1122" r="7" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <rect x="2252" y="1239" width="56" height="625" fill="url(#s13_dome_front)"/>
+      <!-- Balcony ring -->
+      <rect x="2239.68" y="1279" width="80.64" height="18" rx="6" fill="url(#s13_gold)"/>
+      <rect x="2243.6" y="1399" width="72.8" height="16" rx="5" fill="url(#s13_gold)"/>
+      <!-- Pointed Spire Cap -->
+      <path d="M 2252 1239 Q 2252 1186 2280 1144 Q 2308 1186 2308 1239 Z" fill="url(#s13_dome_front)"/>
+      <!-- Spire Finial -->
+      <line x1="2280" y1="1144" x2="2280" y2="1102" stroke="#c99532" stroke-width="5"/>
+      <circle cx="2280" cy="1122" r="7" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <path d="M 915 1640 C 901.8 1518.2, 1022.25 1461.5, 1080 1430 C 1137.75 1461.5, 1258.2 1518.2, 1245 1640 Z" fill="url(#s13_dome_front)"/>
+      <line x1="1080" y1="1430" x2="1080" y2="1362" stroke="#c99532" stroke-width="6"/>
+      <circle cx="1080" cy="1398" r="10" fill="url(#s13_gold)"/>
+      <path d="M 1092 1344 A 22 22 0 1 0 1092 1382 A 17 17 0 1 1 1092 1344 Z" fill="url(#s13_gold)"/>
+    </g>
+    <g>
+      <path d="M 1755 1640 C 1741.8 1518.2, 1862.25 1461.5, 1920 1430 C 1977.75 1461.5, 2098.2 1518.2, 2085 1640 Z" fill="url(#s13_dome_front)"/>
+      <line x1="1920" y1="1430" x2="1920" y2="1362" stroke="#c99532" stroke-width="6"/>
+      <circle cx="1920" cy="1398" r="10" fill="url(#s13_gold)"/>
+      <path d="M 1932 1344 A 22 22 0 1 0 1932 1382 A 17 17 0 1 1 1932 1344 Z" fill="url(#s13_gold)"/>
+    </g>
+    <!-- Grand Central Dome -->
+    <g>
+      <path d="M 1225 1595 C 1203 1403.6, 1403.75 1314.5, 1500 1265 C 1596.25 1314.5, 1797 1403.6, 1775 1595 Z" fill="url(#s13_dome_front)"/>
+      <line x1="1500" y1="1265" x2="1500" y2="1197" stroke="#c99532" stroke-width="6"/>
+      <circle cx="1500" cy="1233" r="10" fill="url(#s13_gold)"/>
+      <path d="M 1512 1179 A 22 22 0 1 0 1512 1217 A 17 17 0 1 1 1512 1179 Z" fill="url(#s13_gold)"/>
+    </g>
+    <!-- Main Mosque Facade Base -->
+    <rect x="640" y="1595" width="1720" height="269" fill="url(#s13_dome_front)"/>
+    <!-- Delicate Pointed Arch Arcade Cutouts along Facade -->
+    <path d="M 1420 1864 L 1420 1735 Q 1420 1665 1500 1638 Q 1580 1665 1580 1735 L 1580 1864 Z" fill="#f5efe3"/>
+    <path d="M 1180 1864 L 1180 1760 Q 1180 1705 1235 1685 Q 1290 1705 1290 1760 L 1290 1864 Z" fill="#f5efe3"/>
+    <path d="M 1710 1864 L 1710 1760 Q 1710 1705 1765 1685 Q 1820 1705 1820 1760 L 1820 1864 Z" fill="#f5efe3"/>
+    <path d="M 940 1864 L 940 1760 Q 940 1705 995 1685 Q 1050 1705 1050 1760 L 1050 1864 Z" fill="#f5efe3"/>
+    <path d="M 1950 1864 L 1950 1760 Q 1950 1705 2005 1685 Q 2060 1705 2060 1760 L 2060 1864 Z" fill="#f5efe3"/>
+  </g>
+
+</svg>

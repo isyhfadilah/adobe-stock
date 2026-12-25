@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s02_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1829"/>
+      <stop offset="55%" stop-color="#11243d"/>
+      <stop offset="100%" stop-color="#091321"/>
+    </linearGradient>
+    <linearGradient id="s02_brass_diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fceab2"/>
+      <stop offset="28%" stop-color="#dfb152"/>
+      <stop offset="56%" stop-color="#b48126"/>
+      <stop offset="82%" stop-color="#ebd080"/>
+      <stop offset="100%" stop-color="#875d16"/>
+    </linearGradient>
+    <linearGradient id="s02_brass_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8d6217"/>
+      <stop offset="22%" stop-color="#f7df99"/>
+      <stop offset="46%" stop-color="#d7a747"/>
+      <stop offset="76%" stop-color="#9d701e"/>
+      <stop offset="100%" stop-color="#6b480c"/>
+    </linearGradient>
+    <linearGradient id="s02_steel_v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6f8296"/>
+      <stop offset="30%" stop-color="#d6e2ee"/>
+      <stop offset="65%" stop-color="#8da1b5"/>
+      <stop offset="100%" stop-color="#4e5f70"/>
+    </linearGradient>
+  </defs>
+
+  <g id="blueprint_bg">
+    <rect width="3000" height="2000" fill="url(#s02_bg)"/>
+    <line x1="0" y1="0" x2="0" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="60" y1="0" x2="60" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="120" y1="0" x2="120" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="180" y1="0" x2="180" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="240" y1="0" x2="240" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="300" y1="0" x2="300" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="360" y1="0" x2="360" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="420" y1="0" x2="420" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="480" y1="0" x2="480" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="540" y1="0" x2="540" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="600" y1="0" x2="600" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="660" y1="0" x2="660" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="720" y1="0" x2="720" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="780" y1="0" x2="780" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="840" y1="0" x2="840" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="900" y1="0" x2="900" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="960" y1="0" x2="960" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1020" y1="0" x2="1020" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1080" y1="0" x2="1080" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1140" y1="0" x2="1140" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1200" y1="0" x2="1200" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="1260" y1="0" x2="1260" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1320" y1="0" x2="1320" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1380" y1="0" x2="1380" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1440" y1="0" x2="1440" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1500" y1="0" x2="1500" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="1560" y1="0" x2="1560" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1620" y1="0" x2="1620" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1680" y1="0" x2="1680" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1740" y1="0" x2="1740" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1800" y1="0" x2="1800" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="1860" y1="0" x2="1860" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1920" y1="0" x2="1920" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="1980" y1="0" x2="1980" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2040" y1="0" x2="2040" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2100" y1="0" x2="2100" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="2160" y1="0" x2="2160" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2220" y1="0" x2="2220" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2280" y1="0" x2="2280" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2340" y1="0" x2="2340" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2400" y1="0" x2="2400" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="2460" y1="0" x2="2460" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2520" y1="0" x2="2520" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2580" y1="0" x2="2580" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2640" y1="0" x2="2640" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2700" y1="0" x2="2700" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="2760" y1="0" x2="2760" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2820" y1="0" x2="2820" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2880" y1="0" x2="2880" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="2940" y1="0" x2="2940" y2="2000" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="3000" y1="0" x2="3000" y2="2000" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="0" x2="3000" y2="0" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="60" x2="3000" y2="60" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="120" x2="3000" y2="120" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="180" x2="3000" y2="180" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="240" x2="3000" y2="240" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="300" x2="3000" y2="300" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="360" x2="3000" y2="360" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="420" x2="3000" y2="420" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="480" x2="3000" y2="480" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="540" x2="3000" y2="540" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="600" x2="3000" y2="600" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="660" x2="3000" y2="660" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="720" x2="3000" y2="720" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="780" x2="3000" y2="780" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="840" x2="3000" y2="840" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="900" x2="3000" y2="900" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="960" x2="3000" y2="960" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1020" x2="3000" y2="1020" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1080" x2="3000" y2="1080" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1140" x2="3000" y2="1140" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1200" x2="3000" y2="1200" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="1260" x2="3000" y2="1260" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1320" x2="3000" y2="1320" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1380" x2="3000" y2="1380" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1440" x2="3000" y2="1440" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1500" x2="3000" y2="1500" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="1560" x2="3000" y2="1560" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1620" x2="3000" y2="1620" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1680" x2="3000" y2="1680" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1740" x2="3000" y2="1740" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1800" x2="3000" y2="1800" stroke="#38bdf8" stroke-width="1.8" opacity="0.16"/>
+    <line x1="0" y1="1860" x2="3000" y2="1860" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1920" x2="3000" y2="1920" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+    <line x1="0" y1="1980" x2="3000" y2="1980" stroke="#38bdf8" stroke-width="0.8" opacity="0.06"/>
+
+    <!-- Outer Technical Drafting Frame -->
+    <rect x="80" y="80" width="2840" height="1840" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.35"/>
+    <rect x="96" y="96" width="2808" height="1808" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.2"/>
+    <!-- Corner registration marks -->
+    <path d="M 130 170 L 170 170 M 150 150 L 150 190 M 2830 170 L 2870 170 M 2850 150 L 2850 190 M 130 1830 L 170 1830 M 150 1810 L 150 1850 M 2830 1830 L 2870 1830 M 2850 1810 L 2850 1850" stroke="#7dd3fc" stroke-width="2.5" opacity="0.5"/>
+  </g>
+
+  <!-- DIMENSION PROJECTION LINES (Pure Geometry, Zero Text) -->
+  <g id="cad_guides" stroke="#38bdf8" stroke-width="2" opacity="0.45">
+    <line x1="700" y1="300" x2="700" y2="1620" stroke-dasharray="14 10"/>
+    <line x1="280" y1="900" x2="2740" y2="900" stroke-dasharray="18 10"/>
+    <!-- Top dimension bar -->
+    <line x1="1380" y1="470" x2="2620" y2="470"/>
+    <line x1="1380" y1="450" x2="1380" y2="620"/>
+    <line x1="2620" y1="450" x2="2620" y2="790"/>
+    <polygon points="1380,470 1406,460 1406,480" fill="#38bdf8"/>
+    <polygon points="2620,470 2594,460 2594,480" fill="#38bdf8"/>
+  </g>
+
+  <!-- LEFT: FRONT BRASS DEADBOLT ESCUTCHEON & KEYWAY -->
+  <g id="front_rosette">
+    <circle cx="718" cy="924" r="355" fill="#040a12" opacity="0.55"/>
+    <!-- Outer Beveled Brass Rosette -->
+    <circle cx="700" cy="900" r="350" fill="url(#s02_brass_diag)" stroke="#fceab2" stroke-width="5"/>
+    <circle cx="700" cy="900" r="308" fill="none" stroke="#6b480c" stroke-width="6" opacity="0.6"/>
+    <circle cx="700" cy="900" r="292" fill="url(#s02_brass_v)" stroke="#f8e3a1" stroke-width="3"/>
+    <!-- Inner Cylinder Collar -->
+    <circle cx="700" cy="900" r="185" fill="#162231" stroke="#fceab2" stroke-width="4"/>
+    <circle cx="700" cy="900" r="158" fill="url(#s02_brass_diag)" stroke="#7c5615" stroke-width="4"/>
+    <circle cx="700" cy="900" r="134" fill="none" stroke="#fff4cc" stroke-width="2.5" opacity="0.65"/>
+    <!-- Precision Keyhole Profile -->
+    <path d="M 684 802 L 716 802 L 716 862 L 732 878 L 732 912 L 714 928 L 714 998 L 686 998 L 686 942 L 670 924 L 670 890 L 684 874 Z" fill="#0b131e" stroke="#6b480c" stroke-width="3"/>
+    <!-- Mounting Screws -->
+    <g transform="translate(700,650)">
+      <circle r="31.9" fill="#7a5a18" opacity="0.55"/>
+      <circle r="28.0" fill="#cfa042" stroke="#f9e39e" stroke-width="2.2"/>
+      <path d="M -20.2 -9.8 A 22.4 22.4 0 0 1 19.0 -11.8" fill="none" stroke="#f9e39e" stroke-width="2.8" opacity="0.8"/>
+      <g transform="rotate(12)">
+        <rect x="-15.7" y="-2.7" width="31.4" height="5.3" rx="1.9" fill="#4a350b"/>
+        <rect x="-2.7" y="-15.7" width="5.3" height="31.4" rx="1.9" fill="#4a350b"/>
+      </g>
+    </g>
+    <g transform="translate(700,1150)">
+      <circle r="31.9" fill="#7a5a18" opacity="0.55"/>
+      <circle r="28.0" fill="#cfa042" stroke="#f9e39e" stroke-width="2.2"/>
+      <path d="M -20.2 -9.8 A 22.4 22.4 0 0 1 19.0 -11.8" fill="none" stroke="#f9e39e" stroke-width="2.8" opacity="0.8"/>
+      <g transform="rotate(-24)">
+        <rect x="-15.7" y="-2.7" width="31.4" height="5.3" rx="1.9" fill="#4a350b"/>
+        <rect x="-2.7" y="-15.7" width="5.3" height="31.4" rx="1.9" fill="#4a350b"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- RIGHT: CUTAWAY MECHANICAL DEADBOLT HOUSING & EXTENDED BOLT -->
+  <g id="deadbolt_cutaway">
+    <rect x="1360.0" y="610.0" width="964.0" height="644.0" rx="53.2" fill="#030810" opacity="0.040"/>
+    <rect x="1363.3" y="611.7" width="950.0" height="630.0" rx="49.0" fill="#030810" opacity="0.060"/>
+    <rect x="1366.7" y="613.3" width="936.0" height="616.0" rx="44.8" fill="#030810" opacity="0.080"/>
+    <rect x="1370.0" y="615.0" width="922.0" height="602.0" rx="40.6" fill="#030810" opacity="0.100"/>
+    <rect x="1373.3" y="616.7" width="908.0" height="588.0" rx="36.4" fill="#030810" opacity="0.120"/>
+    <rect x="1376.7" y="618.3" width="894.0" height="574.0" rx="32.2" fill="#030810" opacity="0.140"/>
+
+    <!-- Steel Lock Body Housing -->
+    <rect x="1380" y="620" width="880" height="560" rx="28" fill="#182b44" stroke="#7dd3fc" stroke-width="4"/>
+    <rect x="1400" y="640" width="840" height="520" rx="18" fill="#0e1c30" stroke="#38bdf8" stroke-width="1.8" opacity="0.75"/>
+
+    <!-- Pin-Tumbler Cutaway Section -->
+    <g id="tumbler_pins">
+
+      <!-- Chamber 1 -->
+      <rect x="1480" y="670" width="36" height="330" rx="6" fill="#091321" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+      <path d="M 1498 680 L 1484 695 L 1512 717 L 1484 739 L 1512 761 L 1484 783 L 1498 805" fill="none" stroke="#93c5fd" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="1485" y="808" width="26" height="82" rx="4" fill="url(#s02_brass_v)" stroke="#6b480c" stroke-width="1.5"/>
+      <rect x="1485" y="894" width="26" height="83" rx="4" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="1.5"/>
+      <!-- Chamber 2 -->
+      <rect x="1566" y="670" width="36" height="330" rx="6" fill="#091321" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+      <path d="M 1584 680 L 1570 695 L 1598 717 L 1570 739 L 1598 761 L 1570 783 L 1584 805" fill="none" stroke="#93c5fd" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="1571" y="808" width="26" height="54" rx="4" fill="url(#s02_brass_v)" stroke="#6b480c" stroke-width="1.5"/>
+      <rect x="1571" y="866" width="26" height="111" rx="4" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="1.5"/>
+      <!-- Chamber 3 -->
+      <rect x="1652" y="670" width="36" height="330" rx="6" fill="#091321" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+      <path d="M 1670 680 L 1656 695 L 1684 717 L 1656 739 L 1684 761 L 1656 783 L 1670 805" fill="none" stroke="#93c5fd" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="1657" y="808" width="26" height="96" rx="4" fill="url(#s02_brass_v)" stroke="#6b480c" stroke-width="1.5"/>
+      <rect x="1657" y="908" width="26" height="69" rx="4" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="1.5"/>
+      <!-- Chamber 4 -->
+      <rect x="1738" y="670" width="36" height="330" rx="6" fill="#091321" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+      <path d="M 1756 680 L 1742 695 L 1770 717 L 1742 739 L 1770 761 L 1742 783 L 1756 805" fill="none" stroke="#93c5fd" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="1743" y="808" width="26" height="66" rx="4" fill="url(#s02_brass_v)" stroke="#6b480c" stroke-width="1.5"/>
+      <rect x="1743" y="878" width="26" height="99" rx="4" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="1.5"/>
+      <!-- Chamber 5 -->
+      <rect x="1824" y="670" width="36" height="330" rx="6" fill="#091321" stroke="#38bdf8" stroke-width="1.5" opacity="0.7"/>
+      <path d="M 1842 680 L 1828 695 L 1856 717 L 1828 739 L 1856 761 L 1828 783 L 1842 805" fill="none" stroke="#93c5fd" stroke-width="3.5" stroke-linejoin="round"/>
+      <rect x="1829" y="808" width="26" height="86" rx="4" fill="url(#s02_brass_v)" stroke="#6b480c" stroke-width="1.5"/>
+      <rect x="1829" y="898" width="26" height="79" rx="4" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="1.5"/>
+    </g>
+
+    <!-- Shear Line Indicator -->
+    <line x1="1450" y1="900" x2="1950" y2="900" stroke="#f59e0b" stroke-width="3" stroke-dasharray="10 6" opacity="0.85"/>
+
+    <!-- Actuator Cam Wheel -->
+    <circle cx="2075" cy="900" r="108" fill="url(#s02_steel_v)" stroke="#e2e8f0" stroke-width="4"/>
+    <circle cx="2075" cy="900" r="46" fill="#0e1c30" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="2060" y="792" width="30" height="216" rx="8" fill="url(#s02_brass_v)" opacity="0.85"/>
+
+    <!-- Heavy Extended Brass Deadbolt Throw -->
+    <rect x="2260" y="788" width="360" height="224" rx="18" fill="url(#s02_brass_v)" stroke="#fceab2" stroke-width="4"/>
+    <!-- Hardened Anti-Saw Steel Core Insert inside Bolt -->
+    <rect x="2310" y="876" width="265" height="48" rx="12" fill="url(#s02_steel_v)" stroke="#475569" stroke-width="2.5"/>
+    <!-- Faceplate Strike Edge -->
+    <rect x="2240" y="560" width="44" height="680" rx="10" fill="url(#s02_brass_diag)" stroke="#fceab2" stroke-width="3.5"/>
+    <g transform="translate(2262,622)">
+      <circle r="18.2" fill="#7a5a18" opacity="0.55"/>
+      <circle r="16.0" fill="#cfa042" stroke="#f9e39e" stroke-width="1.3"/>
+      <path d="M -11.5 -5.6 A 12.8 12.8 0 0 1 10.9 -6.7" fill="none" stroke="#f9e39e" stroke-width="1.6" opacity="0.8"/>
+      <g transform="rotate(45)">
+        <rect x="-9.0" y="-1.5" width="17.9" height="3.0" rx="1.1" fill="#4a350b"/>
+        <rect x="-1.5" y="-9.0" width="3.0" height="17.9" rx="1.1" fill="#4a350b"/>
+      </g>
+    </g>
+    <g transform="translate(2262,1178)">
+      <circle r="18.2" fill="#7a5a18" opacity="0.55"/>
+      <circle r="16.0" fill="#cfa042" stroke="#f9e39e" stroke-width="1.3"/>
+      <path d="M -11.5 -5.6 A 12.8 12.8 0 0 1 10.9 -6.7" fill="none" stroke="#f9e39e" stroke-width="1.6" opacity="0.8"/>
+      <g transform="rotate(-20)">
+        <rect x="-9.0" y="-1.5" width="17.9" height="3.0" rx="1.1" fill="#4a350b"/>
+        <rect x="-1.5" y="-9.0" width="3.0" height="17.9" rx="1.1" fill="#4a350b"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- BOTTOM: MATCHING BRASS HOUSE KEY PROFILE -->
+  <g id="brass_key">
+    <!-- Shadow -->
+    <path d="M 656 1428 A 122 122 0 1 0 656 1522 L 680 1522 L 680 1510 L 855 1510 L 895 1485 L 920 1510 L 965 1510 L 1005 1478 L 1030 1510 L 1075 1510 L 1110 1482 L 1135 1510 L 1185 1510 L 1225 1468 L 1185 1428 L 680 1428 Z" fill="#040a12" opacity="0.45" transform="translate(14,18)"/>
+    <!-- Key Body (symmetric round bow smoothly joined to shoulder & blade) -->
+    <path d="M 656 1428 A 122 122 0 1 0 656 1522 L 680 1522 L 680 1510 L 855 1510 L 895 1485 L 920 1510 L 965 1510 L 1005 1478 L 1030 1510 L 1075 1510 L 1110 1482 L 1135 1510 L 1185 1510 L 1225 1468 L 1185 1428 L 680 1428 Z" fill="url(#s02_brass_diag)" stroke="#fceab2" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Key Bow Hole -->
+    <circle cx="496" cy="1475" r="36" fill="#0e1c30" stroke="#875d16" stroke-width="5"/>
+    <!-- Key Blade Milling Groove -->
+    <rect x="685" y="1454" width="485" height="14" rx="7" fill="#875d16" opacity="0.65"/>
+    <line x1="685" y1="1444" x2="1180" y2="1444" stroke="#fff4cc" stroke-width="3" opacity="0.7"/>
+  </g>
+
+</svg>

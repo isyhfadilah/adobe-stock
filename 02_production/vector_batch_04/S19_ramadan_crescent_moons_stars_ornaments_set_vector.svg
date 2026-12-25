@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="c_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="c_rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fecdd3"/>
+      <stop offset="45%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="c_em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="c_navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+
+  <g id="crescent_1_classic_gold" transform="translate(580,540)">
+    <path d="M 105 -215 A 235 235 0 1 0 105 215 A 182 182 0 1 1 105 -215 Z" fill="url(#c_gold)" stroke="#78350f" stroke-width="8"/>
+    <polygon points="192.0,0.0 147.6,12.2 170.3,52.3 130.2,29.6 118.0,74.0 105.8,29.6 65.7,52.3 88.4,12.2 44.0,0.0 88.4,-12.2 65.7,-52.3 105.8,-29.6 118.0,-74.0 130.2,-29.6 170.3,-52.3 147.6,-12.2" fill="url(#c_gold)" stroke="#78350f" stroke-width="6"/>
+  </g>
+
+  <g id="crescent_2_emerald_hanging" transform="translate(1500,540)">
+    <path d="M 105 -220 A 240 240 0 1 0 105 220 A 188 188 0 1 1 105 -220 Z" fill="url(#c_em)" stroke="#064e3b" stroke-width="8"/>
+    <line x1="92" y1="-208" x2="92" y2="-45" stroke="#ca8a04" stroke-width="8"/>
+    <polygon points="160.0,15.0 117.9,25.7 140.1,63.1 102.7,40.9 92.0,83.0 81.3,40.9 43.9,63.1 66.1,25.7 24.0,15.0 66.1,4.3 43.9,-33.1 81.3,-10.9 92.0,-53.0 102.7,-10.9 140.1,-33.1 117.9,4.3" fill="url(#c_gold)" stroke="#78350f" stroke-width="6"/>
+  </g>
+
+  <g id="crescent_3_lantern_charm" transform="translate(2420,540)">
+    <path d="M 110 -225 A 245 245 0 1 0 110 225 A 192 192 0 1 1 110 -225 Z" fill="url(#c_gold)" stroke="#78350f" stroke-width="8"/>
+    <line x1="90" y1="-210" x2="90" y2="-95" stroke="#78350f" stroke-width="7"/>
+    <path d="M 90 -95 Q 138 -62 146 -25 L 34 -25 Q 42 -62 90 -95 Z" fill="#1e3a8a" stroke="#0f172a" stroke-width="5"/>
+    <polygon points="44,-25 136,-25 124,85 56,85" fill="#fef08a" stroke="#1e3a8a" stroke-width="6"/>
+    <polygon points="48,85 132,85 106,120 74,120" fill="#1e3a8a" stroke="#0f172a" stroke-width="5"/>
+  </g>
+
+  <g id="crescent_4_rose_stars" transform="translate(580,1460)">
+    <path d="M 105 -220 A 240 240 0 1 0 105 220 A 188 188 0 1 1 105 -220 Z" fill="url(#c_rose)" stroke="#4c0519" stroke-width="8"/>
+    <line x1="18" y1="-186" x2="18" y2="-65" stroke="#ca8a04" stroke-width="6"/>
+    <polygon points="52.0,-35.0 30.9,-29.6 42.0,-11.0 23.4,-22.1 18.0,-1.0 12.6,-22.1 -6.0,-11.0 5.1,-29.6 -16.0,-35.0 5.1,-40.4 -6.0,-59.0 12.6,-47.9 18.0,-69.0 23.4,-47.9 42.0,-59.0 30.9,-40.4" fill="url(#c_gold)" stroke="#78350f" stroke-width="4"/>
+    <line x1="88" y1="-212" x2="88" y2="25" stroke="#ca8a04" stroke-width="6"/>
+    <polygon points="136.0,62.0 106.5,69.7 121.9,95.9 95.7,80.5 88.0,110.0 80.3,80.5 54.1,95.9 69.5,69.7 40.0,62.0 69.5,54.3 54.1,28.1 80.3,43.5 88.0,14.0 95.7,43.5 121.9,28.1 106.5,54.3" fill="url(#c_gold)" stroke="#78350f" stroke-width="5"/>
+    <polygon points="183.0,-75.0 166.1,-70.4 174.8,-55.2 159.6,-63.9 155.0,-47.0 150.4,-63.9 135.2,-55.2 143.9,-70.4 127.0,-75.0 143.9,-79.6 135.2,-94.8 150.4,-86.1 155.0,-103.0 159.6,-86.1 174.8,-94.8 166.1,-79.6" fill="url(#c_gold)" stroke="#78350f" stroke-width="4"/>
+  </g>
+
+  <g id="crescent_5_navy_clouds" transform="translate(1500,1460)">
+    <path d="M 95 -220 A 225 225 0 1 0 95 190 A 174 174 0 1 1 95 -220 Z" fill="url(#c_navy)" stroke="#172554" stroke-width="8"/>
+    <polygon points="162.0,-45.0 130.3,-36.6 146.8,-8.2 118.4,-24.7 110.0,7.0 101.6,-24.7 73.2,-8.2 89.7,-36.6 58.0,-45.0 89.7,-53.4 73.2,-81.8 101.6,-65.3 110.0,-97.0 118.4,-65.3 146.8,-81.8 130.3,-53.4" fill="url(#c_gold)" stroke="#78350f" stroke-width="5"/>
+    <!-- Stylized Gold-Trimmed Cloud -->
+    <path d="M -225 185 L 225 185 A 55 55 0 0 0 215 78 A 82 82 0 0 0 78 32 A 95 95 0 0 0 -92 48 A 65 65 0 0 0 -225 185 Z" fill="#e0f2fe" stroke="#1e3a8a" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+
+  <g id="crescent_6_mandala_badge" transform="translate(2420,1460)">
+    <polygon points="265.0,0.0 210.9,41.9 244.8,101.4 178.8,119.4 187.4,187.4 119.4,178.8 101.4,244.8 41.9,210.9 0.0,265.0 -41.9,210.9 -101.4,244.8 -119.4,178.8 -187.4,187.4 -178.8,119.4 -244.8,101.4 -210.9,41.9 -265.0,0.0 -210.9,-41.9 -244.8,-101.4 -178.8,-119.4 -187.4,-187.4 -119.4,-178.8 -101.4,-244.8 -41.9,-210.9 -0.0,-265.0 41.9,-210.9 101.4,-244.8 119.4,-178.8 187.4,-187.4 178.8,-119.4 244.8,-101.4 210.9,-41.9" fill="#064e3b" stroke="#ca8a04" stroke-width="8"/>
+    <circle cx="0" cy="0" r="198" fill="#065f46" stroke="#fde047" stroke-width="6"/>
+    <path d="M 70 -145 A 155 155 0 1 0 70 145 A 122 122 0 1 1 70 -145 Z" fill="url(#c_gold)" stroke="#fef08a" stroke-width="4"/>
+    <polygon points="122.0,0.0 94.6,6.9 109.1,31.1 84.9,16.6 78.0,44.0 71.1,16.6 46.9,31.1 61.4,6.9 34.0,0.0 61.4,-6.9 46.9,-31.1 71.1,-16.6 78.0,-44.0 84.9,-16.6 109.1,-31.1 94.6,-6.9" fill="#fef08a"/>
+  </g>
+</svg>
