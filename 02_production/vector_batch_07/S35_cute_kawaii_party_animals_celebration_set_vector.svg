@@ -100,8 +100,10 @@
 
   <!-- 4. Cool Fox with Star Sunglasses (Bottom-Left: 540, 1500) -->
   <g id="animal_4_cool_fox">
-    <path d="M 355 1415 L 315 1175 L 515 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
-    <path d="M 725 1415 L 765 1175 L 565 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 335 1485 L 315 1195 L 525 1405 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 365 1435 L 348 1255 L 478 1390 Z" fill="#fde68a"/>
+    <path d="M 745 1485 L 765 1195 L 555 1405 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 715 1435 L 732 1255 L 602 1390 Z" fill="#fde68a"/>
     <path d="M 315 1515 C 315 1335, 765 1335, 765 1515 C 765 1665, 625 1745, 540 1745 C 455 1745, 315 1665, 315 1515 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="12"/>
     <!-- Cream Fox Cheeks -->
     <path d="M 322 1535 C 395 1515, 485 1585, 540 1735 C 435 1735, 335 1655, 322 1535 Z" fill="#fffbeb"/>
@@ -143,8 +145,6 @@
   <!-- 6. Happy Duckling Wearing Party Scarf & Crown (Bottom-Right: 2460, 1500) -->
   <g id="animal_6_party_duckling">
     <ellipse cx="2460" cy="1525" rx="225" ry="205" fill="url(#s35_gold)" stroke="#78350f" stroke-width="12"/>
-    <!-- Cute Head Tuft -->
-    <path d="M 2445 1320 C 2425 1255, 2485 1245, 2485 1320" fill="url(#s35_gold)" stroke="#78350f" stroke-width="10" stroke-linecap="round"/>
     <!-- Eyes & Blush -->
     <circle cx="2365" cy="1485" r="24" fill="#29150c"/>
     <circle cx="2358" cy="1477" r="8" fill="#ffffff"/>
