@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s48_ketupat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A8D47F"/>
+      <stop offset="100%" stop-color="#699B48"/>
+    </linearGradient>
+    <linearGradient id="s48_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#F2B138"/>
+    </linearGradient>
+    <linearGradient id="s48_coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7A08B"/>
+      <stop offset="100%" stop-color="#D96B52"/>
+    </linearGradient>
+  </defs>
+
+    <g id="kawaii_1_ketupat_mascot" transform="translate(550, 540)">
+      <!-- Little Ribbons Bottom -->
+      <path d="M -25 175 L -65 255 L -15 235 Z" fill="#82B55E" stroke="#2A1F1B" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 25 175 L 65 255 L 15 235 Z" fill="#82B55E" stroke="#2A1F1B" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Waving Little Arms -->
+      <path d="M -145 15 Q -215 -35 -195 -85" fill="none" stroke="#2A1F1B" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 145 15 Q 215 -35 195 -85" fill="none" stroke="#2A1F1B" stroke-width="14" stroke-linecap="round"/>
+      <!-- Rounded Diamond Ketupat Body -->
+      <path d="M 0 -205 L 195 0 L 0 205 L -195 0 Z" fill="url(#s48_ketupat)" stroke="#2A1F1B" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Subtle Weave Lines -->
+      <line x1="-98" y1="-102" x2="98" y2="102" stroke="#4D7832" stroke-width="6" opacity="0.5"/>
+      <line x1="98" y1="-102" x2="-98" y2="102" stroke="#4D7832" stroke-width="6" opacity="0.5"/>
+      <g transform="translate(0,5) scale(1.15)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="kawaii_2_moon_peci_mascot" transform="translate(1500, 540)">
+      <!-- Chubby Crescent Moon -->
+      <path d="M 85 -175 C -95 -205, -225 -65, -195 95 C -165 235, 35 265, 155 155 C 55 175, -55 115, -55 0 C -55 -95, 15 -155, 85 -175 Z" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Cute Little Velvet Peci Cap Tilted on Top -->
+      <g transform="translate(-55, -172) rotate(-18)">
+        <rect x="-78" y="-58" width="156" height="82" rx="18" fill="#2A2D34" stroke="#2A1F1B" stroke-width="8"/>
+        <line x1="-74" y1="6" x2="74" y2="6" stroke="#F7DC88" stroke-width="7"/>
+      </g>
+      <!-- Tiny Sparkle Star -->
+      <polygon points="163.0,-45.0 136.3,-33.7 125.0,-7.0 113.7,-33.7 87.0,-45.0 113.7,-56.3 125.0,-83.0 136.3,-56.3" fill="#F7A08B" stroke="#2A1F1B" stroke-width="6"/>
+      <g transform="translate(-102,18) scale(0.92)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="kawaii_3_lantern_mascot" transform="translate(2450, 540)">
+      <circle cx="0" cy="-215" r="28" fill="none" stroke="#2A1F1B" stroke-width="10"/>
+      <path d="M -115 -105 C -95 -185, 95 -185, 115 -105 Z" fill="url(#s48_coral)" stroke="#2A1F1B" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="-135" y="-108" width="270" height="36" rx="14" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="8"/>
+      <polygon points="-122,-72 122,-72 95,155 -95,155" fill="#FFF4C2" stroke="#2A1F1B" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="-118" y="152" width="236" height="38" rx="14" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="8"/>
+      <g transform="translate(0,42) scale(1.05)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="kawaii_4_nastar_mascot" transform="translate(550, 1465)">
+      <circle cx="0" cy="15" r="175" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="10"/>
+      <ellipse cx="-65" cy="-75" rx="42" ry="22" transform="rotate(-28 -65 -75)" fill="#FFF8D6" opacity="0.7"/>
+      <!-- Little Clove Stem on Top -->
+      <path d="M -12 -160 L -22 -208 L 0 -195 L 22 -208 L 12 -160 Z" fill="#5C3118" stroke="#2A1F1B" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Little Feet -->
+      <ellipse cx="-62" cy="195" rx="28" ry="18" fill="#C9703E" stroke="#2A1F1B" stroke-width="7"/>
+      <ellipse cx="62" cy="195" rx="28" ry="18" fill="#C9703E" stroke="#2A1F1B" stroke-width="7"/>
+      <g transform="translate(0,22) scale(1.25)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="kawaii_5_thr_envelope_mascot" transform="translate(1500, 1465)">
+      <polygon points="-185,-75 0,-195 185,-75" fill="#4D7E58" stroke="#2A1F1B" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="-125" y="-155" width="250" height="105" rx="12" fill="#E8F5E5" stroke="#2A1F1B" stroke-width="8"/>
+      <rect x="-185" y="-75" width="370" height="245" rx="26" fill="#77B082" stroke="#2A1F1B" stroke-width="10"/>
+      <path d="M -185 -75 L 0 28 L 185 -75" fill="#92C79C" stroke="#2A1F1B" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="28" r="24" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="6"/>
+      <g transform="translate(0,98) scale(1.05)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="kawaii_6_bedug_mascot" transform="translate(2450, 1465)">
+      <!-- Little Crossed Stand Legs -->
+      <line x1="-135" y1="205" x2="-75" y2="65" stroke="#6E3B1D" stroke-width="24" stroke-linecap="round"/>
+      <line x1="135" y1="205" x2="75" y2="65" stroke="#6E3B1D" stroke-width="24" stroke-linecap="round"/>
+      <!-- Chubby Drum Body -->
+      <rect x="-175" y="-135" width="350" height="245" rx="95" fill="#B86B3B" stroke="#2A1F1B" stroke-width="10"/>
+      <rect x="-105" y="-135" width="26" height="245" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="6"/>
+      <rect x="79" y="-135" width="26" height="245" fill="url(#s48_gold)" stroke="#2A1F1B" stroke-width="6"/>
+      <!-- Cute Drumstick Held on Right -->
+      <g transform="translate(205, -75) rotate(28)">
+        <line x1="0" y1="0" x2="0" y2="115" stroke="#2A1F1B" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="0" cy="-12" r="26" fill="#FAF3E8" stroke="#2A1F1B" stroke-width="7"/>
+      </g>
+      <g transform="translate(0,-10) scale(1)">
+    <circle cx="-38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="-41" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <circle cx="38" cy="0" r="11" fill="#2A1F1B"/>
+    <circle cx="35" cy="-4" r="3.8" fill="#FFFFFF"/>
+    <ellipse cx="-58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <ellipse cx="58" cy="14" rx="14" ry="8" fill="#F28B82" opacity="0.65"/>
+    <path d="M -14 10 Q 0 26 14 10" fill="none" stroke="#2A1F1B" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+    </g>
+</svg>
