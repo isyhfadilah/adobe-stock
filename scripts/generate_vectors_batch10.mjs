@@ -122,13 +122,6 @@ function buildS46() {
       <!-- Gift Bow on Top -->
       <path d="M 1572 522 C 1505 435, 1435 485, 1475 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
       <path d="M 1584 522 C 1651 435, 1721 485, 1681 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
-      <!-- Small Woven Ketupat Hanging from Rear Rack -->
-      <g transform="translate(865, 815) rotate(14)">
-        <line x1="0" y1="-55" x2="0" y2="0" stroke="#231F1D" stroke-width="6"/>
-        <polygon points="0,0 44,44 0,88 -44,44" fill="#7FA665" stroke="#231F1D" stroke-width="6" stroke-linejoin="round"/>
-        <line x1="-22" y1="22" x2="22" y2="66" stroke="#231F1D" stroke-width="4"/>
-        <line x1="22" y1="22" x2="-22" y2="66" stroke="#231F1D" stroke-width="4"/>
-      </g>
       <!-- Roof Rack Metal Rail & Tie-Down Straps -->
       <rect x="855" y="795" width="935" height="34" rx="14" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="8"/>
       <line x1="945" y1="829" x2="945" y2="875" stroke="#231F1D" stroke-width="14"/>
@@ -148,6 +141,13 @@ function buildS46() {
       <!-- Diagonal Glass Sheen -->
       <line x1="1315" y1="925" x2="1265" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
       <line x1="1705" y1="925" x2="1655" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+      <!-- Small Woven Ketupat Dangling Freely from Rear Rack -->
+      <g transform="translate(830, 865) rotate(16)">
+        <line x1="0" y1="-48" x2="0" y2="0" stroke="#231F1D" stroke-width="6"/>
+        <polygon points="0,0 46,46 0,92 -46,46" fill="#7FA665" stroke="#231F1D" stroke-width="6" stroke-linejoin="round"/>
+        <line x1="-23" y1="23" x2="23" y2="69" stroke="#231F1D" stroke-width="4"/>
+        <line x1="23" y1="23" x2="-23" y2="69" stroke="#231F1D" stroke-width="4"/>
+      </g>
     </g>
 
     <!-- Main Lower Car Body -->
@@ -570,19 +570,27 @@ function buildS50() {
       <line x1="165" y1="-100" x2="52" y2="-70" stroke="#357A67" stroke-width="6" stroke-linecap="round"/>
     </g>`;
 
-  // Item 6: Elegant Draped Silk Hijab Scarf with Gold Pearl Pin
+  // Item 6: Elegant Draped Silk Hijab / Pashmina Shawl with Gold Fringes & Pearl Pin
   const item6 = `
     <g id="item_6_silk_hijab_scarf" transform="translate(2450, 1475)">
-      <!-- Flowing Scarf Drape Back -->
-      <path d="M -145 -145 C -195 -45, -185 125, -145 205 L -25 185 L 25 215 L 155 185 C 185 105, 195 -45, 145 -145 C 85 -205, -85 -205, -145 -145 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
-      <!-- Soft Draped Front Fold -->
-      <path d="M -125 -135 C -45 -185, 65 -185, 135 -125 C 155 -25, 125 65, 15 115 C -95 75, -145 -15, -125 -135 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
-      <!-- Soft Silk Fold Creases -->
-      <path d="M -95 -65 Q 0 25 105 -45" fill="none" stroke="#9A4E63" stroke-width="6" stroke-linecap="round"/>
-      <path d="M -75 15 Q 15 75 95 25" fill="none" stroke="#9A4E63" stroke-width="6" stroke-linecap="round"/>
-      <!-- Gold & Pearl Brooch Pin -->
-      <circle cx="0" cy="45" r="24" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
-      <circle cx="0" cy="45" r="10" fill="#FFFFFF"/>
+      <!-- Back Flowing Tail with Fringes -->
+      <path d="M 35 -105 C 125 -85, 165 45, 155 195 L 35 195 C 45 75, 15 -25, -15 -85 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="55" y1="195" x2="55" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="85" y1="195" x2="85" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="115" y1="195" x2="115" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="142" y1="195" x2="142" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Front Draped Pashmina Tail on Left -->
+      <path d="M -35 -105 C -125 -85, -165 45, -155 175 L -35 175 C -45 65, -15 -25, 15 -85 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="-138" y1="175" x2="-138" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-108" y1="175" x2="-108" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-78" y1="175" x2="-78" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-50" y1="175" x2="-50" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Soft Draped Neck Collar Loop -->
+      <path d="M -145 -95 C -145 -205, 145 -205, 145 -95 C 145 -15, 75 28, 0 28 C -75 28, -145 -15, -145 -95 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -95 -105 C -95 -158, 95 -158, 95 -105 C 95 -58, 55 -32, 0 -32 C -55 -32, -95 -58, -95 -105 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="7"/>
+      <!-- Gold & Pearl Brooch Pin at Collar -->
+      <circle cx="0" cy="22" r="26" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
+      <circle cx="0" cy="22" r="11" fill="#FFFFFF"/>
     </g>`;
 
   return wrapSvg(defs, `${item1}\n${item2}\n${item3}\n${item4}\n${item5}\n${item6}`);
