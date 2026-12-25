@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s35_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="s35_pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4"/>
+      <stop offset="55%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#9d174d"/>
+    </linearGradient>
+    <linearGradient id="s35_teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="55%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="s35_bear" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="s35_fox" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="s35_frog" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="55%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Cute Panda with Gold Crown (Top-Left: 540, 540) -->
+  <g id="animal_1_party_panda">
+    <circle cx="355" cy="365" r="76" fill="#1e293b" stroke="#0f172a" stroke-width="11"/>
+    <circle cx="725" cy="365" r="76" fill="#1e293b" stroke="#0f172a" stroke-width="11"/>
+    <ellipse cx="540" cy="565" rx="235" ry="205" fill="#ffffff" stroke="#0f172a" stroke-width="12"/>
+    <!-- Eye Patches -->
+    <ellipse cx="445" cy="545" rx="58" ry="48" transform="rotate(-18 445 545)" fill="#1e293b"/>
+    <ellipse cx="635" cy="545" rx="58" ry="48" transform="rotate(18 635 545)" fill="#1e293b"/>
+    <circle cx="445" cy="540" r="17" fill="#ffffff"/>
+    <circle cx="635" cy="540" r="17" fill="#ffffff"/>
+    <!-- Blush & Smile -->
+    <ellipse cx="385" cy="615" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <ellipse cx="695" cy="615" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <ellipse cx="540" cy="595" rx="22" ry="15" fill="#0f172a"/>
+    <path d="M 495 628 Q 518 655 540 628 Q 562 655 585 628" fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round"/>
+    <!-- Gold Crown -->
+    <path d="M 445 365 L 425 235 L 495 295 L 540 205 L 585 295 L 655 235 L 635 365 Z" fill="url(#s35_gold)" stroke="#451a03" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="540" cy="205" r="18" fill="#ec4899" stroke="#451a03" stroke-width="6"/>
+  </g>
+
+  <!-- 2. Happy Bunny with Party Hat & Blower (Top-Center: 1500, 540) -->
+  <g id="animal_2_party_bunny">
+    <!-- Long Bunny Ears -->
+    <ellipse cx="1395" cy="315" rx="52" ry="155" transform="rotate(-14 1395 315)" fill="#fff1f2" stroke="#4c0519" stroke-width="11"/>
+    <ellipse cx="1395" cy="325" rx="26" ry="105" transform="rotate(-14 1395 325)" fill="#fda4af"/>
+    <ellipse cx="1605" cy="315" rx="52" ry="155" transform="rotate(14 1605 315)" fill="#fff1f2" stroke="#4c0519" stroke-width="11"/>
+    <ellipse cx="1605" cy="325" rx="26" ry="105" transform="rotate(14 1605 325)" fill="#fda4af"/>
+    <!-- Bunny Face -->
+    <ellipse cx="1500" cy="585" rx="215" ry="188" fill="#fff1f2" stroke="#4c0519" stroke-width="12"/>
+    <circle cx="1415" cy="555" r="24" fill="#29150c"/>
+    <circle cx="1408" cy="547" r="8" fill="#ffffff"/>
+    <circle cx="1585" cy="555" r="24" fill="#29150c"/>
+    <circle cx="1578" cy="547" r="8" fill="#ffffff"/>
+    <ellipse cx="1365" cy="615" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <ellipse cx="1635" cy="615" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <polygon points="1484,588 1516,588 1500,608" fill="#ec4899"/>
+    <!-- Party Blower Shooting Out of Mouth -->
+    <path d="M 1500 635 L 1755 685 C 1805 695, 1805 745, 1765 755 C 1725 765, 1715 725, 1745 715" fill="none" stroke="#14b8a6" stroke-width="22" stroke-linecap="round"/>
+    <path d="M 1500 635 L 1735 680" stroke="#facc15" stroke-width="8" stroke-dasharray="18 16"/>
+    <!-- Mini Party Hat Between Ears -->
+    <path d="M 1500 225 L 1575 405 Q 1500 425 1425 405 Z" fill="url(#s35_pink)" stroke="#4c0519" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="1500" cy="215" r="24" fill="url(#s35_gold)" stroke="#451a03" stroke-width="7"/>
+  </g>
+
+  <!-- 3. Smiling Bear with Festive Bowtie (Top-Right: 2460, 540) -->
+  <g id="animal_3_party_bear">
+    <circle cx="2285" cy="375" r="72" fill="url(#s35_bear)" stroke="#29150c" stroke-width="11"/>
+    <circle cx="2285" cy="375" r="36" fill="#fde68a"/>
+    <circle cx="2635" cy="375" r="72" fill="url(#s35_bear)" stroke="#29150c" stroke-width="11"/>
+    <circle cx="2635" cy="375" r="36" fill="#fde68a"/>
+    <ellipse cx="2460" cy="555" rx="225" ry="205" fill="url(#s35_bear)" stroke="#29150c" stroke-width="12"/>
+    <ellipse cx="2460" cy="605" rx="95" ry="72" fill="#fef3c7"/>
+    <circle cx="2375" cy="525" r="24" fill="#29150c"/>
+    <circle cx="2368" cy="517" r="8" fill="#ffffff"/>
+    <circle cx="2545" cy="525" r="24" fill="#29150c"/>
+    <circle cx="2538" cy="517" r="8" fill="#ffffff"/>
+    <ellipse cx="2315" cy="585" rx="32" ry="18" fill="#fb7185" opacity="0.65"/>
+    <ellipse cx="2605" cy="585" rx="32" ry="18" fill="#fb7185" opacity="0.65"/>
+    <ellipse cx="2460" cy="575" rx="26" ry="18" fill="#29150c"/>
+    <path d="M 2425 618 Q 2460 652 2495 618" fill="none" stroke="#29150c" stroke-width="9" stroke-linecap="round"/>
+    <!-- Festive Teal & Gold Bowtie -->
+    <path d="M 2460 765 L 2345 710 L 2345 820 Z" fill="url(#s35_teal)" stroke="#0f766e" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 2460 765 L 2575 710 L 2575 820 Z" fill="url(#s35_teal)" stroke="#0f766e" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="2460" cy="765" r="28" fill="url(#s35_gold)" stroke="#451a03" stroke-width="7"/>
+  </g>
+
+  <!-- 4. Cool Fox with Star Sunglasses (Bottom-Left: 540, 1500) -->
+  <g id="animal_4_cool_fox">
+    <path d="M 355 1415 L 315 1175 L 515 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 725 1415 L 765 1175 L 565 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 315 1515 C 315 1335, 765 1335, 765 1515 C 765 1665, 625 1745, 540 1745 C 455 1745, 315 1665, 315 1515 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="12"/>
+    <!-- Cream Fox Cheeks -->
+    <path d="M 322 1535 C 395 1515, 485 1585, 540 1735 C 435 1735, 335 1655, 322 1535 Z" fill="#fffbeb"/>
+    <path d="M 758 1535 C 685 1515, 595 1585, 540 1735 C 645 1735, 745 1655, 758 1535 Z" fill="#fffbeb"/>
+    <!-- Star Sunglasses -->
+    <line x1="495" y1="1495" x2="585" y2="1495" stroke="#78350f" stroke-width="12"/>
+    <polygon points="435.0,1409.0 458.5,1462.6 516.8,1468.4 473.0,1507.4 485.5,1564.6 435.0,1535.0 384.5,1564.6 397.0,1507.4 353.2,1468.4 411.5,1462.6" fill="url(#s35_gold)" stroke="#431407" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="435.0,1443.0 449.1,1475.6 484.5,1478.9 457.8,1502.4 465.6,1537.1 435.0,1519.0 404.4,1537.1 412.2,1502.4 385.5,1478.9 420.9,1475.6" fill="#ec4899"/>
+    <polygon points="645.0,1409.0 668.5,1462.6 726.8,1468.4 683.0,1507.4 695.5,1564.6 645.0,1535.0 594.5,1564.6 607.0,1507.4 563.2,1468.4 621.5,1462.6" fill="url(#s35_gold)" stroke="#431407" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="645.0,1443.0 659.1,1475.6 694.5,1478.9 667.8,1502.4 675.6,1537.1 645.0,1519.0 614.4,1537.1 622.2,1502.4 595.5,1478.9 630.9,1475.6" fill="#ec4899"/>
+    <!-- Nose & Grin -->
+    <ellipse cx="540" cy="1615" rx="24" ry="16" fill="#29150c"/>
+    <path d="M 498 1648 Q 540 1685 582 1648" fill="none" stroke="#29150c" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. Cute Smiling Frog with Party Hat (Bottom-Center: 1500, 1500) -->
+  <g id="animal_5_party_frog">
+    <!-- Big Frog Eye Bumps -->
+    <circle cx="1365" cy="1365" r="82" fill="url(#s35_frog)" stroke="#14532d" stroke-width="11"/>
+    <circle cx="1635" cy="1365" r="82" fill="url(#s35_frog)" stroke="#14532d" stroke-width="11"/>
+    <!-- Frog Head -->
+    <ellipse cx="1500" cy="1545" rx="245" ry="185" fill="url(#s35_frog)" stroke="#14532d" stroke-width="12"/>
+    <!-- Big Cute Eyes -->
+    <circle cx="1365" cy="1365" r="46" fill="#ffffff" stroke="#14532d" stroke-width="7"/>
+    <circle cx="1365" cy="1365" r="24" fill="#0f172a"/>
+    <circle cx="1357" cy="1357" r="8" fill="#ffffff"/>
+    <circle cx="1635" cy="1365" r="46" fill="#ffffff" stroke="#14532d" stroke-width="7"/>
+    <circle cx="1635" cy="1365" r="24" fill="#0f172a"/>
+    <circle cx="1627" cy="1357" r="8" fill="#ffffff"/>
+    <!-- Blush & Wide Happy Frog Smile -->
+    <ellipse cx="1335" cy="1565" rx="38" ry="20" fill="#fb7185" opacity="0.72"/>
+    <ellipse cx="1665" cy="1565" rx="38" ry="20" fill="#fb7185" opacity="0.72"/>
+    <path d="M 1395 1545 Q 1500 1655 1605 1545" fill="none" stroke="#14532d" stroke-width="11" stroke-linecap="round"/>
+    <!-- Cute Striped Party Hat Between Eyes -->
+    <path d="M 1500 1165 L 1575 1355 Q 1500 1378 1425 1355 Z" fill="url(#s35_teal)" stroke="#0f766e" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="1500" cy="1155" r="26" fill="url(#s35_gold)" stroke="#78350f" stroke-width="7"/>
+  </g>
+
+  <!-- 6. Happy Duckling Wearing Party Scarf & Crown (Bottom-Right: 2460, 1500) -->
+  <g id="animal_6_party_duckling">
+    <ellipse cx="2460" cy="1525" rx="225" ry="205" fill="url(#s35_gold)" stroke="#78350f" stroke-width="12"/>
+    <!-- Cute Head Tuft -->
+    <path d="M 2445 1320 C 2425 1255, 2485 1245, 2485 1320" fill="url(#s35_gold)" stroke="#78350f" stroke-width="10" stroke-linecap="round"/>
+    <!-- Eyes & Blush -->
+    <circle cx="2365" cy="1485" r="24" fill="#29150c"/>
+    <circle cx="2358" cy="1477" r="8" fill="#ffffff"/>
+    <circle cx="2555" cy="1485" r="24" fill="#29150c"/>
+    <circle cx="2548" cy="1477" r="8" fill="#ffffff"/>
+    <ellipse cx="2315" cy="1545" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <ellipse cx="2605" cy="1545" rx="34" ry="18" fill="#fb7185" opacity="0.7"/>
+    <!-- Cute Orange Duck Bill -->
+    <ellipse cx="2460" cy="1565" rx="68" ry="38" fill="#f97316" stroke="#7c2d12" stroke-width="9"/>
+    <path d="M 2418 1568 Q 2460 1595 2502 1568" fill="none" stroke="#7c2d12" stroke-width="7" stroke-linecap="round"/>
+    <!-- Festive Pink Party Scarf -->
+    <path d="M 2275 1675 Q 2460 1765 2645 1675 L 2655 1745 Q 2460 1835 2265 1745 Z" fill="url(#s35_pink)" stroke="#831843" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Mini Crown -->
+    <path d="M 2395 1335 L 2385 1245 L 2435 1285 L 2460 1225 L 2485 1285 L 2535 1245 L 2525 1335 Z" fill="url(#s35_pink)" stroke="#831843" stroke-width="9" stroke-linejoin="round"/>
+  </g>
+
+</svg>

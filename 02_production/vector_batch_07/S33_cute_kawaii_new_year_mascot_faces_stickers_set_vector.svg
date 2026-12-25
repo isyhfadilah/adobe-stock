@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s33_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="s33_green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="60%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="s33_pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="55%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="s33_blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="s33_violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <radialGradient id="s33_silver" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. Happy Kawaii Champagne Bottle Mascot (Top-Left) -->
+  <g id="mascot_1_champagne_bottle">
+    <!-- Little Waving Arms & Feet -->
+    <path d="M 410 565 C 340 535, 320 465, 355 435" fill="none" stroke="#1e1b4b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 670 565 C 740 535, 760 465, 725 435" fill="none" stroke="#1e1b4b" stroke-width="14" stroke-linecap="round"/>
+    <line x1="485" y1="815" x2="485" y2="865" stroke="#1e1b4b" stroke-width="14" stroke-linecap="round"/>
+    <line x1="595" y1="815" x2="595" y2="865" stroke="#1e1b4b" stroke-width="14" stroke-linecap="round"/>
+    <!-- Bottle Body -->
+    <path d="M 498 215 L 582 215 L 594 355 C 602 415, 675 455, 675 545 L 675 775 C 675 812, 645 830, 608 830 L 472 830 C 435 830, 405 812, 405 775 L 405 545 C 405 455, 478 415, 486 355 Z" fill="url(#s33_green)" stroke="#1e1b4b" stroke-width="11" stroke-linejoin="round"/>
+    <!-- Gold Foil Neck -->
+    <path d="M 498 215 L 582 215 L 594 365 L 486 365 Z" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="8"/>
+    <rect x="490" y="195" width="100" height="28" rx="10" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="8"/>
+    <!-- Cream Label with Cute Face -->
+    <rect x="435" y="545" width="210" height="195" rx="22" fill="#fffbeb" stroke="#ca8a04" stroke-width="7"/>
+    <g transform="translate(540, 645) scale(0.85)">
+      <circle cx="-58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="-64" cy="-14" r="6" fill="#ffffff"/>
+      <circle cx="58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="52" cy="-14" r="6" fill="#ffffff"/>
+      <ellipse cx="-88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <ellipse cx="88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <path d="M -26 12 Q 0 42 26 12" fill="none" stroke="#1e1b4b" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <!-- Floating Fizz Bubbles -->
+    <circle cx="515" cy="155" r="14" fill="#fef08a" stroke="#92400e" stroke-width="4"/>
+    <circle cx="575" cy="135" r="18" fill="#fef08a" stroke="#92400e" stroke-width="4"/>
+  </g>
+
+  <!-- 2. Blushing Kawaii Midnight Alarm Clock (Top-Center) -->
+  <g id="mascot_2_alarm_clock">
+    <!-- Ringing Bells on Top -->
+    <circle cx="1335" cy="315" r="78" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="10"/>
+    <circle cx="1665" cy="315" r="78" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="10"/>
+    <!-- Sound Motion Lines -->
+    <path d="M 1225 245 Q 1245 195 1295 185" fill="none" stroke="#e11d48" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 1775 245 Q 1755 195 1705 185" fill="none" stroke="#e11d48" stroke-width="10" stroke-linecap="round"/>
+    <!-- Legs -->
+    <line x1="1375" y1="745" x2="1325" y2="835" stroke="#1e1b4b" stroke-width="18" stroke-linecap="round"/>
+    <line x1="1625" y1="745" x2="1675" y2="835" stroke="#1e1b4b" stroke-width="18" stroke-linecap="round"/>
+    <!-- Clock Case -->
+    <circle cx="1500" cy="545" r="245" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="12"/>
+    <circle cx="1500" cy="545" r="196" fill="#fffbeb" stroke="#881337" stroke-width="8"/>
+    <!-- Clock Hands at 12:00 (above face) -->
+    <line x1="1500" y1="455" x2="1500" y2="385" stroke="#1e1b4b" stroke-width="12" stroke-linecap="round"/>
+    <line x1="1500" y1="455" x2="1552" y2="412" stroke="#e11d48" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="1500" cy="455" r="12" fill="#1e1b4b"/>
+    <g transform="translate(1500, 585) scale(1.05)">
+      <circle cx="-58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="-64" cy="-14" r="6" fill="#ffffff"/>
+      <circle cx="58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="52" cy="-14" r="6" fill="#ffffff"/>
+      <ellipse cx="-88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <ellipse cx="88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <path d="M -26 12 Q 0 42 26 12" fill="none" stroke="#1e1b4b" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- 3. Cool Kawaii Golden Star Mascot with Sunglasses (Top-Right) -->
+  <g id="mascot_3_cool_star">
+    <polygon points="2460.0,230.0 2552.9,417.2 2759.6,447.7 2610.3,593.8 2645.2,799.8 2460.0,703.0 2274.8,799.8 2309.7,593.8 2160.4,447.7 2367.1,417.2" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="12" stroke-linejoin="round"/>
+    <!-- Cool Sunglasses -->
+    <rect x="2342" y="485" width="102" height="62" rx="16" fill="#1e293b" stroke="#0f172a" stroke-width="8"/>
+    <rect x="2476" y="485" width="102" height="62" rx="16" fill="#1e293b" stroke="#0f172a" stroke-width="8"/>
+    <line x1="2444" y1="512" x2="2476" y2="512" stroke="#0f172a" stroke-width="10"/>
+    <line x1="2362" y1="505" x2="2395" y2="505" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+    <line x1="2496" y1="505" x2="2529" y2="505" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+    <!-- Cheeks & Big Grin -->
+    <ellipse cx="2340" cy="578" rx="26" ry="14" fill="#fb7185" opacity="0.7"/>
+    <ellipse cx="2580" cy="578" rx="26" ry="14" fill="#fb7185" opacity="0.7"/>
+    <path d="M 2418 572 Q 2460 632 2502 572 Z" fill="#e11d48" stroke="#1e1b4b" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 4. Cute Smiling Gift Box Mascot (Bottom-Left) -->
+  <g id="mascot_4_gift_box">
+    <!-- Box Body -->
+    <rect x="335" y="1375" width="410" height="355" rx="32" fill="url(#s33_blue)" stroke="#1e1b4b" stroke-width="12"/>
+    <rect x="505" y="1375" width="70" height="355" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="7"/>
+    <!-- Tilted Popping Lid -->
+    <g transform="translate(540, 1345) rotate(-8)">
+      <rect x="-228" y="-58" width="456" height="96" rx="24" fill="url(#s33_blue)" stroke="#1e1b4b" stroke-width="12"/>
+      <rect x="-35" y="-58" width="70" height="96" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="7"/>
+      <path d="M 0 -58 C -75 -165, -175 -135, -145 -68 C -125 -42, -45 -52, 0 -58 Z" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="9"/>
+      <path d="M 0 -58 C 75 -165, 175 -135, 145 -68 C 125 -42, 45 -52, 0 -58 Z" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="9"/>
+      <circle cx="0" cy="-65" r="28" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="7"/>
+    </g>
+    <!-- Cute Face on White Badge -->
+    <rect x="405" y="1485" width="270" height="165" rx="34" fill="#ffffff" stroke="#1e1b4b" stroke-width="7"/>
+    <g transform="translate(540, 1568) scale(0.95)">
+      <circle cx="-58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="-64" cy="-14" r="6" fill="#ffffff"/>
+      <circle cx="58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="52" cy="-14" r="6" fill="#ffffff"/>
+      <ellipse cx="-88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <ellipse cx="88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <path d="M -26 12 Q 0 42 26 12" fill="none" stroke="#1e1b4b" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- 5. Joyful Kawaii Firework Rocket Character (Bottom-Center) -->
+  <g id="mascot_5_firework_rocket">
+    <g transform="translate(1500, 1495) rotate(24)">
+      <!-- Sparkling Flame Tail -->
+      <path d="M -55 215 Q 0 365 55 215 Z" fill="#facc15" stroke="#ea580c" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M -28 215 Q 0 305 28 215 Z" fill="#fef08a"/>
+      <!-- Side Fins -->
+      <path d="M -105 95 L -185 215 L -95 195 Z" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M 105 95 L 185 215 L 95 195 Z" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Rocket Cylinder -->
+      <rect x="-105" y="-115" width="210" height="325" rx="32" fill="url(#s33_violet)" stroke="#1e1b4b" stroke-width="12"/>
+      <!-- Yellow Stripe -->
+      <rect x="-105" y="115" width="210" height="52" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="7"/>
+      <!-- Pointed Nose Cone -->
+      <path d="M -128 -105 L 0 -305 L 128 -105 Z" fill="url(#s33_pink)" stroke="#1e1b4b" stroke-width="12" stroke-linejoin="round"/>
+    <g transform="translate(0, 5) scale(0.85)">
+      <circle cx="-58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="-64" cy="-14" r="6" fill="#ffffff"/>
+      <circle cx="58" cy="-8" r="18" fill="#1e1b4b"/>
+      <circle cx="52" cy="-14" r="6" fill="#ffffff"/>
+      <ellipse cx="-88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <ellipse cx="88" cy="18" rx="22" ry="12" fill="#fb7185" opacity="0.7"/>
+      <path d="M -26 12 Q 0 42 26 12" fill="none" stroke="#1e1b4b" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    </g>
+    <polygon points="1335.0,1701.0 1343.2,1723.7 1367.3,1724.5 1348.3,1739.3 1355.0,1762.5 1335.0,1749.0 1315.0,1762.5 1321.7,1739.3 1302.7,1724.5 1326.8,1723.7" fill="url(#s33_gold)" stroke="#78350f" stroke-width="4"/>
+    <polygon points="1685.0,1313.0 1693.2,1333.7 1715.4,1335.1 1698.3,1349.3 1703.8,1370.9 1685.0,1359.0 1666.2,1370.9 1671.7,1349.3 1654.6,1335.1 1676.8,1333.7" fill="url(#s33_pink)" stroke="#881337" stroke-width="4"/>
+  </g>
+
+  <!-- 6. Cute Winking Disco Ball Mascot (Bottom-Right) -->
+  <g id="mascot_6_disco_ball">
+    <line x1="2460" y1="1155" x2="2460" y2="1275" stroke="#475569" stroke-width="12" stroke-dasharray="16 10"/>
+    <rect x="2425" y="1265" width="70" height="34" rx="10" fill="url(#s33_gold)" stroke="#1e1b4b" stroke-width="7"/>
+    <circle cx="2460" cy="1515" r="225" fill="url(#s33_silver)" stroke="#1e1b4b" stroke-width="12"/>
+    <!-- Subtle Horizontal & Vertical Disco Lines -->
+    <line x1="2245" y1="1435" x2="2675" y2="1435" stroke="#64748b" stroke-width="4" opacity="0.55"/>
+    <line x1="2245" y1="1595" x2="2675" y2="1595" stroke="#64748b" stroke-width="4" opacity="0.55"/>
+    <line x1="2385" y1="1305" x2="2385" y2="1725" stroke="#64748b" stroke-width="4" opacity="0.55"/>
+    <line x1="2535" y1="1305" x2="2535" y2="1725" stroke="#64748b" stroke-width="4" opacity="0.55"/>
+    <!-- Winking Kawaii Face -->
+    <circle cx="2395" cy="1505" r="20" fill="#1e1b4b"/>
+    <circle cx="2389" cy="1498" r="7" fill="#ffffff"/>
+    <path d="M 2500 1505 Q 2525 1480 2550 1505" fill="none" stroke="#1e1b4b" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="2355" cy="1545" rx="26" ry="14" fill="#fb7185" opacity="0.75"/>
+    <ellipse cx="2565" cy="1545" rx="26" ry="14" fill="#fb7185" opacity="0.75"/>
+    <path d="M 2428 1538 Q 2460 1578 2492 1538" fill="none" stroke="#1e1b4b" stroke-width="9" stroke-linecap="round"/>
+    <!-- Sparkles -->
+    <path d="M 2205 1333.0 Q 2205 1375 2247.0 1375 Q 2205 1375 2205 1417.0 Q 2205 1375 2163.0 1375 Q 2205 1375 2205 1333.0 Z" fill="url(#s33_gold)" stroke="#78350f" stroke-width="4"/>
+    <path d="M 2725 1399.0 Q 2725 1445 2771.0 1445 Q 2725 1445 2725 1491.0 Q 2725 1445 2679.0 1445 Q 2725 1445 2725 1399.0 Z" fill="url(#s33_pink)" stroke="#881337" stroke-width="4"/>
+  </g>
+
+</svg>
