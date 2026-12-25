@@ -543,16 +543,16 @@ function buildS34() {
 
   const body = `
   <g id="hero_shiba_riding_rocket">
-    <!-- Colorful Rainbow Exhaust Trail & Fluffy Clouds -->
+    <!-- Colorful Rainbow Exhaust Trail & Fluffy Clouds (Connected seamlessly to nozzle ~1193,1310) -->
     <g id="rocket_exhaust_trail">
-      <path d="M 485 1745 Q 765 1575 1045 1375" fill="none" stroke="#991b1b" stroke-width="96" stroke-linecap="round"/>
-      <path d="M 485 1745 Q 765 1575 1045 1375" fill="none" stroke="url(#s34_trail)" stroke-width="76" stroke-linecap="round"/>
-      <path d="M 545 1705 Q 795 1555 1045 1375" fill="none" stroke="#fef9c3" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 485 1745 Q 845 1545 1215 1295" fill="none" stroke="#991b1b" stroke-width="102" stroke-linecap="round"/>
+      <path d="M 485 1745 Q 845 1545 1215 1295" fill="none" stroke="url(#s34_trail)" stroke-width="80" stroke-linecap="round"/>
+      <path d="M 555 1705 Q 885 1515 1215 1295" fill="none" stroke="#fef9c3" stroke-width="28" stroke-linecap="round"/>
       <!-- Fluffy Exhaust Smoke Puffs -->
-      <circle cx="885" cy="1485" r="78" fill="#fffbeb" stroke="#d97706" stroke-width="9"/>
-      <circle cx="775" cy="1565" r="64" fill="#fef3c7" stroke="#d97706" stroke-width="8"/>
-      <circle cx="675" cy="1625" r="52" fill="#fffbeb" stroke="#d97706" stroke-width="8"/>
-      <circle cx="965" cy="1415" r="68" fill="#fef08a" stroke="#b45309" stroke-width="8"/>
+      <circle cx="1115" cy="1365" r="76" fill="#fef08a" stroke="#b45309" stroke-width="9"/>
+      <circle cx="995" cy="1445" r="72" fill="#fffbeb" stroke="#d97706" stroke-width="9"/>
+      <circle cx="875" cy="1520" r="62" fill="#fef3c7" stroke="#d97706" stroke-width="8"/>
+      <circle cx="765" cy="1585" r="50" fill="#fffbeb" stroke="#d97706" stroke-width="8"/>
       <!-- Flying Celebration Stars & Sparkles -->
       <polygon points="${starPoints(1145, 525, 56, 24, 5)}" fill="url(#s34_gold)" stroke="#78350f" stroke-width="5"/>
       <polygon points="${starPoints(2345, 515, 52, 22, 5)}" fill="url(#s34_gold)" stroke="#78350f" stroke-width="5"/>
@@ -739,8 +739,10 @@ function buildS35() {
 
   <!-- 4. Cool Fox with Star Sunglasses (Bottom-Left: 540, 1500) -->
   <g id="animal_4_cool_fox">
-    <path d="M 355 1415 L 315 1175 L 515 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
-    <path d="M 725 1415 L 765 1175 L 565 1325 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 335 1485 L 315 1195 L 525 1405 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 365 1435 L 348 1255 L 478 1390 Z" fill="#fde68a"/>
+    <path d="M 745 1485 L 765 1195 L 555 1405 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="11" stroke-linejoin="round"/>
+    <path d="M 715 1435 L 732 1255 L 602 1390 Z" fill="#fde68a"/>
     <path d="M 315 1515 C 315 1335, 765 1335, 765 1515 C 765 1665, 625 1745, 540 1745 C 455 1745, 315 1665, 315 1515 Z" fill="url(#s35_fox)" stroke="#431407" stroke-width="12"/>
     <!-- Cream Fox Cheeks -->
     <path d="M 322 1535 C 395 1515, 485 1585, 540 1735 C 435 1735, 335 1655, 322 1535 Z" fill="#fffbeb"/>
@@ -782,8 +784,6 @@ function buildS35() {
   <!-- 6. Happy Duckling Wearing Party Scarf & Crown (Bottom-Right: 2460, 1500) -->
   <g id="animal_6_party_duckling">
     <ellipse cx="2460" cy="1525" rx="225" ry="205" fill="url(#s35_gold)" stroke="#78350f" stroke-width="12"/>
-    <!-- Cute Head Tuft -->
-    <path d="M 2445 1320 C 2425 1255, 2485 1245, 2485 1320" fill="url(#s35_gold)" stroke="#78350f" stroke-width="10" stroke-linecap="round"/>
     <!-- Eyes & Blush -->
     <circle cx="2365" cy="1485" r="24" fill="#29150c"/>
     <circle cx="2358" cy="1477" r="8" fill="#ffffff"/>
