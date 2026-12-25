@@ -81,15 +81,23 @@
     </g>
 
     <g id="item_6_silk_hijab_scarf" transform="translate(2450, 1475)">
-      <!-- Flowing Scarf Drape Back -->
-      <path d="M -145 -145 C -195 -45, -185 125, -145 205 L -25 185 L 25 215 L 155 185 C 185 105, 195 -45, 145 -145 C 85 -205, -85 -205, -145 -145 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
-      <!-- Soft Draped Front Fold -->
-      <path d="M -125 -135 C -45 -185, 65 -185, 135 -125 C 155 -25, 125 65, 15 115 C -95 75, -145 -15, -125 -135 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
-      <!-- Soft Silk Fold Creases -->
-      <path d="M -95 -65 Q 0 25 105 -45" fill="none" stroke="#9A4E63" stroke-width="6" stroke-linecap="round"/>
-      <path d="M -75 15 Q 15 75 95 25" fill="none" stroke="#9A4E63" stroke-width="6" stroke-linecap="round"/>
-      <!-- Gold & Pearl Brooch Pin -->
-      <circle cx="0" cy="45" r="24" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
-      <circle cx="0" cy="45" r="10" fill="#FFFFFF"/>
+      <!-- Back Flowing Tail with Fringes -->
+      <path d="M 35 -105 C 125 -85, 165 45, 155 195 L 35 195 C 45 75, 15 -25, -15 -85 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="55" y1="195" x2="55" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="85" y1="195" x2="85" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="115" y1="195" x2="115" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="142" y1="195" x2="142" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Front Draped Pashmina Tail on Left -->
+      <path d="M -35 -105 C -125 -85, -165 45, -155 175 L -35 175 C -45 65, -15 -25, 15 -85 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="-138" y1="175" x2="-138" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-108" y1="175" x2="-108" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-78" y1="175" x2="-78" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-50" y1="175" x2="-50" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Soft Draped Neck Collar Loop -->
+      <path d="M -145 -95 C -145 -205, 145 -205, 145 -95 C 145 -15, 75 28, 0 28 C -75 28, -145 -15, -145 -95 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -95 -105 C -95 -158, 95 -158, 95 -105 C 95 -58, 55 -32, 0 -32 C -55 -32, -95 -58, -95 -105 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="7"/>
+      <!-- Gold & Pearl Brooch Pin at Collar -->
+      <circle cx="0" cy="22" r="26" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
+      <circle cx="0" cy="22" r="11" fill="#FFFFFF"/>
     </g>
 </svg>

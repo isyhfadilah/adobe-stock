@@ -54,13 +54,6 @@
       <!-- Gift Bow on Top -->
       <path d="M 1572 522 C 1505 435, 1435 485, 1475 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
       <path d="M 1584 522 C 1651 435, 1721 485, 1681 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
-      <!-- Small Woven Ketupat Hanging from Rear Rack -->
-      <g transform="translate(865, 815) rotate(14)">
-        <line x1="0" y1="-55" x2="0" y2="0" stroke="#231F1D" stroke-width="6"/>
-        <polygon points="0,0 44,44 0,88 -44,44" fill="#7FA665" stroke="#231F1D" stroke-width="6" stroke-linejoin="round"/>
-        <line x1="-22" y1="22" x2="22" y2="66" stroke="#231F1D" stroke-width="4"/>
-        <line x1="22" y1="22" x2="-22" y2="66" stroke="#231F1D" stroke-width="4"/>
-      </g>
       <!-- Roof Rack Metal Rail & Tie-Down Straps -->
       <rect x="855" y="795" width="935" height="34" rx="14" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="8"/>
       <line x1="945" y1="829" x2="945" y2="875" stroke="#231F1D" stroke-width="14"/>
@@ -80,6 +73,13 @@
       <!-- Diagonal Glass Sheen -->
       <line x1="1315" y1="925" x2="1265" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
       <line x1="1705" y1="925" x2="1655" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+      <!-- Small Woven Ketupat Dangling Freely from Rear Rack -->
+      <g transform="translate(830, 865) rotate(16)">
+        <line x1="0" y1="-48" x2="0" y2="0" stroke="#231F1D" stroke-width="6"/>
+        <polygon points="0,0 46,46 0,92 -46,46" fill="#7FA665" stroke="#231F1D" stroke-width="6" stroke-linejoin="round"/>
+        <line x1="-23" y1="23" x2="23" y2="69" stroke="#231F1D" stroke-width="4"/>
+        <line x1="23" y1="23" x2="-23" y2="69" stroke="#231F1D" stroke-width="4"/>
+      </g>
     </g>
 
     <!-- Main Lower Car Body -->
