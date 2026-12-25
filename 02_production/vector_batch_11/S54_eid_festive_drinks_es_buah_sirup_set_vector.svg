@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s54_ruby" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F7A1B5"/>
+      <stop offset="45%" stop-color="#E04E6F"/>
+      <stop offset="100%" stop-color="#A62242"/>
+    </linearGradient>
+    <linearGradient id="s54_kolak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8B872"/>
+      <stop offset="100%" stop-color="#A66A2C"/>
+    </linearGradient>
+    <linearGradient id="s54_melon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2F7B8"/>
+      <stop offset="100%" stop-color="#87C95B"/>
+    </linearGradient>
+    <linearGradient id="s54_tea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E09448"/>
+      <stop offset="100%" stop-color="#8C4218"/>
+    </linearGradient>
+  </defs>
+
+    <g id="drink_1_es_buah_campur" transform="translate(550, 540)">
+      <!-- Straw -->
+      <line x1="25" y1="-225" x2="-15" y2="115" stroke="#4F8A5B" stroke-width="18" stroke-linecap="round"/>
+      <!-- Tall Glass -->
+      <polygon points="-115,-145 115,-145 88,215 -88,215" fill="#F4FAFC" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Pink Cocopandan Syrup Fill -->
+      <polygon points="-102,-65 102,-65 80,195 -80,195" fill="url(#s54_ruby)"/>
+      <!-- Fruit Chunks & Ice Cubes -->
+      <rect x="-58" y="-25" width="46" height="46" rx="10" fill="#FFFFFF" opacity="0.75" stroke="#231D1A" stroke-width="4.5"/>
+      <rect x="18" y="-15" width="44" height="44" rx="10" fill="#F7DC6F" stroke="#231D1A" stroke-width="4.5"/>
+      <circle cx="-28" cy="88" r="28" fill="#87C95B" stroke="#231D1A" stroke-width="4.5"/>
+      <circle cx="38" cy="108" r="24" fill="#F29B4B" stroke="#231D1A" stroke-width="4.5"/>
+      <polygon points="-115,-145 115,-145 88,215 -88,215" fill="none" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="-82" y1="-95" x2="-66" y2="165" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <g id="drink_2_syrup_pitcher" transform="translate(1500, 540)">
+      <!-- Glass Handle -->
+      <path d="M 115 -95 C 225 -95, 225 115, 115 115" fill="none" stroke="#231D1A" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 115 -95 C 225 -95, 225 115, 115 115" fill="none" stroke="#E8F4F7" stroke-width="12" stroke-linecap="round"/>
+      <!-- Pitcher Body -->
+      <path d="M -135 -165 L 115 -165 L 135 195 C 135 225, -135 225, -135 195 L -115 -115 Z" fill="#F4FAFC" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -108 -55 L 112 -55 L 122 185 C 122 208, -122 208, -122 185 Z" fill="url(#s54_ruby)"/>
+      <!-- Ice & Mint Leaf -->
+      <rect x="-65" y="15" width="48" height="48" rx="10" transform="rotate(-12 -41 39)" fill="#FFFFFF" opacity="0.7" stroke="#231D1A" stroke-width="4.5"/>
+      <rect x="22" y="45" width="48" height="48" rx="10" transform="rotate(15 46 69)" fill="#FFFFFF" opacity="0.7" stroke="#231D1A" stroke-width="4.5"/>
+      <g transform="translate(-15.0,-45.0) rotate(-25.0)">
+    <path d="M 0 0 C -22.0 -23.4, -18.7 -60.8, 0 -78.0 C 18.7 -60.8, 22.0 -23.4, 0 0 Z" fill="#4F8A5B" stroke="#231D1A" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -64.0" fill="none" stroke="#231D1A" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <line x1="-85" y1="-95" x2="-92" y2="155" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <g id="drink_3_kolak_pisang_bowl" transform="translate(2450, 560)">
+      <path d="M -195 15 L 195 15 C 185 155, 110 205, 0 205 C -110 205, -185 155, -195 15 Z" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="15" rx="195" ry="68" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="18" rx="168" ry="52" fill="url(#s54_kolak)"/>
+      <!-- Banana Slices & Sweet Potato Cubes -->
+      <ellipse cx="-65" cy="8" rx="44" ry="26" fill="#F7DC72" stroke="#231D1A" stroke-width="5.5"/>
+      <ellipse cx="55" cy="18" rx="44" ry="26" fill="#F7DC72" stroke="#231D1A" stroke-width="5.5"/>
+      <rect x="-25" y="-28" width="54" height="42" rx="10" fill="#E87D3E" stroke="#231D1A" stroke-width="5.5"/>
+      <g transform="translate(112.0,8.0) rotate(38.0)">
+    <path d="M 0 0 C -24.0 -31.5, -20.4 -81.9, 0 -105.0 C 20.4 -81.9, 24.0 -31.5, 0 0 Z" fill="#4F8A5B" stroke="#231D1A" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -86.1" fill="none" stroke="#231D1A" stroke-width="3.3" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="drink_4_es_timun_suri" transform="translate(550, 1465)">
+      <circle cx="95" cy="-125" r="56" fill="#87C95B" stroke="#231D1A" stroke-width="7"/>
+      <circle cx="95" cy="-125" r="42" fill="#E2F7B8"/>
+      <polygon points="-118,-135 118,-135 95,210 -95,210" fill="#F4FAFC" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="-106,-55 106,-55 86,195 -86,195" fill="url(#s54_melon)"/>
+      <!-- Melon Ribbons & Basil Seeds -->
+      <path d="M -68 25 Q 0 -15 68 25" fill="none" stroke="#F7DC72" stroke-width="18" stroke-linecap="round"/>
+      <path d="M -62 95 Q 0 55 62 95" fill="none" stroke="#F2A444" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="-35" cy="-12" r="7" fill="#231D1A"/>
+      <circle cx="28" cy="-18" r="7" fill="#231D1A"/>
+      <circle cx="5" cy="145" r="7" fill="#231D1A"/>
+      <polygon points="-118,-135 118,-135 95,210 -95,210" fill="none" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+
+    <g id="drink_5_spiced_tea_cup" transform="translate(1500, 1485)">
+      <ellipse cx="0" cy="145" rx="195" ry="48" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <!-- Cup Handle -->
+      <path d="M 115 -35 C 195 -35, 195 75, 105 75" fill="none" stroke="#231D1A" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 115 -35 C 195 -35, 195 75, 105 75" fill="none" stroke="#226B6E" stroke-width="12" stroke-linecap="round"/>
+      <!-- Cup Body -->
+      <path d="M -125 -75 L 125 -75 L 105 115 C 95 145, -95 145, -105 115 Z" fill="#226B6E" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-75" rx="125" ry="38" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="-72" rx="105" ry="26" fill="url(#s54_tea)"/>
+      <!-- Steam Curves & Mint -->
+      <path d="M -35 -125 Q -55 -165 -35 -195" fill="none" stroke="#C9A87C" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 18 -135 Q -2 -175 18 -205" fill="none" stroke="#C9A87C" stroke-width="7" stroke-linecap="round"/>
+      <g transform="translate(65.0,-75.0) rotate(32.0)">
+    <path d="M 0 0 C -20.0 -20.4, -17.0 -53.0, 0 -68.0 C 17.0 -53.0, 20.0 -20.4, 0 0 Z" fill="#4F8A5B" stroke="#231D1A" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -55.8" fill="none" stroke="#231D1A" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="drink_6_es_cendol_dawet" transform="translate(2450, 1465)">
+      <line x1="-25" y1="-225" x2="15" y2="115" stroke="#C9684F" stroke-width="18" stroke-linecap="round"/>
+      <polygon points="-115,-145 115,-145 88,215 -88,215" fill="#F4FAFC" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <!-- 3 Distinct Layers: Palm Sugar Bottom, Green Cendol Middle, Coconut Milk Top -->
+      <polygon points="-92,85 92,85 80,198 -80,198" fill="#8C481E"/>
+      <polygon points="-102,-55 102,-55 92,85 -92,85" fill="#FAF3E2"/>
+      <!-- Green Cendol Jelly Droplets -->
+      <rect x="-65" y="15" width="38" height="16" rx="8" transform="rotate(-18 -46 23)" fill="#4F9E54" stroke="#231D1A" stroke-width="3.5"/>
+      <rect x="18" y="8" width="38" height="16" rx="8" transform="rotate(22 37 16)" fill="#4F9E54" stroke="#231D1A" stroke-width="3.5"/>
+      <rect x="-18" y="48" width="40" height="16" rx="8" transform="rotate(-8 2 56)" fill="#387D3D" stroke="#231D1A" stroke-width="3.5"/>
+      <rect x="-58" y="62" width="36" height="15" rx="7" transform="rotate(14 -40 70)" fill="#4F9E54" stroke="#231D1A" stroke-width="3.5"/>
+      <rect x="32" y="55" width="36" height="15" rx="7" transform="rotate(-24 50 63)" fill="#387D3D" stroke="#231D1A" stroke-width="3.5"/>
+      <polygon points="-115,-145 115,-145 88,215 -88,215" fill="none" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+</svg>
