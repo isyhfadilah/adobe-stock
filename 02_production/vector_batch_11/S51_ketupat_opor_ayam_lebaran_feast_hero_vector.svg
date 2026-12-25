@@ -67,8 +67,8 @@
       <polygon points="1500,665 1625,755 1500,845 1375,755" fill="#FAF8F2" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
       <polygon points="1375,755 1500,845 1500,905 1375,815" fill="#E3DAC8" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
       <polygon points="1625,755 1500,845 1500,905 1625,815" fill="#CFC4AE" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
-      <!-- Second Ketupat Slice -->
-      <g transform="translate(-315, 135) scale(0.82)">
+      <!-- Second Ketupat Slice Nestled in Front-Right Curry -->
+      <g transform="translate(55, 365) scale(0.82)">
         <polygon points="1500,665 1625,755 1500,845 1375,755" fill="#FAF8F2" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
         <polygon points="1375,755 1500,845 1500,905 1375,815" fill="#E3DAC8" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
         <polygon points="1625,755 1500,845 1500,905 1625,815" fill="#CFC4AE" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
