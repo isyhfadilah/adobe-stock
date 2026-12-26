@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="ceramicCream" x1="0%" y1="0%" x2="100%" y2="8%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="36%" stop-color="#F5EDE0"/>
+      <stop offset="78%" stop-color="#E3D3BC"/>
+      <stop offset="100%" stop-color="#CEBA9E"/>
+    </linearGradient>
+    <linearGradient id="terracottaBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D46C4B"/>
+      <stop offset="48%" stop-color="#B64E32"/>
+      <stop offset="100%" stop-color="#8A351F"/>
+    </linearGradient>
+    <linearGradient id="cocoaRich" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B371F"/>
+      <stop offset="55%" stop-color="#472112"/>
+      <stop offset="100%" stop-color="#2D130A"/>
+    </linearGradient>
+    <linearGradient id="woodTrivet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B87E4E"/>
+      <stop offset="45%" stop-color="#9B6237"/>
+      <stop offset="100%" stop-color="#6E4121"/>
+    </linearGradient>
+    <linearGradient id="marshGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F6ECE0"/>
+      <stop offset="100%" stop-color="#DFC6A6"/>
+    </linearGradient>
+    <clipPath id="mugBodyClip">
+      <path d="M 1058 688 L 1072 1355 C 1076 1515, 1225 1598, 1460 1598 C 1695 1598, 1844 1515, 1848 1355 L 1862 688 Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="nordic_ceramic_mug_spiced_cocoa_hero">
+    <!-- Ground Shadow & Artisanal Wooden Trivet -->
+    <g id="wooden_trivet_base">
+      <ellipse cx="1475" cy="1680" rx="520" ry="86" fill="#261812" opacity="0.14"/>
+      <path d="M 995 1575 L 995 1628 A 475 76 0 0 0 1945 1628 L 1945 1575 Z" fill="#6E4121" stroke="#261812" stroke-width="10" stroke-linejoin="round"/>
+      <ellipse cx="1470" cy="1575" rx="475" ry="76" fill="url(#woodTrivet)" stroke="#261812" stroke-width="10"/>
+      <ellipse cx="1470" cy="1575" rx="418" ry="58" fill="none" stroke="#C99262" stroke-width="4.5" opacity="0.65"/>
+    </g>
+
+    <!-- Back Winter Pine & Berry Garnishes Flanking Base -->
+    <g id="base_winter_garnish">
+      <g transform="translate(1085.0,1555.0) rotate(-64.0)"><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#261812" stroke-width="8.5" stroke-linecap="round"/><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#5D422E" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/></g>
+      <g transform="translate(1855.0,1555.0) rotate(62.0)"><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#261812" stroke-width="8.5" stroke-linecap="round"/><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#5D422E" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#32765A" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#261812" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#1B4937" stroke-width="4.3" stroke-linecap="round"/></g>
+    </g>
+
+    <!-- Gentle Curling Warm Steam Ribbons -->
+    <g id="curling_steam">
+      <path d="M 1340 482 C 1308 408, 1388 342, 1345 256 C 1322 212, 1348 175, 1372 152" fill="none" stroke="#D8C8B4" stroke-width="16" stroke-linecap="round" opacity="0.72"/>
+      <path d="M 1485 452 C 1445 362, 1545 288, 1495 192 C 1475 152, 1498 118, 1522 98" fill="none" stroke="#E4D6C4" stroke-width="20" stroke-linecap="round" opacity="0.78"/>
+      <path d="M 1625 495 C 1595 422, 1665 356, 1625 278" fill="none" stroke="#D8C8B4" stroke-width="14" stroke-linecap="round" opacity="0.68"/>
+    </g>
+
+    <!-- Sculpted Ceramic Mug Handle (Right Side) -->
+    <g id="ceramic_mug_handle">
+      <path d="M 1835 832 C 2048 832, 2068 1285, 1812 1325 L 1812 1232 C 1966 1205, 1954 926, 1835 926 Z" fill="url(#ceramicCream)" stroke="#261812" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M 1862 872 C 1995 882, 2012 1212, 1848 1264" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <!-- Sculpted Stoneware Ceramic Mug Body -->
+    <g id="stoneware_mug_body">
+      <path d="M 1058 688 L 1072 1355 C 1076 1515, 1225 1598, 1460 1598 C 1695 1598, 1844 1515, 1848 1355 L 1862 688 Z" fill="url(#ceramicCream)" stroke="#261812" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Clipped Nordic Folk Painted Band -->
+      <g clip-path="url(#mugBodyClip)">
+        <!-- Deep Pine Trim Bars -->
+        <rect x="1030" y="968" width="860" height="32" fill="#2A5C48" stroke="#261812" stroke-width="6"/>
+        <rect x="1030" y="1220" width="860" height="32" fill="#2A5C48" stroke="#261812" stroke-width="6"/>
+        <!-- Terracotta Folk Band -->
+        <rect x="1030" y="1000" width="860" height="220" fill="url(#terracottaBand)" stroke="#261812" stroke-width="6"/>
+        
+      <polygon points="1132,1045 1170,1110 1132,1175 1094,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1132,1075 1150,1110 1132,1145 1114,1110" fill="#2A5C48"/>
+      <circle cx="1198" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+      <polygon points="1264,1045 1302,1110 1264,1175 1226,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1264,1075 1282,1110 1264,1145 1246,1110" fill="#2A5C48"/>
+      <circle cx="1330" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+      <polygon points="1396,1045 1434,1110 1396,1175 1358,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1396,1075 1414,1110 1396,1145 1378,1110" fill="#2A5C48"/>
+      <circle cx="1462" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+      <polygon points="1528,1045 1566,1110 1528,1175 1490,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1528,1075 1546,1110 1528,1145 1510,1110" fill="#2A5C48"/>
+      <circle cx="1594" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+      <polygon points="1660,1045 1698,1110 1660,1175 1622,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1660,1075 1678,1110 1660,1145 1642,1110" fill="#2A5C48"/>
+      <circle cx="1726" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+      <polygon points="1792,1045 1830,1110 1792,1175 1754,1110" fill="#F5EDE0" stroke="#261812" stroke-width="5.5" stroke-linejoin="round"/>
+      <polygon points="1792,1075 1810,1110 1792,1145 1774,1110" fill="#2A5C48"/>
+      <circle cx="1858" cy="1110" r="12" fill="#E6BE65" stroke="#261812" stroke-width="4"/>
+        <!-- Glazed Ceramic Specular Reflection (Top-Left Key Light) -->
+        <path d="M 1118 765 L 1126 1395 C 1128 1455, 1152 1505, 1185 1538 L 1235 1538 C 1202 1502, 1184 1452, 1182 1392 L 1174 765 Z" fill="#FFFFFF" opacity="0.34"/>
+      </g>
+
+      <!-- Re-stroke Outer Mug Body for Clean Edge -->
+      <path d="M 1058 688 L 1072 1355 C 1076 1515, 1225 1598, 1460 1598 C 1695 1598, 1844 1515, 1848 1355 L 1862 688" fill="none" stroke="#261812" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Ceramic Rim & Rich Spiced Cocoa Surface -->
+      <ellipse cx="1460" cy="688" rx="402" ry="112" fill="url(#ceramicCream)" stroke="#261812" stroke-width="11"/>
+      <ellipse cx="1460" cy="696" rx="362" ry="88" fill="url(#cocoaRich)" stroke="#261812" stroke-width="7.5"/>
+
+      <!-- Cinnamon Stick Resting Diagonally inside Mug -->
+      <g transform="translate(1655, 588) rotate(-52)">
+        <rect x="-155" y="-26" width="310" height="52" rx="18" fill="#8C4B26" stroke="#261812" stroke-width="8"/>
+        <ellipse cx="142" cy="0" rx="15" ry="23" fill="#4E2410" stroke="#261812" stroke-width="5"/>
+        <path d="M -115 -10 L 105 -10 M -100 10 L 90 10" stroke="#C98352" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+      </g>
+
+      <!-- Toasted Marshmallows Floating on Spiced Cocoa -->
+      <g id="toasted_marshmallows">
+        <g transform="translate(1315, 658) rotate(-12)">
+          <rect x="-66" y="-44" width="132" height="88" rx="28" fill="url(#marshGrad)" stroke="#261812" stroke-width="7.5"/>
+          <ellipse cx="0" cy="-28" rx="54" ry="16" fill="#FFFFFF" stroke="#261812" stroke-width="4.5"/>
+          <ellipse cx="-14" cy="-28" rx="22" ry="7" fill="#D49A62" opacity="0.55"/>
+        </g>
+        <g transform="translate(1475, 636) rotate(8)">
+          <rect x="-68" y="-46" width="136" height="92" rx="28" fill="url(#marshGrad)" stroke="#261812" stroke-width="7.5"/>
+          <ellipse cx="0" cy="-30" rx="56" ry="16" fill="#FFFFFF" stroke="#261812" stroke-width="4.5"/>
+          <ellipse cx="12" cy="-30" rx="24" ry="7" fill="#D49A62" opacity="0.6"/>
+        </g>
+        <g transform="translate(1392, 708) rotate(4)">
+          <rect x="-64" y="-42" width="128" height="84" rx="26" fill="url(#marshGrad)" stroke="#261812" stroke-width="7.5"/>
+          <ellipse cx="0" cy="-26" rx="52" ry="15" fill="#FFFFFF" stroke="#261812" stroke-width="4.5"/>
+        </g>
+      </g>
+
+      <!-- Sculpted Star Anise Floating Right -->
+      <g transform="translate(1605, 704) scale(0.88)">
+        <g transform="rotate(0)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(45)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(90)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(135)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(180)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(225)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(270)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g><g transform="rotate(315)">
+      <path d="M 0 0 C -18 -18, -14 -62, 0 -78 C 14 -62, 18 -18, 0 0 Z" fill="#6E351B" stroke="#261812" stroke-width="4.5" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="14" fill="#B66B3A"/>
+    </g>
+        <circle cx="0" cy="0" r="14" fill="#47200E" stroke="#261812" stroke-width="4"/>
+      </g>
+
+      <!-- Front Ceramic Rim Lip Overlap (so cinnamon & marshmallows sit physically INSIDE the mug!) -->
+      <path d="M 1058 688 A 402 112 0 0 0 1862 688" fill="none" stroke="url(#ceramicCream)" stroke-width="22"/>
+      <path d="M 1058 688 A 402 112 0 0 0 1862 688" fill="none" stroke="#261812" stroke-width="11"/>
+    </g>
+
+    <!-- Foreground Winter Berry Clusters on Trivet -->
+    <g id="foreground_trivet_berries">
+      <g transform="translate(1075.0,1555.0) rotate(-26.0)">
+    <path d="M 0 50.4 L 0 0 M 0 26.4 L -28.8 4.8 M 0 26.4 L 28.8 4.8" fill="none" stroke="#261812" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-30.0" cy="2.4" r="24.0" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="-36.0" cy="-4.8" r="6.7" fill="#EB90A0" opacity="0.85"/>
+    <circle cx="30.0" cy="2.4" r="24.0" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="24.0" cy="-4.8" r="6.7" fill="#EB90A0" opacity="0.85"/>
+    <circle cx="0" cy="-15.6" r="25.9" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="-7.2" cy="-23.5" r="7.2" fill="#EB90A0" opacity="0.88"/>
+  </g>
+      <g transform="translate(1872.0,1552.0) rotate(28.0)">
+    <path d="M 0 50.4 L 0 0 M 0 26.4 L -28.8 4.8 M 0 26.4 L 28.8 4.8" fill="none" stroke="#261812" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-30.0" cy="2.4" r="24.0" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="-36.0" cy="-4.8" r="6.7" fill="#EB90A0" opacity="0.85"/>
+    <circle cx="30.0" cy="2.4" r="24.0" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="24.0" cy="-4.8" r="6.7" fill="#EB90A0" opacity="0.85"/>
+    <circle cx="0" cy="-15.6" r="25.9" fill="#8E2538" stroke="#261812" stroke-width="4.5"/>
+    <circle cx="-7.2" cy="-23.5" r="7.2" fill="#EB90A0" opacity="0.88"/>
+  </g>
+    </g>
+  </g>
+</svg>

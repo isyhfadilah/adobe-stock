@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#304E82"/>
+      <stop offset="55%" stop-color="#1B3058"/>
+      <stop offset="100%" stop-color="#101D38"/>
+    </linearGradient>
+    <linearGradient id="luminousBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#89B3DF"/>
+      <stop offset="55%" stop-color="#4B74A6"/>
+      <stop offset="100%" stop-color="#284673"/>
+    </linearGradient>
+    <linearGradient id="champagneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="45%" stop-color="#E2B95E"/>
+      <stop offset="100%" stop-color="#A67A22"/>
+    </linearGradient>
+    <linearGradient id="frostSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7FAFD"/>
+      <stop offset="55%" stop-color="#CBD9E8"/>
+      <stop offset="100%" stop-color="#8CA4BF"/>
+    </linearGradient>
+  </defs>
+
+  <g id="celestial_geometric_snowflakes_6in1_pack">
+    
+  <g id="elem_1_architectural_crystal_snowflake" transform="translate(560, 525)">
+    <g transform="rotate(0)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(60)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(120)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(180)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(240)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(300)">
+      <!-- Main crystal spear (polygon so gradient works cleanly at any angle!) -->
+      <polygon points="0,-280 18,-225 9,-225 9,-55 -9,-55 -9,-225 -18,-225" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Outer chevron branches -->
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#131E33" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 0 -195 L -62 -245 M 0 -195 L 62 -245" fill="none" stroke="#89B3DF" stroke-width="7.5" stroke-linecap="round"/>
+      <!-- Mid diamond chevron branches -->
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#131E33" stroke-width="17" stroke-linecap="round"/>
+      <path d="M 0 -128 L -78 -182 M 0 -128 L 78 -182" fill="none" stroke="#E2B95E" stroke-width="8" stroke-linecap="round"/>
+      <!-- Terminal Gold Diamond -->
+      <polygon points="0,-298 16,-276 0,-254 -16,-276" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    </g>
+    <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="14" fill="#F7FAFD" stroke="#131E33" stroke-width="4.5"/>
+  </g>
+    
+  <g id="elem_2_celestial_brass_starburst" transform="translate(1500, 525)">
+    <circle cx="0" cy="0" r="228" fill="none" stroke="#131E33" stroke-width="14"/>
+    <circle cx="0" cy="0" r="228" fill="none" stroke="#E2B95E" stroke-width="6"/>
+    <circle cx="0" cy="0" r="192" fill="none" stroke="#4B74A6" stroke-width="4" stroke-dasharray="10 10"/>
+    <g transform="rotate(0)">
+      <polygon points="0,-285 36,0 0,0" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-285 -36,0 0,0" fill="#B88928" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(45)">
+      <polygon points="0,-210 24,0 0,0" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-210 -24,0 0,0" fill="#1B3058" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(90)">
+      <polygon points="0,-285 36,0 0,0" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-285 -36,0 0,0" fill="#B88928" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(135)">
+      <polygon points="0,-210 24,0 0,0" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-210 -24,0 0,0" fill="#1B3058" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(180)">
+      <polygon points="0,-285 36,0 0,0" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-285 -36,0 0,0" fill="#B88928" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(225)">
+      <polygon points="0,-210 24,0 0,0" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-210 -24,0 0,0" fill="#1B3058" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(270)">
+      <polygon points="0,-285 36,0 0,0" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-285 -36,0 0,0" fill="#B88928" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(315)">
+      <polygon points="0,-210 24,0 0,0" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-210 -24,0 0,0" fill="#1B3058" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    </g>
+    <circle cx="0" cy="0" r="46" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="7.5"/>
+    <circle cx="0" cy="0" r="22" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5"/>
+    <circle cx="-160" cy="-160" r="14" fill="url(#champagneGold)" stroke="#131E33" stroke-width="4.5"/>
+    <circle cx="160" cy="-160" r="14" fill="url(#champagneGold)" stroke="#131E33" stroke-width="4.5"/>
+    <circle cx="-160" cy="160" r="14" fill="url(#champagneGold)" stroke="#131E33" stroke-width="4.5"/>
+    <circle cx="160" cy="160" r="14" fill="url(#champagneGold)" stroke="#131E33" stroke-width="4.5"/>
+  </g>
+    
+  <g id="elem_3_winter_moon_constellation" transform="translate(2440, 525)">
+    <!-- Outer Midnight Disc & Double Gold Rim -->
+    <circle cx="0" cy="0" r="268" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="10"/>
+    <circle cx="0" cy="0" r="242" fill="none" stroke="url(#champagneGold)" stroke-width="6"/>
+    <circle cx="0" cy="0" r="218" fill="none" stroke="#89B3DF" stroke-width="3" stroke-dasharray="8 10" opacity="0.8"/>
+    <!-- Constellation Lines (angled, solid hex color!) -->
+    <polyline points="-135,-95 -45,-145 55,-95 135,-125 95,-15 145,75 45,135" fill="none" stroke="#89B3DF" stroke-width="4" opacity="0.8"/>
+    <circle cx="-135" cy="-95" r="9" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="-45" cy="-145" r="11" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="55" cy="-95" r="9" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="135" cy="-125" r="12" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="95" cy="-15" r="9" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="145" cy="75" r="10" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <circle cx="45" cy="135" r="11" fill="#FFF2C2" stroke="#131E33" stroke-width="3"/>
+    <!-- Sculpted Champagne Crescent Moon -->
+    <path d="M 48 -148 C -72 -148, -162 -56, -162 12 C -162 112, -74 182, 48 164 C -36 142, -76 74, -76 10 C -76 -62, -26 -124, 48 -148 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="8.5" stroke-linejoin="round"/>
+    <!-- Hanging 4-Point Star inside Crescent -->
+    <path d="M 42 -36 Q 42 -6 72 0 Q 42 6 42 36 Q 42 6 12 0 Q 42 -6 42 -36 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="elem_4_scandinavian_filigree_snow_star" transform="translate(560, 1475)">
+    <g transform="rotate(0)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g><g transform="rotate(60)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g><g transform="rotate(120)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g><g transform="rotate(180)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g><g transform="rotate(240)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g><g transform="rotate(300)">
+      <path d="M 0 -54 C -44 -115, -44 -205, 0 -276 C 44 -205, 44 -115, 0 -54 Z" fill="url(#frostSilver)" stroke="#131E33" stroke-width="7.5" stroke-linejoin="round"/>
+      <path d="M 0 -86 C -22 -128, -22 -184, 0 -232 C 22 -184, 22 -128, 0 -86 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="0" cy="-160" r="11" fill="url(#champagneGold)"/>
+      <!-- Secondary gold spoke between petals -->
+      <g transform="rotate(30)">
+        <polygon points="0,-212 16,-145 0,-78 -16,-145" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-238" r="14" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5"/>
+      </g>
+    </g>
+    <circle cx="0" cy="0" r="56" fill="url(#champagneGold)" stroke="#131E33" stroke-width="8"/>
+    <circle cx="0" cy="0" r="28" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5.5"/>
+  </g>
+    
+  <g id="elem_5_art_deco_faceted_bauble" transform="translate(1500, 1485)">
+    <!-- Brass Hanging Ring & Cap -->
+    <circle cx="0" cy="-262" r="26" fill="none" stroke="#131E33" stroke-width="14"/>
+    <circle cx="0" cy="-262" r="26" fill="none" stroke="#E2B95E" stroke-width="6.5"/>
+    <path d="M -42 -236 L 42 -236 L 52 -196 L -52 -196 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Faceted Diamond Body -->
+    <polygon points="0,-196 178,-22 0,248 -178,-22" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Internal Art-Deco Facets -->
+    <polygon points="0,-196 92,-22 0,248 -92,-22" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    <polygon points="0,-196 42,-22 0,248 -42,-22" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Horizontal Gold Art-Deco Belt -->
+    <polygon points="-178,-22 -92,-54 0,-22 92,-54 178,-22 92,10 0,-22 -92,10" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    <polygon points="0,-74 42,-22 0,30 -42,-22" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6.5" stroke-linejoin="round"/>
+    <circle cx="0" cy="-22" r="14" fill="#FFFDF5" stroke="#131E33" stroke-width="4.5"/>
+    <!-- Bottom Brass Tassel Finial -->
+    <polygon points="0,248 20,278 0,304 -20,278" fill="url(#champagneGold)" stroke="#131E33" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="elem_6_polar_star_winter_crest" transform="translate(2440, 1485)">
+    <!-- Arc stems -->
+    <path d="M -38 206 C -172 184, -238 52, -198 -102" fill="none" stroke="#131E33" stroke-width="14" stroke-linecap="round"/>
+    <path d="M -38 206 C -172 184, -238 52, -198 -102" fill="none" stroke="#E2B95E" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M 38 206 C 172 184, 238 52, 198 -102" fill="none" stroke="#131E33" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 38 206 C 172 184, 238 52, 198 -102" fill="none" stroke="#E2B95E" stroke-width="6.5" stroke-linecap="round"/>
+    <g transform="translate(-84.6,190.0) rotate(-41.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(-154.6,139.2) rotate(-17.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(-197.8,64.3) rotate(7.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(-206.9,-21.7) rotate(31.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(-180.1,-104.0) rotate(55.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(-122.3,-168.3) rotate(79.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(84.6,190.0) rotate(41.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(154.6,139.2) rotate(17.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(197.8,64.3) rotate(-7.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(206.9,-21.7) rotate(-31.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(180.1,-104.0) rotate(-55.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="translate(122.3,-168.3) rotate(-79.0)">
+        <path d="M 0 0 C -22 -24, -20 -66, 0 -86 C 20 -66, 22 -24, 0 0 Z" fill="url(#luminousBlue)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+      </g>
+    <!-- Central Radiant Polar Star -->
+    <path d="M 0 -225 Q 24 -36 142 0 Q 24 36 0 225 Q -24 36 -142 0 Q -24 -36 0 -225 Z" fill="url(#champagneGold)" stroke="#131E33" stroke-width="8.5" stroke-linejoin="round"/>
+    <path d="M 0 -138 Q 14 -22 86 0 Q 14 22 0 138 Q -14 22 -86 0 Q -14 -22 0 -138 Z" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="5.5" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="24" fill="#FFF2C2" stroke="#131E33" stroke-width="5"/>
+    <!-- Bottom Knot Ribbon -->
+    <circle cx="0" cy="206" r="22" fill="url(#indigoGrad)" stroke="#131E33" stroke-width="7"/>
+    <circle cx="0" cy="206" r="9" fill="#FFF2C2"/>
+  </g>
+  </g>
+</svg>

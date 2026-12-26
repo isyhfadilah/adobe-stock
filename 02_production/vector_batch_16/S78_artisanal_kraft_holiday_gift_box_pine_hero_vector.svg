@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="kraftTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAD2B3"/>
+      <stop offset="100%" stop-color="#D2AF84"/>
+    </linearGradient>
+    <linearGradient id="kraftLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D8B68C"/>
+      <stop offset="100%" stop-color="#BC9467"/>
+    </linearGradient>
+    <linearGradient id="kraftRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98F62"/>
+      <stop offset="100%" stop-color="#966D45"/>
+    </linearGradient>
+    <linearGradient id="velvetGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2F7254"/>
+      <stop offset="55%" stop-color="#1A4C36"/>
+      <stop offset="100%" stop-color="#0E2E20"/>
+    </linearGradient>
+    <linearGradient id="velvetDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#143D2B"/>
+      <stop offset="100%" stop-color="#0A2217"/>
+    </linearGradient>
+    <linearGradient id="waxSeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C94558"/>
+      <stop offset="50%" stop-color="#932334"/>
+      <stop offset="100%" stop-color="#5E121E"/>
+    </linearGradient>
+    <linearGradient id="orangeSlice" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2AA4C"/>
+      <stop offset="60%" stop-color="#CE6C24"/>
+      <stop offset="100%" stop-color="#994312"/>
+    </linearGradient>
+    <linearGradient id="cinnamonBark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A66238"/>
+      <stop offset="55%" stop-color="#7A4020"/>
+      <stop offset="100%" stop-color="#542812"/>
+    </linearGradient>
+  </defs>
+
+  <g id="artisanal_kraft_holiday_gift_box_hero">
+    <!-- Grounding Soft Shadow -->
+    <polygon points="1500,1748 920,1475 1500,1230 2080,1475" fill="#281A13" opacity="0.14"/>
+
+    <!-- Isometric Gift Box Lower Base -->
+    <g id="kraft_box_body">
+      <!-- Left Face -->
+      <polygon points="995,900 1500,1135 1500,1690 995,1445" fill="url(#kraftLeft)" stroke="#281A13" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Right Face -->
+      <polygon points="1500,1135 2005,900 2005,1445 1500,1690" fill="url(#kraftRight)" stroke="#281A13" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Subtle Kraft Linen Texture Lines on Faces -->
+      <path d="M 1045 1020 L 1450 1208 M 1045 1350 L 1450 1542" stroke="#9C754A" stroke-width="3.5" opacity="0.45"/>
+      <path d="M 1550 1208 L 1955 1020 M 1550 1542 L 1955 1350" stroke="#7A5531" stroke-width="3.5" opacity="0.45"/>
+
+      <!-- Velvet Forest Ribbon Bands Wrapping Body -->
+      <polygon points="1192,992 1302,1044 1302,1594 1192,1541" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="1698,1044 1808,992 1808,1541 1698,1594" fill="url(#velvetDark)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Gold Edge Piping on Ribbon -->
+      <line x1="1208" y1="1008" x2="1208" y2="1542" stroke="#E2BC67" stroke-width="4" opacity="0.75"/>
+      <line x1="1286" y1="1044" x2="1286" y2="1578" stroke="#E2BC67" stroke-width="4" opacity="0.75"/>
+      <line x1="1714" y1="1044" x2="1714" y2="1578" stroke="#E2BC67" stroke-width="4" opacity="0.75"/>
+      <line x1="1792" y1="1008" x2="1792" y2="1542" stroke="#E2BC67" stroke-width="4" opacity="0.75"/>
+    </g>
+
+    <!-- Slightly Overhanging Kraft Box Lid -->
+    <g id="kraft_box_lid">
+      <!-- Lid Left Skirt -->
+      <polygon points="962,768 1500,1018 1500,1152 962,902" fill="url(#kraftLeft)" stroke="#281A13" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Lid Right Skirt -->
+      <polygon points="1500,1018 2038,768 2038,902 1500,1152" fill="url(#kraftRight)" stroke="#281A13" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Lid Top Face -->
+      <polygon points="1500,524 2038,768 1500,1018 962,768" fill="url(#kraftTop)" stroke="#281A13" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Crossing Velvet Ribbons on Lid -->
+      <!-- Ribbon 1 (Back-Right to Front-Left) -->
+      <polygon points="1712,620 1826,672 1288,920 1174,868" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="1174,868 1288,920 1288,1054 1174,1002" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Ribbon 2 (Back-Left to Front-Right) -->
+      <polygon points="1174,672 1288,620 1826,868 1712,920" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="1712,920 1826,868 1826,1002 1712,1054" fill="url(#velvetDark)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Tucked Botanical Garnish on Top of Lid (Pine Sprigs, Cinnamon, Dried Orange) -->
+    <g id="top_botanical_garnish">
+      <!-- Pine Sprigs tucked behind bow -->
+      <g transform="translate(1475.0,765.0) rotate(-68.0)"><path d="M 0 0 Q 6 -180.0 0 -360.0" fill="none" stroke="#281A13" stroke-width="8.5" stroke-linecap="round"/><path d="M 0 0 Q 6 -180.0 0 -360.0" fill="none" stroke="#5D422E" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -31.3 Q -30.8 -46.4 -68.4 -75.8" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -31.3 Q -30.8 -46.4 -68.4 -75.8" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -31.3 Q 30.8 -46.4 68.4 -75.8" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -31.3 Q 30.8 -46.4 68.4 -75.8" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -62.6 Q -33.3 -78.9 -74.1 -110.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -62.6 Q -33.3 -78.9 -74.1 -110.7" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -62.6 Q 33.3 -78.9 74.1 -110.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -62.6 Q 33.3 -78.9 74.1 -110.7" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -93.9 Q -35.9 -111.4 -79.7 -145.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -93.9 Q -35.9 -111.4 -79.7 -145.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -93.9 Q 35.9 -111.4 79.7 -145.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -93.9 Q 35.9 -111.4 79.7 -145.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -125.2 Q -38.4 -144.0 -85.3 -180.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -125.2 Q -38.4 -144.0 -85.3 -180.7" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -125.2 Q 38.4 -144.0 85.3 -180.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -125.2 Q 38.4 -144.0 85.3 -180.7" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -156.5 Q -40.1 -176.1 -89.0 -214.4" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -156.5 Q -40.1 -176.1 -89.0 -214.4" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -156.5 Q 40.1 -176.1 89.0 -214.4" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -156.5 Q 40.1 -176.1 89.0 -214.4" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -187.8 Q -37.5 -206.2 -83.4 -242.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -187.8 Q -37.5 -206.2 -83.4 -242.0" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -187.8 Q 37.5 -206.2 83.4 -242.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -187.8 Q 37.5 -206.2 83.4 -242.0" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -219.1 Q -35.0 -236.2 -77.8 -269.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -219.1 Q -35.0 -236.2 -77.8 -269.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -219.1 Q 35.0 -236.2 77.8 -269.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -219.1 Q 35.0 -236.2 77.8 -269.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -250.4 Q -32.5 -266.3 -72.1 -297.3" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -250.4 Q -32.5 -266.3 -72.1 -297.3" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -250.4 Q 32.5 -266.3 72.1 -297.3" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -250.4 Q 32.5 -266.3 72.1 -297.3" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -281.7 Q -29.9 -296.4 -66.5 -325.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -281.7 Q -29.9 -296.4 -66.5 -325.0" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -281.7 Q 29.9 -296.4 66.5 -325.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -281.7 Q 29.9 -296.4 66.5 -325.0" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -313.0 Q -27.4 -326.4 -60.9 -352.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -313.0 Q -27.4 -326.4 -60.9 -352.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -313.0 Q 27.4 -326.4 60.9 -352.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -313.0 Q 27.4 -326.4 60.9 -352.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -344.3 Q -24.9 -356.5 -55.2 -380.2" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -344.3 Q -24.9 -356.5 -55.2 -380.2" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -344.3 Q 24.9 -356.5 55.2 -380.2" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -344.3 Q 24.9 -356.5 55.2 -380.2" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/></g>
+      <g transform="translate(1535.0,755.0) rotate(56.0)"><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#281A13" stroke-width="8.5" stroke-linecap="round"/><path d="M 0 0 Q 6 -170.0 0 -340.0" fill="none" stroke="#5D422E" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q -29.1 -43.8 -64.6 -71.6" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -29.6 Q 29.1 -43.8 64.6 -71.6" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q -31.5 -74.5 -69.9 -104.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -59.1 Q 31.5 -74.5 69.9 -104.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q -33.9 -105.3 -75.3 -137.6" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -88.7 Q 33.9 -105.3 75.3 -137.6" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q -36.3 -136.0 -80.6 -170.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -118.3 Q 36.3 -136.0 80.6 -170.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q -37.8 -166.3 -84.1 -202.5" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -147.8 Q 37.8 -166.3 84.1 -202.5" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q -35.4 -194.7 -78.8 -228.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -177.4 Q 35.4 -194.7 78.8 -228.6" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q -33.1 -223.1 -73.5 -254.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -207.0 Q 33.1 -223.1 73.5 -254.7" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q -30.7 -251.5 -68.1 -280.8" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -236.5 Q 30.7 -251.5 68.1 -280.8" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q -28.3 -279.9 -62.8 -306.9" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -266.1 Q 28.3 -279.9 62.8 -306.9" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q -25.9 -308.3 -57.5 -333.0" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -295.7 Q 25.9 -308.3 57.5 -333.0" fill="none" stroke="#2F7255" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q -23.5 -336.7 -52.2 -359.1" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#281A13" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -325.2 Q 23.5 -336.7 52.2 -359.1" fill="none" stroke="#194534" stroke-width="4.3" stroke-linecap="round"/></g>
+      <g transform="translate(1495.0,745.0) rotate(-18.0)"><path d="M 0 0 Q 6 -145.0 0 -290.0" fill="none" stroke="#281A13" stroke-width="8.0" stroke-linecap="round"/><path d="M 0 0 Q 6 -145.0 0 -290.0" fill="none" stroke="#5D422E" stroke-width="3.8" stroke-linecap="round"/><path d="M 0 -25.2 Q -24.8 -37.3 -55.1 -61.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -25.2 Q -24.8 -37.3 -55.1 -61.0" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -25.2 Q 24.8 -37.3 55.1 -61.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -25.2 Q 24.8 -37.3 55.1 -61.0" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -50.4 Q -26.8 -63.6 -59.7 -89.2" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -50.4 Q -26.8 -63.6 -59.7 -89.2" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -50.4 Q 26.8 -63.6 59.7 -89.2" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -50.4 Q 26.8 -63.6 59.7 -89.2" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -75.7 Q -28.9 -89.8 -64.2 -117.4" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -75.7 Q -28.9 -89.8 -64.2 -117.4" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -75.7 Q 28.9 -89.8 64.2 -117.4" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -75.7 Q 28.9 -89.8 64.2 -117.4" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -100.9 Q -30.9 -116.0 -68.7 -145.5" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -100.9 Q -30.9 -116.0 -68.7 -145.5" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -100.9 Q 30.9 -116.0 68.7 -145.5" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -100.9 Q 30.9 -116.0 68.7 -145.5" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -126.1 Q -32.3 -141.9 -71.7 -172.7" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -126.1 Q -32.3 -141.9 -71.7 -172.7" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -126.1 Q 32.3 -141.9 71.7 -172.7" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -126.1 Q 32.3 -141.9 71.7 -172.7" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -151.3 Q -30.2 -166.1 -67.2 -195.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -151.3 Q -30.2 -166.1 -67.2 -195.0" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -151.3 Q 30.2 -166.1 67.2 -195.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -151.3 Q 30.2 -166.1 67.2 -195.0" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -176.5 Q -28.2 -190.3 -62.7 -217.2" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -176.5 Q -28.2 -190.3 -62.7 -217.2" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -176.5 Q 28.2 -190.3 62.7 -217.2" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -176.5 Q 28.2 -190.3 62.7 -217.2" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -201.7 Q -26.1 -214.5 -58.1 -239.5" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -201.7 Q -26.1 -214.5 -58.1 -239.5" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -201.7 Q 26.1 -214.5 58.1 -239.5" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -201.7 Q 26.1 -214.5 58.1 -239.5" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -227.0 Q -24.1 -238.7 -53.6 -261.8" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -227.0 Q -24.1 -238.7 -53.6 -261.8" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -227.0 Q 24.1 -238.7 53.6 -261.8" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -227.0 Q 24.1 -238.7 53.6 -261.8" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -252.2 Q -22.1 -263.0 -49.0 -284.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -252.2 Q -22.1 -263.0 -49.0 -284.0" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -252.2 Q 22.1 -263.0 49.0 -284.0" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -252.2 Q 22.1 -263.0 49.0 -284.0" fill="none" stroke="#2F7255" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -277.4 Q -20.0 -287.2 -44.5 -306.3" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -277.4 Q -20.0 -287.2 -44.5 -306.3" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -277.4 Q 20.0 -287.2 44.5 -306.3" fill="none" stroke="#281A13" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -277.4 Q 20.0 -287.2 44.5 -306.3" fill="none" stroke="#194534" stroke-width="4.0" stroke-linecap="round"/></g>
+
+      <!-- Dried Orange Slice tucked right-back -->
+      <g transform="translate(1665, 692) rotate(18) scale(1.05)">
+        <circle cx="0" cy="0" r="92" fill="#8C3E14" stroke="#281A13" stroke-width="7.5"/>
+        <circle cx="0" cy="0" r="81" fill="#F6E5C6" stroke="#281A13" stroke-width="3.5"/>
+        <path d="M 13.9 1.5 L 73.6 7.7 A 74 74 0 0 1 57.5 46.6 L 10.9 8.8 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M 8.8 10.9 L 46.6 57.5 A 74 74 0 0 1 7.7 73.6 L 1.5 13.9 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M -1.5 13.9 L -7.7 73.6 A 74 74 0 0 1 -46.6 57.5 L -8.8 10.9 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M -10.9 8.8 L -57.5 46.6 A 74 74 0 0 1 -73.6 7.7 L -13.9 1.5 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M -13.9 -1.5 L -73.6 -7.7 A 74 74 0 0 1 -57.5 -46.6 L -10.9 -8.8 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M -8.8 -10.9 L -46.6 -57.5 A 74 74 0 0 1 -7.7 -73.6 L -1.5 -13.9 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M 1.5 -13.9 L 7.7 -73.6 A 74 74 0 0 1 46.6 -57.5 L 8.8 -10.9 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/><path d="M 10.9 -8.8 L 57.5 -46.6 A 74 74 0 0 1 73.6 -7.7 L 13.9 -1.5 Z" fill="url(#orangeSlice)" stroke="#281A13" stroke-width="3.2" stroke-linejoin="round"/>
+        <circle cx="0" cy="0" r="12" fill="#F6E5C6"/>
+      </g>
+
+      <!-- Twin Cinnamon Sticks tucked left -->
+      <g transform="translate(1335, 705) rotate(-36)">
+        <rect x="-125" y="-26" width="250" height="44" rx="18" fill="url(#cinnamonBark)" stroke="#281A13" stroke-width="7.5"/>
+        <ellipse cx="-112" cy="-4" rx="14" ry="20" fill="#47210E" stroke="#281A13" stroke-width="5"/>
+        <path d="M -85 -10 L 95 -10 M -72 6 L 80 6" stroke="#C68454" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+      </g>
+    </g>
+
+    <!-- Sculpted Velvet Satin Bow & Burgundy Wax Seal -->
+    <g id="velvet_bow_and_wax_seal" transform="translate(1500, 748)">
+      <!-- Ribbon Tails draping forward -->
+      <path d="M -26 24 C -102 88, -162 146, -225 186 L -158 182 L -132 232 C -78 178, -32 112, 0 36 Z" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8.5" stroke-linejoin="round"/>
+      <path d="M 26 24 C 102 88, 162 146, 225 186 L 158 182 L 132 232 C 78 178, 32 112, 0 36 Z" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Sculpted Bow Loops -->
+      <path d="M -18 -14 C -145 -148, -286 -82, -252 14 C -222 92, -98 62, -18 18 Z" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="9.5" stroke-linejoin="round"/>
+      <path d="M 18 -14 C 145 -148, 286 -82, 252 14 C 222 92, 98 62, 18 18 Z" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="9.5" stroke-linejoin="round"/>
+      <path d="M -45 -4 C -118 -54, -184 -48, -206 -12" fill="none" stroke="#4D9B74" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 45 -4 C 118 -54, 184 -48, 206 -12" fill="none" stroke="#4D9B74" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+      <!-- Center Knot -->
+      <rect x="-46" y="-36" width="92" height="74" rx="26" fill="url(#velvetGreen)" stroke="#281A13" stroke-width="9"/>
+
+      <!-- Stamped Burgundy Wax Seal resting proudly on Bow Center -->
+      <g transform="translate(0, 8)">
+        <path d="M -62 -16 C -68 -48, -34 -68, 2 -64 C 42 -68, 70 -40, 64 -4 C 70 36, 42 66, 2 62 C -38 68, -68 42, -62 -16 Z" fill="url(#waxSeal)" stroke="#281A13" stroke-width="7.5" stroke-linejoin="round"/>
+        <circle cx="0" cy="0" r="44" fill="none" stroke="#E58996" stroke-width="4" opacity="0.7"/>
+        <!-- Embossed 8-Point Star inside Wax Seal -->
+        <path d="M 0 -28 Q 5 -5 28 0 Q 5 5 0 28 Q -5 5 -28 0 Q -5 -5 0 -28 Z" fill="#F2C882" stroke="#281A13" stroke-width="3.5" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- Blank Hanging Kraft Gift Tag (zero text, ready for buyer copy!) -->
+    <g id="blank_kraft_gift_tag" transform="translate(1748, 1085) rotate(14)">
+      <!-- Twine loop -->
+      <path d="M 0 -86 C -18 -54, -12 -24, 0 -4" fill="none" stroke="#281A13" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 0 -86 C -18 -54, -12 -24, 0 -4" fill="none" stroke="#E0C392" stroke-width="4" stroke-linecap="round"/>
+      <!-- Tag Body -->
+      <path d="M -52 -6 L 0 -46 L 52 -6 L 68 188 L -68 188 Z" fill="url(#kraftTop)" stroke="#281A13" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -42 12 L 0 -24 L 42 12 L 54 170 L -54 170 Z" fill="none" stroke="#B68E60" stroke-width="3.5" stroke-dasharray="10 8"/>
+      <!-- Brass Eyelet -->
+      <circle cx="0" cy="-6" r="14" fill="#E2B95E" stroke="#281A13" stroke-width="5"/>
+      <circle cx="0" cy="-6" r="6" fill="#FFFFFF" stroke="#281A13" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
