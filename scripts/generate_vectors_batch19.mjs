@@ -312,8 +312,8 @@ function buildS93() {
     ${pineSprigSvg(1445, 455, 300, -72, '#1A4B38', '#32785C', ink, 4.2)}
     ${pineSprigSvg(1555, 455, 300, 72, '#1A4B38', '#32785C', ink, 4.2)}
     ${starSpark(1500, 412, 58, 'url(#brassGold)', ink, 5.5)}
-    ${starSpark(845, 920, 42, 'url(#brassGold)', ink, 4.5)}
-    ${starSpark(2155, 920, 42, 'url(#brassGold)', ink, 4.5)}
+    ${starSpark(685, 1185, 44, 'url(#brassGold)', ink, 4.5)}
+    ${starSpark(2315, 1185, 44, 'url(#brassGold)', ink, 4.5)}
 
     <!-- Sweeping Crimson Ribbon Scroll Holding "WARM" -->
     <g id="crimson_ribbon_scroll" transform="translate(1500, 685)">
@@ -323,7 +323,7 @@ function buildS93() {
       <path d="M -505 -52 C -195 -114, 195 -114, 505 -52" fill="none" stroke="#F6D884" stroke-width="6" stroke-linecap="round"/>
       <path d="M -488 108 C -185 52, 185 52, 488 108" fill="none" stroke="#F6D884" stroke-width="6" stroke-linecap="round"/>
       <!-- "WARM" Lettering Inside Ribbon -->
-      ${renderLettering('WARM', 0, 12, 1.55, {
+      ${renderLettering('WARM', 0, -4, 1.48, {
         tracking: 42,
         fillStroke: '#FFFBF2',
         ink,
@@ -380,15 +380,15 @@ function buildS94() {
       <stop offset="100%" stop-color="#9A6C1A"/>
     </linearGradient>`;
 
-  // Symmetrical Botanical Arch Leaves
+  // Symmetrical Botanical Circular Wreath Leaves Seated Directly on Ring (R=725, cy=995)
   let archLeaves = '';
   for (const side of [-1, 1]) {
     for (let i = 0; i < 8; i++) {
-      const a = 24 + i * 19;
+      const a = 22 + i * 20;
       const rad = (a * Math.PI) / 180;
-      const lx = 1500 + side * Math.sin(rad) * 760;
-      const ly = 1045 + Math.cos(rad) * 685;
-      archLeaves += `<g transform="translate(${lx.toFixed(1)},${ly.toFixed(1)}) rotate(${(side * (95 - a)).toFixed(1)})">
+      const lx = 1500 + side * Math.sin(rad) * 725;
+      const ly = 995 + Math.cos(rad) * 725;
+      archLeaves += `<g transform="translate(${lx.toFixed(1)},${ly.toFixed(1)}) rotate(${(side * (90 - a)).toFixed(1)})">
         <ellipse cx="0" cy="-34" rx="28" ry="44" fill="url(#sageBotan)" stroke="${ink}" stroke-width="6"/>
         <path d="M 0 0 L 0 -64" stroke="#B6D6C4" stroke-width="3.5" stroke-linecap="round"/>
       </g>`;
@@ -397,21 +397,19 @@ function buildS94() {
 
   const body = `
   <g id="joy_and_peace_botanical_emblem">
-    <!-- Delicate Botanical Arch Frame -->
-    <path d="M 1345 1702 C 885 1625, 685 1235, 765 785 C 835 425, 1135 285, 1425 272" fill="none" stroke="${ink}" stroke-width="14" stroke-linecap="round"/>
-    <path d="M 1345 1702 C 885 1625, 685 1235, 765 785 C 835 425, 1135 285, 1425 272" fill="none" stroke="#DFB14B" stroke-width="6" stroke-linecap="round"/>
-    <path d="M 1655 1702 C 2115 1625, 2315 1235, 2235 785 C 2165 425, 1865 285, 1575 272" fill="none" stroke="${ink}" stroke-width="14" stroke-linecap="round"/>
-    <path d="M 1655 1702 C 2115 1625, 2315 1235, 2235 785 C 2165 425, 1865 285, 1575 272" fill="none" stroke="#DFB14B" stroke-width="6" stroke-linecap="round"/>
+    <!-- Delicate Botanical Circular Ring -->
+    <circle cx="1500" cy="995" r="725" fill="none" stroke="${ink}" stroke-width="14"/>
+    <circle cx="1500" cy="995" r="725" fill="none" stroke="#DFB14B" stroke-width="6"/>
     ${archLeaves}
-    ${starSpark(1500, 278, 56, 'url(#brassFoil)', ink, 5.5)}
+    ${starSpark(1500, 270, 56, 'url(#brassFoil)', ink, 5.5)}
     <!-- Plum Winter Berries at Bottom -->
-    <circle cx="1500" cy="1708" r="24" fill="#8A2236" stroke="${ink}" stroke-width="6"/>
-    <circle cx="1456" cy="1696" r="19" fill="#8A2236" stroke="${ink}" stroke-width="5.5"/>
-    <circle cx="1544" cy="1696" r="19" fill="#8A2236" stroke="${ink}" stroke-width="5.5"/>
+    <circle cx="1500" cy="1720" r="26" fill="#8A2236" stroke="${ink}" stroke-width="6"/>
+    <circle cx="1454" cy="1708" r="20" fill="#8A2236" stroke="${ink}" stroke-width="5.5"/>
+    <circle cx="1546" cy="1708" r="20" fill="#8A2236" stroke="${ink}" stroke-width="5.5"/>
 
     <!-- Stacked Editorial Typography: JOY / & / PEACE -->
-    ${renderLettering('JOY', 1500, 685, 2.75, {
-      tracking: 36,
+    ${renderLettering('JOY', 1500, 685, 2.52, {
+      tracking: 34,
       fillStroke: '#215B44',
       ink,
       highlight: '#82C9A8',
@@ -424,9 +422,9 @@ function buildS94() {
     })}
 
     <!-- Grand Ornamental Brass Ampersand -->
-    <polygon points="1035,1012 1365,1006 1365,1018" fill="url(#brassFoil)" stroke="${ink}" stroke-width="4.5"/>
-    <polygon points="1965,1012 1635,1006 1635,1018" fill="url(#brassFoil)" stroke="${ink}" stroke-width="4.5"/>
-    ${renderLettering('&', 1500, 1012, 2.15, {
+    <polygon points="1065,1005 1365,999 1365,1011" fill="url(#brassFoil)" stroke="${ink}" stroke-width="4.5"/>
+    <polygon points="1935,1005 1635,999 1635,1011" fill="url(#brassFoil)" stroke="${ink}" stroke-width="4.5"/>
+    ${renderLettering('&', 1500, 1005, 2.05, {
       tracking: 0,
       fillStroke: '#E3B44B',
       ink,
@@ -436,7 +434,7 @@ function buildS94() {
       highW: 3.2,
     })}
 
-    ${renderLettering('PEACE', 1500, 1345, 2.55, {
+    ${renderLettering('PEACE', 1500, 1320, 2.18, {
       tracking: 28,
       fillStroke: '#215B44',
       ink,
@@ -526,7 +524,7 @@ function buildS95() {
     <path d="M -282 -68 C -115 -112, 115 -112, 282 -68 L 268 96 C 106 54, -106 54, -268 96 Z" fill="url(#crimB)" stroke="${ink}" stroke-width="9.5" stroke-linejoin="round"/>
     <path d="M -255 -46 C -104 -86, 104 -86, 255 -46" fill="none" stroke="#F6D884" stroke-width="5"/>
     <path d="M -245 70 C -98 32, 98 32, 245 70" fill="none" stroke="#F6D884" stroke-width="5"/>
-    ${renderLettering('CHEERS', 0, 12, 0.85, { tracking: 20, fillStroke: '#FFFBF2', ink, strokeW: 13, inkExtra: 7, highW: 0 })}
+    ${renderLettering('CHEERS', 0, -4, 0.82, { tracking: 20, fillStroke: '#FFFBF2', ink, strokeW: 13, inkExtra: 7, highW: 0 })}
   </g>`;
 
   // STAMP 5 (1500, 1475): "NOEL" Art-Deco Diamond Crest
@@ -550,8 +548,8 @@ function buildS95() {
     ${sc}
     <circle cx="0" cy="0" r="210" fill="url(#kraftB)"/>
     <circle cx="0" cy="0" r="178" fill="none" stroke="#1A4B38" stroke-width="6" stroke-dasharray="12 8"/>
-    ${renderLettering('WARM', 0, -52, 0.72, { tracking: 22, fillStroke: '#1A4B38', ink, strokeW: 13, inkExtra: 6, highW: 0 })}
-    ${renderLettering('WISHES', 0, 56, 0.74, { tracking: 16, fillStroke: '#9A1F33', ink, strokeW: 13, inkExtra: 6, highW: 0 })}
+    ${renderLettering('WARM', 0, -48, 0.62, { tracking: 20, fillStroke: '#1A4B38', ink, strokeW: 13, inkExtra: 6, highW: 0 })}
+    ${renderLettering('WISHES', 0, 50, 0.60, { tracking: 14, fillStroke: '#9A1F33', ink, strokeW: 13, inkExtra: 6, highW: 0 })}
   </g>`;
 
   const body = `
