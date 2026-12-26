@@ -4,7 +4,7 @@ import puppeteer from 'puppeteer-core';
 
 const W = 3000;
 const H = 2000;
-const OUT_DIR = path.resolve('02_production/vector_batch_22');
+const OUT_DIR = path.resolve('02_production/vector_batch_23');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const CHROME_PATH = [
@@ -480,11 +480,11 @@ function buildS110() {
 }
 
 const ASSETS = [
-  { id: 'S106', file: 'S106_bauhaus_2027_modular_geometric_poster_hero_vector.svg', build: buildS106, transparent: true },
-  { id: 'S107', file: 'S107_swiss_geometric_2027_flat_celebration_banner_vector.svg', build: buildS107, transparent: false },
-  { id: 'S108', file: 'S108_mid_century_flat_2027_stacked_emblem_hero_vector.svg', build: buildS108, transparent: true },
-  { id: 'S109', file: 'S109_geometric_flat_2027_confetti_seamless_pattern_vector.svg', build: buildS109, transparent: false },
-  { id: 'S110', file: 'S110_geometric_flat_new_year_2027_stickers_set_vector.svg', build: buildS110, transparent: true },
+  { id: 'S111', file: 'S111_bauhaus_2027_modular_geometric_poster_hero_vector.svg', build: buildS106, transparent: true },
+  { id: 'S112', file: 'S112_swiss_geometric_2027_flat_celebration_banner_vector.svg', build: buildS107, transparent: false },
+  { id: 'S113', file: 'S113_mid_century_flat_2027_stacked_emblem_hero_vector.svg', build: buildS108, transparent: true },
+  { id: 'S114', file: 'S114_geometric_flat_2027_confetti_seamless_pattern_vector.svg', build: buildS109, transparent: false },
+  { id: 'S115', file: 'S115_geometric_flat_new_year_2027_stickers_set_vector.svg', build: buildS110, transparent: true },
 ];
 
 const filterIds = process.argv.slice(2).map((s) => s.toUpperCase());
