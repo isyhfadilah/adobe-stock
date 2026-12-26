@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="ramadan_geometric_flat_6in1_pack">
+    
+  <g id="ram_1_crescent_star_medallion" transform="translate(560, 525)">
+    <circle cx="0" cy="0" r="245" fill="#17243D"/>
+    <g transform="translate(-22,6) rotate(-18)">
+    <path d="M 55.3 -148.5 A 158 158 0 1 0 55.3 148.5 A 123.2 123.2 0 1 1 55.3 -148.5 Z" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(102,-48)">
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A"/>
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F6EFE0"/>
+  </g>
+    <path d="M 96 66 Q 96 90 128 98 Q 96 106 96 130 Q 96 106 64 98 Q 96 90 96 66 Z" fill="#49A38F"/>
+  </g>
+    
+  <g id="ram_2_flat_fanoos_lantern" transform="translate(1500, 525)">
+    <circle cx="0" cy="-232" r="28" fill="none" stroke="#17243D" stroke-width="14"/>
+    <path d="M -98 -112 A 98 98 0 0 1 98 -112 Z" fill="#D95A3A"/>
+    <rect x="-126" y="-112" width="252" height="32" rx="8" fill="#17243D"/>
+    <polygon points="-104,-80 104,-80 82,165 -82,165" fill="#1B7564"/>
+    <path d="M -52 142 L -52 12 A 52 52 0 0 1 52 12 L 52 142 Z" fill="#F3B73B"/>
+    <path d="M 0 18 C 24 58, 28 96, 0 112 C -28 96, -24 58, 0 18 Z" fill="#F6EFE0"/>
+    <rect x="-112" y="165" width="224" height="34" rx="8" fill="#17243D"/>
+    <polygon points="-76,199 76,199 0,255" fill="#F3B73B"/>
+  </g>
+    
+  <g id="ram_3_bauhaus_mosque_badge" transform="translate(2440, 545)">
+    <!-- Twin Minarets -->
+    <rect x="-215" y="-115" width="56" height="315" fill="#D95A3A"/>
+    <polygon points="-215,-115 -187,-195 -159,-115" fill="#F3B73B"/>
+    <rect x="159" y="-115" width="56" height="315" fill="#D95A3A"/>
+    <polygon points="159,-115 187,-195 215,-115" fill="#F3B73B"/>
+    <!-- Split Dome -->
+    <path d="M 0 -215 C -98 -175, -145 -85, -145 15 L 0 15 Z" fill="#1B7564"/>
+    <path d="M 0 -215 C 98 -175, 145 -85, 145 15 L 0 15 Z" fill="#49A38F"/>
+    <circle cx="0" cy="-238" r="18" fill="#F3B73B"/>
+    <!-- Facade -->
+    <rect x="-165" y="15" width="330" height="185" fill="#17243D"/>
+    <path d="M -52 200 L -52 102 A 52 52 0 0 1 52 102 L 52 200 Z" fill="#F3B73B"/>
+    <rect x="-245" y="200" width="490" height="34" rx="12" fill="#F3B73B"/>
+  </g>
+    
+  <g id="ram_4_flat_woven_ketupat" transform="translate(560, 1480)">
+    <!-- Top Loop -->
+    <path d="M 0 -195 C -58 -275, 58 -275, 0 -195" fill="none" stroke="#1B7564" stroke-width="18" stroke-linecap="round"/>
+    <!-- 3x3 Rotated Woven Checkerboard Diamond -->
+    <g transform="rotate(45)">
+      <rect x="-144" y="-144" width="288" height="288" rx="16" fill="#17243D"/>
+      <rect x="-132" y="-132" width="84" height="84" fill="#1B7564"/>
+      <rect x="-42" y="-132" width="84" height="84" fill="#F3B73B"/>
+      <rect x="48" y="-132" width="84" height="84" fill="#1B7564"/>
+      <rect x="-132" y="-42" width="84" height="84" fill="#F3B73B"/>
+      <rect x="-42" y="-42" width="84" height="84" fill="#49A38F"/>
+      <rect x="48" y="-42" width="84" height="84" fill="#F3B73B"/>
+      <rect x="-132" y="48" width="84" height="84" fill="#1B7564"/>
+      <rect x="-42" y="48" width="84" height="84" fill="#F3B73B"/>
+      <rect x="48" y="48" width="84" height="84" fill="#1B7564"/>
+    </g>
+    <!-- Two Flat Hanging Leaf Tails -->
+    <polygon points="-24,195 -88,285 -38,285 4,205" fill="#1B7564"/>
+    <polygon points="24,195 88,285 38,285 -4,205" fill="#F3B73B"/>
+  </g>
+    
+  <g id="ram_5_flat_arabic_dallah" transform="translate(1500, 1495)">
+    <!-- Handle (Right) -->
+    <path d="M 52 -95 C 185 -115, 195 95, 65 135" fill="none" stroke="#17243D" stroke-width="26" stroke-linecap="round"/>
+    <!-- Curved Spout (Left) -->
+    <path d="M -78 15 C -175 -15, -215 -115, -245 -145 C -195 -135, -145 -65, -62 -55 Z" fill="#F3B73B"/>
+    <!-- Sculpted Geometric Pot Body -->
+    <path d="M -52 -118 L 52 -118 L 88 28 C 102 108, 68 175, 0 175 C -68 175, -102 108, -88 28 Z" fill="#F3B73B"/>
+    <rect x="-78" y="25" width="156" height="32" fill="#D95A3A"/>
+    <!-- Lid & Finial -->
+    <path d="M -62 -118 A 62 62 0 0 1 62 -118 Z" fill="#17243D"/>
+    <polygon points="0,-245 -18,-178 18,-178" fill="#F3B73B"/>
+    <!-- Base Foot -->
+    <rect x="-72" y="175" width="144" height="28" rx="10" fill="#17243D"/>
+    <!-- Accompanying Small Finjan Cup (Left Bottom) -->
+    <path d="M -235 95 L -145 95 L -158 195 L -222 195 Z" fill="#1B7564"/>
+    <rect x="-235" y="128" width="90" height="18" fill="#F6EFE0"/>
+  </g>
+    
+  <g id="ram_6_islamic_arched_window" transform="translate(2440, 1480)">
+    <path d="M -205 235 L -205 -45 C -205 -185, -95 -245, 0 -245 C 95 -245, 205 -185, 205 -45 L 205 235 Z" fill="#D95A3A"/>
+    <path d="M -165 205 L -165 -38 C -165 -148, -78 -198, 0 -198 C 78 -198, 165 -148, 165 -38 L 165 205 Z" fill="#17243D"/>
+    <g transform="translate(-18,-45) rotate(-18)">
+    <path d="M 28.7 -77.1 A 82 82 0 1 0 28.7 77.1 A 64.0 64.0 0 1 1 28.7 -77.1 Z" fill="#F3B73B"/>
+  </g>
+    <path d="M 72 -124 Q 72 -100 104 -92 Q 72 -84 72 -60 Q 72 -84 40 -92 Q 72 -100 72 -124 Z" fill="#F6EFE0"/>
+    <!-- Bottom Geometric Mashrabiya Lattice -->
+    <rect x="-165" y="95" width="330" height="110" fill="#1B7564"/>
+    <g transform="translate(-85,150)">
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F3B73B"/>
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F3B73B" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="11.8" fill="#17243D"/>
+  </g>
+    <g transform="translate(0,150)">
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F6EFE0"/>
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F6EFE0" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="11.8" fill="#17243D"/>
+  </g>
+    <g transform="translate(85,150)">
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F3B73B"/>
+    <rect x="-19.8" y="-19.8" width="39.6" height="39.6" fill="#F3B73B" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="11.8" fill="#17243D"/>
+  </g>
+  </g>
+  </g>
+</svg>

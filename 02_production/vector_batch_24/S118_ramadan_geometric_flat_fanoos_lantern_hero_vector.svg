@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="ramadan_bauhaus_flat_fanoos_hero">
+    <!-- Radiating Geometric Flat Light Rays Behind Lantern -->
+    <g id="flat_light_rays" transform="translate(1500, 1045)">
+      <rect x="-565" y="-14" width="165" height="28" rx="14" fill="#F3B73B"/>
+      <rect x="400" y="-14" width="165" height="28" rx="14" fill="#F3B73B"/>
+      <rect x="-525" y="-14" width="135" height="28" rx="14" fill="#D95A3A" transform="rotate(28)"/>
+      <rect x="390" y="-14" width="135" height="28" rx="14" fill="#D95A3A" transform="rotate(28)"/>
+      <rect x="-525" y="-14" width="135" height="28" rx="14" fill="#49A38F" transform="rotate(-28)"/>
+      <rect x="390" y="-14" width="135" height="28" rx="14" fill="#49A38F" transform="rotate(-28)"/>
+      <path d="M -465 -427 Q -465 -380.5 -403 -365 Q -465 -349.5 -465 -303 Q -465 -349.5 -527 -365 Q -465 -380.5 -465 -427 Z" fill="#F3B73B"/>
+      <path d="M 465 -427 Q 465 -380.5 527 -365 Q 465 -349.5 465 -303 Q 465 -349.5 403 -365 Q 465 -380.5 465 -427 Z" fill="#F3B73B"/>
+      <circle cx="-485" cy="285" r="28" fill="#1B7564"/>
+      <circle cx="485" cy="285" r="28" fill="#1B7564"/>
+    </g>
+
+    <!-- Hanging Ring & Crown -->
+    <circle cx="1500" cy="265" r="68" fill="none" stroke="#17243D" stroke-width="26"/>
+    <circle cx="1500" cy="265" r="32" fill="#F3B73B"/>
+
+    <!-- Split Two-Tone Geometric Lantern Dome -->
+    <path d="M 1500 325 C 1325 365, 1215 485, 1215 625 L 1500 625 Z" fill="#D95A3A"/>
+    <path d="M 1500 325 C 1675 365, 1785 485, 1785 625 L 1500 625 Z" fill="#F3B73B"/>
+    <!-- Upper Architectural Collar -->
+    <rect x="1155" y="625" width="690" height="72" rx="18" fill="#17243D"/>
+    <rect x="1215" y="697" width="570" height="36" fill="#1B7564"/>
+
+    <!-- Tapered Geometric Lantern Chamber -->
+    <polygon points="1225,733 1775,733 1705,1415 1295,1415" fill="#17243D"/>
+    <!-- Glowing Flat Saffron & Cream Inner Arch Window -->
+    <path d="M 1315 1365 L 1315 945 C 1315 815, 1685 815, 1685 945 L 1685 1365 Z" fill="#F3B73B"/>
+    <path d="M 1395 1365 L 1395 1005 C 1395 915, 1605 915, 1605 1005 L 1605 1365 Z" fill="#F6EFE0"/>
+    <!-- Flat Geometric Candle Flame Inside -->
+    <path d="M 1500 1015 C 1548 1095, 1558 1175, 1500 1205 C 1442 1175, 1452 1095, 1500 1015 Z" fill="#D95A3A"/>
+    <path d="M 1500 1085 C 1524 1125, 1528 1165, 1500 1185 C 1472 1165, 1476 1125, 1500 1085 Z" fill="#F3B73B"/>
+    <rect x="1455" y="1215" width="90" height="150" fill="#1B7564"/>
+
+    <!-- Stepped Geometric Pedestal Base -->
+    <rect x="1235" y="1415" width="530" height="58" rx="14" fill="#1B7564"/>
+    <polygon points="1255,1473 1745,1473 1815,1635 1185,1635" fill="#17243D"/>
+    <rect x="1145" y="1635" width="710" height="62" rx="20" fill="#D95A3A"/>
+    <g transform="translate(1500,1554)">
+    <rect x="-29.7" y="-29.7" width="59.4" height="59.4" fill="#F3B73B"/>
+    <rect x="-29.7" y="-29.7" width="59.4" height="59.4" fill="#F3B73B" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="17.6" fill="#17243D"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="ramadan_geometric_flat_mosque_arch_hero">
+    <!-- Outer Architectural Pointed Arch Backdrop Card (Transparent outside!) -->
+    <path d="M 885 1745 L 885 835 C 885 465, 1175 245, 1500 245 C 1825 245, 2115 465, 2115 835 L 2115 1745 Z" fill="#17243D"/>
+    <!-- Inner Sand Arch Frame -->
+    <path d="M 955 1675 L 955 855 C 955 525, 1215 325, 1500 325 C 1785 325, 2045 525, 2045 855 L 2045 1675 Z" fill="#F6EFE0"/>
+
+    <!-- Geometric Night Sky Half-Circle behind Mosque -->
+    <path d="M 1035 1195 A 465 465 0 0 1 1965 1195 Z" fill="#17243D"/>
+    <!-- Saffron Sun/Moon Disc & Crescent -->
+    <circle cx="1500" cy="645" r="145" fill="#F3B73B"/>
+    <g transform="translate(1500,645) rotate(-18)">
+    <path d="M 33.6 -90.2 A 96 96 0 1 0 33.6 90.2 A 74.9 74.9 0 1 1 33.6 -90.2 Z" fill="#17243D"/>
+  </g>
+    <path d="M 1235 631 Q 1235 664 1279 675 Q 1235 686 1235 719 Q 1235 686 1191 675 Q 1235 664 1235 631 Z" fill="#F3B73B"/>
+    <path d="M 1765 631 Q 1765 664 1809 675 Q 1765 686 1765 719 Q 1765 686 1721 675 Q 1765 664 1765 631 Z" fill="#F3B73B"/>
+    <circle cx="1155" cy="845" r="18" fill="#49A38F"/>
+    <circle cx="1845" cy="845" r="18" fill="#49A38F"/>
+
+    <!-- Left & Right Geometric Flat Minarets -->
+    <g id="flat_minarets">
+      <!-- Left Minaret -->
+      <rect x="1085" y="965" width="96" height="535" fill="#D95A3A"/>
+      <rect x="1065" y="965" width="136" height="36" fill="#F3B73B"/>
+      <polygon points="1085,965 1133,815 1181,965" fill="#1B7564"/>
+      <circle cx="1133" cy="795" r="18" fill="#F3B73B"/>
+      <rect x="1115" y="1065" width="36" height="72" rx="18" fill="#F6EFE0"/>
+
+      <!-- Right Minaret -->
+      <rect x="1819" y="965" width="96" height="535" fill="#D95A3A"/>
+      <rect x="1799" y="965" width="136" height="36" fill="#F3B73B"/>
+      <polygon points="1819,965 1867,815 1915,965" fill="#1B7564"/>
+      <circle cx="1867" cy="795" r="18" fill="#F3B73B"/>
+      <rect x="1849" y="1065" width="36" height="72" rx="18" fill="#F6EFE0"/>
+    </g>
+
+    <!-- Central Two-Tone Bauhaus Mosque Dome -->
+    <g id="flat_central_dome">
+      <!-- Left Half Dome (Deep Teal) -->
+      <path d="M 1500 845 C 1345 895, 1245 1035, 1245 1195 L 1500 1195 Z" fill="#1B7564"/>
+      <!-- Right Half Dome (Light Teal) -->
+      <path d="M 1500 845 C 1655 895, 1755 1035, 1755 1195 L 1500 1195 Z" fill="#49A38F"/>
+      <!-- Spire Finial -->
+      <rect x="1492" y="755" width="16" height="95" fill="#F3B73B"/>
+      <circle cx="1500" cy="745" r="22" fill="#F3B73B"/>
+    </g>
+
+    <!-- Geometric Mosque Facade & Arched Portals -->
+    <g id="flat_mosque_facade">
+      <rect x="1205" y="1195" width="590" height="305" fill="#243A63"/>
+      <rect x="1185" y="1195" width="630" height="38" fill="#F3B73B"/>
+      <!-- Central Arch Portal -->
+      <path d="M 1412 1500 L 1412 1345 A 88 88 0 0 1 1588 1345 L 1588 1500 Z" fill="#F3B73B"/>
+      <path d="M 1445 1500 L 1445 1365 A 55 55 0 0 1 1555 1365 L 1555 1500 Z" fill="#17243D"/>
+      <!-- Flanking Arched Windows -->
+      <path d="M 1265 1445 L 1265 1345 A 45 45 0 0 1 1355 1345 L 1355 1445 Z" fill="#49A38F"/>
+      <path d="M 1645 1445 L 1645 1345 A 45 45 0 0 1 1735 1345 L 1735 1445 Z" fill="#49A38F"/>
+    </g>
+
+    <!-- Bottom Bauhaus Geometric Plinth Bar -->
+    <g id="flat_geometric_plinth">
+      <rect x="1035" y="1500" width="930" height="105" fill="#D95A3A"/>
+      <rect x="1035" y="1500" width="310" height="105" fill="#1B7564"/>
+      <rect x="1655" y="1500" width="310" height="105" fill="#1B7564"/>
+      <g transform="translate(1500,1552)">
+    <rect x="-24.0" y="-24.0" width="48.1" height="48.1" fill="#F3B73B"/>
+    <rect x="-24.0" y="-24.0" width="48.1" height="48.1" fill="#F3B73B" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="14.3" fill="#17243D"/>
+  </g>
+      <circle cx="1190" cy="1552" r="24" fill="#F3B73B"/>
+      <circle cx="1810" cy="1552" r="24" fill="#F3B73B"/>
+    </g>
+  </g>
+</svg>

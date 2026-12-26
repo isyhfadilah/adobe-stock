@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <pattern id="ramadanFlatGeometricTile" x="0" y="0" width="500" height="500" patternUnits="userSpaceOnUse">
+      
+    <rect x="0" y="0" width="500" height="500" fill="#17243D"/>
+    <!-- Subtle Geometric Ogee Arch Grid -->
+    <path d="M 0 250 A 250 250 0 0 1 500 250" fill="none" stroke="#243A63" stroke-width="6"/>
+    <path d="M 0 500 A 250 250 0 0 1 250 250 A 250 250 0 0 1 500 500" fill="none" stroke="#243A63" stroke-width="6"/>
+
+    <!-- Center Modern Geometric Mosque Arch Motif (250, 250) -->
+    <path d="M 175 345 L 175 235 A 75 75 0 0 1 325 235 L 325 345 Z" fill="#1B7564"/>
+    <path d="M 205 345 L 205 255 A 45 45 0 0 1 295 255 L 295 345 Z" fill="#F6EFE0"/>
+    <circle cx="250" cy="255" r="22" fill="#D95A3A"/>
+    <rect x="165" y="345" width="170" height="20" fill="#F3B73B"/>
+
+    <!-- Wrapped Corner 8-Point Rub el Hizb Stars (exact 4-corner wrap) -->
+    <g transform="translate(0,0)">
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A"/>
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(500,0)">
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A"/>
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(0,500)">
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A"/>
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(500,500)">
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A"/>
+    <rect x="-39.6" y="-39.6" width="79.2" height="79.2" fill="#D95A3A" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F3B73B"/>
+  </g>
+
+    <!-- Wrapped Edge-Midpoint Saffron Crescents -->
+    <g transform="translate(250,0) rotate(-22)">
+    <path d="M 16.8 -45.1 A 48 48 0 1 0 16.8 45.1 A 37.4 37.4 0 1 1 16.8 -45.1 Z" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(250,500) rotate(-22)">
+    <path d="M 16.8 -45.1 A 48 48 0 1 0 16.8 45.1 A 37.4 37.4 0 1 1 16.8 -45.1 Z" fill="#F3B73B"/>
+  </g>
+    <g transform="translate(0,250) rotate(22)">
+    <path d="M 16.8 -45.1 A 48 48 0 1 0 16.8 45.1 A 37.4 37.4 0 1 1 16.8 -45.1 Z" fill="#49A38F"/>
+  </g>
+    <g transform="translate(500,250) rotate(22)">
+    <path d="M 16.8 -45.1 A 48 48 0 1 0 16.8 45.1 A 37.4 37.4 0 1 1 16.8 -45.1 Z" fill="#49A38F"/>
+  </g>
+
+    <!-- Diagonal Geometric Stars & Sand Dots -->
+    <path d="M 125 97 Q 125 118 153 125 Q 125 132 125 153 Q 125 132 97 125 Q 125 118 125 97 Z" fill="#F3B73B"/>
+    <path d="M 375 97 Q 375 118 403 125 Q 375 132 375 153 Q 375 132 347 125 Q 375 118 375 97 Z" fill="#F3B73B"/>
+    <path d="M 125 347 Q 125 368 153 375 Q 125 382 125 403 Q 125 382 97 375 Q 125 368 125 347 Z" fill="#F6EFE0"/>
+    <path d="M 375 347 Q 375 368 403 375 Q 375 382 375 403 Q 375 382 347 375 Q 375 368 375 347 Z" fill="#F6EFE0"/>
+    <circle cx="125" cy="250" r="10" fill="#D95A3A"/>
+    <circle cx="375" cy="250" r="10" fill="#D95A3A"/>
+    <circle cx="250" cy="115" r="10" fill="#49A38F"/>
+    <circle cx="250" cy="415" r="10" fill="#49A38F"/>
+  
+    </pattern>
+  </defs>
+
+  <g id="ramadan_geometric_flat_seamless_pattern">
+    <rect x="0" y="0" width="3000" height="2000" fill="url(#ramadanFlatGeometricTile)"/>
+  </g>
+</svg>
