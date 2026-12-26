@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="balloonGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7D4"/>
+      <stop offset="28%" stop-color="#F6CE68"/>
+      <stop offset="65%" stop-color="#D4972A"/>
+      <stop offset="100%" stop-color="#8C5B10"/>
+    </linearGradient>
+    <linearGradient id="balloonRose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEAE2"/>
+      <stop offset="32%" stop-color="#EBA990"/>
+      <stop offset="68%" stop-color="#C67458"/>
+      <stop offset="100%" stop-color="#85422D"/>
+    </linearGradient>
+  </defs>
+
+  <g id="foil_balloons_2027_hero">
+    <!-- Floating Celebratory Stars & Confetti Dots -->
+    <g id="floating_confetti">
+      <path d="M 520 424 Q 520 466.56 576 480 Q 520 493.44 520 536 Q 520 493.44 464 480 Q 520 466.56 520 424 Z" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 2480 404 Q 2480 446.56 2536 460 Q 2480 473.44 2480 516 Q 2480 473.44 2424 460 Q 2480 446.56 2480 404 Z" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 1185 303 Q 1185 334.92 1227 345 Q 1185 355.08 1185 387 Q 1185 355.08 1143 345 Q 1185 334.92 1185 303 Z" fill="url(#balloonRose)" stroke="#2A1B10" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 1835 319 Q 1835 353.96 1881 365 Q 1835 376.04 1835 411 Q 1835 376.04 1789 365 Q 1835 353.96 1835 319 Z" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 665 1307 Q 665 1335.88 703 1345 Q 665 1354.12 665 1383 Q 665 1354.12 627 1345 Q 665 1335.88 665 1307 Z" fill="url(#balloonRose)" stroke="#2A1B10" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 2345 1287 Q 2345 1315.88 2383 1325 Q 2345 1334.12 2345 1363 Q 2345 1334.12 2307 1325 Q 2345 1315.88 2345 1287 Z" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="885" cy="415" r="18" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="4.5"/>
+      <circle cx="1505" cy="315" r="15" fill="url(#balloonRose)" stroke="#2A1B10" stroke-width="4.5"/>
+      <circle cx="2125" cy="425" r="18" fill="url(#balloonRose)" stroke="#2A1B10" stroke-width="4.5"/>
+      <circle cx="1015" cy="1445" r="15" fill="url(#balloonGold)" stroke="#2A1B10" stroke-width="4.5"/>
+      <circle cx="1985" cy="1435" r="16" fill="url(#balloonRose)" stroke="#2A1B10" stroke-width="4.5"/>
+    </g>
+
+    <!-- 4 Sculpted Metallic Foil Number Balloons: 2 - 0 - 2 - 7 -->
+    <g id="metallic_number_balloons">
+      <g transform="translate(805,895) rotate(-9)">
+      <!-- Dangling Curly String -->
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#2A1B10" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#DFB14B" stroke-width="5" stroke-linecap="round"/>
+      <!-- Inflated Balloon Knot Tab at bottom -->
+      <polygon points="0,262 -22,294 22,294" fill="#E5B248" stroke="#2A1B10" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Inflated Foil Numeral Silhouette -->
+      <g transform="scale(5.4)">
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-34.0, -50)" fill="none" stroke="#2A1B10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-34.0, -50)" fill="none" stroke="url(#balloonGold)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Soft Inner Crease Shadow -->
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-32.6, -48.6)" fill="none" stroke="#8C5B10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+        <!-- Glossy Inflated Mylar Specular Highlight -->
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-36.6, -52.6)" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      </g>
+    </g>
+      <g transform="translate(1275,835) rotate(6)">
+      <!-- Dangling Curly String -->
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#2A1B10" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#D88D72" stroke-width="5" stroke-linecap="round"/>
+      <!-- Inflated Balloon Knot Tab at bottom -->
+      <polygon points="0,262 -22,294 22,294" fill="#DA8D72" stroke="#2A1B10" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Inflated Foil Numeral Silhouette -->
+      <g transform="scale(5.4)">
+        <path d="M 36 4 C 14 4, 6 24, 6 50 C 6 76, 14 96, 36 96 C 58 96, 66 76, 66 50 C 66 24, 58 4, 36 4 Z" transform="translate(-36.0, -50)" fill="none" stroke="#2A1B10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 36 4 C 14 4, 6 24, 6 50 C 6 76, 14 96, 36 96 C 58 96, 66 76, 66 50 C 66 24, 58 4, 36 4 Z" transform="translate(-36.0, -50)" fill="none" stroke="url(#balloonRose)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Soft Inner Crease Shadow -->
+        <path d="M 36 4 C 14 4, 6 24, 6 50 C 6 76, 14 96, 36 96 C 58 96, 66 76, 66 50 C 66 24, 58 4, 36 4 Z" transform="translate(-34.6, -48.6)" fill="none" stroke="#8C5B10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+        <!-- Glossy Inflated Mylar Specular Highlight -->
+        <path d="M 36 4 C 14 4, 6 24, 6 50 C 6 76, 14 96, 36 96 C 58 96, 66 76, 66 50 C 66 24, 58 4, 36 4 Z" transform="translate(-38.6, -52.6)" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      </g>
+    </g>
+      <g transform="translate(1735,885) rotate(-6)">
+      <!-- Dangling Curly String -->
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#2A1B10" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#DFB14B" stroke-width="5" stroke-linecap="round"/>
+      <!-- Inflated Balloon Knot Tab at bottom -->
+      <polygon points="0,262 -22,294 22,294" fill="#E5B248" stroke="#2A1B10" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Inflated Foil Numeral Silhouette -->
+      <g transform="scale(5.4)">
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-34.0, -50)" fill="none" stroke="#2A1B10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-34.0, -50)" fill="none" stroke="url(#balloonGold)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Soft Inner Crease Shadow -->
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-32.6, -48.6)" fill="none" stroke="#8C5B10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+        <!-- Glossy Inflated Mylar Specular Highlight -->
+        <path d="M 8 28 C 8 10, 22 4, 36 4 C 52 4, 62 14, 62 28 C 62 44, 48 54, 28 70 L 6 96 L 64 96" transform="translate(-36.6, -52.6)" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      </g>
+    </g>
+      <g transform="translate(2195,835) rotate(9)">
+      <!-- Dangling Curly String -->
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#2A1B10" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 285 C -38 365, 42 435, -18 525 C -52 575, 18 625, -8 675" fill="none" stroke="#D88D72" stroke-width="5" stroke-linecap="round"/>
+      <!-- Inflated Balloon Knot Tab at bottom -->
+      <polygon points="0,262 -22,294 22,294" fill="#DA8D72" stroke="#2A1B10" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Inflated Foil Numeral Silhouette -->
+      <g transform="scale(5.4)">
+        <path d="M 6 4 L 62 4 L 26 96" transform="translate(-33.0, -50)" fill="none" stroke="#2A1B10" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 6 4 L 62 4 L 26 96" transform="translate(-33.0, -50)" fill="none" stroke="url(#balloonRose)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Soft Inner Crease Shadow -->
+        <path d="M 6 4 L 62 4 L 26 96" transform="translate(-31.6, -48.6)" fill="none" stroke="#8C5B10" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+        <!-- Glossy Inflated Mylar Specular Highlight -->
+        <path d="M 6 4 L 62 4 L 26 96" transform="translate(-35.6, -52.6)" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      </g>
+    </g>
+    </g>
+  </g>
+</svg>
