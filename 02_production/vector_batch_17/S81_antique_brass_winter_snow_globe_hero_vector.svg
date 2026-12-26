@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <radialGradient id="alpineSky" cx="42%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#B9D9F2"/>
+      <stop offset="48%" stop-color="#5A89B8"/>
+      <stop offset="86%" stop-color="#27476E"/>
+      <stop offset="100%" stop-color="#172D4A"/>
+    </radialGradient>
+    <linearGradient id="walnutBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A2315"/>
+      <stop offset="28%" stop-color="#7B3E25"/>
+      <stop offset="56%" stop-color="#5B2C19"/>
+      <stop offset="82%" stop-color="#87462B"/>
+      <stop offset="100%" stop-color="#3A1A0E"/>
+    </linearGradient>
+    <linearGradient id="brassMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6B19"/>
+      <stop offset="26%" stop-color="#F7DF95"/>
+      <stop offset="54%" stop-color="#D49E34"/>
+      <stop offset="80%" stop-color="#FAE6A6"/>
+      <stop offset="100%" stop-color="#855812"/>
+    </linearGradient>
+    <linearGradient id="snowDrift" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#E6F0F8"/>
+      <stop offset="100%" stop-color="#C2D5E6"/>
+    </linearGradient>
+    <linearGradient id="cabinWood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9C5B35"/>
+      <stop offset="58%" stop-color="#753E21"/>
+      <stop offset="100%" stop-color="#4D2612"/>
+    </linearGradient>
+    <radialGradient id="windowGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#FFFCE0"/>
+      <stop offset="55%" stop-color="#FFD468"/>
+      <stop offset="100%" stop-color="#E08B28"/>
+    </radialGradient>
+    <clipPath id="globeClip">
+      <circle cx="1500" cy="795" r="548"/>
+    </clipPath>
+  </defs>
+
+  <g id="antique_brass_winter_snow_globe_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1728" rx="455" ry="52" fill="#1F1714" opacity="0.16"/>
+
+    <!-- Crystal Glass Sphere Interior (Clipped) -->
+    <g id="snow_globe_sphere">
+      <circle cx="1500" cy="795" r="564" fill="url(#alpineSky)" stroke="#1F1714" stroke-width="11"/>
+      <g clip-path="url(#globeClip)">
+        <!-- Distant Snow-Capped Alpine Mountain Peaks -->
+        <polygon points="940,1080 1240,685 1545,1080" fill="#3B628F" stroke="#1F1714" stroke-width="6" stroke-linejoin="round"/>
+        <polygon points="1240,685 1148,808 1212,785 1248,822 1288,788 1332,808" fill="#E8F3FB"/>
+        <polygon points="1410,1080 1725,650 2060,1080" fill="#2E517A" stroke="#1F1714" stroke-width="6" stroke-linejoin="round"/>
+        <polygon points="1725,650 1625,786 1686,764 1732,804 1776,766 1825,786" fill="#E8F3FB"/>
+
+        <!-- Glowing Winter Crescent Moon & Stars -->
+        <path d="M 1665 445 C 1618 455, 1595 505, 1615 548 C 1635 588, 1686 602, 1724 578 C 1686 575, 1656 544, 1656 504 C 1656 478, 1658 458, 1665 445 Z" fill="#FFF3BD"/>
+        <circle cx="1320" cy="435" r="7" fill="#FFF3BD"/>
+        <circle cx="1455" cy="390" r="9" fill="#FFF3BD"/>
+
+        <!-- Back Snow Hills -->
+        <path d="M 920 1055 Q 1240 945 1545 1025 Q 1785 955 2080 1045 L 2080 1380 L 920 1380 Z" fill="url(#snowDrift)" stroke="#1F1714" stroke-width="6"/>
+
+        <!-- Evergreen Alpine Pines -->
+        <g transform="translate(1195,1048) scale(0.92)">
+      <rect x="-14" y="0" width="28" height="44" fill="#542B17" stroke="#1F1714" stroke-width="5"/>
+      <polygon points="0,-168 -86,-42 86,-42" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-232 -70,-112 70,-112" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-288 -50,-182 50,-182" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Snow caps on branches -->
+      <path d="M 0 -288 L -28 -228 Q 0 -216 28 -228 Z" fill="#FFFFFF"/>
+      <path d="M -52 -142 Q 0 -128 52 -142 L 62 -124 Q 0 -110 -62 -124 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+        <g transform="translate(1305,1015) scale(0.72)">
+      <rect x="-14" y="0" width="28" height="44" fill="#542B17" stroke="#1F1714" stroke-width="5"/>
+      <polygon points="0,-168 -86,-42 86,-42" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-232 -70,-112 70,-112" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-288 -50,-182 50,-182" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Snow caps on branches -->
+      <path d="M 0 -288 L -28 -228 Q 0 -216 28 -228 Z" fill="#FFFFFF"/>
+      <path d="M -52 -142 Q 0 -128 52 -142 L 62 -124 Q 0 -110 -62 -124 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+        <g transform="translate(1795,1042) scale(0.95)">
+      <rect x="-14" y="0" width="28" height="44" fill="#542B17" stroke="#1F1714" stroke-width="5"/>
+      <polygon points="0,-168 -86,-42 86,-42" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-232 -70,-112 70,-112" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-288 -50,-182 50,-182" fill="#1A4B38" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Snow caps on branches -->
+      <path d="M 0 -288 L -28 -228 Q 0 -216 28 -228 Z" fill="#FFFFFF"/>
+      <path d="M -52 -142 Q 0 -128 52 -142 L 62 -124 Q 0 -110 -62 -124 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+        <g transform="translate(1692,1012) scale(0.68)">
+      <rect x="-14" y="0" width="28" height="44" fill="#542B17" stroke="#1F1714" stroke-width="5"/>
+      <polygon points="0,-168 -86,-42 86,-42" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-232 -70,-112 70,-112" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="0,-288 -50,-182 50,-182" fill="#245F47" stroke="#1F1714" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Snow caps on branches -->
+      <path d="M 0 -288 L -28 -228 Q 0 -216 28 -228 Z" fill="#FFFFFF"/>
+      <path d="M -52 -142 Q 0 -128 52 -142 L 62 -124 Q 0 -110 -62 -124 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+
+        <!-- Cozy Alpine Timber Cabin -->
+        <g id="alpine_cabin" transform="translate(1500, 965)">
+          <!-- Stone Chimney & Puff of Smoke -->
+          <rect x="74" y="-168" width="46" height="96" rx="5" fill="#7D6B62" stroke="#1F1714" stroke-width="6.5"/>
+          <circle cx="98" cy="-196" r="16" fill="#FFFFFF" opacity="0.72"/>
+          <circle cx="114" cy="-226" r="22" fill="#FFFFFF" opacity="0.58"/>
+          <!-- Timber Walls -->
+          <path d="M -148 -18 L 0 -142 L 148 -18 L 148 135 L -148 135 Z" fill="url(#cabinWood)" stroke="#1F1714" stroke-width="8" stroke-linejoin="round"/>
+          <!-- Timber Log Seams -->
+          <line x1="-142" y1="22" x2="142" y2="22" stroke="#1F1714" stroke-width="4" opacity="0.45"/>
+          <line x1="-142" y1="62" x2="142" y2="62" stroke="#1F1714" stroke-width="4" opacity="0.45"/>
+          <line x1="-142" y1="102" x2="142" y2="102" stroke="#1F1714" stroke-width="4" opacity="0.45"/>
+          <!-- Thick Snow-Covered Pitched Roof -->
+          <path d="M -184 2 L 0 -164 L 184 2 L 160 28 L 0 -116 L -160 28 Z" fill="#FFFFFF" stroke="#1F1714" stroke-width="8" stroke-linejoin="round"/>
+          <!-- Glowing Warm Windows & Arched Door -->
+          <path d="M -36 135 L -36 48 A 36 36 0 0 1 36 48 L 36 135 Z" fill="#4A2112" stroke="#1F1714" stroke-width="6.5"/>
+          <circle cx="18" cy="96" r="5" fill="#F2C864"/>
+          <rect x="-118" y="28" width="54" height="58" rx="8" fill="url(#windowGlow)" stroke="#1F1714" stroke-width="6"/>
+          <rect x="64" y="28" width="54" height="58" rx="8" fill="url(#windowGlow)" stroke="#1F1714" stroke-width="6"/>
+          <path d="M -91 28 L -91 86 M -118 57 L -64 57 M 91 28 L 91 86 M 64 57 L 118 57" stroke="#1F1714" stroke-width="4.5"/>
+          <!-- Attic Warm Round Window -->
+          <circle cx="0" cy="-64" r="24" fill="url(#windowGlow)" stroke="#1F1714" stroke-width="5.5"/>
+        </g>
+
+        <!-- Foreground Snow Drift Bank -->
+        <path d="M 920 1105 Q 1245 1042 1500 1108 Q 1755 1048 2080 1105 L 2080 1390 L 920 1390 Z" fill="url(#snowDrift)" stroke="#1F1714" stroke-width="6"/>
+
+        <!-- Falling Snowflakes -->
+        <circle cx="1180" cy="520" r="10" fill="#FFFFFF" opacity="0.88"/><circle cx="1260" cy="420" r="13" fill="#FFFFFF" opacity="0.88"/><circle cx="1370" cy="355" r="9" fill="#FFFFFF" opacity="0.88"/><circle cx="1510" cy="330" r="12" fill="#FFFFFF" opacity="0.88"/><circle cx="1645" cy="375" r="11" fill="#FFFFFF" opacity="0.88"/><circle cx="1765" cy="465" r="13" fill="#FFFFFF" opacity="0.88"/><circle cx="1845" cy="585" r="9" fill="#FFFFFF" opacity="0.88"/><circle cx="1115" cy="655" r="11" fill="#FFFFFF" opacity="0.88"/><circle cx="1225" cy="605" r="8" fill="#FFFFFF" opacity="0.88"/><circle cx="1340" cy="520" r="10" fill="#FFFFFF" opacity="0.88"/><circle cx="1465" cy="455" r="14" fill="#FFFFFF" opacity="0.88"/><circle cx="1595" cy="505" r="9" fill="#FFFFFF" opacity="0.88"/><circle cx="1710" cy="595" r="12" fill="#FFFFFF" opacity="0.88"/><circle cx="1820" cy="710" r="10" fill="#FFFFFF" opacity="0.88"/><circle cx="1085" cy="800" r="8" fill="#FFFFFF" opacity="0.88"/><circle cx="1290" cy="720" r="7" fill="#FFFFFF" opacity="0.88"/><circle cx="1655" cy="700" r="8" fill="#FFFFFF" opacity="0.88"/><circle cx="1415" cy="585" r="8" fill="#FFFFFF" opacity="0.88"/><circle cx="1555" cy="410" r="7" fill="#FFFFFF" opacity="0.88"/><circle cx="1780" cy="620" r="7" fill="#FFFFFF" opacity="0.88"/>
+
+        <!-- Optical Crystal Glass Specular Reflections (Top-Left 315° Key Light) -->
+        <path d="M 1032 695 C 1068 485, 1218 338, 1418 292 C 1272 365, 1142 508, 1088 712 Z" fill="#FFFFFF" opacity="0.46"/>
+        <ellipse cx="1152" cy="495" rx="34" ry="82" fill="#FFFFFF" opacity="0.52" transform="rotate(38 1152 495)"/>
+        <path d="M 1938 945 C 1898 1118, 1765 1235, 1605 1285" fill="none" stroke="#D8ECFA" stroke-width="14" stroke-linecap="round" opacity="0.38"/>
+      </g>
+
+      <!-- Crisp Outer Crystal Glass Contour -->
+      <circle cx="1500" cy="795" r="564" fill="none" stroke="#1F1714" stroke-width="11"/>
+    </g>
+
+    <!-- Carved Walnut & Brushed Brass Pedestal Base -->
+    <g id="walnut_brass_pedestal">
+      <!-- Upper Brass Collar Ring -->
+      <path d="M 1138 1238 L 1862 1238 L 1892 1315 L 1108 1315 Z" fill="url(#brassMetal)" stroke="#1F1714" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Carved Walnut Curved Plinth Body -->
+      <path d="M 1118 1315 L 1882 1315 C 1898 1435, 1935 1525, 1968 1618 L 1032 1618 C 1065 1525, 1102 1435, 1118 1315 Z" fill="url(#walnutBase)" stroke="#1F1714" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Lower Brass Foot Molding -->
+      <rect x="1008" y="1615" width="984" height="58" rx="18" fill="url(#brassMetal)" stroke="#1F1714" stroke-width="10"/>
+      <rect x="1048" y="1673" width="904" height="32" rx="10" fill="url(#walnutBase)" stroke="#1F1714" stroke-width="9"/>
+
+      <!-- Blank Engraved Brass Plaque on Front of Base (Zero text — ready for buyer logo/year!) -->
+      <path d="M 1315 1396 L 1685 1396 C 1705 1396, 1720 1412, 1720 1432 L 1720 1512 C 1720 1532, 1705 1548, 1685 1548 L 1315 1548 C 1295 1548, 1280 1532, 1280 1512 L 1280 1432 C 1280 1412, 1295 1396, 1315 1396 Z" fill="url(#brassMetal)" stroke="#1F1714" stroke-width="8"/>
+      <rect x="1300" y="1414" width="400" height="116" rx="16" fill="none" stroke="#855812" stroke-width="4"/>
+      <circle cx="1316" cy="1472" r="7" fill="#1F1714"/>
+      <circle cx="1684" cy="1472" r="7" fill="#1F1714"/>
+    </g>
+  </g>
+</svg>

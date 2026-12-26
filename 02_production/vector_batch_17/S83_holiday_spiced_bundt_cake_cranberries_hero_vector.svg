@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="cakeSpice" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B3E1C"/>
+      <stop offset="28%" stop-color="#BC6F3A"/>
+      <stop offset="56%" stop-color="#A65A2B"/>
+      <stop offset="82%" stop-color="#C87C44"/>
+      <stop offset="100%" stop-color="#6B3416"/>
+    </linearGradient>
+    <linearGradient id="cakeRidgeShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B3214" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#3E1B0A" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="vanillaGlaze" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#FDF8EE"/>
+      <stop offset="100%" stop-color="#EBDCBF"/>
+    </linearGradient>
+    <linearGradient id="ceramicStand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4C5AE"/>
+      <stop offset="32%" stop-color="#FAF4E8"/>
+      <stop offset="68%" stop-color="#E7DAC5"/>
+      <stop offset="100%" stop-color="#B9A68B"/>
+    </linearGradient>
+    <radialGradient id="cranberryGrad" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#E85A6C"/>
+      <stop offset="50%" stop-color="#A61D33"/>
+      <stop offset="100%" stop-color="#630E1C"/>
+    </radialGradient>
+  </defs>
+
+  <g id="holiday_spiced_bundt_cake_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1725" rx="465" ry="56" fill="#281811" opacity="0.15"/>
+
+    <!-- Artisanal Ceramic Pedestal Cake Stand -->
+    <g id="ceramic_cake_stand">
+      <!-- Pedestal Foot -->
+      <path d="M 1225 1662 C 1275 1612, 1385 1575, 1418 1442 L 1582 1442 C 1615 1575, 1725 1612, 1775 1662 C 1775 1692, 1652 1712, 1500 1712 C 1348 1712, 1225 1692, 1225 1662 Z" fill="url(#ceramicStand)" stroke="#281811" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Pedestal Gold Collar Ring -->
+      <ellipse cx="1500" cy="1478" rx="92" ry="22" fill="#E2B95B" stroke="#281811" stroke-width="7"/>
+      <!-- Wide Scalloped Platter Rim -->
+      <path d="M 928 1318 L 928 1368 A 572 118 0 0 0 2072 1368 L 2072 1318 Z" fill="url(#ceramicStand)" stroke="#281811" stroke-width="10" stroke-linejoin="round"/>
+      <ellipse cx="1500" cy="1318" rx="572" ry="118" fill="#FAF4E8" stroke="#281811" stroke-width="10"/>
+      <ellipse cx="1500" cy="1318" rx="526" ry="96" fill="none" stroke="#D7AA48" stroke-width="5"/>
+    </g>
+
+    <!-- Sculpted Fluted Spiced Bundt Cake Body -->
+    <g id="spiced_bundt_cake_body">
+      <!-- Main Rounded Dome Silhouette -->
+      <path d="M 1022 1265 C 1012 965, 1118 688, 1298 632 C 1372 608, 1628 608, 1702 632 C 1882 688, 1988 965, 1978 1265 C 1974 1348, 1765 1396, 1500 1396 C 1235 1396, 1026 1348, 1022 1265 Z" fill="url(#cakeSpice)" stroke="#281811" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Fluted Bundt Ridges (giving authentic sculpted bakeware dimension) -->
+      <path d="M 1142 745 C 1098 945, 1096 1145, 1116 1325" fill="none" stroke="#281811" stroke-width="7" stroke-linecap="round" opacity="0.62"/>
+      <path d="M 1272 678 C 1244 912, 1242 1145, 1258 1362" fill="none" stroke="#281811" stroke-width="7.5" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 1422 652 C 1412 905, 1412 1152, 1422 1384" fill="none" stroke="#281811" stroke-width="7.5" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 1578 652 C 1588 905, 1588 1152, 1578 1384" fill="none" stroke="#281811" stroke-width="7.5" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 1728 678 C 1756 912, 1758 1145, 1742 1362" fill="none" stroke="#281811" stroke-width="7.5" stroke-linecap="round" opacity="0.65"/>
+      <path d="M 1858 745 C 1902 945, 1904 1145, 1884 1325" fill="none" stroke="#281811" stroke-width="7" stroke-linecap="round" opacity="0.62"/>
+
+      <!-- Warm Ridge Highlights -->
+      <path d="M 1192 730 C 1164 925, 1162 1125, 1178 1320" fill="none" stroke="#E29B62" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+      <path d="M 1345 685 C 1332 905, 1332 1135, 1342 1355" fill="none" stroke="#E29B62" stroke-width="10" stroke-linecap="round" opacity="0.48"/>
+
+      <!-- Bundt Center Cavity -->
+      <ellipse cx="1500" cy="656" rx="116" ry="38" fill="#5D2B12" stroke="#281811" stroke-width="8"/>
+
+      <!-- Luscious Dripping Ivory Vanilla Glaze -->
+      <path d="M 1158 722 C 1228 612, 1358 588, 1500 588 C 1642 588, 1772 612, 1842 722 C 1898 808, 1922 938, 1885 955 C 1848 972, 1835 855, 1796 862 C 1758 868, 1778 1068, 1732 1078 C 1686 1088, 1682 918, 1638 925 C 1594 932, 1605 1135, 1554 1142 C 1504 1148, 1508 942, 1462 942 C 1416 942, 1418 1098, 1372 1092 C 1326 1086, 1338 898, 1292 895 C 1246 892, 1255 1035, 1208 1028 C 1162 1022, 1185 848, 1146 842 C 1108 836, 1098 912, 1074 888 C 1052 865, 1096 792, 1158 722 Z" fill="url(#vanillaGlaze)" stroke="#281811" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Center Donut Glaze Opening -->
+      <ellipse cx="1500" cy="662" rx="94" ry="30" fill="#6D3417" stroke="#281811" stroke-width="7"/>
+      <!-- Glaze Specular Shine -->
+      <path d="M 1225 695 C 1285 638, 1375 618, 1475 616" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.92"/>
+      <path d="M 1548 965 L 1552 1095" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 1368 952 L 1372 1048" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+    </g>
+
+    <!-- Crown Garnish: Fresh Rosemary Sprigs & Glossy Ruby Cranberries -->
+    <g id="rosemary_and_cranberries_crown">
+      <g transform="translate(1365,655) rotate(-66)"><path d="M 0 0 Q 8 -127.5 0 -255" fill="none" stroke="#281811" stroke-width="9" stroke-linecap="round"/><path d="M 0 0 Q 8 -127.5 0 -255" fill="none" stroke="#3B7053" stroke-width="4.5" stroke-linecap="round"/><path d="M 0 -29.0 Q -30.0 -41.0 -49.9 -61.0 Q -20.0 -57.0 0 -37.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -29.0 Q 30.0 -41.0 49.9 -61.0 Q 20.0 -57.0 0 -37.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -58.0 Q -28.7 -70.0 -47.9 -90.0 Q -19.1 -86.0 0 -66.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -58.0 Q 28.7 -70.0 47.9 -90.0 Q 19.1 -86.0 0 -66.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -86.9 Q -27.5 -98.9 -45.8 -118.9 Q -18.3 -114.9 0 -94.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -86.9 Q 27.5 -98.9 45.8 -118.9 Q 18.3 -114.9 0 -94.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -115.9 Q -26.2 -127.9 -43.7 -147.9 Q -17.5 -143.9 0 -123.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -115.9 Q 26.2 -127.9 43.7 -147.9 Q 17.5 -143.9 0 -123.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -144.9 Q -25.0 -156.9 -41.7 -176.9 Q -16.7 -172.9 0 -152.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -144.9 Q 25.0 -156.9 41.7 -176.9 Q 16.7 -172.9 0 -152.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -173.9 Q -23.8 -185.9 -39.6 -205.9 Q -15.8 -201.9 0 -181.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -173.9 Q 23.8 -185.9 39.6 -205.9 Q 15.8 -201.9 0 -181.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -202.8 Q -22.5 -214.8 -37.5 -234.8 Q -15.0 -230.8 0 -210.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -202.8 Q 22.5 -214.8 37.5 -234.8 Q 15.0 -230.8 0 -210.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -231.8 Q -21.3 -243.8 -35.5 -263.8 Q -14.2 -259.8 0 -239.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -231.8 Q 21.3 -243.8 35.5 -263.8 Q 14.2 -259.8 0 -239.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/></g>
+      <g transform="translate(1635,655) rotate(66)"><path d="M 0 0 Q 8 -127.5 0 -255" fill="none" stroke="#281811" stroke-width="9" stroke-linecap="round"/><path d="M 0 0 Q 8 -127.5 0 -255" fill="none" stroke="#3B7053" stroke-width="4.5" stroke-linecap="round"/><path d="M 0 -29.0 Q -30.0 -41.0 -49.9 -61.0 Q -20.0 -57.0 0 -37.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -29.0 Q 30.0 -41.0 49.9 -61.0 Q 20.0 -57.0 0 -37.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -58.0 Q -28.7 -70.0 -47.9 -90.0 Q -19.1 -86.0 0 -66.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -58.0 Q 28.7 -70.0 47.9 -90.0 Q 19.1 -86.0 0 -66.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -86.9 Q -27.5 -98.9 -45.8 -118.9 Q -18.3 -114.9 0 -94.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -86.9 Q 27.5 -98.9 45.8 -118.9 Q 18.3 -114.9 0 -94.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -115.9 Q -26.2 -127.9 -43.7 -147.9 Q -17.5 -143.9 0 -123.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -115.9 Q 26.2 -127.9 43.7 -147.9 Q 17.5 -143.9 0 -123.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -144.9 Q -25.0 -156.9 -41.7 -176.9 Q -16.7 -172.9 0 -152.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -144.9 Q 25.0 -156.9 41.7 -176.9 Q 16.7 -172.9 0 -152.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -173.9 Q -23.8 -185.9 -39.6 -205.9 Q -15.8 -201.9 0 -181.9 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -173.9 Q 23.8 -185.9 39.6 -205.9 Q 15.8 -201.9 0 -181.9 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -202.8 Q -22.5 -214.8 -37.5 -234.8 Q -15.0 -230.8 0 -210.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -202.8 Q 22.5 -214.8 37.5 -234.8 Q 15.0 -230.8 0 -210.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -231.8 Q -21.3 -243.8 -35.5 -263.8 Q -14.2 -259.8 0 -239.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -231.8 Q 21.3 -243.8 35.5 -263.8 Q 14.2 -259.8 0 -239.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/></g>
+      <g transform="translate(1455,622) rotate(-24)"><path d="M 0 0 Q 8 -112.5 0 -225" fill="none" stroke="#281811" stroke-width="9" stroke-linecap="round"/><path d="M 0 0 Q 8 -112.5 0 -225" fill="none" stroke="#3B7053" stroke-width="4.5" stroke-linecap="round"/><path d="M 0 -25.6 Q -30.0 -37.6 -49.9 -57.6 Q -20.0 -53.6 0 -33.6 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -25.6 Q 30.0 -37.6 49.9 -57.6 Q 20.0 -53.6 0 -33.6 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -51.1 Q -28.7 -63.1 -47.9 -83.1 Q -19.1 -79.1 0 -59.1 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -51.1 Q 28.7 -63.1 47.9 -83.1 Q 19.1 -79.1 0 -59.1 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -76.7 Q -27.5 -88.7 -45.8 -108.7 Q -18.3 -104.7 0 -84.7 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -76.7 Q 27.5 -88.7 45.8 -108.7 Q 18.3 -104.7 0 -84.7 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -102.3 Q -26.2 -114.3 -43.7 -134.3 Q -17.5 -130.3 0 -110.3 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -102.3 Q 26.2 -114.3 43.7 -134.3 Q 17.5 -130.3 0 -110.3 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -127.8 Q -25.0 -139.8 -41.7 -159.8 Q -16.7 -155.8 0 -135.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -127.8 Q 25.0 -139.8 41.7 -159.8 Q 16.7 -155.8 0 -135.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -153.4 Q -23.8 -165.4 -39.6 -185.4 Q -15.8 -181.4 0 -161.4 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -153.4 Q 23.8 -165.4 39.6 -185.4 Q 15.8 -181.4 0 -161.4 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -179.0 Q -22.5 -191.0 -37.5 -211.0 Q -15.0 -207.0 0 -187.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -179.0 Q 22.5 -191.0 37.5 -211.0 Q 15.0 -207.0 0 -187.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -204.5 Q -21.3 -216.5 -35.5 -236.5 Q -14.2 -232.5 0 -212.5 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -204.5 Q 21.3 -216.5 35.5 -236.5 Q 14.2 -232.5 0 -212.5 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/></g>
+      <g transform="translate(1555,622) rotate(28)"><path d="M 0 0 Q 8 -112.5 0 -225" fill="none" stroke="#281811" stroke-width="9" stroke-linecap="round"/><path d="M 0 0 Q 8 -112.5 0 -225" fill="none" stroke="#3B7053" stroke-width="4.5" stroke-linecap="round"/><path d="M 0 -25.6 Q -30.0 -37.6 -49.9 -57.6 Q -20.0 -53.6 0 -33.6 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -25.6 Q 30.0 -37.6 49.9 -57.6 Q 20.0 -53.6 0 -33.6 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -51.1 Q -28.7 -63.1 -47.9 -83.1 Q -19.1 -79.1 0 -59.1 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -51.1 Q 28.7 -63.1 47.9 -83.1 Q 19.1 -79.1 0 -59.1 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -76.7 Q -27.5 -88.7 -45.8 -108.7 Q -18.3 -104.7 0 -84.7 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -76.7 Q 27.5 -88.7 45.8 -108.7 Q 18.3 -104.7 0 -84.7 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -102.3 Q -26.2 -114.3 -43.7 -134.3 Q -17.5 -130.3 0 -110.3 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -102.3 Q 26.2 -114.3 43.7 -134.3 Q 17.5 -130.3 0 -110.3 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -127.8 Q -25.0 -139.8 -41.7 -159.8 Q -16.7 -155.8 0 -135.8 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -127.8 Q 25.0 -139.8 41.7 -159.8 Q 16.7 -155.8 0 -135.8 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -153.4 Q -23.8 -165.4 -39.6 -185.4 Q -15.8 -181.4 0 -161.4 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -153.4 Q 23.8 -165.4 39.6 -185.4 Q 15.8 -181.4 0 -161.4 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -179.0 Q -22.5 -191.0 -37.5 -211.0 Q -15.0 -207.0 0 -187.0 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -179.0 Q 22.5 -191.0 37.5 -211.0 Q 15.0 -207.0 0 -187.0 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -204.5 Q -21.3 -216.5 -35.5 -236.5 Q -14.2 -232.5 0 -212.5 Z" fill="#3B7A57" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/><path d="M 0 -204.5 Q 21.3 -216.5 35.5 -236.5 Q 14.2 -232.5 0 -212.5 Z" fill="#2A6143" stroke="#281811" stroke-width="3.5" stroke-linejoin="round"/></g>
+      <!-- Top Cranberries -->
+      <g>
+      <circle cx="1355" cy="658" r="30" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1346" cy="648.4" r="8.4" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1412" cy="626" r="28" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1403.6" cy="617.04" r="7.8" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1478" cy="608" r="32" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1468.4" cy="597.76" r="9.0" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1542" cy="616" r="29" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1533.3" cy="606.72" r="8.1" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1608" cy="636" r="31" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1598.7" cy="626.08" r="8.7" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1656" cy="668" r="28" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1647.6" cy="659.04" r="7.8" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1395" cy="696" r="26" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1387.2" cy="687.68" r="7.3" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1585" cy="692" r="27" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1576.9" cy="683.36" r="7.6" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <!-- Platter Edge Accent Cranberries -->
+      <g>
+      <circle cx="1062" cy="1345" r="25" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1054.5" cy="1337" r="7.0" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1112" cy="1365" r="23" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1105.1" cy="1357.64" r="6.4" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+      <g>
+      <circle cx="1915" cy="1352" r="25" fill="url(#cranberryGrad)" stroke="#281811" stroke-width="5.5"/>
+      <circle cx="1907.5" cy="1344" r="7.0" fill="#FFFFFF" opacity="0.82"/>
+    </g>
+    </g>
+  </g>
+</svg>
