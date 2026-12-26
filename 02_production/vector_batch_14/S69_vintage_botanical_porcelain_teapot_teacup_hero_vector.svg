@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s69_porcelain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F6EDE2"/>
+      <stop offset="100%" stop-color="#E2D2C0"/>
+    </linearGradient>
+    <linearGradient id="s69_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8DC82"/>
+      <stop offset="50%" stop-color="#D49E34"/>
+      <stop offset="100%" stop-color="#9E6E16"/>
+    </linearGradient>
+    <linearGradient id="s69_blush" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D5D0"/>
+      <stop offset="100%" stop-color="#E0A59E"/>
+    </linearGradient>
+  </defs>
+
+  <g id="vintage_porcelain_teapot_teacup_hero">
+    <!-- Scalloped Oval Porcelain Serving Tray -->
+    <g id="serving_tray">
+      <ellipse cx="1515" cy="1645" rx="795" ry="155" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="11"/>
+      <ellipse cx="1515" cy="1625" rx="735" ry="118" fill="url(#s69_blush)" stroke="#3A2329" stroke-width="8"/>
+      <ellipse cx="1515" cy="1625" rx="645" ry="82" fill="none" stroke="#FFF8F2" stroke-width="5" stroke-dasharray="16 12"/>
+    </g>
+
+    <!-- Delicate Golden Rising Steam Curls -->
+    <g id="steam_curls">
+      <path d="M 1835 965 C 1805 885, 1875 835, 1845 755" fill="none" stroke="#D49E34" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 1925 945 C 1895 865, 1965 815, 1935 735" fill="none" stroke="#D49E34" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 1595 795 C 1575 725, 1625 685, 1605 625" fill="none" stroke="#D49E34" stroke-width="9" stroke-linecap="round"/>
+    </g>
+
+    <!-- Vintage Botanical Porcelain Teapot (Left-Center) -->
+    <g id="porcelain_teapot">
+      <!-- Ornate Scrolled Handle (Left) -->
+      <path d="M 1045 965 C 805 915, 765 1295, 1025 1375" fill="none" stroke="#3A2329" stroke-width="64" stroke-linecap="round"/>
+      <path d="M 1045 965 C 805 915, 765 1295, 1025 1375" fill="none" stroke="url(#s69_porcelain)" stroke-width="42" stroke-linecap="round"/>
+      <path d="M 1035 965 C 825 925, 795 1275, 1025 1365" fill="none" stroke="#D49E34" stroke-width="9" stroke-linecap="round"/>
+
+      <!-- Graceful S-Curved Spout (Right) -->
+      <path d="M 1525 1335 C 1655 1285, 1665 1035, 1745 915 L 1665 875 C 1585 965, 1565 1135, 1485 1175 Z" fill="url(#s69_porcelain)" stroke="#3A2329" stroke-width="10" stroke-linejoin="round"/>
+      <ellipse cx="1705" cy="895" rx="48" ry="22" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="7" transform="rotate(26 1705 895)"/>
+
+      <!-- Teapot Foot Pedestal -->
+      <path d="M 1145 1515 L 1465 1515 L 1495 1595 L 1115 1595 Z" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="9" stroke-linejoin="round"/>
+
+      <!-- Round Sculpted Porcelain Teapot Belly -->
+      <ellipse cx="1305" cy="1225" rx="345" ry="325" fill="url(#s69_porcelain)" stroke="#3A2329" stroke-width="11"/>
+      <!-- Gold Decorative Belly Trim Bands -->
+      <path d="M 1015 1045 Q 1305 1105 1595 1045" fill="none" stroke="#D49E34" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 1015 1415 Q 1305 1475 1595 1415" fill="none" stroke="#D49E34" stroke-width="11" stroke-linecap="round"/>
+
+      <!-- Hand-Painted Botanical Rose Wreath Motif on Teapot Belly -->
+      <g transform="translate(1205.0,1265.0) rotate(-58.0)">
+    <path d="M 0 0 C -38.0 -43.2, -33.4 -105.3, 0 -135.0 C 33.4 -105.3, 38.0 -43.2, 0 0 Z" fill="#6B9178" stroke="#3A2329" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -110.7" fill="none" stroke="#3A2329" stroke-width="3.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1405.0,1265.0) rotate(58.0)">
+    <path d="M 0 0 C -38.0 -43.2, -33.4 -105.3, 0 -135.0 C 33.4 -105.3, 38.0 -43.2, 0 0 Z" fill="#6B9178" stroke="#3A2329" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -110.7" fill="none" stroke="#3A2329" stroke-width="3.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1235.0,1185.0) rotate(-28.0)">
+    <path d="M 0 0 C -32.0 -36.8, -28.2 -89.7, 0 -115.0 C 28.2 -89.7, 32.0 -36.8, 0 0 Z" fill="#85AB91" stroke="#3A2329" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -94.3" fill="none" stroke="#3A2329" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1375.0,1185.0) rotate(28.0)">
+    <path d="M 0 0 C -32.0 -36.8, -28.2 -89.7, 0 -115.0 C 28.2 -89.7, 32.0 -36.8, 0 0 Z" fill="#85AB91" stroke="#3A2329" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -94.3" fill="none" stroke="#3A2329" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1305.0,1245.0)"><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(12.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(57.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(102.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(147.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(192.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(237.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(282.0)"/><ellipse cx="0" cy="-62.1" rx="48.3" ry="59.8" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(327.0)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(28.0)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(79.4)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(130.8)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(182.2)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(233.6)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(285.0)"/><ellipse cx="0" cy="-41.4" rx="36.8" ry="46.0" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(336.4)"/><ellipse cx="0" cy="-23.0" rx="25.3" ry="29.9" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(5.0)"/><ellipse cx="0" cy="-23.0" rx="25.3" ry="29.9" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(77.0)"/><ellipse cx="0" cy="-23.0" rx="25.3" ry="29.9" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(149.0)"/><ellipse cx="0" cy="-23.0" rx="25.3" ry="29.9" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(221.0)"/><ellipse cx="0" cy="-23.0" rx="25.3" ry="29.9" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(293.0)"/><circle cx="0" cy="0" r="23.0" fill="#F2C649" stroke="#3A2329" stroke-width="3.5"/><circle cx="13.8" cy="0.0" r="4.5" fill="#FFF3BD"/><circle cx="9.8" cy="9.8" r="4.5" fill="#FFF3BD"/><circle cx="0.0" cy="13.8" r="4.5" fill="#FFF3BD"/><circle cx="-9.8" cy="9.8" r="4.5" fill="#FFF3BD"/><circle cx="-13.8" cy="0.0" r="4.5" fill="#FFF3BD"/><circle cx="-9.8" cy="-9.8" r="4.5" fill="#FFF3BD"/><circle cx="-0.0" cy="-13.8" r="4.5" fill="#FFF3BD"/><circle cx="9.8" cy="-9.8" r="4.5" fill="#FFF3BD"/></g>
+      <g transform="translate(1165.0,1215.0)"><circle cx="15.7" cy="0.0" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="12.0" cy="10.1" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="2.7" cy="15.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-7.8" cy="13.6" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-14.7" cy="5.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-14.7" cy="-5.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-7.8" cy="-13.6" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="2.7" cy="-15.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="12.0" cy="-10.1" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="0" cy="0" r="21.8" fill="#F4C83D"/><circle cx="-5.0" cy="-5.0" r="11.2" fill="#FCE588"/><circle cx="6.2" cy="6.2" r="4.5" fill="#C48512"/></g>
+      <g transform="translate(1445.0,1215.0)"><circle cx="15.7" cy="0.0" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="12.0" cy="10.1" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="2.7" cy="15.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-7.8" cy="13.6" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-14.7" cy="5.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-14.7" cy="-5.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="-7.8" cy="-13.6" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="2.7" cy="-15.4" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="12.0" cy="-10.1" r="13.2" fill="#F4C83D" stroke="#3A2329" stroke-width="2.8"/><circle cx="0" cy="0" r="21.8" fill="#F4C83D"/><circle cx="-5.0" cy="-5.0" r="11.2" fill="#FCE588"/><circle cx="6.2" cy="6.2" r="4.5" fill="#C48512"/></g>
+
+      <!-- Domed Teapot Lid & Golden Finial Knob -->
+      <path d="M 1115 925 C 1135 765, 1475 765, 1495 925 Z" fill="url(#s69_blush)" stroke="#3A2329" stroke-width="10" stroke-linejoin="round"/>
+      <ellipse cx="1305" cy="925" rx="205" ry="34" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="9"/>
+      <circle cx="1305" cy="765" r="46" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="9"/>
+      <circle cx="1290" cy="750" r="14" fill="#FFF4C2"/>
+    </g>
+
+    <!-- Matching Floral Porcelain Teacup & Saucer (Right) -->
+    <g id="matching_floral_teacup" transform="translate(1885, 1365)">
+      <!-- Curved Gold Handle -->
+      <path d="M 175 -115 C 288 -125, 298 35, 172 72" fill="none" stroke="#3A2329" stroke-width="34" stroke-linecap="round"/>
+      <path d="M 175 -115 C 288 -125, 298 35, 172 72" fill="none" stroke="url(#s69_gold)" stroke-width="18" stroke-linecap="round"/>
+      <!-- Cup Body -->
+      <path d="M -205 -155 L 205 -155 C 195 75, 122 165, 0 165 C -122 165, -195 75, -205 -155 Z" fill="url(#s69_porcelain)" stroke="#3A2329" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Gold Rim & Warm Tea Surface -->
+      <ellipse cx="0" cy="-155" rx="205" ry="38" fill="url(#s69_gold)" stroke="#3A2329" stroke-width="9"/>
+      <ellipse cx="0" cy="-155" rx="175" ry="22" fill="#B86B4B" stroke="#3A2329" stroke-width="5"/>
+      <!-- Matching Rose Motif on Cup -->
+      <g transform="translate(-42.0,32.0) rotate(-48.0)">
+    <path d="M 0 0 C -28.0 -30.4, -24.6 -74.1, 0 -95.0 C 24.6 -74.1, 28.0 -30.4, 0 0 Z" fill="#6B9178" stroke="#3A2329" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -77.9" fill="none" stroke="#3A2329" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(42.0,32.0) rotate(48.0)">
+    <path d="M 0 0 C -28.0 -30.4, -24.6 -74.1, 0 -95.0 C 24.6 -74.1, 28.0 -30.4, 0 0 Z" fill="#6B9178" stroke="#3A2329" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -77.9" fill="none" stroke="#3A2329" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(0.0,-5.0)"><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(12.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(57.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(102.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(147.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(192.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(237.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(282.0)"/><ellipse cx="0" cy="-36.7" rx="28.6" ry="35.4" fill="#D9727B" stroke="#3A2329" stroke-width="4.2" transform="rotate(327.0)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(28.0)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(79.4)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(130.8)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(182.2)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(233.6)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(285.0)"/><ellipse cx="0" cy="-24.5" rx="21.8" ry="27.2" fill="#F0A4AC" stroke="#3A2329" stroke-width="3.6" transform="rotate(336.4)"/><ellipse cx="0" cy="-13.6" rx="15.0" ry="17.7" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(5.0)"/><ellipse cx="0" cy="-13.6" rx="15.0" ry="17.7" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(77.0)"/><ellipse cx="0" cy="-13.6" rx="15.0" ry="17.7" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(149.0)"/><ellipse cx="0" cy="-13.6" rx="15.0" ry="17.7" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(221.0)"/><ellipse cx="0" cy="-13.6" rx="15.0" ry="17.7" fill="#FAD7DA" stroke="#3A2329" stroke-width="3.2" transform="rotate(293.0)"/><circle cx="0" cy="0" r="13.6" fill="#F2C649" stroke="#3A2329" stroke-width="3.5"/><circle cx="8.2" cy="0.0" r="4.5" fill="#FFF3BD"/><circle cx="5.8" cy="5.8" r="4.5" fill="#FFF3BD"/><circle cx="0.0" cy="8.2" r="4.5" fill="#FFF3BD"/><circle cx="-5.8" cy="5.8" r="4.5" fill="#FFF3BD"/><circle cx="-8.2" cy="0.0" r="4.5" fill="#FFF3BD"/><circle cx="-5.8" cy="-5.8" r="4.5" fill="#FFF3BD"/><circle cx="-0.0" cy="-8.2" r="4.5" fill="#FFF3BD"/><circle cx="5.8" cy="-5.8" r="4.5" fill="#FFF3BD"/></g>
+      <!-- Saucer -->
+      <ellipse cx="0" cy="175" rx="255" ry="44" fill="url(#s69_porcelain)" stroke="#3A2329" stroke-width="9"/>
+      <ellipse cx="0" cy="172" rx="155" ry="18" fill="none" stroke="#D49E34" stroke-width="5"/>
+    </g>
+
+    <path d="M 1035 691 Q 1035 716.5 1069 725 Q 1035 733.5 1035 759 Q 1035 733.5 1001 725 Q 1035 716.5 1035 691 Z" fill="#F4C83D" stroke="#3A2329" stroke-width="3.5"/>
+    <path d="M 2085 863 Q 2085 887 2117 895 Q 2085 903 2085 927 Q 2085 903 2053 895 Q 2085 887 2085 863 Z" fill="#E07E74" stroke="#3A2329" stroke-width="3.5"/>
+  </g>
+</svg>

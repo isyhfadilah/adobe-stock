@@ -268,19 +268,21 @@ function buildS57() {
   let laurelLeaves = '';
   for (let i = 0; i < 6; i++) {
     const t = i / 5;
-    const angL = -155 + t * 110;
+    // Bottom-left U-arc from 178 deg (left tip) down to 105 deg (near bottom knot)
+    const angL = 178 - t * 73;
     const radL = (angL * Math.PI) / 180;
     const lx = Math.cos(radL) * 210;
     const ly = 25 + Math.sin(radL) * 205;
-    laurelLeaves += leafSvg(lx, ly, 86, 28, angL + 95, i % 2 === 0 ? '#6E9E7E' : '#4F7D61', ink, 5);
-    laurelLeaves += leafSvg(lx, ly, 76, 24, angL + 40, '#88B596', ink, 4.5);
+    laurelLeaves += leafSvg(lx, ly, 78, 25, angL - 125, i % 2 === 0 ? '#6E9E7E' : '#4F7D61', ink, 5);
+    laurelLeaves += leafSvg(lx, ly, 68, 22, angL - 175, '#88B596', ink, 4.5);
 
-    const angR = -25 - t * 110;
+    // Bottom-right U-arc from 2 deg (right tip) down to 75 deg (near bottom knot)
+    const angR = 2 + t * 73;
     const radR = (angR * Math.PI) / 180;
     const rx = Math.cos(radR) * 210;
     const ry = 25 + Math.sin(radR) * 205;
-    laurelLeaves += leafSvg(rx, ry, 86, 28, angR - 95, i % 2 === 0 ? '#6E9E7E' : '#4F7D61', ink, 5);
-    laurelLeaves += leafSvg(rx, ry, 76, 24, angR - 40, '#88B596', ink, 4.5);
+    laurelLeaves += leafSvg(rx, ry, 78, 25, angR - 55, i % 2 === 0 ? '#6E9E7E' : '#4F7D61', ink, 5);
+    laurelLeaves += leafSvg(rx, ry, 68, 22, angR - 5, '#88B596', ink, 4.5);
   }
   const elem2 = `
   <g id="elem_2_laurel_crown" transform="translate(1500, 530)">

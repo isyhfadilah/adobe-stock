@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s61_body" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3C526E"/>
+      <stop offset="100%" stop-color="#223246"/>
+    </linearGradient>
+    <linearGradient id="s61_face" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5F0E6"/>
+      <stop offset="100%" stop-color="#E3DACB"/>
+    </linearGradient>
+    <linearGradient id="s61_lcd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CFECE0"/>
+      <stop offset="100%" stop-color="#9CCBB8"/>
+    </linearGradient>
+    <linearGradient id="s61_brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2C65A"/>
+      <stop offset="100%" stop-color="#C88E22"/>
+    </linearGradient>
+    <linearGradient id="s61_coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EB826B"/>
+      <stop offset="100%" stop-color="#C4533D"/>
+    </linearGradient>
+    <linearGradient id="s61_paper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+  </defs>
+
+  <g id="desktop_calculator_receipt_hero">
+    <!-- Printed Receipt Paper Tape Emerging from Top Slot -->
+    <g id="printed_receipt_tape">
+      <path d="M 1165 185 L 1188.9 155 L 1212.9 185 L 1236.8 155 L 1260.7 185 L 1284.6 155 L 1308.6 185 L 1332.5 155 L 1356.4 185 L 1380.4 155 L 1404.3 185 L 1428.2 155 L 1452.1 185 L 1476.1 155 L 1500.0 185 L 1523.9 155 L 1547.9 185 L 1571.8 155 L 1595.7 185 L 1619.6 155 L 1643.6 185 L 1667.5 155 L 1691.4 185 L 1715.4 155 L 1739.3 185 L 1763.2 155 L 1787.1 185 L 1811.1 155 L 1835.0 185 L 1835 585 L 1165 585 Z" fill="url(#s61_paper)" stroke="#1A2533" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Clean geometric ledger lines on receipt (text-free) -->
+      <rect x="1235" y="235" width="230" height="22" rx="11" fill="#3C526E"/>
+      <rect x="1635" y="235" width="130" height="22" rx="11" fill="#C4B9A7"/>
+      <rect x="1235" y="295" width="310" height="18" rx="9" fill="#B5AA98"/>
+      <rect x="1655" y="295" width="110" height="18" rx="9" fill="#B5AA98"/>
+      <rect x="1235" y="345" width="265" height="18" rx="9" fill="#B5AA98"/>
+      <rect x="1625" y="345" width="140" height="18" rx="9" fill="#B5AA98"/>
+      <rect x="1235" y="395" width="290" height="18" rx="9" fill="#B5AA98"/>
+      <rect x="1645" y="395" width="120" height="18" rx="9" fill="#B5AA98"/>
+      <!-- Dashed divider -->
+      <path d="M 1230 445 L 1770 445" fill="none" stroke="#8C8275" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round"/>
+      <!-- Highlighted emerald total row -->
+      <rect x="1235" y="478" width="210" height="28" rx="14" fill="#3C8D6E"/>
+      <rect x="1595" y="478" width="170" height="28" rx="14" fill="#DCA438"/>
+    </g>
+
+    <!-- Calculator Chassis Base (3D thickness bevel) -->
+    <g id="calculator_chassis">
+      <!-- Printer slot housing -->
+      <rect x="1105" y="545" width="790" height="65" rx="22" fill="#1B2838" stroke="#1A2533" stroke-width="9"/>
+      <!-- Lower 3D chassis depth -->
+      <rect x="975" y="615" width="1050" height="1245" rx="76" fill="#182433" stroke="#1A2533" stroke-width="10"/>
+      <!-- Main slate-navy top shell -->
+      <rect x="975" y="575" width="1050" height="1235" rx="76" fill="url(#s61_body)" stroke="#1A2533" stroke-width="10"/>
+      <!-- Inner recessed warm-ivory keypad plate -->
+      <rect x="1038" y="975" width="924" height="785" rx="46" fill="url(#s61_face)" stroke="#1A2533" stroke-width="8"/>
+    </g>
+
+    <!-- Recessed Mint-Sage LCD Display Screen -->
+    <g id="calculator_lcd">
+      <rect x="1045" y="645" width="910" height="275" rx="34" fill="#1B2838" stroke="#1A2533" stroke-width="8"/>
+      <rect x="1068" y="668" width="864" height="229" rx="22" fill="url(#s61_lcd)" stroke="#1A2533" stroke-width="6"/>
+      <!-- Geometric bar-chart & digital segment indicators on LCD (zero text) -->
+      <rect x="1125" y="815" width="46" height="44" rx="8" fill="#2A5E4E"/>
+      <rect x="1192" y="775" width="46" height="84" rx="8" fill="#2A5E4E"/>
+      <rect x="1259" y="730" width="46" height="129" rx="8" fill="#3B826B"/>
+      <rect x="1326" y="698" width="46" height="161" rx="8" fill="#1E473B"/>
+      <!-- Right-aligned segmented value bars -->
+      <rect x="1505" y="725" width="365" height="32" rx="14" fill="#1E473B"/>
+      <rect x="1625" y="782" width="245" height="26" rx="12" fill="#3B826B"/>
+      <rect x="1715" y="832" width="155" height="22" rx="10" fill="#509981"/>
+      <!-- Diagonal glass glare -->
+      <path d="M 1110 676 L 1220 676 L 1095 888 L 1076 888 Z" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+
+    <!-- Tactile Keypad Buttons -->
+    <g id="calculator_keypad">
+      <rect x="1095" y="1044" width="165" height="138" rx="28" fill="#8F3828" stroke="#1A2533" stroke-width="7"/><rect x="1095" y="1030" width="165" height="138" rx="28" fill="url(#s61_coral)" stroke="#1A2533" stroke-width="7"/><circle cx="1177.5" cy="1099" r="26" fill="none" stroke="#FFFDF9" stroke-width="11"/><rect x="1300" y="1044" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1300" y="1030" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1382.5" cy="1099" r="14" fill="#3C526E"/><rect x="1505" y="1044" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1505" y="1030" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1587.5" cy="1099" r="14" fill="#3C526E"/><rect x="1710" y="1044" width="165" height="138" rx="28" fill="#203145" stroke="#1A2533" stroke-width="7"/><rect x="1710" y="1030" width="165" height="138" rx="28" fill="#364D69" stroke="#1A2533" stroke-width="7"/><rect x="1760.5" y="1092" width="64" height="14" rx="7" fill="#F5F0E6"/><rect x="1095" y="1222" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1095" y="1208" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1177.5" cy="1277" r="14" fill="#8A8175"/><rect x="1300" y="1222" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1300" y="1208" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1382.5" cy="1277" r="14" fill="#8A8175"/><rect x="1505" y="1222" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1505" y="1208" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1587.5" cy="1277" r="14" fill="#8A8175"/><rect x="1710" y="1222" width="165" height="138" rx="28" fill="#203145" stroke="#1A2533" stroke-width="7"/><rect x="1710" y="1208" width="165" height="138" rx="28" fill="#364D69" stroke="#1A2533" stroke-width="7"/><rect x="1760.5" y="1270" width="64" height="14" rx="7" fill="#F5F0E6"/><rect x="1785.5" y="1245" width="14" height="64" rx="7" fill="#F5F0E6"/><rect x="1095" y="1400" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1095" y="1386" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1177.5" cy="1455" r="14" fill="#8A8175"/><rect x="1300" y="1400" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1300" y="1386" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1382.5" cy="1455" r="14" fill="#8A8175"/><rect x="1505" y="1400" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1505" y="1386" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1587.5" cy="1455" r="14" fill="#8A8175"/><rect x="1710" y="1400" width="165" height="316" rx="28" fill="#8F6212" stroke="#1A2533" stroke-width="7"/><rect x="1710" y="1386" width="165" height="316" rx="28" fill="url(#s61_brass)" stroke="#1A2533" stroke-width="7"/><rect x="1754.5" y="1522" width="76" height="14" rx="7" fill="#1A2533"/><rect x="1754.5" y="1554" width="76" height="14" rx="7" fill="#1A2533"/><rect x="1095" y="1578" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1095" y="1564" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1177.5" cy="1633" r="14" fill="#8A8175"/><rect x="1300" y="1578" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1300" y="1564" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1382.5" cy="1633" r="14" fill="#8A8175"/><rect x="1505" y="1578" width="165" height="138" rx="28" fill="#BFB5A4" stroke="#1A2533" stroke-width="7"/><rect x="1505" y="1564" width="165" height="138" rx="28" fill="#FCF9F2" stroke="#1A2533" stroke-width="7"/><circle cx="1587.5" cy="1633" r="14" fill="#8A8175"/>
+    </g>
+  </g>
+</svg>

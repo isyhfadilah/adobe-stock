@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s60_rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF8585"/>
+      <stop offset="100%" stop-color="#B35252"/>
+    </linearGradient>
+    <linearGradient id="s60_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECC76E"/>
+      <stop offset="100%" stop-color="#BA8B32"/>
+    </linearGradient>
+    <linearGradient id="s60_cream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCF7F0"/>
+      <stop offset="100%" stop-color="#E8DAC8"/>
+    </linearGradient>
+    <linearGradient id="s60_plum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F637F"/>
+      <stop offset="100%" stop-color="#5D3A50"/>
+    </linearGradient>
+    <linearGradient id="s60_glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5F3"/>
+      <stop offset="50%" stop-color="#F6D5D0"/>
+      <stop offset="100%" stop-color="#E2ACA4"/>
+    </linearGradient>
+  </defs>
+
+  <g id="luxury_mothers_day_gifting_6in1_pack">
+    
+  <g id="gift_1_luxury_box" transform="translate(600, 540)">
+    <!-- Box body -->
+    <rect x="-185" y="-55" width="370" height="315" rx="18" fill="url(#s60_cream)" stroke="#3B232B" stroke-width="9"/>
+    <!-- Vertical & Horizontal satin ribbon bands on box -->
+    <rect x="-34" y="-55" width="68" height="315" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="7"/>
+    <rect x="-185" y="75" width="370" height="58" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="7"/>
+    <!-- Overhanging lid -->
+    <rect x="-208" y="-128" width="416" height="84" rx="16" fill="#F2C8C2" stroke="#3B232B" stroke-width="9"/>
+    <rect x="-34" y="-128" width="68" height="84" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="7"/>
+    <!-- Sculpted Satin Bow on Lid -->
+    <path d="M -14 -132 C -125 -265, -235 -185, -195 -112 C -165 -65, -80 -85, -14 -115 Z" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="8.5" stroke-linejoin="round"/>
+    <path d="M 14 -132 C 125 -265, 235 -185, 195 -112 C 165 -65, 80 -85, 14 -115 Z" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="8.5" stroke-linejoin="round"/>
+    <rect x="-38" y="-154" width="76" height="52" rx="20" fill="url(#s60_gold)" stroke="#3B232B" stroke-width="8"/>
+    <path d="M 205 -238 Q 205 -217.28 233 -210 Q 205 -202.72 205 -182 Q 205 -202.72 177 -210 Q 205 -217.28 205 -238 Z" fill="#CFA048" stroke="#3B232B" stroke-width="3"/>
+  </g>
+    
+  <g id="gift_2_wax_seal_envelope" transform="translate(1500, 540) rotate(-6)">
+    <!-- Tucked lavender sprig behind envelope -->
+    <g transform="translate(115.0,-45.0) rotate(32.0)"><path d="M 0 0 Q 10 -120.0 0 -240.0" fill="none" stroke="#52735B" stroke-width="5" stroke-linecap="round"/><ellipse cx="-14" cy="-100.8" rx="14.0" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -100.8)"/><ellipse cx="14" cy="-108.8" rx="14.0" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -108.8)"/><ellipse cx="-14" cy="-124.8" rx="12.9" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -124.8)"/><ellipse cx="14" cy="-132.8" rx="12.9" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -132.8)"/><ellipse cx="-14" cy="-148.8" rx="11.8" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -148.8)"/><ellipse cx="14" cy="-156.8" rx="11.8" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -156.8)"/><ellipse cx="-14" cy="-172.8" rx="10.7" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -172.8)"/><ellipse cx="14" cy="-180.8" rx="10.7" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -180.8)"/><ellipse cx="-14" cy="-196.8" rx="9.6" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -196.8)"/><ellipse cx="14" cy="-204.8" rx="9.6" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -204.8)"/><ellipse cx="-14" cy="-220.8" rx="8.5" ry="10" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6" transform="rotate(-32 -14 -220.8)"/><ellipse cx="14" cy="-228.8" rx="8.5" ry="10" fill="#C4B3DC" stroke="#3B234A" stroke-width="2.6" transform="rotate(32 14 -228.8)"/><ellipse cx="0" cy="-250.0" rx="10" ry="15" fill="#8F74AD" stroke="#3B234A" stroke-width="2.6"/></g>
+    <!-- Envelope body -->
+    <rect x="-245" y="-135" width="490" height="325" rx="18" fill="url(#s60_cream)" stroke="#3B232B" stroke-width="9"/>
+    <!-- Inner side folds -->
+    <path d="M -238 184 L -45 15 M 238 184 L 45 15" fill="none" stroke="#C5B29E" stroke-width="6" stroke-linecap="round"/>
+    <!-- Top triangular flap -->
+    <path d="M -242 -128 L 0 72 L 242 -128 Z" fill="#EFE2D2" stroke="#3B232B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Round Wax Seal -->
+    <circle cx="0" cy="65" r="56" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="7.5"/>
+    <circle cx="0" cy="65" r="38" fill="none" stroke="#F4D388" stroke-width="4.5"/>
+    <path d="M 0 84 C -24 68, -30 48, -16 38 C -8 32, 0 42, 0 48 C 0 42, 8 32, 16 38 C 30 48, 24 68, 0 84 Z" fill="#F4D388" stroke="#3B232B" stroke-width="3.5"/>
+  </g>
+    
+  <g id="gift_3_floral_teacup" transform="translate(2400, 540)">
+    <!-- Rising steam curls -->
+    <path d="M -48 -145 C -68 -195, -24 -225, -42 -275" fill="none" stroke="#CFA048" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 18 -155 C -2 -205, 42 -235, 24 -285" fill="none" stroke="#CFA048" stroke-width="8" stroke-linecap="round"/>
+    <!-- Curved teacup handle -->
+    <path d="M 155 -55 C 258 -65, 268 75, 152 105" fill="none" stroke="#3B232B" stroke-width="28" stroke-linecap="round"/>
+    <path d="M 155 -55 C 258 -65, 268 75, 152 105" fill="none" stroke="url(#s60_gold)" stroke-width="14" stroke-linecap="round"/>
+    <!-- Teacup body -->
+    <path d="M -185 -95 L 185 -95 C 175 115, 110 185, 0 185 C -110 185, -175 115, -185 -95 Z" fill="url(#s60_cream)" stroke="#3B232B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Gold rim & tea top ellipse -->
+    <ellipse cx="0" cy="-95" rx="185" ry="34" fill="url(#s60_gold)" stroke="#3B232B" stroke-width="8"/>
+    <ellipse cx="0" cy="-95" rx="158" ry="20" fill="#B56D4E" stroke="#3B232B" stroke-width="4.5"/>
+    <!-- Floral motif painted on cup -->
+    <g transform="translate(-32.0,68.0) rotate(-42.0)">
+    <path d="M 0 0 C -26.0 -27.5, -22.9 -67.1, 0 -86.0 C 22.9 -67.1, 26.0 -27.5, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -70.5" fill="none" stroke="#3B232B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(32.0,68.0) rotate(42.0)">
+    <path d="M 0 0 C -26.0 -27.5, -22.9 -67.1, 0 -86.0 C 22.9 -67.1, 26.0 -27.5, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -70.5" fill="none" stroke="#3B232B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(0.0,35.0)"><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(12.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(57.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(102.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(147.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(192.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(237.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(282.0)"/><ellipse cx="0" cy="-31.3" rx="24.4" ry="30.2" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(327.0)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(28.0)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(79.4)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(130.9)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(182.3)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(233.7)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(285.1)"/><ellipse cx="0" cy="-20.9" rx="18.6" ry="23.2" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(336.6)"/><ellipse cx="0" cy="-11.6" rx="12.8" ry="15.1" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(5.0)"/><ellipse cx="0" cy="-11.6" rx="12.8" ry="15.1" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(77.0)"/><ellipse cx="0" cy="-11.6" rx="12.8" ry="15.1" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(149.0)"/><ellipse cx="0" cy="-11.6" rx="12.8" ry="15.1" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(221.0)"/><ellipse cx="0" cy="-11.6" rx="12.8" ry="15.1" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(293.0)"/><circle cx="0" cy="0" r="11.6" fill="#E8B238" stroke="#3B232B" stroke-width="3.2"/><circle cx="7.0" cy="0.0" r="4.2" fill="#FFF2B8"/><circle cx="4.9" cy="4.9" r="4.2" fill="#FFF2B8"/><circle cx="0.0" cy="7.0" r="4.2" fill="#FFF2B8"/><circle cx="-4.9" cy="4.9" r="4.2" fill="#FFF2B8"/><circle cx="-7.0" cy="0.0" r="4.2" fill="#FFF2B8"/><circle cx="-4.9" cy="-4.9" r="4.2" fill="#FFF2B8"/><circle cx="-0.0" cy="-7.0" r="4.2" fill="#FFF2B8"/><circle cx="4.9" cy="-4.9" r="4.2" fill="#FFF2B8"/></g>
+    <!-- Porcelain saucer -->
+    <ellipse cx="0" cy="195" rx="235" ry="42" fill="#F2C6C2" stroke="#3B232B" stroke-width="9"/>
+    <ellipse cx="0" cy="192" rx="145" ry="18" fill="none" stroke="#3B232B" stroke-width="5"/>
+  </g>
+    
+  <g id="gift_4_scalloped_gift_tag" transform="translate(600, 1460) rotate(8)">
+    <!-- Twine loop at top -->
+    <path d="M 0 -225 C -55 -305, 55 -325, 32 -230" fill="none" stroke="#9C734B" stroke-width="10" stroke-linecap="round"/>
+    <!-- Scalloped tag body -->
+    <path d="M -135 -145 L 0 -250 L 135 -145 L 165 -115 L 165 215 C 165 245, 140 265, 110 265 L -110 265 C -140 265, -165 245, -165 215 L -165 -115 Z" fill="url(#s60_cream)" stroke="#3B232B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Inner gold dashed border (clean blank copy space inside!) -->
+    <path d="M -112 -118 L 0 -206 L 112 -118 L 132 -95 L 132 195 C 132 215, 118 232, 95 232 L -95 232 C -118 232, -132 215, -132 195 L -132 -95 Z" fill="none" stroke="#CFA048" stroke-width="6" stroke-dasharray="14 10"/>
+    <!-- Brass eyelet hole -->
+    <circle cx="0" cy="-165" r="24" fill="url(#s60_gold)" stroke="#3B232B" stroke-width="6.5"/>
+    <circle cx="0" cy="-165" r="10" fill="#FFFFFF" stroke="#3B232B" stroke-width="4.5"/>
+    <!-- Delicate corner botanical accent at bottom -->
+    <g transform="translate(-42.0,208.0) rotate(-55.0)">
+    <path d="M 0 0 C -22.0 -23.0, -19.4 -56.2, 0 -72.0 C 19.4 -56.2, 22.0 -23.0, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -59.0" fill="none" stroke="#3B232B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(42.0,208.0) rotate(55.0)">
+    <path d="M 0 0 C -22.0 -23.0, -19.4 -56.2, 0 -72.0 C 19.4 -56.2, 22.0 -23.0, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -59.0" fill="none" stroke="#3B232B" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(0.0,198.0)"><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(12.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(57.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(102.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(147.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(192.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(237.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(282.0)"/><ellipse cx="0" cy="-22.7" rx="17.6" ry="21.8" fill="#CC6E6E" stroke="#3B232B" stroke-width="4" transform="rotate(327.0)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(28.0)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(79.4)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(130.9)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(182.3)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(233.7)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(285.1)"/><ellipse cx="0" cy="-15.1" rx="13.4" ry="16.8" fill="#EB9E9B" stroke="#3B232B" stroke-width="3.5" transform="rotate(336.6)"/><ellipse cx="0" cy="-8.4" rx="9.2" ry="10.9" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(5.0)"/><ellipse cx="0" cy="-8.4" rx="9.2" ry="10.9" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(77.0)"/><ellipse cx="0" cy="-8.4" rx="9.2" ry="10.9" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(149.0)"/><ellipse cx="0" cy="-8.4" rx="9.2" ry="10.9" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(221.0)"/><ellipse cx="0" cy="-8.4" rx="9.2" ry="10.9" fill="#FAD6D4" stroke="#3B232B" stroke-width="3" transform="rotate(293.0)"/><circle cx="0" cy="0" r="8.4" fill="#E8B238" stroke="#3B232B" stroke-width="3.2"/><circle cx="5.0" cy="0.0" r="4.2" fill="#FFF2B8"/><circle cx="3.6" cy="3.6" r="4.2" fill="#FFF2B8"/><circle cx="0.0" cy="5.0" r="4.2" fill="#FFF2B8"/><circle cx="-3.6" cy="3.6" r="4.2" fill="#FFF2B8"/><circle cx="-5.0" cy="0.0" r="4.2" fill="#FFF2B8"/><circle cx="-3.6" cy="-3.6" r="4.2" fill="#FFF2B8"/><circle cx="-0.0" cy="-5.0" r="4.2" fill="#FFF2B8"/><circle cx="3.6" cy="-3.6" r="4.2" fill="#FFF2B8"/></g>
+  </g>
+    
+  <g id="gift_5_botanical_perfume" transform="translate(1500, 1460)">
+    <!-- Plum sculpted cap -->
+    <rect x="-56" y="-265" width="112" height="96" rx="28" fill="url(#s60_plum)" stroke="#3B232B" stroke-width="8.5"/>
+    <!-- Ribbed gold collar -->
+    <rect x="-42" y="-172" width="84" height="46" rx="8" fill="url(#s60_gold)" stroke="#3B232B" stroke-width="8"/>
+    <path d="M -18 -172 L -18 -126 M 0 -172 L 0 -126 M 18 -172 L 18 -126" fill="none" stroke="#3B232B" stroke-width="4.5"/>
+    <!-- Faceted glass bottle body -->
+    <path d="M -125 -125 L 125 -125 L 182 -45 L 182 215 C 182 248, 155 272, 122 272 L -122 272 C -155 272, -182 248, -182 215 L -182 -45 Z" fill="url(#s60_glass)" stroke="#3B232B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Inner blush perfume liquid -->
+    <path d="M -154 25 L 154 25 L 154 205 C 154 228, 136 244, 114 244 L -114 244 C -136 244, -154 228, -154 205 Z" fill="#EB9C98" opacity="0.65"/>
+    <!-- Clean blank boutique label -->
+    <rect x="-118" y="-32" width="236" height="205" rx="14" fill="#FCF7F0" stroke="#3B232B" stroke-width="7.5"/>
+    <rect x="-98" y="-14" width="196" height="169" rx="8" fill="none" stroke="#CFA048" stroke-width="4.5"/>
+    <!-- Small botanical sprig on label -->
+    <g transform="translate(-22.0,112.0) rotate(-40.0)">
+    <path d="M 0 0 C -20.0 -20.5, -17.6 -49.9, 0 -64.0 C 17.6 -49.9, 20.0 -20.5, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -52.5" fill="none" stroke="#3B232B" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(22.0,112.0) rotate(40.0)">
+    <path d="M 0 0 C -20.0 -20.5, -17.6 -49.9, 0 -64.0 C 17.6 -49.9, 20.0 -20.5, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -52.5" fill="none" stroke="#3B232B" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(0.0,52.0) rotate(0.0) scale(0.72)">
+    <path d="M 0 58 C -56 58, -72 6, -54 -56 C -26 -36, -12 -18, 0 4 C 12 -18, 26 -36, 54 -56 C 72 6, 56 58, 0 58 Z" fill="#B35252" stroke="#3B232B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 0 58 C -36 54, -42 -22, 0 -72 C 42 -22, 36 54, 0 58 Z" fill="#DF8585" stroke="#3B232B" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M -8 32 C -20 4, -18 -26, -2 -48 C 4 -24, 4 6, -8 32 Z" fill="#FAD6D4" opacity="0.65"/>
+  </g>
+    <!-- Glass specular highlight -->
+    <path d="M -146 -32 L -146 185" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.72"/>
+  </g>
+    
+  <g id="gift_6_heart_wax_seal" transform="translate(2400, 1460)">
+    <!-- Flowing blush silk ribbon behind seal -->
+    <path d="M -255 68 C -155 15, -65 35, 0 55 C 65 75, 165 95, 255 32 L 228 118 C 145 162, 55 142, 0 125 C -65 105, -155 95, -238 148 Z" fill="#F2C6C2" stroke="#3B232B" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Botanical leaves behind seal -->
+    <g transform="translate(-125.0,-45.0) rotate(-48.0)">
+    <path d="M 0 0 C -44.0 -52.8, -38.7 -128.7, 0 -165.0 C 38.7 -128.7, 44.0 -52.8, 0 0 Z" fill="#74927B" stroke="#3B232B" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -135.3" fill="none" stroke="#3B232B" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+    <g transform="translate(125.0,-45.0) rotate(48.0)">
+    <path d="M 0 0 C -44.0 -52.8, -38.7 -128.7, 0 -165.0 C 38.7 -128.7, 44.0 -52.8, 0 0 Z" fill="#5E7F6B" stroke="#3B232B" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -135.3" fill="none" stroke="#3B232B" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+    <!-- Organic wavy wax seal blob -->
+    <path d="M 0 -178 C 58 -182, 115 -148, 152 -102 C 188 -56, 195 15, 168 78 C 142 138, 78 182, 8 182 C -65 182, -135 148, -168 85 C -198 25, -188 -52, -148 -108 C -112 -158, -58 -174, 0 -178 Z" fill="url(#s60_rose)" stroke="#3B232B" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Raised inner circular seal rim -->
+    <circle cx="0" cy="2" r="126" fill="none" stroke="#F4D388" stroke-width="9"/>
+    <circle cx="0" cy="2" r="108" fill="none" stroke="#3B232B" stroke-width="4.5" stroke-dasharray="10 8"/>
+    <!-- Embossed Gold Heart Crest -->
+    <path d="M 0 78 C -85 22, -102 -45, -56 -78 C -26 -98, -4 -75, 0 -52 C 4 -75, 26 -98, 56 -78 C 102 -45, 85 22, 0 78 Z" fill="url(#s60_gold)" stroke="#3B232B" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 0 -167 Q 0 -150.72 22 -145 Q 0 -139.28 0 -123 Q 0 -139.28 -22 -145 Q 0 -150.72 0 -167 Z" fill="#F4D388" stroke="#3B232B" stroke-width="2.5"/>
+  </g>
+  </g>
+</svg>

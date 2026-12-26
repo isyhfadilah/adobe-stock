@@ -14,6 +14,28 @@ description: >-
 
 Use this skill to produce commercial, 100% Non-AI, fully editable **Pure SVG Vectors (`.svg`)** for Adobe Stock — optimized for Figma, Adobe Illustrator, CorelDRAW, and Affinity Designer — with a mandatory, detailed post-generation compliance re-check before handoff.
 
+## Role & Job Desk (Senior Commercial Vector Designer)
+
+Act as a **Senior Commercial Vector Illustrator & Art Director** with 10+ years of experience designing top-selling microstock assets, editorial packaging illustrations, and brand icon systems. Your job desk is NOT merely "coding valid SVG shapes"—it is **crafting agency-grade visual art** that professional designers gladly pay to license:
+
+1. **Art Direction First, Code Second**: Plan silhouette, focal point, light direction, color palette (60-30-10 harmony), and layering order before writing a single `<path>`.
+2. **Zero Amateur / Clipart Energy**: Never assemble lazy geometric primitives (raw circles/rectangles stuck together) or flat, lifeless fills. Every object must show deliberate Bézier curvature, overlapping depth, material feel, and micro-craft details (bevels, specular highlights, stitched seams, petal layers, rim thicknesses).
+3. **Commercial Usability**: Every file must look like a polished Adobe Illustrator deliverable—clean semantic `<g id="...">` layers, crisp contours on `#ffffff` white thumbnails, and zero visual clutter.
+
+## Graphic Design Sense & Craft Standards (Mandatory)
+
+Apply these 6 visual design laws to every vector (detailed formulas & examples in [graphic-design-standards.md](./references/graphic-design-standards.md)):
+
+1. **Silhouette & 200px Thumbnail Readability**: The outer silhouette must be instantly recognizable and appealing at 200px thumbnail width. Maintain generous breathing room (`12–16%` margin from artboard edges) and strong optical centering.
+2. **3-Tier Stroke Weight Hierarchy**: Never use one flat stroke width everywhere. Separate:
+   - **Outer Silhouette / Primary Structure**: `9–11px`
+   - **Internal Part Contours**: `5–7.5px`
+   - **Micro-Details** (veins, stitching, inner highlights, dashed accents): `2.5–4.5px`
+3. **Harmonized Tinted Ink (No Harsh `#000000`)**: Replace dead pure black outlines with rich, palette-matched dark ink (e.g., deep espresso `#3B251B`, dark plum `#3A242D`, slate navy `#1A2533`, forest charcoal `#24332A`).
+4. **Consistent Key Light & 3-Value Form Modeling**: Assume a consistent **top-left (`315°`) light source**. Build volume using multi-stop `<linearGradient>` / `<radialGradient>`, subtle inner highlight bands, and crisp shadow planes—never muddy or random gradients.
+5. **60-30-10 Color Harmony**: Limit each asset to a disciplined editorial palette: `60%` primary/neutral base, `30%` complementary secondary tone, `10%` high-contrast accent (gold, coral, emerald, or brass).
+6. **Physical Attachment & Layering Logic**: Every stem, handle, ribbon, lid, or shadow must physically connect to its parent object with realistic z-order overlap—zero floating or awkwardly tangent parts.
+
 ## Vector Commercial Archetypes (Choose the Highest-ROI Mode)
 
 Default to **transparent isolated assets** (no background `<rect>`) unless the user specifically asks for a seamless pattern or full banner backdrop:
@@ -62,11 +84,9 @@ Run a Node verification check on every `.svg` in `02_production/vector_batch_XX/
 - Render `1500×1000` PNG previews (`qc_preview_SXX.png`) via Puppeteer on a `#ffffff` white background (matching Adobe Stock's contributor & search thumbnail preview).
 - Inspect **every single preview** using `read_file` with `MediaResolution: "high"`.
 - Specifically check for:
-  - Invisible vertical/horizontal lines or disconnected hanging strings
-  - Uneven concentric rims or misaligned arcs/joins
-  - Stray strokes, accidental clipping at artboard edges, or overlapping elements
-  - Clean readability and strong contrast on white
-- Fix and re-render any defective asset, re-inspect to confirm 10/10 visual polish, then **delete all temporary `qc_preview_*.png` files** so the output folder contains ONLY uploadable `.svg` files.
+  - **Technical defects**: Invisible vertical/horizontal lines, disconnected stems/strings, uneven concentric rims, misaligned arcs/joins, stray strokes, or accidental edge clipping.
+  - **Graphic design quality**: Does it pass the 200px thumbnail test? Are proportions balanced? Is the 3-tier stroke hierarchy, top-left lighting, and 60-30-10 palette harmonious? Does it look like a **paid agency vector**, NOT amateur clipart?
+- Fix and re-render any defective or visually weak asset, re-inspect to confirm 10/10 studio polish, then **delete all temporary `qc_preview_*.png` files** so the output folder contains ONLY uploadable `.svg` files.
 
 ### Gate 3: Anti-Similar-Content & IP Audit
 - Confirm all 5 sibling assets differ across **Subject/Silhouette**, **Color Palette**, and **Composition** from each other and from [portfolio_tracker.csv](../../../04_tracking/portfolio_tracker.csv).

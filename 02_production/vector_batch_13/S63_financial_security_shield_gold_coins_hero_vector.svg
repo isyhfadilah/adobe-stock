@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s63_silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F6FA"/>
+      <stop offset="50%" stop-color="#C8D5E3"/>
+      <stop offset="100%" stop-color="#8FA3B8"/>
+    </linearGradient>
+    <linearGradient id="s63_navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D4A6E"/>
+      <stop offset="100%" stop-color="#17283D"/>
+    </linearGradient>
+    <linearGradient id="s63_emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3DA391"/>
+      <stop offset="100%" stop-color="#1E665A"/>
+    </linearGradient>
+    <linearGradient id="s63_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAE082"/>
+      <stop offset="48%" stop-color="#E5AF30"/>
+      <stop offset="100%" stop-color="#B07A14"/>
+    </linearGradient>
+  </defs>
+
+  <g id="financial_security_shield_coins_hero">
+    <!-- Flanking Stacked Gold Coins Behind Lower Shield Edges -->
+    <g id="left_coin_stack">
+      <g><path d="M 800.0 1615.0 L 800.0 1667.7 A 165 52 0 0 0 1130.0 1667.7 L 1130.0 1615.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1659.2 L 874.3 1691.4 M 935.3 1664.9 L 935.3 1697.2 M 1001.3 1664.4 L 1001.3 1696.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1615.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1553.0 L 800.0 1605.7 A 165 52 0 0 0 1130.0 1605.7 L 1130.0 1553.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1597.2 L 874.3 1629.4 M 935.3 1602.9 L 935.3 1635.2 M 1001.3 1602.4 L 1001.3 1634.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1553.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1491.0 L 800.0 1543.7 A 165 52 0 0 0 1130.0 1543.7 L 1130.0 1491.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1535.2 L 874.3 1567.4 M 935.3 1540.9 L 935.3 1573.2 M 1001.3 1540.4 L 1001.3 1572.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1491.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1429.0 L 800.0 1481.7 A 165 52 0 0 0 1130.0 1481.7 L 1130.0 1429.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1473.2 L 874.3 1505.4 M 935.3 1478.9 L 935.3 1511.2 M 1001.3 1478.4 L 1001.3 1510.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1429.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1367.0 L 800.0 1419.7 A 165 52 0 0 0 1130.0 1419.7 L 1130.0 1367.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1411.2 L 874.3 1443.4 M 935.3 1416.9 L 935.3 1449.2 M 1001.3 1416.4 L 1001.3 1448.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1367.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1305.0 L 800.0 1357.7 A 165 52 0 0 0 1130.0 1357.7 L 1130.0 1305.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1349.2 L 874.3 1381.4 M 935.3 1354.9 L 935.3 1387.2 M 1001.3 1354.4 L 1001.3 1386.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1305.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 800.0 1243.0 L 800.0 1295.7 A 165 52 0 0 0 1130.0 1295.7 L 1130.0 1243.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 874.3 1287.2 L 874.3 1319.4 M 935.3 1292.9 L 935.3 1325.2 M 1001.3 1292.4 L 1001.3 1324.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="965.0" cy="1243.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><ellipse cx="965.0" cy="1243.0" rx="118.8" ry="36.4" fill="#E5B030" stroke="#A67414" stroke-width="4.5"/><ellipse cx="935.3" cy="1233.6" rx="46.2" ry="11.4" fill="#FFF1B5" opacity="0.7"/></g>
+    </g>
+    <g id="right_coin_stack">
+      <g><path d="M 1870.0 1615.0 L 1870.0 1667.7 A 165 52 0 0 0 2200.0 1667.7 L 2200.0 1615.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1944.3 1659.2 L 1944.3 1691.4 M 2005.3 1664.9 L 2005.3 1697.2 M 2071.3 1664.4 L 2071.3 1696.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="2035.0" cy="1615.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1870.0 1553.0 L 1870.0 1605.7 A 165 52 0 0 0 2200.0 1605.7 L 2200.0 1553.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1944.3 1597.2 L 1944.3 1629.4 M 2005.3 1602.9 L 2005.3 1635.2 M 2071.3 1602.4 L 2071.3 1634.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="2035.0" cy="1553.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1870.0 1491.0 L 1870.0 1543.7 A 165 52 0 0 0 2200.0 1543.7 L 2200.0 1491.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1944.3 1535.2 L 1944.3 1567.4 M 2005.3 1540.9 L 2005.3 1573.2 M 2071.3 1540.4 L 2071.3 1572.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="2035.0" cy="1491.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1870.0 1429.0 L 1870.0 1481.7 A 165 52 0 0 0 2200.0 1481.7 L 2200.0 1429.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1944.3 1473.2 L 1944.3 1505.4 M 2005.3 1478.9 L 2005.3 1511.2 M 2071.3 1478.4 L 2071.3 1510.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="2035.0" cy="1429.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1870.0 1367.0 L 1870.0 1419.7 A 165 52 0 0 0 2200.0 1419.7 L 2200.0 1367.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1944.3 1411.2 L 1944.3 1443.4 M 2005.3 1416.9 L 2005.3 1449.2 M 2071.3 1416.4 L 2071.3 1448.6" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="2035.0" cy="1367.0" rx="165" ry="52" fill="#F4CA54" stroke="#152230" stroke-width="6"/><ellipse cx="2035.0" cy="1367.0" rx="118.8" ry="36.4" fill="#E5B030" stroke="#A67414" stroke-width="4.5"/><ellipse cx="2005.3" cy="1357.6" rx="46.2" ry="11.4" fill="#FFF1B5" opacity="0.7"/></g>
+      <g><path d="M 1757.0 1710.0 L 1757.0 1755.9 A 138 44 0 0 0 2033.0 1755.9 L 2033.0 1710.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1819.1 1747.4 L 1819.1 1775.5 M 1870.2 1752.2 L 1870.2 1780.3 M 1925.4 1751.8 L 1925.4 1779.9" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1895.0" cy="1710.0" rx="138" ry="44" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1757.0 1656.0 L 1757.0 1701.9 A 138 44 0 0 0 2033.0 1701.9 L 2033.0 1656.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1819.1 1693.4 L 1819.1 1721.5 M 1870.2 1698.2 L 1870.2 1726.3 M 1925.4 1697.8 L 1925.4 1725.9" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1895.0" cy="1656.0" rx="138" ry="44" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 1757.0 1602.0 L 1757.0 1647.9 A 138 44 0 0 0 2033.0 1647.9 L 2033.0 1602.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1819.1 1639.4 L 1819.1 1667.5 M 1870.2 1644.2 L 1870.2 1672.3 M 1925.4 1643.8 L 1925.4 1671.9" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1895.0" cy="1602.0" rx="138" ry="44" fill="#F4CA54" stroke="#152230" stroke-width="6"/><ellipse cx="1895.0" cy="1602.0" rx="99.4" ry="30.8" fill="#E5B030" stroke="#A67414" stroke-width="4.5"/><ellipse cx="1870.2" cy="1594.1" rx="38.6" ry="9.7" fill="#FFF1B5" opacity="0.7"/></g>
+    </g>
+
+    <!-- Sculpted Faceted Heraldic Security Shield -->
+    <g id="security_shield_body">
+      <!-- Outer Brushed Silver Rim -->
+      <path d="M 1500 185 L 2045 395 L 2045 965 C 2045 1375, 1785 1665, 1500 1815 C 1215 1665, 955 1375, 955 965 L 955 395 Z" fill="url(#s63_silver)" stroke="#152230" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Left Faceted Half (Deep Navy) -->
+      <path d="M 1500 255 L 1500 1735 C 1255 1598, 1025 1340, 1025 965 L 1025 445 Z" fill="url(#s63_navy)" stroke="#152230" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Right Faceted Half (Emerald Teal) -->
+      <path d="M 1500 255 L 1975 445 L 1975 965 C 1975 1340, 1745 1598, 1500 1735 Z" fill="url(#s63_emerald)" stroke="#152230" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Inner Fine Gold Security Border -->
+      <path d="M 1500 315 L 1922 482 L 1922 960 C 1922 1295, 1715 1532, 1500 1662 C 1285 1532, 1078 1295, 1078 960 L 1078 482 Z" fill="none" stroke="#E8C05A" stroke-width="7" stroke-linejoin="round" opacity="0.88"/>
+    </g>
+
+    <!-- Central Heavy Gold Padlock Emblem -->
+    <g id="central_gold_padlock" transform="translate(1500, 965)">
+      <!-- Heavy Steel Padlock Shackle -->
+      <path d="M -135 -65 L -135 -215 A 135 135 0 0 1 135 -215 L 135 -65" fill="none" stroke="#152230" stroke-width="78" stroke-linecap="round"/>
+      <path d="M -135 -65 L -135 -215 A 135 135 0 0 1 135 -215 L 135 -65" fill="none" stroke="url(#s63_silver)" stroke-width="54" stroke-linecap="round"/>
+      <!-- Padlock Body -->
+      <rect x="-215" y="-75" width="430" height="365" rx="46" fill="url(#s63_gold)" stroke="#152230" stroke-width="11"/>
+      <!-- Subtle Metallic Side Bevel on Padlock -->
+      <path d="M 155 -68 L 169 -68 C 192 -68, 208 -52, 208 -29 L 208 244 C 208 267, 192 283, 169 283 L 155 283 Z" fill="#A67210" opacity="0.35"/>
+      <!-- Recessed Dark Keyhole -->
+      <circle cx="0" cy="78" r="56" fill="#1A2A3D" stroke="#152230" stroke-width="8"/>
+      <path d="M -26 112 L -42 215 L 42 215 L 26 112 Z" fill="#1A2A3D" stroke="#152230" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Inner Gold Keyhole Rim -->
+      <circle cx="0" cy="78" r="24" fill="#F4CA54"/>
+    </g>
+
+    <!-- Front Left Coin Stack Overlapping Slightly -->
+    <g id="front_left_coins">
+      <g><path d="M 983.0 1710.0 L 983.0 1755.9 A 142 46 0 0 0 1267.0 1755.9 L 1267.0 1710.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1046.9 1749.1 L 1046.9 1777.2 M 1099.4 1754.2 L 1099.4 1782.2 M 1156.2 1753.7 L 1156.2 1781.8" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1125.0" cy="1710.0" rx="142" ry="46" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 983.0 1656.0 L 983.0 1701.9 A 142 46 0 0 0 1267.0 1701.9 L 1267.0 1656.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1046.9 1695.1 L 1046.9 1723.2 M 1099.4 1700.2 L 1099.4 1728.2 M 1156.2 1699.7 L 1156.2 1727.8" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1125.0" cy="1656.0" rx="142" ry="46" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 983.0 1602.0 L 983.0 1647.9 A 142 46 0 0 0 1267.0 1647.9 L 1267.0 1602.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1046.9 1641.1 L 1046.9 1669.2 M 1099.4 1646.2 L 1099.4 1674.2 M 1156.2 1645.7 L 1156.2 1673.8" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1125.0" cy="1602.0" rx="142" ry="46" fill="#F4CA54" stroke="#152230" stroke-width="6"/><path d="M 983.0 1548.0 L 983.0 1593.9 A 142 46 0 0 0 1267.0 1593.9 L 1267.0 1548.0 Z" fill="#C99220" stroke="#152230" stroke-width="6" stroke-linejoin="round"/><path d="M 1046.9 1587.1 L 1046.9 1615.2 M 1099.4 1592.2 L 1099.4 1620.2 M 1156.2 1591.7 L 1156.2 1619.8" fill="none" stroke="#F8DE82" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="1125.0" cy="1548.0" rx="142" ry="46" fill="#F4CA54" stroke="#152230" stroke-width="6"/><ellipse cx="1125.0" cy="1548.0" rx="102.2" ry="32.2" fill="#E5B030" stroke="#A67414" stroke-width="4.5"/><ellipse cx="1099.4" cy="1539.7" rx="39.8" ry="10.1" fill="#FFF1B5" opacity="0.7"/></g>
+    </g>
+
+    <!-- Crisp Specular Sparkles -->
+    <g id="shield_sparks">
+      <path d="M 1035 253 Q 1035 284.5 1077 295 Q 1035 305.5 1035 337 Q 1035 305.5 993 295 Q 1035 284.5 1035 253 Z" fill="#F4CA54" stroke="#152230" stroke-width="4"/>
+      <path d="M 1995 261 Q 1995 286.5 2029 295 Q 1995 303.5 1995 329 Q 1995 303.5 1961 295 Q 1995 286.5 1995 261 Z" fill="#3DA391" stroke="#152230" stroke-width="3.5"/>
+      <path d="M 2165 1109 Q 2165 1136 2201 1145 Q 2165 1154 2165 1181 Q 2165 1154 2129 1145 Q 2165 1136 2165 1109 Z" fill="#F4CA54" stroke="#152230" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

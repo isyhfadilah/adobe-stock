@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s62_paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EFE7D8"/>
+    </linearGradient>
+    <linearGradient id="s62_brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D574"/>
+      <stop offset="50%" stop-color="#D4A036"/>
+      <stop offset="100%" stop-color="#9A6C18"/>
+    </linearGradient>
+    <linearGradient id="s62_wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9C6644"/>
+      <stop offset="100%" stop-color="#5E3922"/>
+    </linearGradient>
+    <radialGradient id="s62_lens" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#DDF2F5" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#9ACCD6" stop-opacity="0.62"/>
+    </radialGradient>
+    <linearGradient id="s62_emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4EA882"/>
+      <stop offset="100%" stop-color="#296E52"/>
+    </linearGradient>
+  </defs>
+
+  <g id="magnifying_glass_audit_document_hero">
+    <!-- Back Stacked Audit Paper Sheet (Slight Angle for Depth) -->
+    <g id="audit_back_sheet" transform="rotate(-5 1420 1000)">
+      <rect x="865" y="245" width="1080" height="1450" rx="46" fill="#E3D9C8" stroke="#1F2A33" stroke-width="9"/>
+    </g>
+
+    <!-- Primary Ivory Financial Audit Ledger Document -->
+    <g id="audit_main_document">
+      <rect x="885" y="220" width="1080" height="1460" rx="46" fill="url(#s62_paper)" stroke="#1F2A33" stroke-width="10"/>
+      <!-- Top Header Accent Band -->
+      <rect x="975" y="315" width="385" height="36" rx="18" fill="#225D66"/>
+      <rect x="975" y="378" width="245" height="22" rx="11" fill="#A6B8BC"/>
+      <!-- Top-Right Pie Donut Summary Chart -->
+      <circle cx="1755" cy="395" r="92" fill="#E3ECEE" stroke="#1F2A33" stroke-width="7"/>
+      <path d="M 1755 395 L 1755 303 A 92 92 0 1 1 1672 435 Z" fill="#225D66" stroke="#1F2A33" stroke-width="6"/>
+      <path d="M 1755 395 L 1672 435 A 92 92 0 0 1 1755 303 Z" fill="#DCA438" stroke="#1F2A33" stroke-width="6"/>
+      <circle cx="1755" cy="395" r="42" fill="#FFFDF8" stroke="#1F2A33" stroke-width="6"/>
+
+      <!-- Rising Financial Bar Chart Block -->
+      <rect x="975" y="545" width="895" height="395" rx="28" fill="#F2ECE0" stroke="#D1C7B6" stroke-width="5"/>
+      <path d="M 1035 875 L 1810 875" fill="none" stroke="#1F2A33" stroke-width="7" stroke-linecap="round"/>
+      <rect x="1085" y="765" width="96" height="110" rx="14" fill="#6BA3A8" stroke="#1F2A33" stroke-width="6.5"/>
+      <rect x="1245" y="705" width="96" height="170" rx="14" fill="#3B7F87" stroke="#1F2A33" stroke-width="6.5"/>
+      <rect x="1405" y="645" width="96" height="230" rx="14" fill="#225D66" stroke="#1F2A33" stroke-width="6.5"/>
+      <rect x="1565" y="595" width="96" height="280" rx="14" fill="url(#s62_emerald)" stroke="#1F2A33" stroke-width="6.5"/>
+      <!-- Rising trend line above bars -->
+      <path d="M 1133 720 L 1293 660 L 1453 605 L 1613 555" fill="none" stroke="#D49A28" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1133" cy="720" r="14" fill="#F6D574" stroke="#1F2A33" stroke-width="5"/>
+      <circle cx="1293" cy="660" r="14" fill="#F6D574" stroke="#1F2A33" stroke-width="5"/>
+      <circle cx="1453" cy="605" r="14" fill="#F6D574" stroke="#1F2A33" stroke-width="5"/>
+      <circle cx="1613" cy="555" r="14" fill="#F6D574" stroke="#1F2A33" stroke-width="5"/>
+
+      <!-- Clean Ledger Summary Rows -->
+      <rect x="975" y="1025" width="540" height="26" rx="13" fill="#B8B0A0"/>
+      <rect x="1665" y="1025" width="205" height="26" rx="13" fill="#225D66"/>
+      <rect x="975" y="1095" width="465" height="24" rx="12" fill="#CFC7B8"/>
+      <rect x="1695" y="1095" width="175" height="24" rx="12" fill="#6BA3A8"/>
+      <rect x="975" y="1165" width="510" height="24" rx="12" fill="#CFC7B8"/>
+      <rect x="1645" y="1165" width="225" height="24" rx="12" fill="#6BA3A8"/>
+      <rect x="975" y="1235" width="420" height="24" rx="12" fill="#CFC7B8"/>
+      <rect x="1685" y="1235" width="185" height="24" rx="12" fill="#6BA3A8"/>
+
+      <!-- Bottom-Left Emerald Verification Stamp Seal -->
+      <circle cx="1115" cy="1475" r="112" fill="url(#s62_emerald)" stroke="#1F2A33" stroke-width="8"/>
+      <circle cx="1115" cy="1475" r="88" fill="none" stroke="#CBEAD9" stroke-width="5" stroke-dasharray="12 10"/>
+      <path d="M 1062 1475 L 1100 1514 L 1172 1438" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Bottom-Right Signature Accent Line -->
+      <path d="M 1340 1515 C 1395 1445, 1445 1545, 1515 1475 C 1565 1430, 1605 1525, 1675 1485" fill="none" stroke="#225D66" stroke-width="10" stroke-linecap="round"/>
+      <path d="M 1325 1558 L 1795 1558" fill="none" stroke="#1F2A33" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Burnished Brass & Walnut Optical Magnifying Glass Hovering at Lower-Right -->
+    <g id="brass_magnifying_glass" transform="translate(1735, 1135) rotate(38)">
+      <!-- Brass ferrule collar connecting lens to handle -->
+      <rect x="-38" y="295" width="76" height="95" rx="14" fill="url(#s62_brass)" stroke="#1F2A33" stroke-width="9"/>
+      <path d="M -36 330 L 36 330 M -36 360 L 36 360" fill="none" stroke="#1F2A33" stroke-width="5"/>
+      <!-- Turned walnut wooden handle -->
+      <path d="M -46 385 L 46 385 L 58 795 C 58 838, 34 868, 0 868 C -34 868, -58 838, -58 795 Z" fill="url(#s62_wood)" stroke="#1F2A33" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Handle wood specular stripe -->
+      <path d="M -18 425 L -22 785" fill="none" stroke="#C48F68" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+      <!-- Brass butt cap -->
+      <path d="M -52 785 L 52 785 L 48 825 C 44 852, 24 868, 0 868 C -24 868, -44 852, -48 825 Z" fill="url(#s62_brass)" stroke="#1F2A33" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Outer heavy brass lens bezel -->
+      <circle cx="0" cy="0" r="315" fill="url(#s62_brass)" stroke="#1F2A33" stroke-width="11"/>
+      <circle cx="0" cy="0" r="265" fill="url(#s62_lens)" stroke="#1F2A33" stroke-width="9"/>
+      <!-- Crisp optical glass specular glare arcs -->
+      <path d="M -175 -115 A 205 205 0 0 1 85 -185" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" opacity="0.82"/>
+      <path d="M -195 -35 A 205 205 0 0 1 -175 -85" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.65"/>
+      <!-- Magnified mini verification sparkle inside lens -->
+      <path d="M 105 -139 Q 105 -113.5 139 -105 Q 105 -96.5 105 -71 Q 105 -96.5 71 -105 Q 105 -113.5 105 -139 Z" fill="#FFFFFF" stroke="#1F2A33" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,6 @@
 import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 
 function git(args, options = {}) {
   return execFileSync('git', args, {
@@ -96,19 +98,40 @@ function makeMessage(changes, diff) {
   return `${type}${scope ? `(${scope})` : ''}: ${subject}`;
 }
 
+function formatError(error) {
+  const stderr = error?.stderr?.toString()?.trim();
+  const stdout = error?.stdout?.toString()?.trim();
+  return [stderr, stdout].filter(Boolean).join('\n') || error?.message || String(error);
+}
+
 async function commitChanges(root) {
+  if (existsSync(join(root, '.git', 'index.lock'))) {
+    return 'locked';
+  }
+
   let changes;
-  let diff;
+  let diff = '';
   try {
-    // Stage tracked and untracked changes so `bun commit` is a complete, one-step flow.
+    // Stage tracked and untracked changes so `npm run commit` / `bun commit` is a complete, one-step flow.
     gitInRepo(root, ['add', '-A']);
     changes = parseChanges(gitInRepo(root, ['diff', '--cached', '--name-status', '-z']));
-    if (changes.length === 0) return false;
-    diff = gitInRepo(root, ['diff', '--cached', '--no-ext-diff', '--unified=0']);
-    gitInRepo(root, ['diff', '--cached', '--check']);
+    if (changes.length === 0) return 'clean';
+    try {
+      diff = gitInRepo(root, [
+        'diff', '--cached', '--no-ext-diff', '--unified=0', '--',
+        '*.mjs', '*.cjs', '*.js', '*.ts', '*.tsx', '*.jsx', '*.py', '*.go', '*.rs',
+      ]);
+    } catch {
+      diff = '';
+    }
+    // Only fail on merge conflict markers; ignore harmless trailing whitespace in generated assets (SVG, CSV, JSON).
+    gitInRepo(root, [
+      '-c', 'core.whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab,-indent-with-non-tab,-cr-at-eol',
+      'diff', '--cached', '--check',
+    ]);
   } catch (error) {
-    console.error(error.stderr?.toString() || error.message);
-    return false;
+    console.error(`Gagal menyiapkan commit:\n${formatError(error)}`);
+    return 'failed';
   }
 
   const message = makeMessage(changes, diff);
@@ -118,10 +141,10 @@ async function commitChanges(root) {
   try {
     gitInRepo(root, ['commit', '-m', message], { stdio: 'inherit' });
     console.log('Menunggu perubahan berikutnya. Tekan Ctrl+C untuk berhenti.');
-    return true;
+    return 'committed';
   } catch (error) {
-    console.error(error.stderr?.toString() || error.message);
-    return false;
+    console.error(`Gagal menjalankan git commit:\n${formatError(error)}`);
+    return 'failed';
   }
 }
 
@@ -135,27 +158,50 @@ async function main() {
     return;
   }
 
+  if (process.argv.includes('--once')) {
+    const result = await commitChanges(root);
+    if (result === 'failed') process.exitCode = 1;
+    return;
+  }
+
   console.log('Pemantau commit aktif. Tekan Ctrl+C untuk berhenti.');
   let lastState;
+  let failedState;
   let changedAt = 0;
   try {
     while (true) {
       const state = workingTreeState(root);
-      if (state !== lastState) {
+      if (!state) {
+        lastState = undefined;
+        failedState = undefined;
+        changedAt = 0;
+      } else if (state !== lastState) {
         lastState = state;
         changedAt = Date.now();
+        if (state !== failedState) {
+          failedState = undefined;
+        }
       }
 
-      if (state && Date.now() - changedAt >= 2000) {
-        await commitChanges(root);
-        lastState = undefined;
-        changedAt = 0;
+      if (state && state !== failedState && Date.now() - changedAt >= 2000) {
+        const result = await commitChanges(root);
+        if (result === 'committed' || result === 'clean') {
+          lastState = undefined;
+          failedState = undefined;
+          changedAt = 0;
+        } else if (result === 'locked') {
+          changedAt = Date.now();
+        } else {
+          failedState = workingTreeState(root);
+          lastState = failedState;
+          changedAt = 0;
+        }
       }
 
       await sleep(1000);
     }
   } catch (error) {
-    console.error(error.stderr?.toString() || error.message);
+    console.error(formatError(error));
     process.exitCode = 1;
   }
 }
