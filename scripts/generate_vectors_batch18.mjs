@@ -109,10 +109,7 @@ function buildS86() {
   }
 
   const body = `
-  <g id="vintage_brass_holiday_bells_hero">
-    <!-- Subtle Ground Shadow -->
-    <ellipse cx="1500" cy="1718" rx="520" ry="52" fill="#241612" opacity="0.14"/>
-
+  <g id="vintage_brass_holiday_bells_hero" transform="translate(0, 105)">
     <!-- Back Evergreen Pine & Holly Foliage Spray -->
     <g id="bell_crown_foliage">
       ${pineSprigSvg(1445, 520, 440, -68, '#1A4837', '#2F7458', ink, 4.5)}
@@ -483,12 +480,12 @@ function buildS89() {
       <path d="M 1038 776 L 1825 776" stroke="#DFB14B" stroke-width="7" stroke-linecap="round"/>
 
       <!-- Wrapped Kraft Holiday Parcel Tucked Left on Roof -->
-      <rect x="1038" y="618" width="198" height="156" rx="14" fill="#D9B486" stroke="${ink}" stroke-width="9.5"/>
-      <rect x="1116" y="618" width="42" height="156" fill="#1C5339" stroke="${ink}" stroke-width="7"/>
-      <path d="M 1116 618 C 1072 562, 1052 608, 1116 618 M 1158 618 C 1202 562, 1222 608, 1158 618" fill="#1C5339" stroke="${ink}" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="1008" y="622" width="176" height="152" rx="14" fill="#D9B486" stroke="${ink}" stroke-width="9.5"/>
+      <rect x="1076" y="622" width="40" height="152" fill="#1C5339" stroke="${ink}" stroke-width="7"/>
+      <path d="M 1076 622 C 1034 568, 1016 612, 1076 622 M 1116 622 C 1158 568, 1176 612, 1116 622" fill="#1C5339" stroke="${ink}" stroke-width="7" stroke-linejoin="round"/>
 
-      <!-- Horizontal Snow-Dusted Pine Tree Tied to Roof -->
-      <g transform="translate(1565, 655)">
+      <!-- Horizontal Snow-Dusted Pine Tree Tied to Roof (cleanly separated from parcel!) -->
+      <g transform="translate(1635, 655)">
         <!-- Cut Tree Trunk -->
         <rect x="-415" y="-26" width="115" height="52" rx="10" fill="#6E3D22" stroke="${ink}" stroke-width="8.5"/>
         <!-- 4 Layered Pine Tiers pointing right -->
