@@ -131,46 +131,47 @@ function buildS76() {
     </linearGradient>`;
 
   const cx = 1500;
-  const cy = 965;
-  const R = 640;
+  const cy = 940;
+  const R = 595;
 
-  // Build radial circular wreath sprigs around (cx, cy) leaving 45% clean copy space in center
+  // Build lush circular wreath sprigs wrapping tangentially clockwise around (cx, cy)
+  // pineSprigSvg/eucalyptusSprigSvg point UP (-90 deg), so tangent clockwise at aDeg is aDeg + 180!
   let pineRing = '';
   let eucRing = '';
   let accentsRing = '';
 
-  const count = 16;
+  const count = 18;
   for (let i = 0; i < count; i++) {
     const aDeg = i * (360 / count) - 90;
     const rad = (aDeg * Math.PI) / 180;
     const px = cx + Math.cos(rad) * R;
     const py = cy + Math.sin(rad) * R;
-    // Pine sprigs sweeping clockwise along tangent
-    pineRing += pineSprigSvg(px, py, 275, aDeg + 96 + (i % 2 === 0 ? 12 : -8), '#1A4434', '#2F6F54', ink, 4.2);
+    // Wrap tangentially along the hoop with slight organic outward/inward alternation
+    pineRing += pineSprigSvg(px, py, 295, aDeg + 180 + (i % 2 === 0 ? 14 : -10), '#1A4434', '#2F6F54', ink, 4.2);
   }
-  for (let i = 0; i < 12; i++) {
-    const aDeg = i * (360 / 12) - 75;
+  for (let i = 0; i < 14; i++) {
+    const aDeg = i * (360 / 14) - 78;
     const rad = (aDeg * Math.PI) / 180;
-    const ex = cx + Math.cos(rad) * (R + 14);
-    const ey = cy + Math.sin(rad) * (R + 14);
-    eucRing += eucalyptusSprigSvg(ex, ey, 260, aDeg + 82 + (i % 2 === 0 ? -16 : 14), 'url(#eucGrad)', '#D2E6DA', ink, 4.2);
+    const ex = cx + Math.cos(rad) * (R + 12);
+    const ey = cy + Math.sin(rad) * (R + 12);
+    eucRing += eucalyptusSprigSvg(ex, ey, 265, aDeg + 182 + (i % 2 === 0 ? -12 : 12), 'url(#eucGrad)', '#D2E6DA', ink, 4.2);
   }
 
-  // Symmetrical Pinecones & Winter Berry Clusters around wreath
+  // Symmetrical Pinecones & Winter Berry Clusters nestled into the foliage
   const coneAngles = [-145, -35, 35, 145];
   for (const deg of coneAngles) {
     const rad = (deg * Math.PI) / 180;
-    const x = cx + Math.cos(rad) * (R + 8);
-    const y = cy + Math.sin(rad) * (R + 8);
-    accentsRing += pineconeSvg(x, y, 1.08, deg + 90, '#231712');
+    const x = cx + Math.cos(rad) * (R + 6);
+    const y = cy + Math.sin(rad) * (R + 6);
+    accentsRing += pineconeSvg(x, y, 1.05, deg + 165, '#231712');
   }
-  const berryAngles = [-90, -118, -62, 0, 180, 62, 118];
+  const berryAngles = [-90, -120, -60, 0, 180, 62, 118];
   for (const deg of berryAngles) {
     const rad = (deg * Math.PI) / 180;
-    const x = cx + Math.cos(rad) * (R - 10);
-    const y = cy + Math.sin(rad) * (R - 10);
+    const x = cx + Math.cos(rad) * (R - 6);
+    const y = cy + Math.sin(rad) * (R - 6);
     const isGold = deg === 0 || deg === 180;
-    accentsRing += berryClusterSvg(x, y, 22, deg + 90, isGold ? '#D6A442' : '#8A2438', isGold ? '#FFF2BE' : '#EC90A2', ink);
+    accentsRing += berryClusterSvg(x, y, 22, deg + 180, isGold ? '#D6A442' : '#8A2438', isGold ? '#FFF2BE' : '#EC90A2', ink);
   }
 
   const body = `
