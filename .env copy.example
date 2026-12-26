@@ -1,0 +1,8 @@
+# Official Shutterstock Contributor FTPS Credentials
+# Copy file ini menjadi ".env" lalu isi dengan email & password akun Shutterstock Contributor kamu.
+# File ".env" otomatis diabaikan oleh Git (aman, tidak akan ter-upload ke repo).
+
+SHUTTERSTOCK_FTPS_HOST=ftps.shutterstock.com
+SHUTTERSTOCK_FTPS_PORT=21
+SHUTTERSTOCK_FTPS_USER=isi_email_shutterstock_kamu@example.com
+SHUTTERSTOCK_FTPS_PASS=isi_password_shutterstock_kamu
