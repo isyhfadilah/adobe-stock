@@ -368,10 +368,14 @@
     <path d="M -112 -185 L -8 -185 L 18 -38 C 98 15, 118 112, 92 225 L -212 225 C -238 112, -218 15, -138 -38 Z" fill="url(#copperGrad)" stroke="#1B2B22" stroke-width="10" stroke-linejoin="round"/>
     <!-- Brass Base Pedestal -->
     <path d="M -230 225 L 110 225 L 128 272 L -248 272 Z" fill="url(#walnutGrad)" stroke="#1B2B22" stroke-width="9" stroke-linejoin="round"/>
-    <!-- Brass Neck Collar & Rivets -->
+    <!-- Brass Neck Collar & Riveted Waist Band -->
     <rect x="-126" y="-198" width="132" height="28" rx="10" fill="url(#brassGrad)" stroke="#1B2B22" stroke-width="7"/>
-    <path d="M -146 -38 L 26 -38" fill="none" stroke="url(#brassGrad)" stroke-width="18" stroke-linecap="round"/>
-    <path d="M -146 -38 L 26 -38" fill="none" stroke="#1B2B22" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/>
+    <rect x="-148" y="-47" width="176" height="20" rx="8" fill="url(#brassGrad)" stroke="#1B2B22" stroke-width="6"/>
+    <circle cx="-126" cy="-37" r="3.8" fill="#1B2B22"/>
+    <circle cx="-93" cy="-37" r="3.8" fill="#1B2B22"/>
+    <circle cx="-60" cy="-37" r="3.8" fill="#1B2B22"/>
+    <circle cx="-27" cy="-37" r="3.8" fill="#1B2B22"/>
+    <circle cx="6" cy="-37" r="3.8" fill="#1B2B22"/>
     <!-- Brass Hatch / Sight Glass on Belly -->
     <circle cx="-60" cy="96" r="56" fill="url(#brassGrad)" stroke="#1B2B22" stroke-width="7.5"/>
     <circle cx="-60" cy="96" r="34" fill="#32180C" stroke="#1B2B22" stroke-width="5"/>
@@ -383,8 +387,8 @@
     
   <g id="elem_4_gilded_celtic_harp_emblem" transform="translate(560, 1465)">
     <!-- Strings (solid hex color, zero gradient stroke!) -->
-    <line x1="-108" y1="-128" x2="-36" y2="165" stroke="#D8A338" stroke-width="4.5"/>
-    <line x1="-82" y1="-155" x2="-12" y2="152" stroke="#D8A338" stroke-width="4.5"/>
+    <line x1="-96" y1="-132" x2="-34" y2="165" stroke="#D8A338" stroke-width="4.5"/>
+    <line x1="-72" y1="-152" x2="-12" y2="152" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="-54" y1="-168" x2="12" y2="136" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="-26" y1="-166" x2="36" y2="118" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="2" y1="-156" x2="60" y2="96" stroke="#D8A338" stroke-width="4.5"/>
