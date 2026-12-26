@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="mahoganyBody" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#A85936"/>
+      <stop offset="32%" stop-color="#7B371E"/>
+      <stop offset="72%" stop-color="#532112"/>
+      <stop offset="100%" stop-color="#36140A"/>
+    </linearGradient>
+    <linearGradient id="mahoganyDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B2E19"/>
+      <stop offset="100%" stop-color="#2E1109"/>
+    </linearGradient>
+    <linearGradient id="gildedBrass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0B5"/>
+      <stop offset="30%" stop-color="#E2AF42"/>
+      <stop offset="70%" stop-color="#B07A1C"/>
+      <stop offset="100%" stop-color="#F2D27C"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#359A5E"/>
+      <stop offset="55%" stop-color="#1B663C"/>
+      <stop offset="100%" stop-color="#0E3E23"/>
+    </linearGradient>
+  </defs>
+
+  <g id="carved_mahogany_celtic_harp_hero">
+    <!-- Subtle Ground Shadow -->
+    <ellipse cx="1445" cy="1728" rx="395" ry="42" fill="#24140E" opacity="0.14"/>
+
+    <!-- Taut Metallic Harp Strings -->
+    <g id="harp_strings">
+      <line x1="1175.0" y1="560.0" x2="1368.0" y2="1495.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1175.0" y1="560.0" x2="1368.0" y2="1495.0" stroke="#D99F32" stroke-width="4"/><circle cx="1175.0" cy="536.0" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1213.3" y1="540.5" x2="1399.7" y2="1436.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1213.3" y1="540.5" x2="1399.7" y2="1436.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1213.3" cy="516.5" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1251.7" y1="522.4" x2="1431.5" y2="1377.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1251.7" y1="522.4" x2="1431.5" y2="1377.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1251.7" cy="498.4" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1290.0" y1="506.8" x2="1463.2" y2="1318.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1290.0" y1="506.8" x2="1463.2" y2="1318.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1290.0" cy="482.8" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1328.3" y1="494.8" x2="1494.9" y2="1259.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1328.3" y1="494.8" x2="1494.9" y2="1259.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1328.3" cy="470.8" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1366.7" y1="487.3" x2="1526.7" y2="1200.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1366.7" y1="487.3" x2="1526.7" y2="1200.0" stroke="#D99F32" stroke-width="4"/><circle cx="1366.7" cy="463.3" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1405.0" y1="484.9" x2="1558.4" y2="1141.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1405.0" y1="484.9" x2="1558.4" y2="1141.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1405.0" cy="460.9" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1443.3" y1="488.0" x2="1590.1" y2="1082.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1443.3" y1="488.0" x2="1590.1" y2="1082.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1443.3" cy="464.0" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1481.7" y1="496.6" x2="1621.9" y2="1023.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1481.7" y1="496.6" x2="1621.9" y2="1023.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1481.7" cy="472.6" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1520.0" y1="510.2" x2="1653.6" y2="964.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1520.0" y1="510.2" x2="1653.6" y2="964.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1520.0" cy="486.2" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1558.3" y1="528.4" x2="1685.3" y2="905.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1558.3" y1="528.4" x2="1685.3" y2="905.0" stroke="#D99F32" stroke-width="4"/><circle cx="1558.3" cy="504.4" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1596.7" y1="550.3" x2="1717.1" y2="846.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1596.7" y1="550.3" x2="1717.1" y2="846.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1596.7" cy="526.3" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1635.0" y1="574.8" x2="1748.8" y2="787.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1635.0" y1="574.8" x2="1748.8" y2="787.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1635.0" cy="550.8" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1673.3" y1="600.6" x2="1780.5" y2="728.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1673.3" y1="600.6" x2="1780.5" y2="728.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1673.3" cy="576.6" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1711.7" y1="626.5" x2="1812.3" y2="669.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1711.7" y1="626.5" x2="1812.3" y2="669.0" stroke="#E7D7AE" stroke-width="4"/><circle cx="1711.7" cy="602.5" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/><line x1="1750.0" y1="651.1" x2="1844.0" y2="610.0" stroke="#24140E" stroke-width="7.5" opacity="0.45"/><line x1="1750.0" y1="651.1" x2="1844.0" y2="610.0" stroke="#D99F32" stroke-width="4"/><circle cx="1750.0" cy="627.1" r="7.5" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="3.2"/>
+    </g>
+
+    <!-- Carved Mahogany Soundbox (Right Slanted Resonator) -->
+    <g id="mahogany_soundbox">
+      <!-- Side depth bevel -->
+      <path d="M 1835 505 L 1962 562 L 1542 1622 L 1322 1622 Z" fill="url(#mahoganyDark)" stroke="#24140E" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Front soundboard face -->
+      <path d="M 1780 482 L 1898 534 L 1465 1618 L 1288 1618 Z" fill="url(#mahoganyBody)" stroke="#24140E" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Gold Inlay Border on Soundboard -->
+      <path d="M 1796 522 L 1862 552 L 1446 1582 L 1332 1582 Z" fill="none" stroke="url(#gildedBrass)" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Engraved Brass-Rimmed Soundholes -->
+      <circle cx="1726" cy="795" r="30" fill="#2A1109" stroke="url(#gildedBrass)" stroke-width="8"/>
+      <circle cx="1726" cy="795" r="35" fill="none" stroke="#24140E" stroke-width="4.5"/>
+      <circle cx="1634" cy="1028" r="38" fill="#2A1109" stroke="url(#gildedBrass)" stroke-width="8.5"/>
+      <circle cx="1634" cy="1028" r="44" fill="none" stroke="#24140E" stroke-width="4.5"/>
+      <circle cx="1536" cy="1272" r="46" fill="#2A1109" stroke="url(#gildedBrass)" stroke-width="9"/>
+      <circle cx="1536" cy="1272" r="52" fill="none" stroke="#24140E" stroke-width="4.5"/>
+      <!-- Specular Wood Sheen -->
+      <path d="M 1802 565 L 1408 1520" fill="none" stroke="#D99066" stroke-width="8" stroke-linecap="round" opacity="0.38"/>
+    </g>
+
+    <!-- Sweeping Gilded Brass Forepillar (Left Curved Column) -->
+    <g id="gilded_brass_forepillar">
+      <path d="M 1118 448 C 912 695, 922 1225, 1218 1618 L 1335 1618 C 1072 1265, 1058 755, 1226 522 Z" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Carved Inner Recessed Channel along Forepillar -->
+      <path d="M 1152 508 C 976 745, 988 1225, 1252 1575" fill="none" stroke="#8C5B12" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 1152 508 C 976 745, 988 1225, 1252 1575" fill="none" stroke="#FFF2BE" stroke-width="5" stroke-linecap="round" opacity="0.72"/>
+      <!-- Engraved Spiral Motifs on Forepillar -->
+      <circle cx="1058" cy="845" r="24" fill="none" stroke="#24140E" stroke-width="5.5"/>
+      <circle cx="1058" cy="845" r="10" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4"/>
+      <circle cx="1062" cy="1075" r="26" fill="none" stroke="#24140E" stroke-width="5.5"/>
+      <circle cx="1062" cy="1075" r="11" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4"/>
+      <circle cx="1115" cy="1305" r="24" fill="none" stroke="#24140E" stroke-width="5.5"/>
+      <circle cx="1115" cy="1305" r="10" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4"/>
+    </g>
+
+    <!-- S-Curved Harmonic Neck & Finial Crown -->
+    <g id="harmonic_neck_crown">
+      <path d="M 1052 465 C 1112 292, 1295 256, 1495 348 C 1658 422, 1815 442, 1938 338 C 1986 418, 1958 532, 1868 572 C 1732 628, 1565 552, 1412 496 C 1278 446, 1184 485, 1142 562 Z" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Mahogany Inlay Panel inside Harmonic Neck -->
+      <path d="M 1126 446 C 1192 342, 1326 326, 1482 396 C 1632 462, 1775 492, 1888 426 C 1898 475, 1868 518, 1814 532 C 1696 562, 1554 495, 1418 448 C 1295 404, 1204 426, 1152 486 Z" fill="url(#mahoganyBody)" stroke="#24140E" stroke-width="6.5" stroke-linejoin="round"/>
+      <!-- Crown Celtic Triquetra Medallion at Forepillar Junction -->
+      <circle cx="1142" cy="442" r="76" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="10"/>
+      <g transform="translate(1142.0,444.0) rotate(0.0)"><circle cx="0" cy="0" r="24.8" fill="none" stroke="#24140E" stroke-width="21.0"/><circle cx="0" cy="0" r="24.8" fill="none" stroke="#1A5437" stroke-width="11.0"/><path d="M -24.3 14.0 C -37.4 -29.3, 0.0 -47.5, 0.0 -54.0 C 0.0 -47.5, 37.4 -29.3, 24.3 14.0" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M -24.3 14.0 C -37.4 -29.3, 0.0 -47.5, 0.0 -54.0 C 0.0 -47.5, 37.4 -29.3, 24.3 14.0" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M -24.3 14.0 C -37.4 -29.3, 0.0 -47.5, 0.0 -54.0 C 0.0 -47.5, 37.4 -29.3, 24.3 14.0" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/><path d="M 0.0 -28.1 C 44.1 -17.8, 41.2 23.8, 46.8 27.0 C 41.2 23.8, 6.6 47.1, -24.3 14.0" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0 -28.1 C 44.1 -17.8, 41.2 23.8, 46.8 27.0 C 41.2 23.8, 6.6 47.1, -24.3 14.0" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0 -28.1 C 44.1 -17.8, 41.2 23.8, 46.8 27.0 C 41.2 23.8, 6.6 47.1, -24.3 14.0" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/><path d="M 24.3 14.0 C -6.6 47.1, -41.2 23.8, -46.8 27.0 C -41.2 23.8, -44.1 -17.8, -0.0 -28.1" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 24.3 14.0 C -6.6 47.1, -41.2 23.8, -46.8 27.0 C -41.2 23.8, -44.1 -17.8, -0.0 -28.1" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 24.3 14.0 C -6.6 47.1, -41.2 23.8, -46.8 27.0 C -41.2 23.8, -44.1 -17.8, -0.0 -28.1" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/><path d="M 16.0 -19.0 A 24.8 24.8 0 0 1 24.5 -4.3" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="butt"/><path d="M 16.0 -19.0 A 24.8 24.8 0 0 1 24.5 -4.3" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="butt"/><path d="M 16.0 -19.0 A 24.8 24.8 0 0 1 24.5 -4.3" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="butt" opacity="0.65"/><path d="M 8.5 23.3 A 24.8 24.8 0 0 1 -8.5 23.3" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="butt"/><path d="M 8.5 23.3 A 24.8 24.8 0 0 1 -8.5 23.3" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="butt"/><path d="M 8.5 23.3 A 24.8 24.8 0 0 1 -8.5 23.3" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="butt" opacity="0.65"/><path d="M -24.5 -4.3 A 24.8 24.8 0 0 1 -16.0 -19.0" fill="none" stroke="#24140E" stroke-width="21.0" stroke-linecap="butt"/><path d="M -24.5 -4.3 A 24.8 24.8 0 0 1 -16.0 -19.0" fill="none" stroke="#1A5437" stroke-width="11.0" stroke-linecap="butt"/><path d="M -24.5 -4.3 A 24.8 24.8 0 0 1 -16.0 -19.0" fill="none" stroke="#FFF3C4" stroke-width="2.4" stroke-linecap="butt" opacity="0.65"/></g>
+      <!-- Top Specular Brass Highlight -->
+      <path d="M 1222 330 C 1318 302, 1415 322, 1515 368" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+    </g>
+
+    <!-- Sculpted Mahogany & Brass Pedestal Base -->
+    <g id="harp_pedestal_base">
+      <path d="M 1162 1605 L 1588 1605 L 1632 1678 L 1118 1678 Z" fill="url(#mahoganyBody)" stroke="#24140E" stroke-width="10" stroke-linejoin="round"/>
+      <rect x="1140" y="1592" width="470" height="32" rx="10" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="8"/>
+      <rect x="1096" y="1674" width="558" height="38" rx="12" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="9"/>
+    </g>
+
+    <!-- Sweeping Emerald Ivy & Clover Garland Cradling the Base -->
+    <g id="botanical_ivy_garland">
+      <!-- Graceful curved vine -->
+      <path d="M 995 1472 C 1068 1645, 1255 1732, 1495 1712 C 1675 1698, 1805 1615, 1865 1468" fill="none" stroke="#24140E" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 995 1472 C 1068 1645, 1255 1732, 1495 1712 C 1675 1698, 1805 1615, 1865 1468" fill="none" stroke="#287649" stroke-width="8" stroke-linecap="round"/>
+      <!-- Ivy leaves along garland -->
+      <g transform="translate(1038.0,1525.0) rotate(-58.0)">
+    <path d="M 0 0 C -45.6 -29.5, -44.2 -85.0, 0 -118.0 C 44.2 -85.0, 45.6 -29.5, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.8 -18.9 C -26.9 -42.5, -25.0 -80.2, -3.8 -100.3 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -99.1" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -37.8 L -20.2 -56.6 M 0 -66.1 L 18.2 -82.6" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1148.0,1628.0) rotate(-122.0)">
+    <path d="M 0 0 C -43.7 -28.0, -42.3 -80.6, 0 -112.0 C 42.3 -80.6, 43.7 -28.0, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.5 -17.9 C -25.8 -40.3, -23.9 -76.2, -3.7 -95.2 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -94.1" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -35.8 L -19.3 -53.8 M 0 -62.7 L 17.5 -78.4" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1312.0,1694.0) rotate(-155.0)">
+    <path d="M 0 0 C -41.8 -27.0, -40.5 -77.8, 0 -108.0 C 40.5 -77.8, 41.8 -27.0, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.3 -17.3 C -24.6 -38.9, -22.9 -73.4, -3.5 -91.8 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -90.7" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -34.6 L -18.5 -51.8 M 0 -60.5 L 16.7 -75.6" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1595.0,1695.0) rotate(148.0)">
+    <path d="M 0 0 C -43.7 -28.0, -42.3 -80.6, 0 -112.0 C 42.3 -80.6, 43.7 -28.0, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.5 -17.9 C -25.8 -40.3, -23.9 -76.2, -3.7 -95.2 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -94.1" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -35.8 L -19.3 -53.8 M 0 -62.7 L 17.5 -78.4" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1748.0,1622.0) rotate(115.0)">
+    <path d="M 0 0 C -45.6 -29.0, -44.2 -83.5, 0 -116.0 C 44.2 -83.5, 45.6 -29.0, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.8 -18.6 C -26.9 -41.8, -25.0 -78.9, -3.8 -98.6 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -97.4" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -37.1 L -20.2 -55.7 M 0 -65.0 L 18.2 -81.2" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1838.0,1515.0) rotate(56.0)">
+    <path d="M 0 0 C -45.6 -29.5, -44.2 -85.0, 0 -118.0 C 44.2 -85.0, 45.6 -29.5, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -5.8 -18.9 C -26.9 -42.5, -25.0 -80.2, -3.8 -100.3 Z" fill="#7ED198" opacity="0.42"/>
+    <path d="M 0 -4 L 0 -99.1" fill="none" stroke="#24140E" stroke-width="3.0" stroke-linecap="round"/>
+    <path d="M 0 -37.8 L -20.2 -56.6 M 0 -66.1 L 18.2 -82.6" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+      <!-- Accent Clovers & Golden Berries -->
+      <g transform="translate(1062.0,1588.0) rotate(-24.0)"><g transform="rotate(-115)">
+    <path d="M 0 0 C -13.3 -18.9, -61.3 -38.7, -46.9 -73.1 C -34.7 -96.3, -7.5 -89.4, 0 -67.1 C 7.5 -89.4, 34.7 -96.3, 46.9 -73.1 C 61.3 -38.7, 13.3 -18.9, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.5 -17.2 C -34.7 -41.3, -33.1 -65.4, -18.1 -72.2 C -11.7 -56.8, -7.5 -36.1, -7.5 -17.2 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.9 Q -2.1 -36.1 0 -58.5" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -29.2 L -19.2 -48.2 M 0 -29.2 L 19.2 -48.2" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(0)">
+    <path d="M 0 0 C -13.3 -18.9, -61.3 -38.7, -46.9 -73.1 C -34.7 -96.3, -7.5 -89.4, 0 -67.1 C 7.5 -89.4, 34.7 -96.3, 46.9 -73.1 C 61.3 -38.7, 13.3 -18.9, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.5 -17.2 C -34.7 -41.3, -33.1 -65.4, -18.1 -72.2 C -11.7 -56.8, -7.5 -36.1, -7.5 -17.2 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.9 Q -2.1 -36.1 0 -58.5" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -29.2 L -19.2 -48.2 M 0 -29.2 L 19.2 -48.2" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(115)">
+    <path d="M 0 0 C -13.3 -18.9, -61.3 -38.7, -46.9 -73.1 C -34.7 -96.3, -7.5 -89.4, 0 -67.1 C 7.5 -89.4, 34.7 -96.3, 46.9 -73.1 C 61.3 -38.7, 13.3 -18.9, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.5 -17.2 C -34.7 -41.3, -33.1 -65.4, -18.1 -72.2 C -11.7 -56.8, -7.5 -36.1, -7.5 -17.2 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.9 Q -2.1 -36.1 0 -58.5" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -29.2 L -19.2 -48.2 M 0 -29.2 L 19.2 -48.2" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><circle cx="0" cy="0" r="10.3" fill="#D9A844" stroke="#24140E" stroke-width="3.6"/></g>
+      <g transform="translate(1445.0,1692.0) rotate(8.0)"><g transform="rotate(-135)">
+    <path d="M 0 0 C -14.3 -20.2, -65.6 -41.4, -50.2 -78.2 C -37.1 -103.0, -8.0 -95.7, 0 -71.8 C 8.0 -95.7, 37.1 -103.0, 50.2 -78.2 C 65.6 -41.4, 14.3 -20.2, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -8.0 -18.4 C -37.1 -44.2, -35.4 -69.9, -19.4 -77.3 C -12.5 -60.7, -8.0 -38.6, -8.0 -18.4 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -7.4 Q -2.3 -38.6 0 -62.6" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -31.3 L -20.5 -51.5 M 0 -31.3 L 20.5 -51.5" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(-45)">
+    <path d="M 0 0 C -14.3 -20.2, -65.6 -41.4, -50.2 -78.2 C -37.1 -103.0, -8.0 -95.7, 0 -71.8 C 8.0 -95.7, 37.1 -103.0, 50.2 -78.2 C 65.6 -41.4, 14.3 -20.2, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -8.0 -18.4 C -37.1 -44.2, -35.4 -69.9, -19.4 -77.3 C -12.5 -60.7, -8.0 -38.6, -8.0 -18.4 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -7.4 Q -2.3 -38.6 0 -62.6" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -31.3 L -20.5 -51.5 M 0 -31.3 L 20.5 -51.5" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(45)">
+    <path d="M 0 0 C -14.3 -20.2, -65.6 -41.4, -50.2 -78.2 C -37.1 -103.0, -8.0 -95.7, 0 -71.8 C 8.0 -95.7, 37.1 -103.0, 50.2 -78.2 C 65.6 -41.4, 14.3 -20.2, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -8.0 -18.4 C -37.1 -44.2, -35.4 -69.9, -19.4 -77.3 C -12.5 -60.7, -8.0 -38.6, -8.0 -18.4 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -7.4 Q -2.3 -38.6 0 -62.6" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -31.3 L -20.5 -51.5 M 0 -31.3 L 20.5 -51.5" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(135)">
+    <path d="M 0 0 C -14.3 -20.2, -65.6 -41.4, -50.2 -78.2 C -37.1 -103.0, -8.0 -95.7, 0 -71.8 C 8.0 -95.7, 37.1 -103.0, 50.2 -78.2 C 65.6 -41.4, 14.3 -20.2, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -8.0 -18.4 C -37.1 -44.2, -35.4 -69.9, -19.4 -77.3 C -12.5 -60.7, -8.0 -38.6, -8.0 -18.4 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -7.4 Q -2.3 -38.6 0 -62.6" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -31.3 L -20.5 -51.5 M 0 -31.3 L 20.5 -51.5" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><circle cx="0" cy="0" r="11.0" fill="#D9A844" stroke="#24140E" stroke-width="3.6"/></g>
+      <g transform="translate(1782.0,1575.0) rotate(28.0)"><g transform="rotate(-115)">
+    <path d="M 0 0 C -13.0 -18.5, -59.9 -37.8, -45.8 -71.4 C -33.9 -94.1, -7.3 -87.4, 0 -65.5 C 7.3 -87.4, 33.9 -94.1, 45.8 -71.4 C 59.9 -37.8, 13.0 -18.5, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.3 -16.8 C -33.9 -40.3, -32.3 -63.8, -17.7 -70.6 C -11.5 -55.4, -7.3 -35.3, -7.3 -16.8 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.7 Q -2.1 -35.3 0 -57.1" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -28.6 L -18.7 -47.0 M 0 -28.6 L 18.7 -47.0" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(0)">
+    <path d="M 0 0 C -13.0 -18.5, -59.9 -37.8, -45.8 -71.4 C -33.9 -94.1, -7.3 -87.4, 0 -65.5 C 7.3 -87.4, 33.9 -94.1, 45.8 -71.4 C 59.9 -37.8, 13.0 -18.5, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.3 -16.8 C -33.9 -40.3, -32.3 -63.8, -17.7 -70.6 C -11.5 -55.4, -7.3 -35.3, -7.3 -16.8 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.7 Q -2.1 -35.3 0 -57.1" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -28.6 L -18.7 -47.0 M 0 -28.6 L 18.7 -47.0" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><g transform="rotate(115)">
+    <path d="M 0 0 C -13.0 -18.5, -59.9 -37.8, -45.8 -71.4 C -33.9 -94.1, -7.3 -87.4, 0 -65.5 C 7.3 -87.4, 33.9 -94.1, 45.8 -71.4 C 59.9 -37.8, 13.0 -18.5, 0 0 Z" fill="url(#emeraldGrad)" stroke="#24140E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M -7.3 -16.8 C -33.9 -40.3, -32.3 -63.8, -17.7 -70.6 C -11.5 -55.4, -7.3 -35.3, -7.3 -16.8 Z" fill="#7ED198" opacity="0.45"/>
+    <path d="M 0 -6.7 Q -2.1 -35.3 0 -57.1" fill="none" stroke="#24140E" stroke-width="2.9" stroke-linecap="round"/>
+    <path d="M 0 -28.6 L -18.7 -47.0 M 0 -28.6 L 18.7 -47.0" fill="none" stroke="#24140E" stroke-width="2.3" stroke-linecap="round"/></g><circle cx="0" cy="0" r="10.1" fill="#D9A844" stroke="#24140E" stroke-width="3.6"/></g>
+      <!-- Golden Berries -->
+      <circle cx="1222" cy="1668" r="15" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4.5"/>
+      <circle cx="1252" cy="1688" r="12" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4"/>
+      <circle cx="1668" cy="1662" r="15" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4.5"/>
+      <circle cx="1698" cy="1682" r="12" fill="url(#gildedBrass)" stroke="#24140E" stroke-width="4"/>
+    </g>
+  </g>
+</svg>
