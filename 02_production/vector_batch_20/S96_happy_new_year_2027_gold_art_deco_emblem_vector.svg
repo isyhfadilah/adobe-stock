@@ -58,10 +58,10 @@
       <polygon points="2215,1555 1585,1546 1585,1564" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="5.5" stroke-linejoin="round"/>
       <polygon points="1500,1498 1568,1555 1500,1612 1432,1555" fill="url(#midnightBlue)" stroke="#0E182B" stroke-width="8" stroke-linejoin="round"/>
       <path d="M 1500 1519 Q 1500 1546.36 1536 1555 Q 1500 1563.64 1500 1591 Q 1500 1563.64 1464 1555 Q 1500 1546.36 1500 1519 Z" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="4" stroke-linejoin="round"/>
-      <path d="M 695 1093 Q 695 1132.52 747 1145 Q 695 1157.48 695 1197 Q 695 1157.48 643 1145 Q 695 1132.52 695 1093 Z" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M 2305 1093 Q 2305 1132.52 2357 1145 Q 2305 1157.48 2305 1197 Q 2305 1157.48 2253 1145 Q 2305 1132.52 2305 1093 Z" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="5" stroke-linejoin="round"/>
-      <circle cx="845" cy="915" r="16" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="4.5"/>
-      <circle cx="2155" cy="915" r="16" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="4.5"/>
+      <path d="M 395 1091 Q 395 1132.04 449 1145 Q 395 1157.96 395 1199 Q 395 1157.96 341 1145 Q 395 1132.04 395 1091 Z" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 2605 1091 Q 2605 1132.04 2659 1145 Q 2605 1157.96 2605 1199 Q 2605 1157.96 2551 1145 Q 2605 1132.04 2605 1091 Z" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="5" stroke-linejoin="round"/>
+      <circle cx="485" cy="905" r="16" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="4.5"/>
+      <circle cx="2515" cy="905" r="16" fill="url(#goldFoil)" stroke="#0E182B" stroke-width="4.5"/>
     </g>
   </g>
 </svg>
