@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="bgDark121" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B18"/>
+      <stop offset="50%" stop-color="#0D142B"/>
+      <stop offset="100%" stop-color="#090D1D"/>
+    </linearGradient>
+    <radialGradient id="orbBlue121" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82FF" stop-opacity="0.92"/>
+      <stop offset="42%" stop-color="#2556E8" stop-opacity="0.46"/>
+      <stop offset="78%" stop-color="#142C80" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0A1026" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet121" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#7C3AED" stop-opacity="0.42"/>
+      <stop offset="80%" stop-color="#3B1A78" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A1026" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbTeal121" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.85"/>
+      <stop offset="46%" stop-color="#0D9488" stop-opacity="0.38"/>
+      <stop offset="82%" stop-color="#0A3B3D" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A1026" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassFill121" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#DCEBFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="glassRim121" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#93C5FD" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#C4B5FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="glassSheen121" x1="0%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip121">
+      <rect x="460" y="300" width="2080" height="1400" rx="68"/>
+    </clipPath>
+  </defs>
+
+  <g id="dark_aurora_liquid_glass_2027_card">
+    <!-- Deep Cosmic Canvas -->
+    <rect x="0" y="0" width="3000" height="2000" fill="url(#bgDark121)"/>
+
+    <!-- Background Fluid Aurora Mesh Orbs -->
+    <g id="aurora_backdrop_orbs">
+      <circle cx="620" cy="460" r="820" fill="url(#orbViolet121)"/>
+      <circle cx="2380" cy="1480" r="920" fill="url(#orbBlue121)"/>
+      <circle cx="2220" cy="420" r="760" fill="url(#orbTeal121)"/>
+      <circle cx="880" cy="1580" r="680" fill="url(#orbBlue121)"/>
+      <!-- Floating 3D-Shaded Ambient Glass Spheres Behind Card -->
+      <circle cx="515" cy="435" r="185" fill="url(#orbViolet121)"/>
+      <circle cx="2475" cy="1525" r="225" fill="url(#orbTeal121)"/>
+      <g fill="#93C5FD" opacity="0.25"><circle cx="135" cy="135" r="4"/><circle cx="135" cy="183" r="4"/><circle cx="135" cy="231" r="4"/><circle cx="135" cy="279" r="4"/><circle cx="135" cy="327" r="4"/><circle cx="135" cy="375" r="4"/><circle cx="183" cy="135" r="4"/><circle cx="183" cy="183" r="4"/><circle cx="183" cy="231" r="4"/><circle cx="183" cy="279" r="4"/><circle cx="183" cy="327" r="4"/><circle cx="183" cy="375" r="4"/><circle cx="231" cy="135" r="4"/><circle cx="231" cy="183" r="4"/><circle cx="231" cy="231" r="4"/><circle cx="231" cy="279" r="4"/><circle cx="231" cy="327" r="4"/><circle cx="231" cy="375" r="4"/><circle cx="279" cy="135" r="4"/><circle cx="279" cy="183" r="4"/><circle cx="279" cy="231" r="4"/><circle cx="279" cy="279" r="4"/><circle cx="279" cy="327" r="4"/><circle cx="279" cy="375" r="4"/><circle cx="327" cy="135" r="4"/><circle cx="327" cy="183" r="4"/><circle cx="327" cy="231" r="4"/><circle cx="327" cy="279" r="4"/><circle cx="327" cy="327" r="4"/><circle cx="327" cy="375" r="4"/><circle cx="375" cy="135" r="4"/><circle cx="375" cy="183" r="4"/><circle cx="375" cy="231" r="4"/><circle cx="375" cy="279" r="4"/><circle cx="375" cy="327" r="4"/><circle cx="375" cy="375" r="4"/><circle cx="423" cy="135" r="4"/><circle cx="423" cy="183" r="4"/><circle cx="423" cy="231" r="4"/><circle cx="423" cy="279" r="4"/><circle cx="423" cy="327" r="4"/><circle cx="423" cy="375" r="4"/><circle cx="471" cy="135" r="4"/><circle cx="471" cy="183" r="4"/><circle cx="471" cy="231" r="4"/><circle cx="471" cy="279" r="4"/><circle cx="471" cy="327" r="4"/><circle cx="471" cy="375" r="4"/></g>
+      <g fill="#5EEAD4" opacity="0.25"><circle cx="2525" cy="1525" r="4"/><circle cx="2525" cy="1573" r="4"/><circle cx="2525" cy="1621" r="4"/><circle cx="2525" cy="1669" r="4"/><circle cx="2525" cy="1717" r="4"/><circle cx="2525" cy="1765" r="4"/><circle cx="2573" cy="1525" r="4"/><circle cx="2573" cy="1573" r="4"/><circle cx="2573" cy="1621" r="4"/><circle cx="2573" cy="1669" r="4"/><circle cx="2573" cy="1717" r="4"/><circle cx="2573" cy="1765" r="4"/><circle cx="2621" cy="1525" r="4"/><circle cx="2621" cy="1573" r="4"/><circle cx="2621" cy="1621" r="4"/><circle cx="2621" cy="1669" r="4"/><circle cx="2621" cy="1717" r="4"/><circle cx="2621" cy="1765" r="4"/><circle cx="2669" cy="1525" r="4"/><circle cx="2669" cy="1573" r="4"/><circle cx="2669" cy="1621" r="4"/><circle cx="2669" cy="1669" r="4"/><circle cx="2669" cy="1717" r="4"/><circle cx="2669" cy="1765" r="4"/><circle cx="2717" cy="1525" r="4"/><circle cx="2717" cy="1573" r="4"/><circle cx="2717" cy="1621" r="4"/><circle cx="2717" cy="1669" r="4"/><circle cx="2717" cy="1717" r="4"/><circle cx="2717" cy="1765" r="4"/><circle cx="2765" cy="1525" r="4"/><circle cx="2765" cy="1573" r="4"/><circle cx="2765" cy="1621" r="4"/><circle cx="2765" cy="1669" r="4"/><circle cx="2765" cy="1717" r="4"/><circle cx="2765" cy="1765" r="4"/><circle cx="2813" cy="1525" r="4"/><circle cx="2813" cy="1573" r="4"/><circle cx="2813" cy="1621" r="4"/><circle cx="2813" cy="1669" r="4"/><circle cx="2813" cy="1717" r="4"/><circle cx="2813" cy="1765" r="4"/><circle cx="2861" cy="1525" r="4"/><circle cx="2861" cy="1573" r="4"/><circle cx="2861" cy="1621" r="4"/><circle cx="2861" cy="1669" r="4"/><circle cx="2861" cy="1717" r="4"/><circle cx="2861" cy="1765" r="4"/></g>
+    </g>
+
+    <!-- Soft Layered Ambient Elevation Shadow under Floating Card -->
+    <rect x="478" y="348" width="2080" height="1400" rx="68" fill="#02040A" opacity="0.42"/>
+    <rect x="468" y="324" width="2080" height="1400" rx="68" fill="#02040A" opacity="0.28"/>
+
+    <!-- Floating Liquid Glass Card (Clipped Simulated Frosted Refraction!) -->
+    <g id="liquid_glass_panel">
+      <g clip-path="url(#cardClip121)">
+        <!-- Frosted Dark Tint Base -->
+        <rect x="460" y="300" width="2080" height="1400" fill="#101A38" opacity="0.62"/>
+        <!-- Expanded Soft-Diffused Refracted Aurora Orbs inside Glass -->
+        <circle cx="680" cy="520" r="1050" fill="url(#orbViolet121)" opacity="0.65"/>
+        <circle cx="2320" cy="1420" r="1120" fill="url(#orbBlue121)" opacity="0.65"/>
+        <circle cx="2150" cy="480" r="980" fill="url(#orbTeal121)" opacity="0.58"/>
+        <!-- Translucent Frosted Glass Sheen Layer -->
+        <rect x="460" y="300" width="2080" height="1400" fill="url(#glassFill121)"/>
+        <!-- Diagonal Optical Specular Reflection Band -->
+        <polygon points="460,300 1480,300 940,1700 460,1700" fill="url(#glassSheen121)"/>
+      </g>
+
+      <!-- Crisp Luminous Hairline Glass Borders -->
+      <rect x="460" y="300" width="2080" height="1400" rx="68" fill="none" stroke="url(#glassRim121)" stroke-width="5"/>
+      <rect x="474" y="314" width="2052" height="1372" rx="56" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.18"/>
+
+      <!-- Minimal SaaS UI Accent Pill at Top Center -->
+      <rect x="1065" y="475" width="870" height="108" rx="54" fill="#FFFFFF" opacity="0.11"/>
+      <rect x="1065" y="475" width="870" height="108" rx="54" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.42"/>
+      <circle cx="1125" cy="529" r="14" fill="#2DD4BF"/>
+      <circle cx="1875" cy="529" r="14" fill="#A855F7"/>
+      <g transform="translate(1500.0,529.0) scale(0.48)" opacity="0.96"><path d="M 8 4 L 8 96 M 58 4 L 58 96 M 8 50 L 58 50" transform="translate(-624.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 96 L 35 4 L 64 96 M 17 66 L 53 66" transform="translate(-528.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(-428.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(-336.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 4 L 32 50 L 58 4 M 32 50 L 32 96" transform="translate(-244.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 60 94 L 60 4" transform="translate(-88.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 52 6 L 8 6 L 8 94 L 52 94 M 8 50 L 44 50" transform="translate(10.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 4 L 22 94 L 44 34 L 66 94 L 82 4" transform="translate(98.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 4 L 32 50 L 58 4 M 32 50 L 32 96" transform="translate(278.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 52 6 L 8 6 L 8 94 L 52 94 M 8 50 L 44 50" transform="translate(372.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 96 L 35 4 L 64 96 M 17 66 L 53 66" transform="translate(460.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 42, 52 52, 36 52 L 8 52 M 36 52 L 58 96" transform="translate(560.0, -50)" fill="none" stroke="#F8FAFC" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+      <!-- Sculpted Luminous Chrome-White "2027" Numerals -->
+      <g transform="translate(1510.0,1022.0) scale(4.45)" opacity="0.38"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-176.0, -50)" fill="none" stroke="#070B18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-82.0, -50)" fill="none" stroke="#070B18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(18.0, -50)" fill="none" stroke="#070B18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(112.0, -50)" fill="none" stroke="#070B18" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g transform="translate(1500.0,1010.0) scale(4.45)" opacity="0.96"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-176.0, -50)" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-82.0, -50)" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(18.0, -50)" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(112.0, -50)" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g transform="translate(1495.0,1004.0) scale(4.45)" opacity="0.72"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-176.0, -50)" fill="none" stroke="#BAE6FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-82.0, -50)" fill="none" stroke="#BAE6FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(18.0, -50)" fill="none" stroke="#BAE6FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(112.0, -50)" fill="none" stroke="#BAE6FD" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+      <!-- Subtle Minimalist Bottom Copy-Space Divider & Starlights -->
+      <rect x="960" y="1415" width="1080" height="3" fill="#FFFFFF" opacity="0.28"/>
+      <path d="M 1500 1384 Q 1500 1408.96 1532 1416 Q 1500 1423.04 1500 1448 Q 1500 1423.04 1468 1416 Q 1500 1408.96 1500 1384 Z" fill="#FFFFFF" opacity="0.92"/>
+      <path d="M 760 698 Q 760 730.76 802 740 Q 760 749.24 760 782 Q 760 749.24 718 740 Q 760 730.76 760 698 Z" fill="#93C5FD" opacity="0.85"/>
+      <path d="M 2240 1218 Q 2240 1250.76 2282 1260 Q 2240 1269.24 2240 1302 Q 2240 1269.24 2198 1260 Q 2240 1250.76 2240 1218 Z" fill="#5EEAD4" opacity="0.85"/>
+      <circle cx="725" cy="1285" r="10" fill="#FFFFFF" opacity="0.55"/>
+      <circle cx="2275" cy="715" r="10" fill="#FFFFFF" opacity="0.55"/>
+    </g>
+  </g>
+</svg>
