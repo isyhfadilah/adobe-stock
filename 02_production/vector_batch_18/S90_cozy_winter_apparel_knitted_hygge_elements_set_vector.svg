@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="cranberryWool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C44254"/>
+      <stop offset="55%" stop-color="#9A2638"/>
+      <stop offset="100%" stop-color="#6B1624"/>
+    </linearGradient>
+    <linearGradient id="oatmealWool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#E5D8C2"/>
+    </linearGradient>
+    <linearGradient id="pineWool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B7E60"/>
+      <stop offset="55%" stop-color="#245B43"/>
+      <stop offset="100%" stop-color="#143929"/>
+    </linearGradient>
+    <linearGradient id="slateWool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#658BB3"/>
+      <stop offset="55%" stop-color="#3E6187"/>
+      <stop offset="100%" stop-color="#253E5C"/>
+    </linearGradient>
+    <linearGradient id="mustardWool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2C868"/>
+      <stop offset="100%" stop-color="#C68E28"/>
+    </linearGradient>
+  </defs>
+
+  <g id="cozy_winter_apparel_hygge_6in1_pack">
+    
+  <g id="elem_1_knitted_winter_beanie" transform="translate(560, 545)">
+    <!-- Fluffy Pom-Pom -->
+    <circle cx="0" cy="-228" r="64" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="9"/>
+    <circle cx="-18" cy="-244" r="24" fill="#FFFFFF" opacity="0.75"/>
+    <!-- Beanie Dome -->
+    <path d="M -212 92 C -212 -125, -135 -198, 0 -198 C 135 -198, 212 -125, 212 92 Z" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Fair-Isle Band across Beanie -->
+    <path d="M -204 -8 L 204 -8 L 210 68 L -210 68 Z" fill="url(#pineWool)" stroke="#211B18" stroke-width="7"/>
+    <!-- Nordic Diamonds on Band -->
+    <polygon points="-140,30 -116,4 -92,30 -116,56" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="4.5"/>
+    <polygon points="-24,30 0,4 24,30 0,56" fill="url(#mustardWool)" stroke="#211B18" stroke-width="4.5"/>
+    <polygon points="92,30 116,4 140,30 116,56" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="4.5"/>
+    <!-- Ribbed Folded Cuff -->
+    <rect x="-236" y="76" width="472" height="122" rx="34" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="10"/>
+    <path d="M -180 82 L -180 192 M -120 82 L -120 192 M -60 82 L -60 192 M 0 82 L 0 192 M 60 82 L 60 192 M 120 82 L 120 192 M 180 82 L 180 192" stroke="#C6B498" stroke-width="7" stroke-linecap="round"/>
+  </g>
+    
+  <g id="elem_2_nordic_knitted_mittens" transform="translate(1500, 535)">
+    <!-- Connecting Yarn Cord -->
+    <path d="M -120 155 C -45 245, 45 245, 120 155" fill="none" stroke="#211B18" stroke-width="14" stroke-linecap="round"/>
+    <path d="M -120 155 C -45 245, 45 245, 120 155" fill="none" stroke="#DFB14B" stroke-width="6" stroke-linecap="round"/>
+    <g transform="translate(-128,0) rotate(-16) scale(1,1)">
+      <!-- Thumb -->
+      <path d="M 88 -12 C 158 -52, 198 18, 134 74 L 78 96 Z" fill="url(#slateWool)" stroke="#211B18" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Main Mitten Hand -->
+      <path d="M -108 118 L -108 -72 C -108 -182, 92 -182, 92 -72 L 92 118 Z" fill="url(#slateWool)" stroke="#211B18" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Nordic Stripe Pattern -->
+      <rect x="-106" y="-42" width="196" height="58" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="6"/>
+      <circle cx="-54" cy="-13" r="11" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-13" r="11" fill="#F2C868"/>
+      <circle cx="38" cy="-13" r="11" fill="#FFFDF8"/>
+      <!-- Ribbed Cuff -->
+      <rect x="-122" y="108" width="228" height="72" rx="20" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="9"/>
+      <path d="M -78 114 L -78 174 M -34 114 L -34 174 M 10 114 L 10 174 M 54 114 L 54 174" stroke="#C6B498" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(128,0) rotate(16) scale(-1,1)">
+      <!-- Thumb -->
+      <path d="M 88 -12 C 158 -52, 198 18, 134 74 L 78 96 Z" fill="url(#slateWool)" stroke="#211B18" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Main Mitten Hand -->
+      <path d="M -108 118 L -108 -72 C -108 -182, 92 -182, 92 -72 L 92 118 Z" fill="url(#slateWool)" stroke="#211B18" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Nordic Stripe Pattern -->
+      <rect x="-106" y="-42" width="196" height="58" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="6"/>
+      <circle cx="-54" cy="-13" r="11" fill="#FFFDF8"/>
+      <circle cx="-8" cy="-13" r="11" fill="#F2C868"/>
+      <circle cx="38" cy="-13" r="11" fill="#FFFDF8"/>
+      <!-- Ribbed Cuff -->
+      <rect x="-122" y="108" width="228" height="72" rx="20" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="9"/>
+      <path d="M -78 114 L -78 174 M -34 114 L -34 174 M 10 114 L 10 174 M 54 114 L 54 174" stroke="#C6B498" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+    
+  <g id="elem_3_cozy_winter_scarf" transform="translate(2440, 530)">
+    <!-- Hanging Back Tail -->
+    <rect x="-148" y="-12" width="136" height="238" rx="18" fill="url(#pineWool)" stroke="#211B18" stroke-width="9"/>
+    <rect x="-146" y="128" width="132" height="36" fill="url(#mustardWool)" stroke="#211B18" stroke-width="5.5"/>
+    <!-- Hanging Front Tail -->
+    <rect x="22" y="8" width="142" height="258" rx="18" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="9.5"/>
+    <rect x="24" y="156" width="138" height="38" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="5.5"/>
+    <!-- Fringe Tassels -->
+    <path d="M -132 226 L -132 272 M -96 226 L -96 272 M -60 226 L -60 272 M -26 226 L -26 272" stroke="#211B18" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 42 266 L 42 312 M 76 266 L 76 312 M 110 266 L 110 312 M 144 266 L 144 312" stroke="#211B18" stroke-width="9" stroke-linecap="round"/>
+    <!-- Draped Neck Loop -->
+    <path d="M -215 -112 C -215 -225, 215 -225, 215 -112 C 215 18, 168 62, 0 62 C -168 62, -215 18, -215 -112 Z" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M -142 -106 C -142 -162, 142 -162, 142 -106 C 142 -42, 92 -24, 0 -24 C -92 -24, -142 -42, -142 -106 Z" fill="#5A101D" stroke="#211B18" stroke-width="8"/>
+    <path d="M -198 -42 Q 0 18 198 -42" fill="none" stroke="#F2C868" stroke-width="12" stroke-linecap="round"/>
+  </g>
+    
+  <g id="elem_4_vintage_ice_skate" transform="translate(560, 1485)">
+    <!-- Steel Skate Blade -->
+    <path d="M -205 182 L 215 182 C 258 182, 272 142, 245 122" fill="none" stroke="#211B18" stroke-width="24" stroke-linecap="round"/>
+    <path d="M -205 182 L 215 182 C 258 182, 272 142, 245 122" fill="none" stroke="#D8E2EA" stroke-width="12" stroke-linecap="round"/>
+    <rect x="-142" y="122" width="32" height="58" fill="#C4D0DA" stroke="#211B18" stroke-width="7"/>
+    <rect x="108" y="122" width="32" height="58" fill="#C4D0DA" stroke="#211B18" stroke-width="7"/>
+    <!-- Boot Sole & Heel -->
+    <path d="M -195 92 L 222 92 L 215 132 L -195 132 Z" fill="#5A2F19" stroke="#211B18" stroke-width="8.5" stroke-linejoin="round"/>
+    <!-- Vintage Cream Leather Boot Upper -->
+    <path d="M -178 92 L -178 -198 L -28 -198 L -18 -24 C 58 -24, 152 -4, 212 52 C 228 68, 224 92, 206 92 Z" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Fur Ankle Cuff -->
+    <rect x="-194" y="-228" width="182" height="54" rx="24" fill="#FFFFFF" stroke="#211B18" stroke-width="8.5"/>
+    <!-- Crimson Cross Laces -->
+    <path d="M -32 -142 L 16 -122 M -28 -96 L 22 -76 M -22 -48 L 32 -28" stroke="#9A2638" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="-32" cy="-142" r="7" fill="#D9A13B" stroke="#211B18" stroke-width="3.5"/>
+    <circle cx="-28" cy="-96" r="7" fill="#D9A13B" stroke="#211B18" stroke-width="3.5"/>
+    <circle cx="-22" cy="-48" r="7" fill="#D9A13B" stroke="#211B18" stroke-width="3.5"/>
+  </g>
+    
+  <g id="elem_5_cozy_knitted_wool_sock" transform="translate(1500, 1480)">
+    <!-- Sock Silhouette -->
+    <path d="M -112 -218 L 88 -218 L 88 22 C 88 84, 138 112, 188 134 C 238 156, 232 238, 165 248 C 98 258, -58 238, -112 188 C -148 154, -124 88, -112 22 Z" fill="url(#pineWool)" stroke="#211B18" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Heel & Toe Oatmeal Patches -->
+    <path d="M -116 96 C -52 96, -32 158, -82 204 C -118 182, -138 142, -116 96 Z" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="7.5"/>
+    <path d="M 148 122 C 232 146, 232 236, 162 246 C 122 236, 118 168, 148 122 Z" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="7.5"/>
+    <!-- Cranberry Ribbed Stripes -->
+    <rect x="-112" y="-118" width="200" height="44" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="6.5"/>
+    <rect x="-112" y="-52" width="200" height="24" fill="url(#mustardWool)" stroke="#211B18" stroke-width="5.5"/>
+    <!-- Top Folded Cuff -->
+    <rect x="-132" y="-254" width="240" height="72" rx="22" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="9.5"/>
+    <path d="M -86 -248 L -86 -188 M -38 -248 L -38 -188 M 10 -248 L 10 -188 M 58 -248 L 58 -188" stroke="#C6B498" stroke-width="6.5" stroke-linecap="round"/>
+  </g>
+    
+  <g id="elem_6_rolled_plaid_blanket" transform="translate(2440, 1485)">
+    <!-- Rolled Cylinder Body -->
+    <path d="M -215 -118 L 195 -118 C 258 -118, 258 128, 195 128 L -215 128 Z" fill="url(#cranberryWool)" stroke="#211B18" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Plaid Stripe Accents on Blanket -->
+    <rect x="-148" y="-118" width="42" height="246" fill="url(#pineWool)" stroke="#211B18" stroke-width="5.5"/>
+    <rect x="68" y="-118" width="42" height="246" fill="url(#pineWool)" stroke="#211B18" stroke-width="5.5"/>
+    <rect x="-215" y="-24" width="452" height="42" fill="#1D4B37" opacity="0.58"/>
+    <line x1="-215" y1="-2" x2="235" y2="-2" stroke="#F2C868" stroke-width="7"/>
+    <!-- Spiral Roll End (Left) -->
+    <ellipse cx="-215" cy="5" rx="68" ry="123" fill="url(#oatmealWool)" stroke="#211B18" stroke-width="10"/>
+    <path d="M -215 5 C -232 -28, -192 -56, -182 -12 C -172 42, -236 72, -252 12 C -266 -48, -212 -96, -172 -62" fill="none" stroke="#211B18" stroke-width="7.5" stroke-linecap="round"/>
+    <!-- Leather Carrying Harness & Brass Buckles -->
+    <rect x="-86" y="-126" width="38" height="262" rx="8" fill="#6E3B1E" stroke="#211B18" stroke-width="7.5"/>
+    <rect x="122" y="-126" width="38" height="262" rx="8" fill="#6E3B1E" stroke="#211B18" stroke-width="7.5"/>
+    <!-- Carrying Handle Arch -->
+    <path d="M -67 -126 C -67 -225, 141 -225, 141 -126" fill="none" stroke="#211B18" stroke-width="24" stroke-linecap="round"/>
+    <path d="M -67 -126 C -67 -225, 141 -225, 141 -126" fill="none" stroke="#8C4E28" stroke-width="12" stroke-linecap="round"/>
+    <!-- Brass Buckles -->
+    <rect x="-94" y="18" width="54" height="44" rx="8" fill="url(#mustardWool)" stroke="#211B18" stroke-width="6.5"/>
+    <rect x="114" y="18" width="54" height="44" rx="8" fill="url(#mustardWool)" stroke="#211B18" stroke-width="6.5"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="bronzeMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#28221F"/>
+      <stop offset="28%" stop-color="#584C44"/>
+      <stop offset="56%" stop-color="#3A312C"/>
+      <stop offset="82%" stop-color="#6B5C52"/>
+      <stop offset="100%" stop-color="#1E1916"/>
+    </linearGradient>
+    <linearGradient id="brassTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6D1B"/>
+      <stop offset="32%" stop-color="#F6DE92"/>
+      <stop offset="68%" stop-color="#CFA03B"/>
+      <stop offset="100%" stop-color="#875B14"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FFFDF0"/>
+      <stop offset="38%" stop-color="#FFE696" stop-opacity="0.88"/>
+      <stop offset="76%" stop-color="#F4B254" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#E69A3A" stop-opacity="0.08"/>
+    </radialGradient>
+    <linearGradient id="pillarWax" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EADAC2"/>
+      <stop offset="35%" stop-color="#FFFDF8"/>
+      <stop offset="75%" stop-color="#F1E4CE"/>
+      <stop offset="100%" stop-color="#D2BE9E"/>
+    </linearGradient>
+    <linearGradient id="hollyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#358C5E"/>
+      <stop offset="55%" stop-color="#1D5F3D"/>
+      <stop offset="100%" stop-color="#0E3823"/>
+    </linearGradient>
+  </defs>
+
+  <g id="antique_bronze_winter_lantern_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1715" rx="495" ry="56" fill="#1D1815" opacity="0.15"/>
+
+    <!-- Back Winter Cedar & Holly Crescent Wreath around Base -->
+    <g id="lantern_base_foliage_back">
+      <g transform="translate(1145.0,1615.0) rotate(-68.0)"><path d="M 0 0 Q 6 -190.0 0 -380.0" fill="none" stroke="#1D1815" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -40.0 L -72.1 -86.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -40.0 L -72.1 -86.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -40.0 L 72.1 -86.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -40.0 L 72.1 -86.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -80.0 L -79.3 -131.5" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -80.0 L -79.3 -131.5" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -80.0 L 79.3 -131.5" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -80.0 L 79.3 -131.5" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -120.0 L -86.5 -176.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -120.0 L -86.5 -176.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -120.0 L 86.5 -176.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -120.0 L 86.5 -176.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -160.0 L -93.7 -220.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -160.0 L -93.7 -220.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -160.0 L 93.7 -220.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -160.0 L 93.7 -220.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -200.0 L -89.1 -257.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -200.0 L -89.1 -257.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -200.0 L 89.1 -257.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -200.0 L 89.1 -257.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -240.0 L -81.9 -293.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -240.0 L -81.9 -293.2" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -240.0 L 81.9 -293.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -240.0 L 81.9 -293.2" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -280.0 L -74.7 -328.6" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -280.0 L -74.7 -328.6" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -280.0 L 74.7 -328.6" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -280.0 L 74.7 -328.6" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -320.0 L -67.5 -363.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -320.0 L -67.5 -363.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -320.0 L 67.5 -363.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -320.0 L 67.5 -363.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -360.0 L -60.3 -399.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -360.0 L -60.3 -399.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -360.0 L 60.3 -399.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -360.0 L 60.3 -399.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/></g>
+      <g transform="translate(1855.0,1615.0) rotate(68.0)"><path d="M 0 0 Q 6 -190.0 0 -380.0" fill="none" stroke="#1D1815" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -40.0 L -72.1 -86.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -40.0 L -72.1 -86.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -40.0 L 72.1 -86.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -40.0 L 72.1 -86.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -80.0 L -79.3 -131.5" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -80.0 L -79.3 -131.5" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -80.0 L 79.3 -131.5" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -80.0 L 79.3 -131.5" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -120.0 L -86.5 -176.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -120.0 L -86.5 -176.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -120.0 L 86.5 -176.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -120.0 L 86.5 -176.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -160.0 L -93.7 -220.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -160.0 L -93.7 -220.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -160.0 L 93.7 -220.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -160.0 L 93.7 -220.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -200.0 L -89.1 -257.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -200.0 L -89.1 -257.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -200.0 L 89.1 -257.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -200.0 L 89.1 -257.9" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -240.0 L -81.9 -293.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -240.0 L -81.9 -293.2" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -240.0 L 81.9 -293.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -240.0 L 81.9 -293.2" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -280.0 L -74.7 -328.6" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -280.0 L -74.7 -328.6" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -280.0 L 74.7 -328.6" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -280.0 L 74.7 -328.6" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -320.0 L -67.5 -363.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -320.0 L -67.5 -363.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -320.0 L 67.5 -363.9" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -320.0 L 67.5 -363.9" fill="none" stroke="#2F7458" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -360.0 L -60.3 -399.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -360.0 L -60.3 -399.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -360.0 L 60.3 -399.2" fill="none" stroke="#1D1815" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -360.0 L 60.3 -399.2" fill="none" stroke="#1A4837" stroke-width="4.0" stroke-linecap="round"/></g>
+      <g transform="translate(1175.0,1635.0) rotate(-54.0)">
+    <path d="M 0 0 C -30.1 -31.5, -73.1 -40.5, -81.7 -76.5 C -58.5 -99.0, -61.9 -126.0, -79.1 -153.0 C -48.2 -171.0, -32.7 -198.0, 0 -225.0 C 32.7 -198.0, 48.2 -171.0, 79.1 -153.0 C 61.9 -126.0, 58.5 -99.0, 81.7 -76.5 C 73.1 -40.5, 30.1 -31.5, 0 0 Z" fill="url(#hollyGrad)" stroke="#1D1815" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 0 -6 L 0 -198.0" fill="none" stroke="#1D1815" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M 0 -67.5 L -44.7 -81.0 M 0 -130.5 L -44.7 -148.5 M 0 -67.5 L 44.7 -81.0 M 0 -130.5 L 44.7 -148.5" fill="none" stroke="#62B886" stroke-width="2.7" stroke-linecap="round" opacity="0.72"/>
+  </g>
+      <g transform="translate(1825.0,1635.0) rotate(54.0)">
+    <path d="M 0 0 C -30.1 -31.5, -73.1 -40.5, -81.7 -76.5 C -58.5 -99.0, -61.9 -126.0, -79.1 -153.0 C -48.2 -171.0, -32.7 -198.0, 0 -225.0 C 32.7 -198.0, 48.2 -171.0, 79.1 -153.0 C 61.9 -126.0, 58.5 -99.0, 81.7 -76.5 C 73.1 -40.5, 30.1 -31.5, 0 0 Z" fill="url(#hollyGrad)" stroke="#1D1815" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 0 -6 L 0 -198.0" fill="none" stroke="#1D1815" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M 0 -67.5 L -44.7 -81.0 M 0 -130.5 L -44.7 -148.5 M 0 -67.5 L 44.7 -81.0 M 0 -130.5 L 44.7 -148.5" fill="none" stroke="#62B886" stroke-width="2.7" stroke-linecap="round" opacity="0.72"/>
+  </g>
+    </g>
+
+    <!-- Tall Architectural Bronze & Brass Carriage Lantern -->
+    <g id="bronze_carriage_lantern">
+      <!-- Top Hanging Ring -->
+      <circle cx="1500" cy="242" r="56" fill="none" stroke="#1D1815" stroke-width="22"/>
+      <circle cx="1500" cy="242" r="56" fill="none" stroke="#E2B756" stroke-width="10"/>
+
+      <!-- Stepped Pagoda Dome Cap -->
+      <path d="M 1455 292 L 1545 292 L 1575 362 L 1425 362 Z" fill="url(#brassTrim)" stroke="#1D1815" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M 1365 362 L 1635 362 L 1758 518 L 1242 518 Z" fill="url(#bronzeMetal)" stroke="#1D1815" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Vent Slots on Dome -->
+      <rect x="1435" y="406" width="30" height="68" rx="12" fill="#FFE696" stroke="#1D1815" stroke-width="5.5"/>
+      <rect x="1485" y="406" width="30" height="68" rx="12" fill="#FFE696" stroke="#1D1815" stroke-width="5.5"/>
+      <rect x="1535" y="406" width="30" height="68" rx="12" fill="#FFE696" stroke="#1D1815" stroke-width="5.5"/>
+      <!-- Upper Cornice Molding -->
+      <rect x="1192" y="514" width="616" height="44" rx="12" fill="url(#brassTrim)" stroke="#1D1815" stroke-width="10"/>
+      <rect x="1224" y="558" width="552" height="34" rx="8" fill="url(#bronzeMetal)" stroke="#1D1815" stroke-width="9"/>
+
+      <!-- Glass Chamber with Warm Candlelight Glow -->
+      <rect x="1248" y="592" width="504" height="868" fill="url(#lanternGlow)" stroke="#1D1815" stroke-width="10"/>
+
+      <!-- Sculpted Ivory Pillar Candle Inside Chamber -->
+      <g id="inner_pillar_candle">
+        <!-- Candle Glow Halo -->
+        <circle cx="1500" cy="878" r="148" fill="#FFE898" opacity="0.48"/>
+        <!-- Flame -->
+        <path d="M 1500 765 C 1542 835, 1554 902, 1500 928 C 1446 902, 1458 835, 1500 765 Z" fill="#FFB838" stroke="#1D1815" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M 1500 818 C 1522 858, 1526 896, 1500 912 C 1474 896, 1478 858, 1500 818 Z" fill="#FFFDF0"/>
+        <line x1="1500" y1="928" x2="1500" y2="968" stroke="#1D1815" stroke-width="7.5" stroke-linecap="round"/>
+        <!-- Pillar Candle Body with Melted Wax Drips -->
+        <path d="M 1396 972 C 1422 958, 1578 958, 1604 972 L 1604 1454 L 1396 1454 Z" fill="url(#pillarWax)" stroke="#1D1815" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M 1398 972 C 1435 998, 1458 1068, 1478 1062 C 1498 1056, 1496 998, 1532 998 C 1564 998, 1562 1082, 1584 1076 C 1598 1072, 1602 1012, 1604 972" fill="#FFFFFF" stroke="#1D1815" stroke-width="6.5" stroke-linejoin="round"/>
+        <ellipse cx="1500" cy="972" rx="104" ry="22" fill="#FBF5E8" stroke="#1D1815" stroke-width="6.5"/>
+      </g>
+
+      <!-- Architectural Bronze Corner Posts & Cross Mullions -->
+      <rect x="1238" y="592" width="44" height="868" fill="url(#bronzeMetal)" stroke="#1D1815" stroke-width="9"/>
+      <rect x="1718" y="592" width="44" height="868" fill="url(#bronzeMetal)" stroke="#1D1815" stroke-width="9"/>
+      <!-- Arched Window Tracery inside Glass -->
+      <path d="M 1282 785 C 1282 642, 1718 642, 1718 785" fill="none" stroke="#1D1815" stroke-width="14"/>
+      <path d="M 1282 785 C 1282 642, 1718 642, 1718 785" fill="none" stroke="#CFA03B" stroke-width="6"/>
+      <!-- Optical Diagonal Glass Reflections -->
+      <path d="M 1308 665 L 1348 665 L 1308 1395 L 1296 1395 Z" fill="#FFFFFF" opacity="0.34"/>
+      <path d="M 1665 695 L 1685 695 L 1652 1345 L 1638 1345 Z" fill="#FFFFFF" opacity="0.22"/>
+
+      <!-- Heavy Stepped Bronze & Brass Base -->
+      <rect x="1212" y="1454" width="576" height="42" rx="10" fill="url(#brassTrim)" stroke="#1D1815" stroke-width="9.5"/>
+      <path d="M 1228 1496 L 1772 1496 L 1828 1618 L 1172 1618 Z" fill="url(#bronzeMetal)" stroke="#1D1815" stroke-width="10" stroke-linejoin="round"/>
+      <rect x="1148" y="1616" width="704" height="48" rx="14" fill="url(#brassTrim)" stroke="#1D1815" stroke-width="10"/>
+    </g>
+
+    <!-- Foreground Snowberries & Ruby Winter Berries around Base -->
+    <g id="foreground_base_berries">
+      <circle cx="1152" cy="1618" r="24" fill="#9A1F33" stroke="#1D1815" stroke-width="5.5"/>
+      <circle cx="1192" cy="1648" r="22" fill="#9A1F33" stroke="#1D1815" stroke-width="5.5"/>
+      <circle cx="1118" cy="1654" r="20" fill="#F8F5EE" stroke="#1D1815" stroke-width="5"/>
+      <circle cx="1848" cy="1618" r="24" fill="#9A1F33" stroke="#1D1815" stroke-width="5.5"/>
+      <circle cx="1808" cy="1648" r="22" fill="#9A1F33" stroke="#1D1815" stroke-width="5.5"/>
+      <circle cx="1882" cy="1654" r="20" fill="#F8F5EE" stroke="#1D1815" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

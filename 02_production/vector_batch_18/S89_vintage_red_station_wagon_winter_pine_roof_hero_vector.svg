@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="carCrimson" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C93849"/>
+      <stop offset="52%" stop-color="#9B1F30"/>
+      <stop offset="100%" stop-color="#6B1220"/>
+    </linearGradient>
+    <linearGradient id="carCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#E7DAC4"/>
+    </linearGradient>
+    <linearGradient id="glassTint" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDF0FA"/>
+      <stop offset="55%" stop-color="#9AC1DA"/>
+      <stop offset="100%" stop-color="#6993B5"/>
+    </linearGradient>
+    <linearGradient id="chromeTrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D4DADF"/>
+      <stop offset="100%" stop-color="#8C99A4"/>
+    </linearGradient>
+    <linearGradient id="pineTreeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35825B"/>
+      <stop offset="55%" stop-color="#1D5B3D"/>
+      <stop offset="100%" stop-color="#103925"/>
+    </linearGradient>
+  </defs>
+
+  <g id="vintage_holiday_car_pine_tree_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1645" rx="920" ry="54" fill="#211613" opacity="0.16"/>
+
+    <!-- Strapped Snow-Dusted Evergreen Pine Tree & Gift Box on Roof Rack -->
+    <g id="roof_luggage_and_pine">
+      <!-- Brass Roof Rack -->
+      <path d="M 1038 776 L 1825 776 M 1125 776 L 1125 832 M 1735 776 L 1735 832" stroke="#211613" stroke-width="16" stroke-linecap="round"/>
+      <path d="M 1038 776 L 1825 776" stroke="#DFB14B" stroke-width="7" stroke-linecap="round"/>
+
+      <!-- Wrapped Kraft Holiday Parcel Tucked Left on Roof -->
+      <rect x="1038" y="618" width="198" height="156" rx="14" fill="#D9B486" stroke="#211613" stroke-width="9.5"/>
+      <rect x="1116" y="618" width="42" height="156" fill="#1C5339" stroke="#211613" stroke-width="7"/>
+      <path d="M 1116 618 C 1072 562, 1052 608, 1116 618 M 1158 618 C 1202 562, 1222 608, 1158 618" fill="#1C5339" stroke="#211613" stroke-width="7" stroke-linejoin="round"/>
+
+      <!-- Horizontal Snow-Dusted Pine Tree Tied to Roof -->
+      <g transform="translate(1565, 655)">
+        <!-- Cut Tree Trunk -->
+        <rect x="-415" y="-26" width="115" height="52" rx="10" fill="#6E3D22" stroke="#211613" stroke-width="8.5"/>
+        <!-- 4 Layered Pine Tiers pointing right -->
+        <polygon points="-325,-145 -85,-105 -325,145 -262,0" fill="url(#pineTreeGrad)" stroke="#211613" stroke-width="9.5" stroke-linejoin="round"/>
+        <polygon points="-215,-138 65,-88 -215,138 -155,0" fill="url(#pineTreeGrad)" stroke="#211613" stroke-width="9.5" stroke-linejoin="round"/>
+        <polygon points="-75,-122 215,-64 -75,122 -18,0" fill="url(#pineTreeGrad)" stroke="#211613" stroke-width="9.5" stroke-linejoin="round"/>
+        <polygon points="85,-96 365,0 85,96 132,0" fill="url(#pineTreeGrad)" stroke="#211613" stroke-width="9.5" stroke-linejoin="round"/>
+        <!-- Soft Snow Patches Resting on Upper Pine Branches -->
+        <path d="M -292 -128 Q -185 -112 -118 -96 Q -198 -82 -268 -96 Z" fill="#FFFFFF" opacity="0.92"/>
+        <path d="M -168 -118 Q -48 -98 28 -78 Q -58 -68 -142 -86 Z" fill="#FFFFFF" opacity="0.92"/>
+        <path d="M -22 -102 Q 112 -74 185 -46 Q 92 -42 -4 -68 Z" fill="#FFFFFF" opacity="0.92"/>
+        <path d="M 145 -76 Q 268 -36 335 -4 Q 245 -12 135 -42 Z" fill="#FFFFFF" opacity="0.92"/>
+      </g>
+
+      <!-- Hemp Rope Straps Tying Tree & Parcel to Roof Rack -->
+      <path d="M 1315 572 L 1315 776 M 1625 588 L 1625 776" stroke="#211613" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 1315 572 L 1315 776 M 1625 588 L 1625 776" stroke="#E5C272" stroke-width="6.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Classic Retro Station Wagon Body -->
+    <g id="retro_station_wagon">
+      <!-- Cream Upper Cabin Roof & Pillars -->
+      <path d="M 945 1098 L 1068 836 C 1096 812, 1142 806, 1205 806 L 1765 806 C 1835 806, 1898 838, 1955 918 L 2048 1098 Z" fill="url(#carCream)" stroke="#211613" stroke-width="11" stroke-linejoin="round"/>
+      <!-- 3 Cabin Glass Windows -->
+      <path d="M 1018 1072 L 1112 868 L 1352 868 L 1352 1072 Z" fill="url(#glassTint)" stroke="#211613" stroke-width="8.5" stroke-linejoin="round"/>
+      <path d="M 1396 868 L 1668 868 L 1668 1072 L 1396 1072 Z" fill="url(#glassTint)" stroke="#211613" stroke-width="8.5" stroke-linejoin="round"/>
+      <path d="M 1712 868 L 1858 868 C 1896 882, 1938 948, 1982 1072 L 1712 1072 Z" fill="url(#glassTint)" stroke="#211613" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Diagonal Window Reflections -->
+      <path d="M 1162 885 L 1225 885 L 1142 1055 L 1085 1055 Z" fill="#FFFFFF" opacity="0.45"/>
+      <path d="M 1468 885 L 1528 885 L 1445 1055 L 1398 1055 Z" fill="#FFFFFF" opacity="0.45"/>
+
+      <!-- Sculpted Crimson Lower Chassis -->
+      <path d="M 655 1295 C 655 1178, 725 1112, 855 1095 L 2145 1095 C 2282 1108, 2358 1175, 2362 1295 L 2362 1468 C 2362 1502, 2334 1525, 2295 1525 L 718 1525 C 678 1525, 655 1502, 655 1468 Z" fill="url(#carCrimson)" stroke="#211613" stroke-width="11" stroke-linejoin="round"/>
+
+      <!-- Cream Side Trim Panel & Chrome Beltline -->
+      <rect x="662" y="1248" width="1692" height="44" rx="14" fill="url(#chromeTrim)" stroke="#211613" stroke-width="8"/>
+      <!-- Door Seam & Chrome Handles -->
+      <line x1="1374" y1="1098" x2="1374" y2="1515" stroke="#211613" stroke-width="6.5"/>
+      <line x1="1690" y1="1098" x2="1690" y2="1515" stroke="#211613" stroke-width="6.5"/>
+      <rect x="1425" y="1165" width="76" height="22" rx="10" fill="url(#chromeTrim)" stroke="#211613" stroke-width="5.5"/>
+      <rect x="1745" y="1165" width="76" height="22" rx="10" fill="url(#chromeTrim)" stroke="#211613" stroke-width="5.5"/>
+
+      <!-- Glowing Warm Headlight (Right Front) & Ruby Taillight (Left Rear) -->
+      <ellipse cx="2342" cy="1218" rx="34" ry="52" fill="#FFF2B2" stroke="#211613" stroke-width="8"/>
+      <rect x="642" y="1168" width="38" height="92" rx="12" fill="#E8485A" stroke="#211613" stroke-width="8"/>
+
+      <!-- Front & Rear Chrome Bumpers -->
+      <rect x="605" y="1418" width="165" height="62" rx="22" fill="url(#chromeTrim)" stroke="#211613" stroke-width="9"/>
+      <rect x="2235" y="1418" width="175" height="62" rx="22" fill="url(#chromeTrim)" stroke="#211613" stroke-width="9"/>
+
+      <!-- Wheel Arches & Vintage Whitewall Wheels -->
+      <path d="M 852 1525 A 178 178 0 0 1 1208 1525 Z" fill="#1F1512" stroke="#211613" stroke-width="9"/>
+      <path d="M 1812 1525 A 178 178 0 0 1 2168 1525 Z" fill="#1F1512" stroke="#211613" stroke-width="9"/>
+      <g transform="translate(1030,1502)">
+      <circle cx="0" cy="0" r="142" fill="#2A2726" stroke="#211613" stroke-width="11"/>
+      <circle cx="0" cy="0" r="102" fill="#F8F3E8" stroke="#211613" stroke-width="8"/>
+      <circle cx="0" cy="0" r="72" fill="url(#carCrimson)" stroke="#211613" stroke-width="7"/>
+      <circle cx="0" cy="0" r="46" fill="url(#chromeTrim)" stroke="#211613" stroke-width="6.5"/>
+      <circle cx="-12" cy="-12" r="12" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+      <g transform="translate(1990,1502)">
+      <circle cx="0" cy="0" r="142" fill="#2A2726" stroke="#211613" stroke-width="11"/>
+      <circle cx="0" cy="0" r="102" fill="#F8F3E8" stroke="#211613" stroke-width="8"/>
+      <circle cx="0" cy="0" r="72" fill="url(#carCrimson)" stroke="#211613" stroke-width="7"/>
+      <circle cx="0" cy="0" r="46" fill="url(#chromeTrim)" stroke="#211613" stroke-width="6.5"/>
+      <circle cx="-12" cy="-12" r="12" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="gingerCookie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4864A"/>
+      <stop offset="55%" stop-color="#B6652E"/>
+      <stop offset="100%" stop-color="#8A461C"/>
+    </linearGradient>
+    <linearGradient id="butterCookie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3D6A4"/>
+      <stop offset="55%" stop-color="#DFB676"/>
+      <stop offset="100%" stop-color="#BE8E4B"/>
+    </linearGradient>
+    <linearGradient id="royalIcing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFE6D6"/>
+    </linearGradient>
+    <linearGradient id="mintIcing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#89BFA0"/>
+      <stop offset="100%" stop-color="#4A8666"/>
+    </linearGradient>
+    <linearGradient id="darkChoc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#61331C"/>
+      <stop offset="100%" stop-color="#381A0C"/>
+    </linearGradient>
+  </defs>
+
+  <g id="artisanal_holiday_cookies_6in1_pack">
+    
+  <g id="elem_1_snowflake_sugar_cookie" transform="translate(560, 525)">
+    <circle cx="0" cy="0" r="245" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="10"/>
+    <circle cx="0" cy="0" r="214" fill="url(#royalIcing)" stroke="#2A1912" stroke-width="6.5"/>
+    <g transform="rotate(0)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g><g transform="rotate(60)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g><g transform="rotate(120)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g><g transform="rotate(180)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g><g transform="rotate(240)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g><g transform="rotate(300)">
+      <line x1="0" y1="-22" x2="0" y2="-165" stroke="#5A8FB8" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 0 -112 L -44 -144 M 0 -112 L 44 -144" fill="none" stroke="#5A8FB8" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="0" cy="-180" r="10" fill="#E2B95B" stroke="#2A1912" stroke-width="3.5"/>
+    </g>
+    <circle cx="0" cy="0" r="24" fill="#5A8FB8" stroke="#2A1912" stroke-width="4.5"/>
+    <circle cx="0" cy="0" r="10" fill="#FFFDF5"/>
+  </g>
+    
+  <g id="elem_2_gingerbread_star_cookie" transform="translate(1500, 525)">
+    <polygon points="0.0,-255.0 56.6,-136.7 180.3,-180.3 136.7,-56.6 255.0,0.0 136.7,56.6 180.3,180.3 56.6,136.7 0.0,255.0 -56.6,136.7 -180.3,180.3 -136.7,56.6 -255.0,0.0 -136.7,-56.6 -180.3,-180.3 -56.6,-136.7" fill="url(#gingerCookie)" stroke="#2A1912" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="0.0,-212.0 45.2,-109.0 149.9,-149.9 109.0,-45.2 212.0,0.0 109.0,45.2 149.9,149.9 45.2,109.0 0.0,212.0 -45.2,109.0 -149.9,149.9 -109.0,45.2 -212.0,0.0 -109.0,-45.2 -149.9,-149.9 -45.2,-109.0" fill="none" stroke="#FFFDF8" stroke-width="12" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#FFFDF8" stroke-width="9" stroke-dasharray="14 12"/>
+    <circle cx="0" cy="0" r="28" fill="#B52638" stroke="#2A1912" stroke-width="5"/>
+    <circle cx="-8" cy="-8" r="7" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+    
+  <g id="elem_3_choc_peppermint_shortbread" transform="translate(2440, 525)">
+    <rect x="-228" y="-175" width="456" height="350" rx="56" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="10"/>
+    <!-- Diagonal Dark Chocolate Dip -->
+    <path d="M -228 -119 C -228 -150, -203 -175, -172 -175 L 82 -175 L -128 175 L -172 175 C -203 175, -228 150, -228 119 Z" fill="url(#darkChoc)" stroke="#2A1912" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Crushed Peppermint Candy Bits on Chocolate -->
+    <rect x="-175" y="-118" width="28" height="18" rx="5" fill="#FFFFFF" stroke="#2A1912" stroke-width="3.5" transform="rotate(-24 -161 -109)"/>
+    <rect x="-112" y="-92" width="26" height="18" rx="5" fill="#C42B3E" stroke="#2A1912" stroke-width="3.5" transform="rotate(18 -99 -83)"/>
+    <rect x="-165" y="-32" width="30" height="18" rx="5" fill="#C42B3E" stroke="#2A1912" stroke-width="3.5" transform="rotate(32 -150 -23)"/>
+    <rect x="-102" y="18" width="26" height="18" rx="5" fill="#FFFFFF" stroke="#2A1912" stroke-width="3.5" transform="rotate(-18 -89 27)"/>
+    <rect x="-172" y="74" width="28" height="18" rx="5" fill="#FFFFFF" stroke="#2A1912" stroke-width="3.5" transform="rotate(12 -158 83)"/>
+    <!-- Shortbread Fork Prick Holes on Right -->
+    <circle cx="88" cy="-58" r="9" fill="#9A6B34"/>
+    <circle cx="142" cy="-58" r="9" fill="#9A6B34"/>
+    <circle cx="88" cy="0" r="9" fill="#9A6B34"/>
+    <circle cx="142" cy="0" r="9" fill="#9A6B34"/>
+    <circle cx="88" cy="58" r="9" fill="#9A6B34"/>
+    <circle cx="142" cy="58" r="9" fill="#9A6B34"/>
+  </g>
+    
+  <g id="elem_4_iced_pine_tree_cookie" transform="translate(560, 1480)">
+    <!-- Gingerbread Tree Cookie Base -->
+    <path d="M 0 -262 L 106 -112 L 58 -112 L 164 38 L 108 38 L 214 188 L 46 188 L 46 252 L -46 252 L -46 188 L -214 188 L -108 38 L -164 38 L -58 -112 L -106 -112 Z" fill="url(#gingerCookie)" stroke="#2A1912" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Mint Royal Icing Glaze -->
+    <path d="M 0 -226 L 82 -106 L 38 -106 L 136 32 L 84 32 L 182 164 L -182 164 L -84 32 L -136 32 L -38 -106 L -82 -106 Z" fill="url(#mintIcing)" stroke="#2A1912" stroke-width="6.5" stroke-linejoin="round"/>
+    <!-- Piped White Icing Garland Swags -->
+    <path d="M -64 -58 Q 0 -24 64 -58 M -108 58 Q 0 102 108 58" fill="none" stroke="#FFFDF8" stroke-width="11" stroke-linecap="round"/>
+    <!-- Gold & Ruby Dragee Sprinkles -->
+    <circle cx="0" cy="-162" r="16" fill="#E8BF5E" stroke="#2A1912" stroke-width="4.5"/>
+    <circle cx="-38" cy="14" r="14" fill="#B52638" stroke="#2A1912" stroke-width="4"/>
+    <circle cx="48" cy="24" r="14" fill="#E8BF5E" stroke="#2A1912" stroke-width="4"/>
+    <circle cx="-82" cy="126" r="15" fill="#E8BF5E" stroke="#2A1912" stroke-width="4"/>
+    <circle cx="0" cy="118" r="15" fill="#B52638" stroke="#2A1912" stroke-width="4"/>
+    <circle cx="88" cy="126" r="15" fill="#E8BF5E" stroke="#2A1912" stroke-width="4"/>
+  </g>
+    
+  <g id="elem_5_cranberry_linzer_cookie" transform="translate(1500, 1480)">
+    <circle cx="204.0" cy="0.0" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="183.8" cy="88.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="127.2" cy="159.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="45.4" cy="198.9" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-45.4" cy="198.9" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-127.2" cy="159.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-183.8" cy="88.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-204.0" cy="0.0" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-183.8" cy="-88.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-127.2" cy="-159.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="-45.4" cy="-198.9" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="45.4" cy="-198.9" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="127.2" cy="-159.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/><circle cx="183.8" cy="-88.5" r="46" fill="url(#butterCookie)" stroke="#2A1912" stroke-width="9"/>
+    <circle cx="0" cy="0" r="212" fill="url(#butterCookie)"/>
+    <!-- Powdered Sugar Dusting Rim -->
+    <circle cx="0" cy="0" r="192" fill="#FFFDF8" opacity="0.65"/>
+    <!-- Star Cutout Window Revealing Glossy Ruby Cranberry Jam -->
+    <polygon points="0,-116 32,-38 112,-36 48,14 72,94 0,46 -72,94 -48,14 -112,-36 -32,-38" fill="#9E1B30" stroke="#2A1912" stroke-width="7.5" stroke-linejoin="round"/>
+    <path d="M -26 -38 Q 0 -58 26 -38" fill="none" stroke="#F496A6" stroke-width="7" stroke-linecap="round" opacity="0.78"/>
+  </g>
+    
+  <g id="elem_6_peppermint_candy_cane" transform="translate(2440, 1480) rotate(14)">
+    <!-- Candy Cane Hook Silhouette -->
+    <path d="M -92 -82 C -92 -215, 92 -215, 92 -82 L 92 232 C 92 254, 40 254, 40 232 L 40 -82 C 40 -148, -40 -148, -40 -82 C -40 -58, -92 -58, -92 -82 Z" fill="#FFFDF8" stroke="#2A1912" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Crimson Diagonal Stripes -->
+    <path d="M 40 -58 L 92 -88 L 92 -42 L 40 -12 Z" fill="#B52638"/>
+    <path d="M 40 32 L 92 2 L 92 48 L 40 78 Z" fill="#B52638"/>
+    <path d="M 40 122 L 92 92 L 92 138 L 40 168 Z" fill="#B52638"/>
+    <path d="M -88 -122 L -36 -108 L -52 -66 L -92 -84 Z" fill="#B52638"/>
+    <path d="M -18 -178 L 28 -164 L 12 -128 L -32 -142 Z" fill="#B52638"/>
+    <!-- Re-stroke clean cane outline -->
+    <path d="M -92 -82 C -92 -215, 92 -215, 92 -82 L 92 232 C 92 254, 40 254, 40 232 L 40 -82 C 40 -148, -40 -148, -40 -82 C -40 -58, -92 -58, -92 -82 Z" fill="none" stroke="#2A1912" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Mint Ribbon Bow & Holly Accent on Cane -->
+    <g transform="translate(66, 22) rotate(-14)">
+      <path d="M -18 -8 C -98 -68, -124 22, -22 18 Z" fill="url(#mintIcing)" stroke="#2A1912" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 18 -8 C 98 -68, 124 22, 22 18 Z" fill="url(#mintIcing)" stroke="#2A1912" stroke-width="7" stroke-linejoin="round"/>
+      <rect x="-24" y="-18" width="48" height="40" rx="14" fill="url(#mintIcing)" stroke="#2A1912" stroke-width="7"/>
+    </g>
+  </g>
+  </g>
+</svg>
