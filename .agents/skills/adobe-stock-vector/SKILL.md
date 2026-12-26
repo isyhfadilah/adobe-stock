@@ -72,14 +72,22 @@ Run a Node verification check on every `.svg` in `02_production/vector_batch_XX/
 - Confirm all 5 sibling assets differ across **Subject/Silhouette**, **Color Palette**, and **Composition** from each other and from [portfolio_tracker.csv](../../../04_tracking/portfolio_tracker.csv).
 - Confirm zero trademarks, logos, brand shapes, copyrighted characters, or recognizable people/property.
 
-### Gate 4: Metadata CSV & Tracker Audit
+### Gate 4: Metadata CSV & Tracker Audit (Official Adobe Stock Rules)
 - Create `03_metadata_csv/vector_batch_XX.csv` with exact header:
   `Filename,Title,Keywords,Category,Releases`
-- Programmatically verify every row:
+- **Strict Adobe Stock Metadata Do's & Don'ts**:
+  - **Title (`≤ 70 characters` ideal)**: Concise, natural, descriptive phrasing of what is actually shown. **DO NOT** end titles with redundant format words (`Vector`, `SVG`, `EPS`, `Illustration`), **DO NOT** use ALL CAPS, punctuation spam, hardcoded years (`2026`/`2027`), or brand/trademark names.
+  - **Keywords (`28–35` unique keywords, max 49)**:
+    - **Top 10 priority**: Place the 10 most important core subject, style, and buyer-intent keywords first (Adobe weights the first 10 keywords highest in search).
+    - **1–2 words per keyword**: Prefer crisp single words and concise 2-word phrases (avoid 3–4 word stuffed phrases).
+    - **Zero format spam**: Do NOT repeat `vector`, `svg`, `eps`, `clipart`, or `transparent background` across keywords (Adobe already indexes asset type `Vector`).
+    - **Zero trademarks / brands / apps / artists**: NEVER include brand, platform, or app names (e.g., `whatsapp`, `instagram`, `tiktok`, `youtube`, `canva`, `figma`, `pantone`, `apple`, `disney`, etc.) in Titles or Keywords—even as a use case.
+    - **100% visual accuracy**: Only tag objects, colors, styles, and concepts genuinely present in the artwork.
+- Programmatically verify every row before handoff:
   - `Filename` matches an existing `.svg` in `02_production/vector_batch_XX/`
-  - `Title` is 5–11 words, natural buyer-intent phrasing, zero spam/trademarks
-  - `Keywords` has **28–35 unique keywords** separated by `, ` inside double quotes, **0 duplicates**
-  - `Category` is an official numeric Adobe Stock Category ID (`3` Business, `8` Graphic Resources, `15` Culture and Religion, `16` Science, `19` Technology)
+  - `Title` length is `≤ 70` characters, zero trailing `Vector`/`SVG`, zero trademarks
+  - `Keywords` has **28–35 unique keywords** separated by `, ` inside double quotes, **0 duplicates**, max 2 words per keyword, **0 banned brand/trademark terms**, **0 format-spam words (`svg`, `eps`, `vector`)**
+  - `Category` is an official numeric Adobe Stock Category ID (`2` Buildings & Arch., `3` Business, `4` Drinks, `5` The Environment, `7` Food, `8` Graphic Resources, `14` Plants & Flowers, `15` Culture and Religion, `16` Science, `19` Technology, `21` Travel)
   - `Releases` is blank
 - Append all assets to [portfolio_tracker.csv](../../../04_tracking/portfolio_tracker.csv) with `Status = Ready_To_Upload`.
 

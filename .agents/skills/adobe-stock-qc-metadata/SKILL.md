@@ -34,10 +34,12 @@ Inspect every `preview_VXX.png` using `read_file`. Check for:
 Save to `03_metadata_csv/batch_XX_videos.csv` with exact header:
 `Filename,Title,Keywords,Category,Releases`
 
-- **Title**: 5–11 words, high-buyer-intent phrasing. Put primary subject & use case first. Never start with *"A video of..."* or *"Macro close-up of..."*.
-- **Keywords**: Exactly **28–35 relevant keywords**, separated by **comma + space (`, `)** inside double quotes.
-  - **Top 10 keywords**: Highest buyer-search volume + must mirror the Title.
-  - **Zero repetition / zero spam**: Do not repeat root nouns unnecessarily or include AI filler (`overlapping`, `horizontal`, `blurred background`).
+- **Title (`≤ 70 characters` ideal)**: Concise, natural, descriptive phrasing. Put primary subject & use case first. Never start with *"A video of..."* or *"Macro close-up of..."*, never end with redundant format words (`Video`, `4K`, `Vector`, `SVG`), and never use ALL CAPS, hardcoded years, or brand/trademark names.
+- **Keywords**: **28–35 unique relevant keywords** (max 49), separated by **comma + space (`, `)** inside double quotes.
+  - **Top 10 keywords**: Highest buyer-search relevance + must mirror the Title (Adobe weights the first 10 keywords highest).
+  - **1–2 words per keyword**: Prefer clean single words and concise 2-word phrases (avoid 3–4 word stuffed phrases).
+  - **Zero trademarks / brands / apps / artists**: NEVER include brand, platform, or app names (`whatsapp`, `instagram`, `tiktok`, `youtube`, `canva`, `figma`, `pantone`, `apple`, etc.) in Titles or Keywords.
+  - **Zero repetition / format spam**: Do not repeat root nouns or technical format words (`vector`, `svg`, `eps`, `4k video`) unnecessarily, and never include AI filler (`overlapping`, `horizontal`, `blurred background`).
 - **Category (MUST be official numeric ID)**:
   - `3` = Business
   - `8` = Graphic Resources (Abstract backgrounds, motion graphics, overlays)
