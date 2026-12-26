@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const CSV_DIR = path.resolve('03_metadata_csv');
-const OUT_CSV = path.join(CSV_DIR, 'shutterstock_vectors_all_70.csv');
+const OUT_CSV = path.join(CSV_DIR, 'shutterstock_vectors_all.csv');
 
 // Official Adobe Stock Category ID -> Official Shutterstock Photo/Vector Categories (max 2, exact case)
 const CATEGORY_MAP = {
