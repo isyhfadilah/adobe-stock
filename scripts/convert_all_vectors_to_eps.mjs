@@ -2,10 +2,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
+const startBatch = process.argv[2] ? Number(process.argv[2]) : null;
+const endBatch = process.argv[3] ? Number(process.argv[3]) : startBatch;
+const rangeTag = startBatch !== null ? `_b${String(startBatch).padStart(2, '0')}_${String(endBatch).padStart(2, '0')}` : '';
+
 const INKSCAPE = 'C:\\Program Files\\Inkscape\\bin\\inkscape.com';
 const PROD_DIR = path.resolve('02_production');
-const TMP_SVG_DIR = path.resolve('02_production/shutterstock_export/tmp_flat_svg');
-const OUT_EPS_DIR = path.resolve('02_production/shutterstock_export/vectors_eps');
+const TMP_SVG_DIR = path.resolve(`02_production/shutterstock_export/tmp_flat_svg${rangeTag}`);
+const OUT_EPS_DIR = path.resolve(`02_production/shutterstock_export/vectors_eps${rangeTag}`);
 
 fs.mkdirSync(TMP_SVG_DIR, { recursive: true });
 fs.mkdirSync(OUT_EPS_DIR, { recursive: true });
@@ -169,10 +173,16 @@ function flattenSvgForShutterstockEps(svg) {
   return out;
 }
 
-// Gather all 70 SVGs across vector_batch_01..14
+// Gather SVGs across requested vector_batch_XX folders
 const batchDirs = fs
   .readdirSync(PROD_DIR)
-  .filter((d) => /^vector_batch_\d+$/i.test(d))
+  .filter((d) => {
+    const m = d.match(/^vector_batch_(\d+)$/i);
+    if (!m) return false;
+    if (startBatch === null) return true;
+    const n = Number(m[1]);
+    return n >= startBatch && n <= endBatch;
+  })
   .sort();
 
 const jobs = [];

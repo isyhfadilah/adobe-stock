@@ -1,8 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+const startBatch = process.argv[2] ? Number(process.argv[2]) : null;
+const endBatch = process.argv[3] ? Number(process.argv[3]) : startBatch;
+const rangeTag = startBatch !== null ? `_b${String(startBatch).padStart(2, '0')}_${String(endBatch).padStart(2, '0')}` : '_all';
+
 const CSV_DIR = path.resolve('03_metadata_csv');
-const OUT_CSV = path.join(CSV_DIR, 'shutterstock_vectors_all.csv');
+const OUT_CSV = path.join(CSV_DIR, `shutterstock_vectors${rangeTag}.csv`);
 
 // Official Adobe Stock Category ID -> Official Shutterstock Photo/Vector Categories (max 2, exact case)
 const CATEGORY_MAP = {
@@ -69,7 +73,13 @@ function csvEscape(val) {
 
 const batchFiles = fs
   .readdirSync(CSV_DIR)
-  .filter((f) => /^vector_batch_\d+\.csv$/i.test(f))
+  .filter((f) => {
+    const m = f.match(/^vector_batch_(\d+)\.csv$/i);
+    if (!m) return false;
+    if (startBatch === null) return true;
+    const n = Number(m[1]);
+    return n >= startBatch && n <= endBatch;
+  })
   .sort();
 
 const outRows = [
@@ -90,7 +100,7 @@ for (const file of batchFiles) {
     const kwList = [];
     const seen = new Set();
     for (const k of (keywords || '').split(',')) {
-      const clean = k.trim().toLowerCase();
+      const clean = k.trim().toLowerCase().replace(/-/g, ' ');
       if (!clean || clean === 'svg' || seen.has(clean)) continue;
       seen.add(clean);
       kwList.push(clean);
