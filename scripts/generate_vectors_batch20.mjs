@@ -197,10 +197,10 @@ function buildS96() {
       <polygon points="2215,1555 1585,1546 1585,1564" fill="url(#goldFoil)" stroke="${ink}" stroke-width="5.5" stroke-linejoin="round"/>
       <polygon points="1500,1498 1568,1555 1500,1612 1432,1555" fill="url(#midnightBlue)" stroke="${ink}" stroke-width="8" stroke-linejoin="round"/>
       ${starSpark(1500, 1555, 36, 'url(#goldFoil)', ink, 4)}
-      ${starSpark(695, 1145, 52, 'url(#goldFoil)', ink, 5)}
-      ${starSpark(2305, 1145, 52, 'url(#goldFoil)', ink, 5)}
-      <circle cx="845" cy="915" r="16" fill="url(#goldFoil)" stroke="${ink}" stroke-width="4.5"/>
-      <circle cx="2155" cy="915" r="16" fill="url(#goldFoil)" stroke="${ink}" stroke-width="4.5"/>
+      ${starSpark(395, 1145, 54, 'url(#goldFoil)', ink, 5)}
+      ${starSpark(2605, 1145, 54, 'url(#goldFoil)', ink, 5)}
+      <circle cx="485" cy="905" r="16" fill="url(#goldFoil)" stroke="${ink}" stroke-width="4.5"/>
+      <circle cx="2515" cy="905" r="16" fill="url(#goldFoil)" stroke="${ink}" stroke-width="4.5"/>
     </g>
   </g>`;
 
@@ -361,9 +361,9 @@ function buildS99() {
 
   const body = `
   <g id="retro_2027_emerald_ribbon_lockup">
-    <!-- Celebratory Fireworks Flanking Top -->
-    ${fireworkBurst(675, 615, 138, '#E2B249', '#B52638', ink, 10)}
-    ${fireworkBurst(2325, 615, 138, '#E2B249', '#B52638', ink, 10)}
+    <!-- Celebratory Fireworks Flanking Top (unobstructed!) -->
+    ${fireworkBurst(485, 455, 145, '#E2B249', '#B52638', ink, 10)}
+    ${fireworkBurst(2515, 455, 145, '#E2B249', '#B52638', ink, 10)}
 
     <!-- Monumental Retro Cream 3D-Extruded "2027" -->
     <g id="retro_2027_numerals">
