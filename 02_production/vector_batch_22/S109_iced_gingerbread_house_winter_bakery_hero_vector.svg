@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="gingerWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D98B4E"/>
+      <stop offset="55%" stop-color="#B86730"/>
+      <stop offset="100%" stop-color="#87441A"/>
+    </linearGradient>
+    <linearGradient id="gingerRoof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8753B"/>
+      <stop offset="55%" stop-color="#9B5021"/>
+      <stop offset="100%" stop-color="#6B3110"/>
+    </linearGradient>
+    <linearGradient id="icingCream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#FFF5E6"/>
+      <stop offset="100%" stop-color="#E6D2B8"/>
+    </linearGradient>
+    <radialGradient id="windowGlow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFF8C4"/>
+      <stop offset="58%" stop-color="#F7C95C"/>
+      <stop offset="100%" stop-color="#D48B22"/>
+    </radialGradient>
+    <linearGradient id="mintTree" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#68B897"/>
+      <stop offset="55%" stop-color="#348263"/>
+      <stop offset="100%" stop-color="#1B523C"/>
+    </linearGradient>
+    <radialGradient id="gumdropRed" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F57180"/>
+      <stop offset="55%" stop-color="#C92438"/>
+      <stop offset="100%" stop-color="#7A0F1D"/>
+    </radialGradient>
+    <radialGradient id="gumdropGreen" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#76CFA6"/>
+      <stop offset="55%" stop-color="#28825A"/>
+      <stop offset="100%" stop-color="#124730"/>
+    </radialGradient>
+    <radialGradient id="gumdropGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFF2B0"/>
+      <stop offset="55%" stop-color="#E5A830"/>
+      <stop offset="100%" stop-color="#966210"/>
+    </radialGradient>
+  </defs>
+
+  <g id="iced_gingerbread_house_hero" transform="translate(0, 25)">
+    <!-- Soft Ground Shadow -->
+    <ellipse cx="1500" cy="1725" rx="715" ry="48" fill="#361E14" opacity="0.15"/>
+
+    <!-- Chimney & Royal-Icing Smoke Puffs -->
+    <g id="gingerbread_chimney">
+      <circle cx="1898" cy="272" r="46" fill="url(#icingCream)" stroke="#361E14" stroke-width="7"/>
+      <circle cx="1848" cy="342" r="34" fill="url(#icingCream)" stroke="#361E14" stroke-width="6.5"/>
+      <circle cx="1808" cy="402" r="24" fill="url(#icingCream)" stroke="#361E14" stroke-width="6"/>
+      <rect x="1728" y="458" width="132" height="245" rx="10" fill="url(#gingerRoof)" stroke="#361E14" stroke-width="10"/>
+      <!-- Brick Icing Mortar Lines -->
+      <path d="M 1732 515 L 1856 515 M 1732 565 L 1856 565 M 1794 468 L 1794 515 M 1762 515 L 1762 565 M 1824 515 L 1824 565" stroke="#FFF4E4" stroke-width="5.5" opacity="0.8"/>
+      <!-- Chimney Snow Cap -->
+      <path d="M 1712 455 C 1712 430, 1876 430, 1876 455 L 1876 482 C 1852 505, 1828 482, 1804 498 C 1780 512, 1756 485, 1736 496 C 1720 502, 1712 490, 1712 478 Z" fill="url(#icingCream)" stroke="#361E14" stroke-width="9" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Main Gingerbread House Body Walls -->
+    <g id="gingerbread_walls">
+      <path d="M 1035 885 L 1500 475 L 1965 885 L 1965 1625 L 1035 1625 Z" fill="url(#gingerWall)" stroke="#361E14" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Decorative Royal Icing Corner Piping (Vertical Candycane Posts) -->
+      <rect x="1035" y="925" width="44" height="700" fill="#FFF8EE" stroke="#361E14" stroke-width="8"/>
+      <rect x="1921" y="925" width="44" height="700" fill="#FFF8EE" stroke="#361E14" stroke-width="8"/>
+      
+        <line x1="1039" y1="990" x2="1075" y2="962" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="990" x2="1961" y2="962" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1085" x2="1075" y2="1057" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1085" x2="1961" y2="1057" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1180" x2="1075" y2="1152" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1180" x2="1961" y2="1152" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1275" x2="1075" y2="1247" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1275" x2="1961" y2="1247" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1370" x2="1075" y2="1342" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1370" x2="1961" y2="1342" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1465" x2="1075" y2="1437" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1465" x2="1961" y2="1437" stroke="#C92438" stroke-width="14"/>
+      
+        <line x1="1039" y1="1560" x2="1075" y2="1532" stroke="#C92438" stroke-width="14"/>
+        <line x1="1925" y1="1560" x2="1961" y2="1532" stroke="#C92438" stroke-width="14"/>
+      
+
+      <!-- Arched Glowing Gingerbread Front Door -->
+      <g id="front_door">
+        <path d="M 1388 1625 L 1388 1285 C 1388 1192, 1612 1192, 1612 1285 L 1612 1625 Z" fill="url(#icingCream)" stroke="#361E14" stroke-width="10"/>
+        <path d="M 1414 1625 L 1414 1298 C 1414 1228, 1586 1228, 1586 1298 L 1586 1625 Z" fill="#8C451C" stroke="#361E14" stroke-width="8"/>
+        <!-- Glowing Door Window Arch -->
+        <path d="M 1446 1358 L 1446 1304 C 1446 1264, 1554 1264, 1554 1304 L 1554 1358 Z" fill="url(#windowGlow)" stroke="#361E14" stroke-width="7"/>
+        <line x1="1500" y1="1272" x2="1500" y2="1358" stroke="#361E14" stroke-width="6"/>
+        <line x1="1446" y1="1318" x2="1554" y2="1318" stroke="#361E14" stroke-width="6"/>
+        <!-- Door Panels & Brass Knob -->
+        <rect x="1446" y="1396" width="108" height="186" rx="10" fill="none" stroke="#FFF4E4" stroke-width="6" stroke-dasharray="14 10"/>
+        <circle cx="1554" cy="1478" r="15" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="5.5"/>
+        <!-- Mini Wreath Above Door -->
+        <circle cx="1500" cy="1152" r="46" fill="none" stroke="#361E14" stroke-width="34"/>
+        <circle cx="1500" cy="1152" r="46" fill="none" stroke="#2D7E5A" stroke-width="20"/>
+        <circle cx="1500" cy="1192" r="13" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      </g>
+
+      <!-- Left & Right Warm Glowing Candy Windows -->
+      
+      <g>
+        <rect x="1123" y="1182" width="184" height="205" rx="28" fill="url(#icingCream)" stroke="#361E14" stroke-width="9"/>
+        <rect x="1145" y="1204" width="140" height="161" rx="16" fill="url(#windowGlow)" stroke="#361E14" stroke-width="7"/>
+        <line x1="1215" y1="1204" x2="1215" y2="1365" stroke="#361E14" stroke-width="8"/>
+        <line x1="1145" y1="1285" x2="1285" y2="1285" stroke="#361E14" stroke-width="8"/>
+        <!-- Window Sill Snow & Gumdrops -->
+        <rect x="1111" y="1378" width="208" height="32" rx="16" fill="url(#icingCream)" stroke="#361E14" stroke-width="8"/>
+        <circle cx="1157" cy="1368" r="14" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+        <circle cx="1215" cy="1368" r="14" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="4.5"/>
+        <circle cx="1273" cy="1368" r="14" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      </g>
+      <g>
+        <rect x="1693" y="1182" width="184" height="205" rx="28" fill="url(#icingCream)" stroke="#361E14" stroke-width="9"/>
+        <rect x="1715" y="1204" width="140" height="161" rx="16" fill="url(#windowGlow)" stroke="#361E14" stroke-width="7"/>
+        <line x1="1785" y1="1204" x2="1785" y2="1365" stroke="#361E14" stroke-width="8"/>
+        <line x1="1715" y1="1285" x2="1855" y2="1285" stroke="#361E14" stroke-width="8"/>
+        <!-- Window Sill Snow & Gumdrops -->
+        <rect x="1681" y="1378" width="208" height="32" rx="16" fill="url(#icingCream)" stroke="#361E14" stroke-width="8"/>
+        <circle cx="1727" cy="1368" r="14" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+        <circle cx="1785" cy="1368" r="14" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="4.5"/>
+        <circle cx="1843" cy="1368" r="14" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      </g>
+
+      <!-- Attic Gable Peppermint Medallion & Icing Swirls -->
+      <path d="M 1225 995 Q 1500 1068 1775 995" fill="none" stroke="#FFFBF2" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 1225 995 Q 1500 1068 1775 995" fill="none" stroke="#361E14" stroke-width="4" stroke-dasharray="10 16" stroke-linecap="round"/>
+      <g>
+      <circle cx="1500" cy="818" r="92" fill="#FFFDF8" stroke="#361E14" stroke-width="7"/>
+      <path d="M 1500 818 Q 1549.0 830.5 1592.0 818.0 A 92 92 0 0 1 1581.2 861.2 Q 1549.0 830.5 1500 818 Z" fill="#C92438"/><path d="M 1500 818 Q 1513.7 866.7 1546.0 897.7 A 92 92 0 0 1 1503.2 909.9 Q 1513.7 866.7 1500 818 Z" fill="#C92438"/><path d="M 1500 818 Q 1464.6 854.2 1454.0 897.7 A 92 92 0 0 1 1422.0 866.8 Q 1464.6 854.2 1500 818 Z" fill="#C92438"/><path d="M 1500 818 Q 1451.0 805.5 1408.0 818.0 A 92 92 0 0 1 1418.8 774.8 Q 1451.0 805.5 1500 818 Z" fill="#C92438"/><path d="M 1500 818 Q 1486.3 769.3 1454.0 738.3 A 92 92 0 0 1 1496.8 726.1 Q 1486.3 769.3 1500 818 Z" fill="#C92438"/><path d="M 1500 818 Q 1535.4 781.8 1546.0 738.3 A 92 92 0 0 1 1578.0 769.2 Q 1535.4 781.8 1500 818 Z" fill="#C92438"/>
+      <circle cx="1500" cy="818" r="92" fill="none" stroke="#361E14" stroke-width="7"/>
+      <circle cx="1500" cy="818" r="20.2" fill="#FFFDF8" stroke="#361E14" stroke-width="4"/>
+    </g>
+    </g>
+
+    <!-- Steep A-Frame Gingerbread Roof with Scalloped Royal Icing -->
+    <g id="gingerbread_roof">
+      <path d="M 1500 370 L 2108 912 L 2028 1005 L 1500 532 L 972 1005 L 892 912 Z" fill="url(#gingerRoof)" stroke="#361E14" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Thick Scalloped Royal-Icing Snow Blanket on Roof -->
+      <path d="M 1500 356 L 2124 906 C 2138 920, 2116 968, 2078 962 C 2052 958, 2038 994, 2002 982 C 1972 972, 1954 940, 1924 912 L 1500 534 L 1076 912 C 1046 940, 1028 972, 998 982 C 962 994, 948 958, 922 962 C 884 968, 862 920, 876 906 Z" fill="url(#icingCream)" stroke="#361E14" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Roof Ridge Gumdrops -->
+      
+    <circle cx="1500" cy="405" r="26" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1492" cy="397" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1365" cy="520" r="26" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1357" cy="512" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1635" cy="520" r="26" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1627" cy="512" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1235" cy="635" r="26" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1227" cy="627" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1765" cy="635" r="26" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1757" cy="627" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1105" cy="750" r="26" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1097" cy="742" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="1895" cy="750" r="26" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="1887" cy="742" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="985" cy="860" r="26" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="977" cy="852" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    <circle cx="2015" cy="860" r="26" fill="url(#gumdropGreen)" stroke="#361E14" stroke-width="6.5"/>
+    <circle cx="2007" cy="852" r="7" fill="#FFFFFF" opacity="0.72"/>
+  
+    </g>
+
+    <!-- Scalloped Royal-Icing Snow Base Cake Board -->
+    <g id="snow_base_board">
+      <path d="M 795 1625 C 795 1592, 2205 1592, 2205 1625 L 2205 1682 C 2140 1726, 2060 1688, 1990 1718 C 1915 1748, 1840 1696, 1765 1722 C 1690 1748, 1605 1702, 1500 1728 C 1395 1702, 1310 1748, 1235 1722 C 1160 1696, 1085 1748, 1010 1718 C 940 1688, 860 1726, 795 1682 Z" fill="url(#icingCream)" stroke="#361E14" stroke-width="11" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Flanking Frosted Gingerbread Cookie Pine Trees -->
+    <g id="flanking_cookie_trees">
+      <g transform="translate(872,1622) scale(1.05)">
+      <rect x="-24" y="-42" width="48" height="48" rx="6" fill="#8B4820" stroke="#361E14" stroke-width="8"/>
+      <path d="M 0 -325 L 118 -172 L 62 -172 L 146 -32 L -146 -32 L -62 -172 L -118 -172 Z" fill="url(#mintTree)" stroke="#361E14" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Royal Icing Snow Garlands on Mini Tree -->
+      <path d="M -54 -220 Q 0 -192 54 -220 M -92 -106 Q 0 -72 92 -106" fill="none" stroke="#FFFBF2" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="-38" cy="-148" r="13" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="42" cy="-128" r="13" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="-58" cy="-64" r="13" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="54" cy="-64" r="13" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      <path d="M 0 -363.0 Q 2.2 -337.2 28.0 -335 Q 2.2 -332.8 0 -307.0 Q -2.2 -332.8 -28.0 -335 Q -2.2 -337.2 0 -363.0 Z" fill="#FCE490" stroke="#361E14" stroke-width="4.5" stroke-linejoin="round"/>
+    </g>
+      <g transform="translate(2128,1622) scale(1.05)">
+      <rect x="-24" y="-42" width="48" height="48" rx="6" fill="#8B4820" stroke="#361E14" stroke-width="8"/>
+      <path d="M 0 -325 L 118 -172 L 62 -172 L 146 -32 L -146 -32 L -62 -172 L -118 -172 Z" fill="url(#mintTree)" stroke="#361E14" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Royal Icing Snow Garlands on Mini Tree -->
+      <path d="M -54 -220 Q 0 -192 54 -220 M -92 -106 Q 0 -72 92 -106" fill="none" stroke="#FFFBF2" stroke-width="13" stroke-linecap="round"/>
+      <circle cx="-38" cy="-148" r="13" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="42" cy="-128" r="13" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="-58" cy="-64" r="13" fill="url(#gumdropGold)" stroke="#361E14" stroke-width="4.5"/>
+      <circle cx="54" cy="-64" r="13" fill="url(#gumdropRed)" stroke="#361E14" stroke-width="4.5"/>
+      <path d="M 0 -363.0 Q 2.2 -337.2 28.0 -335 Q 2.2 -332.8 0 -307.0 Q -2.2 -332.8 -28.0 -335 Q -2.2 -337.2 0 -363.0 Z" fill="#FCE490" stroke="#361E14" stroke-width="4.5" stroke-linejoin="round"/>
+    </g>
+    </g>
+
+    <!-- Ambient Warm Sparkles -->
+    <path d="M 1135 401.0 Q 1136.9 423.1 1159.0 425 Q 1136.9 426.9 1135 449.0 Q 1133.1 426.9 1111.0 425 Q 1133.1 423.1 1135 401.0 Z" fill="#F7D264" stroke="#361E14" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 2155 633.0 Q 2156.7 653.3 2177.0 655 Q 2156.7 656.7 2155 677.0 Q 2153.3 656.7 2133.0 655 Q 2153.3 653.3 2155 633.0 Z" fill="#F7D264" stroke="#361E14" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 785 1123.0 Q 786.7 1143.3 807.0 1145 Q 786.7 1146.7 785 1167.0 Q 783.3 1146.7 763.0 1145 Q 783.3 1143.3 785 1123.0 Z" fill="#F7D264" stroke="#361E14" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

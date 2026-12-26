@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="gatsbyGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C8"/>
+      <stop offset="32%" stop-color="#E6BA52"/>
+      <stop offset="68%" stop-color="#B88624"/>
+      <stop offset="100%" stop-color="#F7DD8E"/>
+    </linearGradient>
+    <linearGradient id="obsidianFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E3240"/>
+      <stop offset="55%" stop-color="#1A1D26"/>
+      <stop offset="100%" stop-color="#0E1017"/>
+    </linearGradient>
+  </defs>
+
+  <g id="art_deco_gatsby_gala_frame">
+    <!-- Outer Architectural Double Rails -->
+    <g id="gatsby_frame_rails">
+      <rect x="330" y="275" width="2340" height="1450" fill="none" stroke="#14161D" stroke-width="26" stroke-linejoin="round"/>
+      <rect x="330" y="275" width="2340" height="1450" fill="none" stroke="url(#obsidianFill)" stroke-width="16" stroke-linejoin="round"/>
+      <rect x="330" y="275" width="2340" height="1450" fill="none" stroke="url(#gatsbyGold)" stroke-width="6" stroke-linejoin="round"/>
+
+      <rect x="394" y="339" width="2212" height="1322" fill="none" stroke="#14161D" stroke-width="14" stroke-linejoin="round"/>
+      <rect x="394" y="339" width="2212" height="1322" fill="none" stroke="url(#gatsbyGold)" stroke-width="7.5" stroke-linejoin="round"/>
+
+      <rect x="436" y="381" width="2128" height="1238" fill="none" stroke="#B88624" stroke-width="4" stroke-dasharray="18 14"/>
+    </g>
+
+    <!-- 4 Mirrored Stepped Gatsby Corners -->
+    <g id="gatsby_corners">
+      <g transform="translate(318,263) scale(1,1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 96 44 L 96 96 L 44 96 L 44 215 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#gatsbyGold)" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 135,44 96,96 44,135" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 88,44 74,74 44,88" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+      <g transform="translate(2682,263) scale(-1,1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 96 44 L 96 96 L 44 96 L 44 215 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#gatsbyGold)" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 135,44 96,96 44,135" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 88,44 74,74 44,88" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+      <g transform="translate(318,1737) scale(1,-1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 96 44 L 96 96 L 44 96 L 44 215 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#gatsbyGold)" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 135,44 96,96 44,135" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 88,44 74,74 44,88" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+      <g transform="translate(2682,1737) scale(-1,-1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 96 44 L 96 96 L 44 96 L 44 215 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="9" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#gatsbyGold)" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 135,44 96,96 44,135" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <polygon points="44,44 88,44 74,74 44,88" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+    </g>
+
+    <!-- Top & Bottom Radiating Sunburst Crowns -->
+    <g id="sunburst_crowns">
+      <g transform="translate(1500,305) scale(1,1)">
+      <g transform="rotate(-70)">
+        <polygon points="0,0 -11,-70.56 0,-98 11,-70.56" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-56)">
+        <polygon points="0,0 -11,-82.08 0,-114 11,-82.08" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-42)">
+        <polygon points="0,0 -11,-93.6 0,-130 11,-93.6" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-28)">
+        <polygon points="0,0 -11,-105.11999999999999 0,-146 11,-105.11999999999999" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-14)">
+        <polygon points="0,0 -11,-116.64 0,-162 11,-116.64" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(0)">
+        <polygon points="0,0 -11,-128.16 0,-178 11,-128.16" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(14)">
+        <polygon points="0,0 -11,-116.64 0,-162 11,-116.64" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(28)">
+        <polygon points="0,0 -11,-105.11999999999999 0,-146 11,-105.11999999999999" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(42)">
+        <polygon points="0,0 -11,-93.6 0,-130 11,-93.6" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(56)">
+        <polygon points="0,0 -11,-82.08 0,-114 11,-82.08" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(70)">
+        <polygon points="0,0 -11,-70.56 0,-98 11,-70.56" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g>
+      <path d="M -112 0 A 112 112 0 0 1 112 0 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="8"/>
+      <path d="M -82 0 A 82 82 0 0 1 82 0 Z" fill="none" stroke="url(#gatsbyGold)" stroke-width="5"/>
+      <path d="M 0 -76 Q 0 -51.68 32 -44 Q 0 -36.32 0 -12 Q 0 -36.32 -32 -44 Q 0 -51.68 0 -76 Z" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+      <g transform="translate(1500,1695) scale(1,-1)">
+      <g transform="rotate(-70)">
+        <polygon points="0,0 -11,-70.56 0,-98 11,-70.56" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-56)">
+        <polygon points="0,0 -11,-82.08 0,-114 11,-82.08" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-42)">
+        <polygon points="0,0 -11,-93.6 0,-130 11,-93.6" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-28)">
+        <polygon points="0,0 -11,-105.11999999999999 0,-146 11,-105.11999999999999" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(-14)">
+        <polygon points="0,0 -11,-116.64 0,-162 11,-116.64" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(0)">
+        <polygon points="0,0 -11,-128.16 0,-178 11,-128.16" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(14)">
+        <polygon points="0,0 -11,-116.64 0,-162 11,-116.64" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(28)">
+        <polygon points="0,0 -11,-105.11999999999999 0,-146 11,-105.11999999999999" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(42)">
+        <polygon points="0,0 -11,-93.6 0,-130 11,-93.6" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(56)">
+        <polygon points="0,0 -11,-82.08 0,-114 11,-82.08" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g><g transform="rotate(70)">
+        <polygon points="0,0 -11,-70.56 0,-98 11,-70.56" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+      </g>
+      <path d="M -112 0 A 112 112 0 0 1 112 0 Z" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="8"/>
+      <path d="M -82 0 A 82 82 0 0 1 82 0 Z" fill="none" stroke="url(#gatsbyGold)" stroke-width="5"/>
+      <path d="M 0 -76 Q 0 -51.68 32 -44 Q 0 -36.32 0 -12 Q 0 -36.32 -32 -44 Q 0 -51.68 0 -76 Z" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    </g>
+
+    <!-- Left & Right Center Art-Deco Diamond Finials -->
+    <g id="side_finials">
+      <g transform="translate(362, 1000)">
+        <polygon points="0,-118 46,0 0,118 -46,0" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="8.5" stroke-linejoin="round"/>
+        <polygon points="0,-82 28,0 0,82 -28,0" fill="none" stroke="url(#gatsbyGold)" stroke-width="5"/>
+        <path d="M 0 -24 Q 0 -5.76 24 0 Q 0 5.76 0 24 Q 0 5.76 -24 0 Q 0 -5.76 0 -24 Z" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="3.5" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(2638, 1000)">
+        <polygon points="0,-118 46,0 0,118 -46,0" fill="url(#obsidianFill)" stroke="#14161D" stroke-width="8.5" stroke-linejoin="round"/>
+        <polygon points="0,-82 28,0 0,82 -28,0" fill="none" stroke="url(#gatsbyGold)" stroke-width="5"/>
+        <path d="M 0 -24 Q 0 -5.76 24 0 Q 0 5.76 0 24 Q 0 5.76 -24 0 Q 0 -5.76 0 -24 Z" fill="url(#gatsbyGold)" stroke="#14161D" stroke-width="3.5" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

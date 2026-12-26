@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <pattern id="gatsbyArtDecoTile" x="0" y="0" width="500" height="500" patternUnits="userSpaceOnUse">
+      
+    <rect x="0" y="0" width="500" height="500" fill="#11131B"/>
+    <!-- Row 0 (top wrap) -->
+    <g transform="translate(250,0)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+    <!-- Row 1 (offset 250) -->
+    <g transform="translate(0,250)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+    <g transform="translate(500,250)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+    <!-- Row 2 (center) -->
+    <g transform="translate(250,500)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+    <!-- Row 3 (bottom wrap for overhang) -->
+    <g transform="translate(0,750)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+    <g transform="translate(500,750)">
+      <path d="M -250 0 A 250 250 0 0 1 250 0 Z" fill="#1A1E2A" stroke="#DFB14B" stroke-width="6"/>
+      <path d="M -215 0 A 215 215 0 0 1 215 0" fill="none" stroke="#F8E29B" stroke-width="3"/>
+      <path d="M -165 0 A 165 165 0 0 1 165 0" fill="none" stroke="#DFB14B" stroke-width="3" stroke-dasharray="10 8"/>
+      <line x1="0" y1="0" x2="-217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="-89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="0.0" y2="-238.0" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="89.2" y2="-220.7" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="165.3" y2="-171.2" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/><line x1="0" y1="0" x2="217.4" y2="-96.8" stroke="#DFB14B" stroke-width="3.5" opacity="0.82"/>
+      <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="#11131B" stroke="#DFB14B" stroke-width="5"/>
+      <path d="M -52 0 A 52 52 0 0 1 52 0 Z" fill="#DFB14B" opacity="0.22"/>
+      <!-- Crown 4-Point Diamond Star at Fan Apex -->
+      <path d="M 0 -202 Q 4 -184 18 -180 Q 4 -176 0 -158 Q -4 -176 -18 -180 Q -4 -184 0 -202 Z" fill="#F8E29B"/>
+      <circle cx="0" cy="-24" r="9" fill="#F8E29B"/>
+    </g>
+  
+    </pattern>
+  </defs>
+
+  <g id="gatsby_obsidian_gold_seamless_pattern">
+    <rect x="0" y="0" width="3000" height="2000" fill="url(#gatsbyArtDecoTile)"/>
+  </g>
+</svg>

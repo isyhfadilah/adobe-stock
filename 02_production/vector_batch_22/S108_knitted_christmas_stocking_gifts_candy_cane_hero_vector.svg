@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="stockingRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C93349"/>
+      <stop offset="52%" stop-color="#9B1D31"/>
+      <stop offset="100%" stop-color="#5E0E1C"/>
+    </linearGradient>
+    <linearGradient id="cuffCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#F5E9D6"/>
+      <stop offset="100%" stop-color="#D6C0A2"/>
+    </linearGradient>
+    <linearGradient id="heelGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9DF8B"/>
+      <stop offset="55%" stop-color="#D9A034"/>
+      <stop offset="100%" stop-color="#9A6814"/>
+    </linearGradient>
+    <linearGradient id="hollyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#389464"/>
+      <stop offset="55%" stop-color="#1D6340"/>
+      <stop offset="100%" stop-color="#0E3823"/>
+    </linearGradient>
+    <linearGradient id="giftGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E966C"/>
+      <stop offset="55%" stop-color="#226849"/>
+      <stop offset="100%" stop-color="#113E2A"/>
+    </linearGradient>
+    <radialGradient id="berryRed" cx="32%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F2606F"/>
+      <stop offset="55%" stop-color="#BF1D30"/>
+      <stop offset="100%" stop-color="#6E0C18"/>
+    </radialGradient>
+    <clipPath id="clipStockingBody">
+      <path d="M 1225 655 L 1665 655 L 1645 1245 C 1640 1358, 1790 1378, 1852 1465 C 1918 1558, 1872 1710, 1742 1748 C 1605 1788, 1345 1748, 1235 1625 C 1152 1532, 1188 1385, 1218 1245 Z"/>
+    </clipPath>
+    <clipPath id="clipCandyCane">
+      <path d="M 1625 690 L 1715 395 C 1752 275, 1915 288, 1912 418 C 1910 472, 1872 496, 1835 486 C 1806 478, 1800 448, 1806 418 C 1814 378, 1774 368, 1756 418 L 1672 702 Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="knitted_christmas_stocking_hero" transform="translate(-35, 30)">
+    <!-- Soft Ground Contact Shadow -->
+    <ellipse cx="1540" cy="1782" rx="410" ry="32" fill="#2B171C" opacity="0.14"/>
+
+    <!-- Woven Hanging Loop (Top-Left of Cuff) -->
+    <g id="stocking_hanging_loop">
+      <path d="M 1218 538 C 1102 498, 1085 372, 1172 342 C 1254 314, 1308 422, 1265 512" fill="none" stroke="#2B171C" stroke-width="44" stroke-linecap="round"/>
+      <path d="M 1218 538 C 1102 498, 1085 372, 1172 342 C 1254 314, 1308 422, 1265 512" fill="none" stroke="#9B1D31" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 1218 538 C 1102 498, 1085 372, 1172 342 C 1254 314, 1308 422, 1265 512" fill="none" stroke="#F4CA60" stroke-width="6" stroke-dasharray="14 14" stroke-linecap="round"/>
+    </g>
+
+    <!-- Overflowing Goodies Tucked Inside Stocking Cuff -->
+    <g id="stocking_goodies">
+      <!-- Evergreen Pine Sprigs Behind Goodies -->
+      <g transform="translate(1385.0,575.0) rotate(-18.0)"><path d="M 0 0 Q 5 -147.5 0 -295.0" fill="none" stroke="#2B171C" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -31.1 L -56.0 -67.4" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -31.1 L -56.0 -67.4" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -31.1 L 56.0 -67.4" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -31.1 L 56.0 -67.4" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -62.1 L -61.6 -102.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -62.1 L -61.6 -102.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -62.1 L 61.6 -102.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -62.1 L 61.6 -102.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -93.2 L -67.2 -136.8" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -93.2 L -67.2 -136.8" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -93.2 L 67.2 -136.8" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -93.2 L 67.2 -136.8" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -124.2 L -72.7 -171.5" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -124.2 L -72.7 -171.5" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -124.2 L 72.7 -171.5" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -124.2 L 72.7 -171.5" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -155.3 L -69.2 -200.2" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -155.3 L -69.2 -200.2" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -155.3 L 69.2 -200.2" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -155.3 L 69.2 -200.2" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -186.3 L -63.6 -227.6" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -186.3 L -63.6 -227.6" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -186.3 L 63.6 -227.6" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -186.3 L 63.6 -227.6" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -217.4 L -58.0 -255.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -217.4 L -58.0 -255.1" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -217.4 L 58.0 -255.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -217.4 L 58.0 -255.1" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -248.4 L -52.4 -282.5" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -248.4 L -52.4 -282.5" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -248.4 L 52.4 -282.5" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -248.4 L 52.4 -282.5" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -279.5 L -46.8 -309.9" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -279.5 L -46.8 -309.9" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -279.5 L 46.8 -309.9" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -279.5 L 46.8 -309.9" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/></g>
+      <g transform="translate(1560.0,585.0) rotate(28.0)"><path d="M 0 0 Q 5 -157.5 0 -315.0" fill="none" stroke="#2B171C" stroke-width="8.1" stroke-linecap="round"/><path d="M 0 -33.2 L -59.8 -72.0" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -33.2 L -59.8 -72.0" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -33.2 L 59.8 -72.0" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -33.2 L 59.8 -72.0" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -66.3 L -65.7 -109.0" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -66.3 L -65.7 -109.0" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -66.3 L 65.7 -109.0" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -66.3 L 65.7 -109.0" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -99.5 L -71.7 -146.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -99.5 L -71.7 -146.1" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -99.5 L 71.7 -146.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -99.5 L 71.7 -146.1" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -132.6 L -77.7 -183.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -132.6 L -77.7 -183.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -132.6 L 77.7 -183.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -132.6 L 77.7 -183.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -165.8 L -73.9 -213.8" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -165.8 L -73.9 -213.8" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -165.8 L 73.9 -213.8" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -165.8 L 73.9 -213.8" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -198.9 L -67.9 -243.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -198.9 L -67.9 -243.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -198.9 L 67.9 -243.1" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -198.9 L 67.9 -243.1" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -232.1 L -61.9 -272.4" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -232.1 L -61.9 -272.4" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -232.1 L 61.9 -272.4" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -232.1 L 61.9 -272.4" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -265.3 L -56.0 -301.6" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -265.3 L -56.0 -301.6" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -265.3 L 56.0 -301.6" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -265.3 L 56.0 -301.6" fill="none" stroke="#2C7557" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -298.4 L -50.0 -330.9" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -298.4 L -50.0 -330.9" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/><path d="M 0 -298.4 L 50.0 -330.9" fill="none" stroke="#2B171C" stroke-width="7.6" stroke-linecap="round"/><path d="M 0 -298.4 L 50.0 -330.9" fill="none" stroke="#164634" stroke-width="4.0" stroke-linecap="round"/></g>
+
+      <!-- Emerald Wrapped Gift Box Peeking Out Left -->
+      <g transform="translate(1395, 445) rotate(-14)">
+        <rect x="-120" y="-110" width="240" height="235" rx="16" fill="url(#giftGreen)" stroke="#2B171C" stroke-width="10"/>
+        <rect x="-26" y="-110" width="52" height="235" fill="url(#heelGold)" stroke="#2B171C" stroke-width="6.5"/>
+        <rect x="-132" y="-128" width="264" height="58" rx="14" fill="url(#giftGreen)" stroke="#2B171C" stroke-width="10"/>
+        <rect x="-28" y="-128" width="56" height="58" fill="url(#heelGold)" stroke="#2B171C" stroke-width="6.5"/>
+        <path d="M 0 -128 C -20 -195, -92 -192, -82 -142 C -74 -120, -22 -124, 0 -128 Z" fill="url(#heelGold)" stroke="#2B171C" stroke-width="7.5"/>
+        <path d="M 0 -128 C 20 -195, 92 -192, 82 -142 C 74 -120, 22 -124, 0 -128 Z" fill="url(#heelGold)" stroke="#2B171C" stroke-width="7.5"/>
+        <circle cx="0" cy="-132" r="18" fill="url(#heelGold)" stroke="#2B171C" stroke-width="7"/>
+      </g>
+
+      <!-- Peppermint Striped Candy Cane Peeking Out Right -->
+      <g id="candy_cane">
+        <path d="M 1625 690 L 1715 395 C 1752 275, 1915 288, 1912 418 C 1910 472, 1872 496, 1835 486 C 1806 478, 1800 448, 1806 418 C 1814 378, 1774 368, 1756 418 L 1672 702 Z" fill="#FFFBF5" stroke="#2B171C" stroke-width="10" stroke-linejoin="round"/>
+        <g clip-path="url(#clipCandyCane)">
+          <path d="M 1600 640 L 1780 580 M 1620 560 L 1800 500 M 1645 480 L 1825 420 M 1670 400 L 1860 340 M 1765 320 L 1935 375 M 1785 415 L 1945 470" stroke="#C92237" stroke-width="26"/>
+        </g>
+        <path d="M 1625 690 L 1715 395 C 1752 275, 1915 288, 1912 418 C 1910 472, 1872 496, 1835 486 C 1806 478, 1800 448, 1806 418 C 1814 378, 1774 368, 1756 418 L 1672 702 Z" fill="none" stroke="#2B171C" stroke-width="10" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Golden Star Ornament Wand Peeking Out Center -->
+      <g transform="translate(1572, 375) rotate(12)">
+        <rect x="-10" y="38" width="20" height="240" rx="8" fill="url(#heelGold)" stroke="#2B171C" stroke-width="7"/>
+        <path d="M 0 -74.0 Q 5.8 -5.8 74.0 0 Q 5.8 5.8 0 74.0 Q -5.8 5.8 -74.0 0 Q -5.8 -5.8 0 -74.0 Z" fill="#FCE490" stroke="#2B171C" stroke-width="7" stroke-linejoin="round"/>
+        <circle cx="0" cy="0" r="16" fill="#FFF9DC" stroke="#2B171C" stroke-width="4.5"/>
+      </g>
+    </g>
+
+    <!-- Main Knitted Stocking Body -->
+    <g id="stocking_body">
+      <path d="M 1225 655 L 1665 655 L 1645 1245 C 1640 1358, 1790 1378, 1852 1465 C 1918 1558, 1872 1710, 1742 1748 C 1605 1788, 1345 1748, 1235 1625 C 1152 1532, 1188 1385, 1218 1245 Z" fill="url(#stockingRed)" stroke="#2B171C" stroke-width="11" stroke-linejoin="round"/>
+      <g clip-path="url(#clipStockingBody)">
+        <!-- Heel & Toe Knit Patches -->
+        <circle cx="1225" cy="1478" r="128" fill="url(#heelGold)" stroke="#2B171C" stroke-width="9"/>
+        <circle cx="1798" cy="1595" r="162" fill="url(#heelGold)" stroke="#2B171C" stroke-width="9"/>
+        <!-- Fair-Isle Knit Band -->
+        <rect x="1180" y="885" width="520" height="140" fill="#236B4B" stroke="#2B171C" stroke-width="8"/>
+        <path d="M 1190 910 L 1222 955 L 1190 1000 L 1158 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1190" cy="955" r="10" fill="#236B4B"/><path d="M 1254 910 L 1286 955 L 1254 1000 L 1222 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1254" cy="955" r="10" fill="#236B4B"/><path d="M 1318 910 L 1350 955 L 1318 1000 L 1286 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1318" cy="955" r="10" fill="#236B4B"/><path d="M 1382 910 L 1414 955 L 1382 1000 L 1350 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1382" cy="955" r="10" fill="#236B4B"/><path d="M 1446 910 L 1478 955 L 1446 1000 L 1414 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1446" cy="955" r="10" fill="#236B4B"/><path d="M 1510 910 L 1542 955 L 1510 1000 L 1478 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1510" cy="955" r="10" fill="#236B4B"/><path d="M 1574 910 L 1606 955 L 1574 1000 L 1542 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1574" cy="955" r="10" fill="#236B4B"/><path d="M 1638 910 L 1670 955 L 1638 1000 L 1606 955 Z" fill="#F6E9D4" stroke="#2B171C" stroke-width="5"/><circle cx="1638" cy="955" r="10" fill="#236B4B"/>
+        <line x1="1180" y1="862" x2="1700" y2="862" stroke="#F6E9D4" stroke-width="9" stroke-dasharray="18 14"/>
+        <line x1="1180" y1="1048" x2="1700" y2="1048" stroke="#F6E9D4" stroke-width="9" stroke-dasharray="18 14"/>
+        <!-- Subtle Vertical Cable-Knit Ribbing -->
+        <path d="M 1315 700 L 1315 840 M 1445 700 L 1445 840 M 1575 700 L 1575 840" stroke="#7A1324" stroke-width="7" stroke-dasharray="16 14" stroke-linecap="round" opacity="0.65"/>
+        <path d="M 1315 1085 L 1315 1350 M 1445 1085 L 1445 1480 M 1575 1085 L 1575 1460" stroke="#7A1324" stroke-width="7" stroke-dasharray="16 14" stroke-linecap="round" opacity="0.65"/>
+        <!-- Stitched Cuff Shadow -->
+        <rect x="1195" y="655" width="490" height="44" fill="#3D0812" opacity="0.35"/>
+      </g>
+      <path d="M 1225 655 L 1665 655 L 1645 1245 C 1640 1358, 1790 1378, 1852 1465 C 1918 1558, 1872 1710, 1742 1748 C 1605 1788, 1345 1748, 1235 1625 C 1152 1532, 1188 1385, 1218 1245 Z" fill="none" stroke="#2B171C" stroke-width="11" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Plush Folded Cream Knit Cuff -->
+    <g id="stocking_cuff">
+      <rect x="1172" y="512" width="546" height="196" rx="44" fill="url(#cuffCream)" stroke="#2B171C" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Ribbed Knit Vertical Grooves on Cuff -->
+      <line x1="1240" y1="538" x2="1240" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1310" y1="538" x2="1310" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1380" y1="538" x2="1380" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1450" y1="538" x2="1450" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1520" y1="538" x2="1520" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1590" y1="538" x2="1590" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/><line x1="1655" y1="538" x2="1655" y2="682" stroke="#CDB494" stroke-width="6.5" stroke-linecap="round"/>
+      <!-- Dashed Stitch Trim -->
+      <rect x="1194" y="534" width="502" height="152" rx="30" fill="none" stroke="#B69977" stroke-width="4" stroke-dasharray="14 12"/>
+    </g>
+
+    <!-- Holly Sprig & Berry Accent Pinned to Cuff Corner -->
+    <g id="stocking_cuff_holly">
+      <g transform="translate(1248.0,692.0) rotate(-124.0)">
+    <path d="M 0 0 C -26.6 -30.1, -64.6 -38.7, -72.2 -73.1 C -51.7 -94.6, -54.7 -120.4, -69.9 -146.2 C -42.6 -163.4, -28.9 -189.2, 0 -215.0 C 28.9 -189.2, 42.6 -163.4, 69.9 -146.2 C 54.7 -120.4, 51.7 -94.6, 72.2 -73.1 C 64.6 -38.7, 26.6 -30.1, 0 0 Z" fill="url(#hollyGrad)" stroke="#2B171C" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M 0 -6 L 0 -189.2" fill="none" stroke="#2B171C" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M 0 -64.5 L -39.5 -77.4 M 0 -124.7 L -39.5 -141.9 M 0 -64.5 L 39.5 -77.4 M 0 -124.7 L 39.5 -141.9" fill="none" stroke="#63BA88" stroke-width="2.9" stroke-linecap="round" opacity="0.72"/>
+  </g>
+      <g transform="translate(1258.0,686.0) rotate(156.0)">
+    <path d="M 0 0 C -25.2 -28.7, -61.2 -36.9, -68.4 -69.7 C -49.0 -90.2, -51.8 -114.8, -66.2 -139.4 C -40.3 -155.8, -27.4 -180.4, 0 -205.0 C 27.4 -180.4, 40.3 -155.8, 66.2 -139.4 C 51.8 -114.8, 49.0 -90.2, 68.4 -69.7 C 61.2 -36.9, 25.2 -28.7, 0 0 Z" fill="url(#hollyGrad)" stroke="#2B171C" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M 0 -6 L 0 -180.4" fill="none" stroke="#2B171C" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M 0 -61.5 L -37.4 -73.8 M 0 -118.9 L -37.4 -135.3 M 0 -61.5 L 37.4 -73.8 M 0 -118.9 L 37.4 -135.3" fill="none" stroke="#63BA88" stroke-width="2.9" stroke-linecap="round" opacity="0.72"/>
+  </g>
+      
+    <circle cx="1229.3" cy="700.4" r="24" fill="url(#berryRed)" stroke="#2B171C" stroke-width="6"/>
+    <circle cx="1221.6" cy="692.7" r="6.7" fill="#FFD6DC" opacity="0.88"/>
+  
+    <circle cx="1266.7" cy="700.4" r="24" fill="url(#berryRed)" stroke="#2B171C" stroke-width="6"/>
+    <circle cx="1259.0" cy="692.7" r="6.7" fill="#FFD6DC" opacity="0.88"/>
+  
+    <circle cx="1248.0" cy="678.8" r="24" fill="url(#berryRed)" stroke="#2B171C" stroke-width="6"/>
+    <circle cx="1240.3" cy="671.1" r="6.7" fill="#FFD6DC" opacity="0.88"/>
+  
+    </g>
+
+    <!-- Ambient Golden Sparkles -->
+    <path d="M 985 841.0 Q 986.9 863.1 1009.0 865 Q 986.9 866.9 985 889.0 Q 983.1 866.9 961.0 865 Q 983.1 863.1 985 841.0 Z" fill="#F7D264" stroke="#2B171C" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 1965 559.0 Q 1967.0 583.0 1991.0 585 Q 1967.0 587.0 1965 611.0 Q 1963.0 587.0 1939.0 585 Q 1963.0 583.0 1965 559.0 Z" fill="#F7D264" stroke="#2B171C" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 1895 1241.0 Q 1896.9 1263.1 1919.0 1265 Q 1896.9 1266.9 1895 1289.0 Q 1893.1 1266.9 1871.0 1265 Q 1893.1 1263.1 1895 1241.0 Z" fill="#F7D264" stroke="#2B171C" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

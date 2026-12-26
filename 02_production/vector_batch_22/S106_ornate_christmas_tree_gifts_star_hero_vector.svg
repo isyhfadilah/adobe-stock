@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="pineTier1" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#358C64"/>
+      <stop offset="52%" stop-color="#1E6245"/>
+      <stop offset="100%" stop-color="#0E3826"/>
+    </linearGradient>
+    <linearGradient id="pineTier2" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#2D7E5A"/>
+      <stop offset="55%" stop-color="#18543B"/>
+      <stop offset="100%" stop-color="#0B2E1F"/>
+    </linearGradient>
+    <linearGradient id="pineHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58B388" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2D7E5A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldStar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C2"/>
+      <stop offset="35%" stop-color="#F6CE5B"/>
+      <stop offset="72%" stop-color="#CF9226"/>
+      <stop offset="100%" stop-color="#9A6612"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D49A2B"/>
+      <stop offset="100%" stop-color="#8A570E"/>
+    </linearGradient>
+    <radialGradient id="baubleRed" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#F06878"/>
+      <stop offset="45%" stop-color="#C42539"/>
+      <stop offset="100%" stop-color="#6B0D1A"/>
+    </radialGradient>
+    <radialGradient id="baubleGold" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFF4C4"/>
+      <stop offset="45%" stop-color="#E5AE3C"/>
+      <stop offset="100%" stop-color="#8F5C10"/>
+    </radialGradient>
+    <radialGradient id="baubleCream" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F5E6D0"/>
+      <stop offset="100%" stop-color="#C8AD8B"/>
+    </radialGradient>
+    <linearGradient id="woodPot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B4A2B"/>
+      <stop offset="32%" stop-color="#BA7248"/>
+      <stop offset="68%" stop-color="#985430"/>
+      <stop offset="100%" stop-color="#633018"/>
+    </linearGradient>
+    <linearGradient id="giftCrimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D63A4E"/>
+      <stop offset="55%" stop-color="#A61D31"/>
+      <stop offset="100%" stop-color="#6E0F1E"/>
+    </linearGradient>
+    <linearGradient id="giftCream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBF2"/>
+      <stop offset="55%" stop-color="#F1E1C8"/>
+      <stop offset="100%" stop-color="#D2BA98"/>
+    </linearGradient>
+    <linearGradient id="giftEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3A8E68"/>
+      <stop offset="55%" stop-color="#216447"/>
+      <stop offset="100%" stop-color="#113C2A"/>
+    </linearGradient>
+    <radialGradient id="berryRed" cx="32%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F2606F"/>
+      <stop offset="55%" stop-color="#BF1D30"/>
+      <stop offset="100%" stop-color="#6E0C18"/>
+    </radialGradient>
+  </defs>
+
+  <g id="ornate_christmas_tree_hero">
+    <!-- Subtle Ground Contact Shadow -->
+    <ellipse cx="1500" cy="1754" rx="520" ry="38" fill="#183024" opacity="0.16"/>
+
+    <!-- Fluted Wooden Tree Stand & Trunk -->
+    <g id="tree_trunk_and_stand">
+      <rect x="1434" y="1405" width="132" height="190" fill="#6E3D22" stroke="#14241C" stroke-width="10"/>
+      <path d="M 1345 1555 L 1655 1555 L 1622 1742 C 1545 1762, 1455 1762, 1378 1742 Z" fill="url(#woodPot)" stroke="#14241C" stroke-width="10" stroke-linejoin="round"/>
+      <!-- Brass Band around Planter -->
+      <path d="M 1354 1612 Q 1500 1632 1646 1612 L 1641 1642 Q 1500 1662 1359 1642 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="6"/>
+      <!-- Planter Rim -->
+      <rect x="1325" y="1526" width="350" height="44" rx="18" fill="url(#woodPot)" stroke="#14241C" stroke-width="10"/>
+    </g>
+
+    <!-- 4 Layered Scalloped Pine Tiers (Bottom to Top) -->
+    <g id="tree_foliage_tiers">
+      <path d="M 1210 1110 C 1115.5 1274.25, 1007.2 1410, 940 1457 Q 1020.0 1509.0 1100.0 1457.0 Q 1180.0 1527.0 1260.0 1457.0 Q 1340.0 1527.0 1420.0 1457.0 Q 1500.0 1527.0 1580.0 1457.0 Q 1660.0 1527.0 1740.0 1457.0 Q 1820.0 1527.0 1900.0 1457.0 Q 1980.0 1509.0 2060.0 1457.0 C 1992.8 1410, 1884.5 1274.25, 1790 1110 Z" fill="url(#pineTier2)" stroke="#14241C" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M 1285 845 C 1201 1009.25, 1099.6 1145, 1045 1192 Q 1120.8 1244.0 1196.7 1192.0 Q 1272.5 1262.0 1348.3 1192.0 Q 1424.2 1262.0 1500.0 1192.0 Q 1575.8 1262.0 1651.7 1192.0 Q 1727.5 1262.0 1803.3 1192.0 Q 1879.2 1244.0 1955.0 1192.0 C 1900.4 1145, 1799 1009.25, 1715 845 Z" fill="url(#pineTier1)" stroke="#14241C" stroke-width="11" stroke-linejoin="round"/>
+      <path d="M 1362 595 C 1289.55 752.5, 1196.4 880, 1155 927 Q 1224.0 979.0 1293.0 927.0 Q 1362.0 997.0 1431.0 927.0 Q 1500.0 997.0 1569.0 927.0 Q 1638.0 997.0 1707.0 927.0 Q 1776.0 979.0 1845.0 927.0 C 1803.6 880, 1710.45 752.5, 1638 595 Z" fill="url(#pineTier2)" stroke="#14241C" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Top Spire Tier -->
+      <path d="M 1500 356 C 1455 468, 1365 595, 1280 688 Q 1335 742 1390 692 Q 1445 748 1500 696 Q 1555 748 1610 692 Q 1665 742 1720 688 C 1635 595, 1545 468, 1500 356 Z" fill="url(#pineTier1)" stroke="#14241C" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Subtle Top-Left Foliage Highlight Planes -->
+      <path d="M 1495 390 C 1452 485, 1385 592, 1320 668 L 1435 660 C 1458 565, 1482 472, 1495 390 Z" fill="url(#pineHighlight)"/>
+      <path d="M 1368 698 C 1315 778, 1245 862, 1188 920 L 1312 912 C 1338 835, 1358 762, 1368 698 Z" fill="url(#pineHighlight)"/>
+      <path d="M 1295 955 C 1225 1045, 1142 1135, 1085 1185 L 1225 1175 C 1255 1095, 1278 1020, 1295 955 Z" fill="url(#pineHighlight)"/>
+      <path d="M 1218 1218 C 1132 1312, 1038 1402, 985 1448 L 1145 1438 C 1178 1352, 1202 1280, 1218 1218 Z" fill="url(#pineHighlight)"/>
+    </g>
+
+    <!-- Sweeping Golden Beaded Garlands -->
+    <g id="tree_garlands">
+      <path d="M 1382 578 Q 1505 682 1658 622" fill="none" stroke="#14241C" stroke-width="16" stroke-linecap="round"/><path d="M 1382 578 Q 1505 682 1658 622" fill="none" stroke="#E5B03B" stroke-width="8" stroke-linecap="round"/><circle cx="1406.9" cy="597.2" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1403.4" cy="593.7" r="3.5" fill="#FFFBE2"/><circle cx="1432.4" cy="613.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1428.9" cy="609.5" r="3.5" fill="#FFFBE2"/><circle cx="1458.5" cy="625.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1455.0" cy="622.1" r="3.5" fill="#FFFBE2"/><circle cx="1485.2" cy="635.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1481.7" cy="631.5" r="3.5" fill="#FFFBE2"/><circle cx="1512.5" cy="641.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1509.0" cy="637.5" r="3.5" fill="#FFFBE2"/><circle cx="1540.4" cy="643.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1536.9" cy="640.3" r="3.5" fill="#FFFBE2"/><circle cx="1568.9" cy="643.2" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1565.4" cy="639.7" r="3.5" fill="#FFFBE2"/><circle cx="1598.0" cy="639.4" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1594.5" cy="635.9" r="3.5" fill="#FFFBE2"/><circle cx="1627.7" cy="632.4" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1624.2" cy="628.9" r="3.5" fill="#FFFBE2"/>
+      <path d="M 1248 825 Q 1490 962 1775 865" fill="none" stroke="#14241C" stroke-width="16" stroke-linecap="round"/><path d="M 1248 825 Q 1490 962 1775 865" fill="none" stroke="#E5B03B" stroke-width="8" stroke-linecap="round"/><circle cx="1285.5" cy="844.7" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1282.0" cy="841.2" r="3.5" fill="#FFFBE2"/><circle cx="1323.5" cy="861.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1320.0" cy="858.1" r="3.5" fill="#FFFBE2"/><circle cx="1362.0" cy="875.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1358.5" cy="872.3" r="3.5" fill="#FFFBE2"/><circle cx="1401.0" cy="887.2" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1397.5" cy="883.7" r="3.5" fill="#FFFBE2"/><circle cx="1440.5" cy="895.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1437.0" cy="892.3" r="3.5" fill="#FFFBE2"/><circle cx="1480.5" cy="901.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1477.0" cy="898.1" r="3.5" fill="#FFFBE2"/><circle cx="1521.1" cy="904.7" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1517.6" cy="901.2" r="3.5" fill="#FFFBE2"/><circle cx="1562.1" cy="905.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1558.6" cy="901.5" r="3.5" fill="#FFFBE2"/><circle cx="1603.7" cy="902.5" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1600.2" cy="899.0" r="3.5" fill="#FFFBE2"/><circle cx="1645.8" cy="897.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1642.3" cy="893.8" r="3.5" fill="#FFFBE2"/><circle cx="1688.3" cy="889.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1684.8" cy="885.8" r="3.5" fill="#FFFBE2"/><circle cx="1731.4" cy="878.5" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1727.9" cy="875.0" r="3.5" fill="#FFFBE2"/>
+      <path d="M 1135 1088 Q 1495 1252 1882 1132" fill="none" stroke="#14241C" stroke-width="16" stroke-linecap="round"/><path d="M 1135 1088 Q 1495 1252 1882 1132" fill="none" stroke="#E5B03B" stroke-width="8" stroke-linecap="round"/><circle cx="1180.1" cy="1107.4" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1176.6" cy="1103.9" r="3.5" fill="#FFFBE2"/><circle cx="1225.4" cy="1124.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1221.9" cy="1121.1" r="3.5" fill="#FFFBE2"/><circle cx="1270.9" cy="1139.5" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1267.4" cy="1136.0" r="3.5" fill="#FFFBE2"/><circle cx="1316.7" cy="1152.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1313.2" cy="1148.8" r="3.5" fill="#FFFBE2"/><circle cx="1362.6" cy="1162.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1359.1" cy="1159.3" r="3.5" fill="#FFFBE2"/><circle cx="1408.8" cy="1171.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1405.3" cy="1167.6" r="3.5" fill="#FFFBE2"/><circle cx="1455.2" cy="1177.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1451.7" cy="1173.6" r="3.5" fill="#FFFBE2"/><circle cx="1501.8" cy="1181.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1498.3" cy="1177.5" r="3.5" fill="#FFFBE2"/><circle cx="1548.5" cy="1182.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1545.0" cy="1179.1" r="3.5" fill="#FFFBE2"/><circle cx="1595.5" cy="1182.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1592.0" cy="1178.6" r="3.5" fill="#FFFBE2"/><circle cx="1642.8" cy="1179.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1639.3" cy="1175.8" r="3.5" fill="#FFFBE2"/><circle cx="1690.2" cy="1174.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1686.7" cy="1170.8" r="3.5" fill="#FFFBE2"/><circle cx="1737.8" cy="1167.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1734.3" cy="1163.5" r="3.5" fill="#FFFBE2"/><circle cx="1785.7" cy="1157.6" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1782.2" cy="1154.1" r="3.5" fill="#FFFBE2"/><circle cx="1833.7" cy="1145.9" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1830.2" cy="1142.4" r="3.5" fill="#FFFBE2"/>
+      <path d="M 1018 1345 Q 1500 1515 1988 1378" fill="none" stroke="#14241C" stroke-width="16" stroke-linecap="round"/><path d="M 1018 1345 Q 1500 1515 1988 1378" fill="none" stroke="#E5B03B" stroke-width="8" stroke-linecap="round"/><circle cx="1071.6" cy="1362.9" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1068.1" cy="1359.4" r="3.5" fill="#FFFBE2"/><circle cx="1125.2" cy="1379.0" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1121.7" cy="1375.5" r="3.5" fill="#FFFBE2"/><circle cx="1178.8" cy="1393.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1175.3" cy="1389.6" r="3.5" fill="#FFFBE2"/><circle cx="1232.5" cy="1405.4" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1229.0" cy="1401.9" r="3.5" fill="#FFFBE2"/><circle cx="1286.2" cy="1415.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1282.7" cy="1412.3" r="3.5" fill="#FFFBE2"/><circle cx="1340.0" cy="1424.2" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1336.5" cy="1420.7" r="3.5" fill="#FFFBE2"/><circle cx="1393.8" cy="1430.8" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1390.3" cy="1427.3" r="3.5" fill="#FFFBE2"/><circle cx="1447.6" cy="1435.5" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1444.1" cy="1432.0" r="3.5" fill="#FFFBE2"/><circle cx="1501.5" cy="1438.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1498.0" cy="1434.8" r="3.5" fill="#FFFBE2"/><circle cx="1555.4" cy="1439.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1551.9" cy="1435.6" r="3.5" fill="#FFFBE2"/><circle cx="1609.4" cy="1438.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1605.9" cy="1434.6" r="3.5" fill="#FFFBE2"/><circle cx="1663.3" cy="1435.2" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1659.8" cy="1431.7" r="3.5" fill="#FFFBE2"/><circle cx="1717.4" cy="1430.4" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1713.9" cy="1426.9" r="3.5" fill="#FFFBE2"/><circle cx="1771.4" cy="1423.7" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1767.9" cy="1420.2" r="3.5" fill="#FFFBE2"/><circle cx="1825.5" cy="1415.1" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1822.0" cy="1411.6" r="3.5" fill="#FFFBE2"/><circle cx="1879.6" cy="1404.7" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1876.1" cy="1401.2" r="3.5" fill="#FFFBE2"/><circle cx="1933.8" cy="1392.3" r="12" fill="url(#baubleGold)" stroke="#14241C" stroke-width="4.5"/><circle cx="1930.3" cy="1388.8" r="3.5" fill="#FFFBE2"/>
+    </g>
+
+    <!-- Glossy Bauble Ornaments & Twinkling Stars -->
+    <g id="tree_ornaments">
+      <g>
+      <rect x="1488.48" y="492.84" width="19.040000000000003" height="11.56" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1498" cy="535" r="34" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1480.3 529.9 A 19.7 19.7 0 0 1 1494.6 516.0" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1510.2" cy="547.2" r="4.1" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1409.6" y="614.8" width="16.8" height="10.200000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1418" cy="652" r="30" fill="url(#baubleCream)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1402.4 647.5 A 17.4 17.4 0 0 1 1415.0 635.2" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1428.8" cy="662.8" r="3.6" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1579.04" y="628.32" width="17.92" height="10.88" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1588" cy="668" r="32" fill="url(#baubleGold)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1571.4 663.2 A 18.6 18.6 0 0 1 1584.8 650.1" fill="none" stroke="#FFFFFF" stroke-width="5.1" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1599.5" cy="679.5" r="3.8" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+
+      <g>
+      <rect x="1324.92" y="763.36" width="20.160000000000004" height="12.24" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1335" cy="808" r="36" fill="url(#baubleGold)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1316.3 802.6 A 20.9 20.9 0 0 1 1331.4 787.8" fill="none" stroke="#FFFFFF" stroke-width="5.8" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1348.0" cy="821.0" r="4.3" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1498.24" y="792.92" width="23.520000000000003" height="14.280000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1510" cy="845" r="42" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1488.2 838.7 A 24.4 24.4 0 0 1 1505.8 821.5" fill="none" stroke="#FFFFFF" stroke-width="6.7" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1525.1" cy="860.1" r="5.0" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1670.48" y="769.84" width="19.040000000000003" height="11.56" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1680" cy="812" r="34" fill="url(#baubleCream)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1662.3 806.9 A 19.7 19.7 0 0 1 1676.6 793.0" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1692.2" cy="824.2" r="4.1" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+
+      <g>
+      <rect x="1213.8" y="1002.4" width="22.400000000000002" height="13.600000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1225" cy="1052" r="40" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1204.2 1046.0 A 23.2 23.2 0 0 1 1221.0 1029.6" fill="none" stroke="#FFFFFF" stroke-width="6.4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1239.4" cy="1066.4" r="4.8" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1397.36" y="1044.88" width="21.28" height="12.920000000000002" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1408" cy="1092" r="38" fill="url(#baubleCream)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1388.2 1086.3 A 22.0 22.0 0 0 1 1404.2 1070.7" fill="none" stroke="#FFFFFF" stroke-width="6.1" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1421.7" cy="1105.7" r="4.6" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1600.24" y="1032.92" width="23.520000000000003" height="14.280000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1612" cy="1085" r="42" fill="url(#baubleGold)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1590.2 1078.7 A 24.4 24.4 0 0 1 1607.8 1061.5" fill="none" stroke="#FFFFFF" stroke-width="6.7" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1627.1" cy="1100.1" r="5.0" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1767.92" y="1003.36" width="20.160000000000004" height="12.24" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1778" cy="1048" r="36" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1759.3 1042.6 A 20.9 20.9 0 0 1 1774.4 1027.8" fill="none" stroke="#FFFFFF" stroke-width="5.8" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1791.0" cy="1061.0" r="4.3" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+
+      <g>
+      <rect x="1103.24" y="1265.92" width="23.520000000000003" height="14.280000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1115" cy="1318" r="42" fill="url(#baubleGold)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1093.2 1311.7 A 24.4 24.4 0 0 1 1110.8 1294.5" fill="none" stroke="#FFFFFF" stroke-width="6.7" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1130.1" cy="1333.1" r="5.0" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1295.68" y="1310.44" width="24.64" height="14.96" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1308" cy="1365" r="44" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1285.1 1358.4 A 25.5 25.5 0 0 1 1303.6 1340.4" fill="none" stroke="#FFFFFF" stroke-width="7.0" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1323.8" cy="1380.8" r="5.3" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1490.8" y="1338.4" width="22.400000000000002" height="13.600000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1502" cy="1388" r="40" fill="url(#baubleCream)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1481.2 1382.0 A 23.2 23.2 0 0 1 1498.0 1365.6" fill="none" stroke="#FFFFFF" stroke-width="6.4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1516.4" cy="1402.4" r="4.8" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1685.68" y="1303.44" width="24.64" height="14.96" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1698" cy="1358" r="44" fill="url(#baubleRed)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1675.1 1351.4 A 25.5 25.5 0 0 1 1693.6 1333.4" fill="none" stroke="#FFFFFF" stroke-width="7.0" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1713.8" cy="1373.8" r="5.3" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+      <g>
+      <rect x="1873.8" y="1265.4" width="22.400000000000002" height="13.600000000000001" rx="5" fill="url(#goldStar)" stroke="#14241C" stroke-width="5"/>
+      <circle cx="1885" cy="1315" r="40" fill="url(#baubleGold)" stroke="#14241C" stroke-width="7"/>
+      <path d="M 1864.2 1309.0 A 23.2 23.2 0 0 1 1881.0 1292.6" fill="none" stroke="#FFFFFF" stroke-width="6.4" stroke-linecap="round" opacity="0.72"/>
+      <circle cx="1899.4" cy="1329.4" r="4.8" fill="#FFFFFF" opacity="0.32"/>
+    </g>
+
+      <path d="M 1445 443.0 Q 1446.7 463.3 1467.0 465 Q 1446.7 466.7 1445 487.0 Q 1443.3 466.7 1423.0 465 Q 1443.3 463.3 1445 443.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1568 568.0 Q 1569.6 586.4 1588.0 588 Q 1569.6 589.6 1568 608.0 Q 1566.4 589.6 1548.0 588 Q 1566.4 586.4 1568 568.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1425 741.0 Q 1426.9 763.1 1449.0 765 Q 1426.9 766.9 1425 789.0 Q 1423.1 766.9 1401.0 765 Q 1423.1 763.1 1425 741.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1605 938.0 Q 1606.9 960.1 1629.0 962 Q 1606.9 963.9 1605 986.0 Q 1603.1 963.9 1581.0 962 Q 1603.1 960.1 1605 938.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1322 1193.0 Q 1324.0 1216.0 1347.0 1218 Q 1324.0 1220.0 1322 1243.0 Q 1320.0 1220.0 1297.0 1218 Q 1320.0 1216.0 1322 1193.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1725 1191.0 Q 1726.9 1213.1 1749.0 1215 Q 1726.9 1216.9 1725 1239.0 Q 1723.1 1216.9 1701.0 1215 Q 1723.1 1213.1 1725 1191.0 Z" fill="#FFF5C4" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Faceted Gold Star Topper -->
+    <g id="tree_star_topper">
+      <rect x="1486" y="307" width="28" height="72" rx="10" fill="url(#goldDark)" stroke="#14241C" stroke-width="8"/>
+      <path d="M 1500 272 L 1500.0 154.0 L 1529.4 231.5 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1529.4 231.5 L 1612.2 235.5 Z" fill="url(#goldDark)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1612.2 235.5 L 1547.6 287.5 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1547.6 287.5 L 1569.4 367.5 Z" fill="url(#goldDark)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1569.4 367.5 L 1500.0 322.0 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1500.0 322.0 L 1430.6 367.5 Z" fill="url(#goldDark)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1430.6 367.5 L 1452.4 287.5 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1452.4 287.5 L 1387.8 235.5 Z" fill="url(#goldDark)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1387.8 235.5 L 1470.6 231.5 Z" fill="url(#goldStar)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/><path d="M 1500 272 L 1470.6 231.5 L 1500.0 154.0 Z" fill="url(#goldDark)" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 1500.0 154.0 L 1529.4 231.5 L 1612.2 235.5 L 1547.6 287.5 L 1569.4 367.5 L 1500.0 322.0 L 1430.6 367.5 L 1452.4 287.5 L 1387.8 235.5 L 1470.6 231.5 Z" fill="none" stroke="#14241C" stroke-width="10" stroke-linejoin="round"/>
+      <circle cx="1500" cy="272" r="18" fill="#FFF8D6" stroke="#14241C" stroke-width="4"/>
+    </g>
+
+    <!-- Wrapped Christmas Gift Boxes at Base -->
+    <g id="tree_base_gifts">
+      <g>
+      <rect x="1055" y="1590.305" width="255" height="159.695" rx="14" fill="url(#giftCrimson)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1154.45" y="1590.305" width="56.1" height="159.695" fill="#E8B645" stroke="#14241C" stroke-width="6"/>
+      <rect x="1045" y="1545" width="275" height="53.300000000000004" rx="12" fill="url(#giftCrimson)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1151.9" y="1545" width="61.199999999999996" height="53.300000000000004" fill="#E8B645" stroke="#14241C" stroke-width="6"/>
+      <!-- Satin Bow Loops -->
+      <path d="M 1182.5 1545 C 1168.5 1477, 1096.5 1479, 1106.5 1529 C 1112.5 1549, 1164.5 1547, 1182.5 1545 Z" fill="#E8B645" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1182.5 1545 C 1196.5 1477, 1268.5 1479, 1258.5 1529 C 1252.5 1549, 1200.5 1547, 1182.5 1545 Z" fill="#E8B645" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1160.5 1519 Q 1134.5 1501 1124.5 1527" fill="none" stroke="#FFF5C2" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M 1204.5 1519 Q 1230.5 1501 1240.5 1527" fill="none" stroke="#FFF5C2" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="1182.5" cy="1541" r="16" fill="#E8B645" stroke="#14241C" stroke-width="7"/>
+    </g>
+      <g>
+      <rect x="1695" y="1574.725" width="245" height="175.275" rx="14" fill="url(#giftEmerald)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1790.55" y="1574.725" width="53.9" height="175.275" fill="#D6384B" stroke="#14241C" stroke-width="6"/>
+      <rect x="1685" y="1525" width="265" height="58.5" rx="12" fill="url(#giftEmerald)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1788.1" y="1525" width="58.8" height="58.5" fill="#D6384B" stroke="#14241C" stroke-width="6"/>
+      <!-- Satin Bow Loops -->
+      <path d="M 1817.5 1525 C 1803.5 1457, 1731.5 1459, 1741.5 1509 C 1747.5 1529, 1799.5 1527, 1817.5 1525 Z" fill="#D6384B" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1817.5 1525 C 1831.5 1457, 1903.5 1459, 1893.5 1509 C 1887.5 1529, 1835.5 1527, 1817.5 1525 Z" fill="#D6384B" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1795.5 1499 Q 1769.5 1481 1759.5 1507" fill="none" stroke="#FFA6B0" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M 1839.5 1499 Q 1865.5 1481 1875.5 1507" fill="none" stroke="#FFA6B0" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="1817.5" cy="1521" r="16" fill="#D6384B" stroke="#14241C" stroke-width="7"/>
+    </g>
+      <g>
+      <rect x="1245" y="1644.708" width="205" height="115.292" rx="14" fill="url(#giftCream)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1324.95" y="1644.708" width="45.1" height="115.292" fill="#C42539" stroke="#14241C" stroke-width="6"/>
+      <rect x="1235" y="1612" width="225" height="38.480000000000004" rx="12" fill="url(#giftCream)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1322.9" y="1612" width="49.199999999999996" height="38.480000000000004" fill="#C42539" stroke="#14241C" stroke-width="6"/>
+      <!-- Satin Bow Loops -->
+      <path d="M 1347.5 1612 C 1333.5 1544, 1261.5 1546, 1271.5 1596 C 1277.5 1616, 1329.5 1614, 1347.5 1612 Z" fill="#C42539" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1347.5 1612 C 1361.5 1544, 1433.5 1546, 1423.5 1596 C 1417.5 1616, 1365.5 1614, 1347.5 1612 Z" fill="#C42539" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1325.5 1586 Q 1299.5 1568 1289.5 1594" fill="none" stroke="#FF9CA8" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M 1369.5 1586 Q 1395.5 1568 1405.5 1594" fill="none" stroke="#FF9CA8" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="1347.5" cy="1608" r="16" fill="#C42539" stroke="#14241C" stroke-width="7"/>
+    </g>
+      <g>
+      <rect x="1575" y="1655.614" width="185" height="104.386" rx="14" fill="url(#giftCrimson)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1647.15" y="1655.614" width="40.7" height="104.386" fill="#F6CE5B" stroke="#14241C" stroke-width="6"/>
+      <rect x="1565" y="1626" width="205" height="34.84" rx="12" fill="url(#giftCrimson)" stroke="#14241C" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1645.3" y="1626" width="44.4" height="34.84" fill="#F6CE5B" stroke="#14241C" stroke-width="6"/>
+      <!-- Satin Bow Loops -->
+      <path d="M 1667.5 1626 C 1653.5 1558, 1581.5 1560, 1591.5 1610 C 1597.5 1630, 1649.5 1628, 1667.5 1626 Z" fill="#F6CE5B" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1667.5 1626 C 1681.5 1558, 1753.5 1560, 1743.5 1610 C 1737.5 1630, 1685.5 1628, 1667.5 1626 Z" fill="#F6CE5B" stroke="#14241C" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1645.5 1600 Q 1619.5 1582 1609.5 1608" fill="none" stroke="#FFF8D4" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M 1689.5 1600 Q 1715.5 1582 1725.5 1608" fill="none" stroke="#FFF8D4" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <circle cx="1667.5" cy="1622" r="16" fill="#F6CE5B" stroke="#14241C" stroke-width="7"/>
+    </g>
+    </g>
+
+    <!-- Ambient Golden Sparkles Framing Silhouette -->
+    <g id="tree_ambient_sparkles">
+      <path d="M 1245 329.0 Q 1247.0 353.0 1271.0 355 Q 1247.0 357.0 1245 381.0 Q 1243.0 357.0 1219.0 355 Q 1243.0 353.0 1245 329.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 1765 373.0 Q 1766.7 393.3 1787.0 395 Q 1766.7 396.7 1765 417.0 Q 1763.3 396.7 1743.0 395 Q 1763.3 393.3 1765 373.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 1145 655.0 Q 1146.6 673.4 1165.0 675 Q 1146.6 676.6 1145 695.0 Q 1143.4 676.6 1125.0 675 Q 1143.4 673.4 1145 655.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M 1875 699.0 Q 1877.0 723.0 1901.0 725 Q 1877.0 727.0 1875 751.0 Q 1873.0 727.0 1849.0 725 Q 1873.0 723.0 1875 699.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 965 1121.0 Q 966.9 1143.1 989.0 1145 Q 966.9 1146.9 965 1169.0 Q 963.1 1146.9 941.0 1145 Q 963.1 1143.1 965 1121.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M 2035 1163.0 Q 2036.7 1183.3 2057.0 1185 Q 2036.7 1186.7 2035 1207.0 Q 2033.3 1186.7 2013.0 1185 Q 2033.3 1183.3 2035 1163.0 Z" fill="#F7D264" stroke="#14241C" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

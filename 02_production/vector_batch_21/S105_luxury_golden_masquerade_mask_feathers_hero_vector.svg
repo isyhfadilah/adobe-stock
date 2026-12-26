@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="maskVelvet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#303546"/>
+      <stop offset="48%" stop-color="#191C26"/>
+      <stop offset="100%" stop-color="#0C0E14"/>
+    </linearGradient>
+    <linearGradient id="maskGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C8"/>
+      <stop offset="38%" stop-color="#E5B74C"/>
+      <stop offset="76%" stop-color="#B68320"/>
+      <stop offset="100%" stop-color="#F7DD8E"/>
+    </linearGradient>
+    <linearGradient id="emeraldPlume" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#45A87A"/>
+      <stop offset="55%" stop-color="#1D6646"/>
+      <stop offset="100%" stop-color="#0E3B27"/>
+    </linearGradient>
+  </defs>
+
+  <g id="luxury_venetian_masquerade_mask_hero">
+    <!-- Sweeping Emerald & Gold Plume Feathers Rising from Right Temple -->
+    <g id="plume_feathers">
+      <g transform="translate(2135,865) rotate(16)">
+      <path d="M 0 0 C -106.2 -166.3, -129.8 -478.8, 0 -665.0 C 129.8 -478.8, 106.2 -166.3, 0 0 Z" fill="url(#emeraldPlume)" stroke="#14151C" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Central Quill Shaft -->
+      <path d="M 0 0 Q 14.2 -332.5 0 -625.1" fill="none" stroke="#FFF4C8" stroke-width="6" stroke-linecap="round"/>
+      <!-- Delicate Feather Barb Accents -->
+      <path d="M 0 -199.5 L -61.4 -279.3 M 0 -345.8 L -66.1 -432.3 M 0 -199.5 L 61.4 -279.3 M 0 -345.8 L 66.1 -432.3" fill="none" stroke="#14151C" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    </g>
+      <g transform="translate(2165,895) rotate(38)">
+      <path d="M 0 0 C -93.6 -146.3, -114.4 -421.2, 0 -585.0 C 114.4 -421.2, 93.6 -146.3, 0 0 Z" fill="url(#maskGold)" stroke="#14151C" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Central Quill Shaft -->
+      <path d="M 0 0 Q 12.5 -292.5 0 -549.9" fill="none" stroke="#FFF4C8" stroke-width="6" stroke-linecap="round"/>
+      <!-- Delicate Feather Barb Accents -->
+      <path d="M 0 -175.5 L -54.1 -245.7 M 0 -304.2 L -58.2 -380.3 M 0 -175.5 L 54.1 -245.7 M 0 -304.2 L 58.2 -380.3" fill="none" stroke="#14151C" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    </g>
+      <g transform="translate(2095,855) rotate(-8)">
+      <path d="M 0 0 C -86.4 -136.3, -105.6 -392.4, 0 -545.0 C 105.6 -392.4, 86.4 -136.3, 0 0 Z" fill="url(#maskGold)" stroke="#14151C" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Central Quill Shaft -->
+      <path d="M 0 0 Q 11.5 -272.5 0 -512.3" fill="none" stroke="#FFF4C8" stroke-width="6" stroke-linecap="round"/>
+      <!-- Delicate Feather Barb Accents -->
+      <path d="M 0 -163.5 L -49.9 -228.9 M 0 -283.4 L -53.8 -354.3 M 0 -163.5 L 49.9 -228.9 M 0 -283.4 L 53.8 -354.3" fill="none" stroke="#14151C" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    </g>
+      <g transform="translate(2195,935) rotate(58)">
+      <path d="M 0 0 C -75.6 -116.3, -92.4 -334.8, 0 -465.0 C 92.4 -334.8, 75.6 -116.3, 0 0 Z" fill="url(#emeraldPlume)" stroke="#14151C" stroke-width="8.5" stroke-linejoin="round"/>
+      <!-- Central Quill Shaft -->
+      <path d="M 0 0 Q 10.1 -232.5 0 -437.1" fill="none" stroke="#FFF4C8" stroke-width="6" stroke-linecap="round"/>
+      <!-- Delicate Feather Barb Accents -->
+      <path d="M 0 -139.5 L -43.7 -195.3 M 0 -241.8 L -47.0 -302.3 M 0 -139.5 L 43.7 -195.3 M 0 -241.8 L 47.0 -302.3" fill="none" stroke="#14151C" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    </g>
+
+    <!-- Draped Satin Side Ties (Left & Right) -->
+    <g id="satin_mask_ribbons">
+      <path d="M 735 995 C 585 1055, 515 1245, 605 1445 C 655 1545, 595 1625, 535 1675" fill="none" stroke="#14151C" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 735 995 C 585 1055, 515 1245, 605 1445 C 655 1545, 595 1625, 535 1675" fill="none" stroke="#E5B74C" stroke-width="11" stroke-linecap="round"/>
+      <path d="M 2265 995 C 2415 1055, 2485 1245, 2395 1445 C 2345 1545, 2405 1625, 2465 1675" fill="none" stroke="#14151C" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 2265 995 C 2415 1055, 2485 1245, 2395 1445 C 2345 1545, 2405 1625, 2465 1675" fill="none" stroke="#E5B74C" stroke-width="11" stroke-linecap="round"/>
+    </g>
+
+    <!-- Sculpted Obsidian Velvet Mask Body with True Transparent Eye Cutouts -->
+    <g id="mask_velvet_body">
+      <path d="
+    M 1500 915
+    C 1410 835, 1215 805, 1025 845
+    C 885 875, 765 815, 705 745
+    C 665 865, 695 1035, 795 1165
+    C 905 1308, 1095 1375, 1275 1335
+    C 1385 1310, 1445 1235, 1500 1235
+    C 1555 1235, 1615 1310, 1725 1335
+    C 1905 1375, 2095 1308, 2205 1165
+    C 2305 1035, 2335 865, 2295 745
+    C 2235 815, 2115 875, 1975 845
+    C 1785 805, 1590 835, 1500 915 Z
+    M 985 1065 C 1035 965, 1235 955, 1345 1068 C 1245 1165, 1045 1175, 985 1065 Z
+    M 2015 1065 C 1965 965, 1765 955, 1655 1068 C 1755 1165, 1955 1175, 2015 1065 Z
+  " fill="url(#maskVelvet)" fill-rule="evenodd" stroke="#14151C" stroke-width="12" stroke-linejoin="round"/>
+
+      <!-- Gilded Gold Rim Outline around Mask Perimeter & Eyes -->
+      <path d="M 1500 915 C 1410 835, 1215 805, 1025 845 C 885 875, 765 815, 705 745 C 665 865, 695 1035, 795 1165 C 905 1308, 1095 1375, 1275 1335 C 1385 1310, 1445 1235, 1500 1235 C 1555 1235, 1615 1310, 1725 1335 C 1905 1375, 2095 1308, 2205 1165 C 2305 1035, 2335 865, 2295 745 C 2235 815, 2115 875, 1975 845 C 1785 805, 1590 835, 1500 915 Z" fill="none" stroke="url(#maskGold)" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Gilded Eye Cutout Rims -->
+      <path d="M 985 1065 C 1035 965, 1235 955, 1345 1068 C 1245 1165, 1045 1175, 985 1065 Z" fill="none" stroke="url(#maskGold)" stroke-width="12" stroke-linejoin="round"/>
+      <path d="M 2015 1065 C 1965 965, 1765 955, 1655 1068 C 1755 1165, 1955 1175, 2015 1065 Z" fill="none" stroke="url(#maskGold)" stroke-width="12" stroke-linejoin="round"/>
+
+      <!-- Symmetrical Venetian Gold Filigree Scrollwork on Cheeks & Brow -->
+      <path d="M 1425 945 C 1345 875, 1185 865, 1065 918 C 965 962, 875 945, 815 895" fill="none" stroke="url(#maskGold)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 1575 945 C 1655 875, 1815 865, 1935 918 C 2035 962, 2125 945, 2185 895" fill="none" stroke="url(#maskGold)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 1365 1215 C 1265 1275, 1085 1285, 955 1215 C 865 1165, 815 1095, 795 1035" fill="none" stroke="url(#maskGold)" stroke-width="7.5" stroke-linecap="round"/>
+      <path d="M 1635 1215 C 1735 1275, 1915 1285, 2045 1215 C 2135 1165, 2185 1095, 2205 1035" fill="none" stroke="url(#maskGold)" stroke-width="7.5" stroke-linecap="round"/>
+
+      <!-- Central Emerald & Gold Forehead Jewel Crest -->
+      <polygon points="1500,885 1556,972 1500,1062 1444,972" fill="url(#maskGold)" stroke="#14151C" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="1500,916 1532,972 1500,1028 1468,972" fill="url(#emeraldPlume)" stroke="#14151C" stroke-width="5"/>
+      <circle cx="1500" cy="1125" r="14" fill="url(#maskGold)"/>
+      <circle cx="1500" cy="1175" r="10" fill="url(#maskGold)"/>
+
+      <!-- Brooch Jewel Anchoring Plume Feathers at Right Temple -->
+      <circle cx="2155" cy="885" r="46" fill="url(#maskGold)" stroke="#14151C" stroke-width="8"/>
+      <circle cx="2155" cy="885" r="24" fill="url(#emeraldPlume)" stroke="#14151C" stroke-width="5"/>
+    </g>
+
+    <!-- Floating Golden Starlight Sparkles -->
+    <g id="mask_sparkles">
+      <path d="M 845 577 Q 845 613.48 893 625 Q 845 636.52 845 673 Q 845 636.52 797 625 Q 845 613.48 845 577 Z" fill="url(#maskGold)" stroke="#14151C" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 1500 629 Q 1500 671.56 1556 685 Q 1500 698.44 1500 741 Q 1500 698.44 1444 685 Q 1500 671.56 1500 629 Z" fill="url(#maskGold)" stroke="#14151C" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M 2595 519 Q 2595 553.96 2641 565 Q 2595 576.04 2595 611 Q 2595 576.04 2549 565 Q 2595 553.96 2595 519 Z" fill="url(#maskGold)" stroke="#14151C" stroke-width="4.5" stroke-linejoin="round"/>
+      <circle cx="1085" cy="685" r="14" fill="url(#maskGold)" stroke="#14151C" stroke-width="4"/>
+      <circle cx="1765" cy="645" r="14" fill="url(#maskGold)" stroke="#14151C" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

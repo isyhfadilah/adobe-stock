@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="geometric_flat_2027_stickers_6in1_pack">
+    
+  <g id="flat_1_split_circle_2027" transform="translate(560, 525)">
+    <path d="M -245 0 A 245 245 0 0 1 245 0 Z" fill="#2554BA"/>
+    <path d="M -245 0 A 245 245 0 0 0 245 0 Z" fill="#E64D38"/>
+    <rect x="-215" y="-82" width="430" height="164" rx="82" fill="#181E2E"/>
+    <g transform="translate(0.0,0.0) scale(1.05)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-161.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-77.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(13.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(97.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/></g>
+    <path d="M 0 -200 Q 0 -168.5 42 -158 Q 0 -147.5 0 -116 Q 0 -147.5 -42 -158 Q 0 -168.5 0 -200 Z" fill="#F7F1E3"/>
+    <circle cx="0" cy="158" r="26" fill="#F4B93B"/>
+  </g>
+    
+  <g id="flat_2_arch_happy_2027" transform="translate(1500, 525)">
+    <path d="M -255 215 L -255 -25 A 255 255 0 0 1 255 -25 L 255 215 Z" fill="#1B7361"/>
+    <path d="M -185 -25 A 185 185 0 0 1 185 -25 Z" fill="#F4B93B"/>
+    <path d="M 0 -158 Q 0 -123.5 46 -112 Q 0 -100.5 0 -66 Q 0 -100.5 -46 -112 Q 0 -123.5 0 -158 Z" fill="#181E2E"/>
+    <g transform="translate(0.0,42.0) scale(0.72)"><path d="M 8 4 L 8 96 M 58 4 L 58 96 M 8 50 L 58 50" transform="translate(-202.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 96 L 35 4 L 64 96 M 17 66 L 53 66" transform="translate(-116.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(-26.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(56.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 4 L 32 50 L 58 4 M 32 50 L 32 96" transform="translate(138.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/></g>
+    <g transform="translate(0.0,145.0) scale(0.92)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-161.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-77.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(13.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(97.0, -50)" fill="none" stroke="#F4B93B" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/></g>
+  </g>
+    
+  <g id="flat_3_geometric_champagne_toast" transform="translate(2440, 525)">
+    <!-- Left Glass tilted right -->
+    <g transform="translate(-82, 25) rotate(14)">
+      <path d="M -105 -165 L 105 -165 A 105 115 0 0 1 -105 -165 Z" fill="#2554BA"/>
+      <path d="M -105 -165 C -105 -45, 105 -45, 105 -165 Z" fill="#2554BA"/>
+      <path d="M -86 -138 C -82 -68, 82 -68, 86 -138 Z" fill="#F4B93B"/>
+      <rect x="-12" y="-75" width="24" height="225" fill="#181E2E"/>
+      <rect x="-78" y="142" width="156" height="24" rx="12" fill="#181E2E"/>
+    </g>
+    <!-- Right Glass tilted left -->
+    <g transform="translate(82, 25) rotate(-14)">
+      <path d="M -105 -165 C -105 -45, 105 -45, 105 -165 Z" fill="#1B7361"/>
+      <path d="M -86 -138 C -82 -68, 82 -68, 86 -138 Z" fill="#F4B93B"/>
+      <rect x="-12" y="-75" width="24" height="225" fill="#181E2E"/>
+      <rect x="-78" y="142" width="156" height="24" rx="12" fill="#181E2E"/>
+    </g>
+    <!-- Geometric Star & Circle Bubbles Rising -->
+    <path d="M 0 -251 Q 0 -209 56 -195 Q 0 -181 0 -139 Q 0 -181 -56 -195 Q 0 -209 0 -251 Z" fill="#E64D38"/>
+    <circle cx="-72" cy="-215" r="20" fill="#F4B93B"/>
+    <circle cx="72" cy="-215" r="20" fill="#2554BA"/>
+    <circle cx="0" cy="-115" r="16" fill="#F7F1E3"/>
+  </g>
+    
+  <g id="flat_4_swiss_diamond_2027" transform="translate(560, 1480)">
+    <polygon points="0,-255 285,0 0,255 -285,0" fill="#181E2E"/>
+    <polygon points="0,-255 142,-128 0,0 -142,-128" fill="#E64D38"/>
+    <polygon points="0,0 142,128 0,255 -142,128" fill="#1B7361"/>
+    <rect x="-205" y="-76" width="410" height="152" fill="#F7F1E3"/>
+    <g transform="translate(0.0,0.0) scale(1.02)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-161.0, -50)" fill="none" stroke="#181E2E" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-77.0, -50)" fill="none" stroke="#181E2E" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(13.0, -50)" fill="none" stroke="#181E2E" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(97.0, -50)" fill="none" stroke="#181E2E" stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/></g>
+  </g>
+    
+  <g id="flat_5_bauhaus_firework_burst" transform="translate(1500, 1480)">
+    <g transform="rotate(0)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#E64D38"/>
+      <circle cx="0" cy="-258" r="20" fill="#F4B93B"/>
+    </g><g transform="rotate(30)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#2554BA"/>
+      <circle cx="0" cy="-205" r="14" fill="#1B7361"/>
+    </g><g transform="rotate(60)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#F4B93B"/>
+      <circle cx="0" cy="-258" r="20" fill="#E64D38"/>
+    </g><g transform="rotate(90)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#1B7361"/>
+      <circle cx="0" cy="-205" r="14" fill="#2554BA"/>
+    </g><g transform="rotate(120)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#E64D38"/>
+      <circle cx="0" cy="-258" r="20" fill="#F4B93B"/>
+    </g><g transform="rotate(150)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#2554BA"/>
+      <circle cx="0" cy="-205" r="14" fill="#1B7361"/>
+    </g><g transform="rotate(180)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#F4B93B"/>
+      <circle cx="0" cy="-258" r="20" fill="#E64D38"/>
+    </g><g transform="rotate(210)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#1B7361"/>
+      <circle cx="0" cy="-205" r="14" fill="#2554BA"/>
+    </g><g transform="rotate(240)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#E64D38"/>
+      <circle cx="0" cy="-258" r="20" fill="#F4B93B"/>
+    </g><g transform="rotate(270)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#2554BA"/>
+      <circle cx="0" cy="-205" r="14" fill="#1B7361"/>
+    </g><g transform="rotate(300)">
+      <rect x="-11" y="-225" width="22" height="145" rx="11" fill="#F4B93B"/>
+      <circle cx="0" cy="-258" r="20" fill="#E64D38"/>
+    </g><g transform="rotate(330)">
+      <rect x="-11" y="-175" width="22" height="95" rx="11" fill="#1B7361"/>
+      <circle cx="0" cy="-205" r="14" fill="#2554BA"/>
+    </g>
+    <circle cx="0" cy="0" r="64" fill="#181E2E"/>
+    <path d="M 0 -44 Q 0 -11 44 0 Q 0 11 0 44 Q 0 11 -44 0 Q 0 -11 0 -44 Z" fill="#F4B93B"/>
+  </g>
+    
+  <g id="flat_6_swiss_ticket_hello_2027" transform="translate(2440, 1480)">
+    <rect x="-275" y="-195" width="550" height="390" rx="36" fill="#F7F1E3" stroke="#181E2E" stroke-width="14"/>
+    <rect x="-275" y="-195" width="550" height="130" rx="36" fill="#2554BA"/>
+    <rect x="-275" y="-105" width="550" height="40" fill="#2554BA"/>
+    <g transform="translate(0.0,-130.0) scale(0.72)"><path d="M 8 4 L 8 96 M 58 4 L 58 96 M 8 50 L 58 50" transform="translate(-204.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 52 6 L 8 6 L 8 94 L 52 94 M 8 50 L 44 50" transform="translate(-112.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 4 L 8 94 L 50 94" transform="translate(-28.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 4 L 8 94 L 50 94" transform="translate(52.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(132.0, -50)" fill="none" stroke="#F7F1E3" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/></g>
+    <g transform="translate(0.0,62.0) scale(1.12)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-164.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-78.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(14.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(100.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/></g>
+    <circle cx="-226" cy="62" r="18" fill="#F4B93B"/>
+    <circle cx="226" cy="62" r="18" fill="#1B7361"/>
+  </g>
+  </g>
+</svg>

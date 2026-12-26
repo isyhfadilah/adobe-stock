@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="crystalGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8D6E5"/>
+      <stop offset="28%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#DCE6F0"/>
+      <stop offset="84%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#9EB2C7"/>
+    </linearGradient>
+    <linearGradient id="champagneGold" x1="0%" y1="0%" x2="100%" y2="12%">
+      <stop offset="0%" stop-color="#FFF5C4"/>
+      <stop offset="38%" stop-color="#F0C75E"/>
+      <stop offset="76%" stop-color="#CC9628"/>
+      <stop offset="100%" stop-color="#966814"/>
+    </linearGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6B16"/>
+      <stop offset="35%" stop-color="#FCE79C"/>
+      <stop offset="70%" stop-color="#D49E32"/>
+      <stop offset="100%" stop-color="#875A10"/>
+    </linearGradient>
+  </defs>
+
+  <g id="luxury_champagne_coupe_tower_hero">
+    <!-- Ground Shadow & Gold Serving Tray -->
+    <ellipse cx="1500" cy="1728" rx="695" ry="62" fill="#191D26" opacity="0.15"/>
+    <path d="M 855 1642 L 855 1678 A 645 68 0 0 0 2145 1678 L 2145 1642 Z" fill="url(#goldRim)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+    <ellipse cx="1500" cy="1642" rx="645" ry="68" fill="#1A1E28" stroke="#191D26" stroke-width="9.5"/>
+    <ellipse cx="1500" cy="1642" rx="605" ry="56" fill="none" stroke="url(#goldRim)" stroke-width="5.5"/>
+
+    <!-- Tier 3 (Bottom Row — 3 Glasses resting on tray) -->
+    <g id="tier_3_bottom">
+      <g transform="translate(1130,1265)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+      <g transform="translate(1500,1265)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+      <g transform="translate(1870,1265)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+    </g>
+
+    <!-- Tier 2 (Middle Row — 2 Glasses stacked cleanly on Tier 3 rims) -->
+    <g id="tier_2_middle">
+      <g transform="translate(1315,895)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+      <g transform="translate(1685,895)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+    </g>
+
+    <!-- Tier 1 (Top Crown Glass — 1 Glass stacked cleanly on Tier 2 rims) -->
+    <g id="tier_1_crown">
+      <g transform="translate(1500,525)">
+      <!-- Circular Base Foot -->
+      <ellipse cx="0" cy="368" rx="108" ry="24" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8.5"/>
+      <ellipse cx="0" cy="362" rx="76" ry="13" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Slender Fluted Crystal Stem (polygon/rect so gradient renders cleanly!) -->
+      <path d="M -14 148 L 14 148 L 18 358 L -18 358 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="0" cy="182" r="20" fill="url(#goldRim)" stroke="#191D26" stroke-width="6.5"/>
+      <!-- Wide Shallow Coupe Bowl -->
+      <path d="M -176 0 C -172 118, -98 162, 0 162 C 98 162, 172 118, 176 0 Z" fill="url(#crystalGlass)" stroke="#191D26" stroke-width="9.5" stroke-linejoin="round"/>
+      <!-- Golden Sparkling Champagne Fill inside Bowl -->
+      <path d="M -154 24 C -144 106, -82 142, 0 142 C 82 142, 144 106, 154 24 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="6"/>
+      <ellipse cx="0" cy="24" rx="154" ry="26" fill="#FFF3BD" stroke="#191D26" stroke-width="5.5"/>
+      <!-- Effervescent Bubbles inside Liquid -->
+      <circle cx="-62" cy="78" r="7" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="-24" cy="96" r="5.5" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="28" cy="82" r="8" fill="#FFFFFF" opacity="0.88"/>
+      <circle cx="72" cy="64" r="6" fill="#FFFFFF" opacity="0.82"/>
+      <circle cx="0" cy="56" r="6.5" fill="#FFFFFF" opacity="0.85"/>
+      <!-- Crystal Glass Rim & Gold Lip Trim -->
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="url(#goldRim)" stroke-width="8"/>
+      <ellipse cx="0" cy="0" rx="176" ry="32" fill="none" stroke="#191D26" stroke-width="4.5"/>
+      <!-- Optical Crystal Specular Reflection -->
+      <path d="M -144 32 C -132 88, -96 122, -52 134" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.65"/>
+    </g>
+    </g>
+
+    <!-- Cascading Golden Champagne Overflow Ribbons & Rising Sparkles -->
+    <g id="champagne_sparkles">
+      <!-- Graceful golden pour streams from crown glass into Tier 2 -->
+      <path d="M 1352 548 C 1326 645, 1322 765, 1332 885" fill="none" stroke="#FCE79C" stroke-width="11" stroke-linecap="round" opacity="0.88"/>
+      <path d="M 1648 548 C 1674 645, 1678 765, 1668 885" fill="none" stroke="#FCE79C" stroke-width="11" stroke-linecap="round" opacity="0.88"/>
+      <!-- Rising Starbursts & Bubbles around Tower -->
+      <path d="M 1500 241 Q 1500 297.24 1574 315 Q 1500 332.76 1500 389 Q 1500 332.76 1426 315 Q 1500 297.24 1500 241 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="5.5" stroke-linejoin="round"/>
+      <path d="M 1125 433 Q 1125 472.52 1177 485 Q 1125 497.48 1125 537 Q 1125 497.48 1073 485 Q 1125 472.52 1125 433 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 1875 433 Q 1875 472.52 1927 485 Q 1875 497.48 1875 537 Q 1875 497.48 1823 485 Q 1875 472.52 1875 433 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 955 837 Q 955 873.48 1003 885 Q 955 896.52 955 933 Q 955 896.52 907 885 Q 955 873.48 955 837 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M 2045 837 Q 2045 873.48 2093 885 Q 2045 896.52 2045 933 Q 2045 896.52 1997 885 Q 2045 873.48 2045 837 Z" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5" stroke-linejoin="round"/>
+      <circle cx="1315" cy="395" r="18" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5"/>
+      <circle cx="1685" cy="395" r="18" fill="url(#champagneGold)" stroke="#191D26" stroke-width="4.5"/>
+      <circle cx="1045" cy="695" r="14" fill="#FFF5C4" stroke="#191D26" stroke-width="4"/>
+      <circle cx="1955" cy="695" r="14" fill="#FFF5C4" stroke="#191D26" stroke-width="4"/>
+      <circle cx="1415" cy="435" r="11" fill="#FFF5C4" stroke="#191D26" stroke-width="3.5"/>
+      <circle cx="1585" cy="435" r="11" fill="#FFF5C4" stroke="#191D26" stroke-width="3.5"/>
+    </g>
+  </g>
+</svg>

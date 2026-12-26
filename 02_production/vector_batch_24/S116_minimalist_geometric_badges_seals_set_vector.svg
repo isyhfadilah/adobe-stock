@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="terraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DF7A57"/>
+      <stop offset="100%" stop-color="#B85334"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D4363"/>
+      <stop offset="100%" stop-color="#18263D"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A8A70"/>
+      <stop offset="100%" stop-color="#285946"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC88"/>
+      <stop offset="55%" stop-color="#DFA83C"/>
+      <stop offset="100%" stop-color="#B57E1C"/>
+    </linearGradient>
+    <linearGradient id="creamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#F1E5D3"/>
+    </linearGradient>
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C588C"/>
+      <stop offset="100%" stop-color="#2B335C"/>
+    </linearGradient>
+  </defs>
+<g id="minimalist_geometric_badges_seals_set"><g id="badge_1_scalloped_seal" transform="translate(620, 540)">
+    <path d="M -19.7 -215.1 Q 0.0 -232.0 19.7 -215.1 Q 39.4 -198.1 64.1 -206.2 Q 88.8 -214.3 100.5 -191.1 Q 112.2 -168.0 138.1 -166.0 Q 164.0 -164.0 166.0 -138.1 Q 168.0 -112.2 191.1 -100.5 Q 214.3 -88.8 206.2 -64.1 Q 198.1 -39.4 215.1 -19.7 Q 232.0 0.0 215.1 19.7 Q 198.1 39.4 206.2 64.1 Q 214.3 88.8 191.1 100.5 Q 168.0 112.2 166.0 138.1 Q 164.0 164.0 138.1 166.0 Q 112.2 168.0 100.5 191.1 Q 88.8 214.3 64.1 206.2 Q 39.4 198.1 19.7 215.1 Q 0.0 232.0 -19.7 215.1 Q -39.4 198.1 -64.1 206.2 Q -88.8 214.3 -100.5 191.1 Q -112.2 168.0 -138.1 166.0 Q -164.0 164.0 -166.0 138.1 Q -168.0 112.2 -191.1 100.5 Q -214.3 88.8 -206.2 64.1 Q -198.1 39.4 -215.1 19.7 Q -232.0 0.0 -215.1 -19.7 Q -198.1 -39.4 -206.2 -64.1 Q -214.3 -88.8 -191.1 -100.5 Q -168.0 -112.2 -166.0 -138.1 Q -164.0 -164.0 -138.1 -166.0 Q -112.2 -168.0 -100.5 -191.1 Q -88.8 -214.3 -64.1 -206.2 Q -39.4 -198.1 -19.7 -215.1 Z" fill="url(#terraGrad)" stroke="#1B2533" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="172" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="144" fill="none" stroke="#B85334" stroke-width="4" stroke-dasharray="10 10"/>
+    <path d="M 0 -114.0 Q 1.5 -97.5 18.0 -96 Q 1.5 -94.5 0 -78.0 Q -1.5 -94.5 -18.0 -96 Q -1.5 -97.5 0 -114.0 Z" fill="#B85334" stroke="#1B2533" stroke-width="3"/>
+    <path d="M 0 78.0 Q 1.5 94.5 18.0 96 Q 1.5 97.5 0 114.0 Q -1.5 97.5 -18.0 96 Q -1.5 94.5 0 78.0 Z" fill="#B85334" stroke="#1B2533" stroke-width="3"/>
+    <line x1="-88" y1="0" x2="88" y2="0" stroke="#1B2533" stroke-width="4.5" stroke-linecap="round" opacity="0.22"/>
+  </g><g id="badge_2_double_ring_emblem" transform="translate(1500, 540)">
+    <circle cx="0" cy="0" r="222" fill="url(#navyGrad)" stroke="#1B2533" stroke-width="10"/>
+    <circle cx="0" cy="0" r="192" fill="none" stroke="url(#goldGrad)" stroke-width="7"/>
+    <circle cx="0" cy="0" r="154" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="6.5"/>
+    <circle cx="-173" cy="0" r="10" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <circle cx="173" cy="0" r="10" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <circle cx="0" cy="-173" r="10" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <circle cx="0" cy="173" r="10" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <rect x="-112" y="-36" width="224" height="72" rx="14" fill="url(#navyGrad)" stroke="#1B2533" stroke-width="6"/>
+  </g><g id="badge_3_hexagonal_crest" transform="translate(2380, 540)">
+    <path d="M 0.0 -234.0 L 202.6 -117.0 L 202.6 117.0 L 0.0 234.0 L -202.6 117.0 L -202.6 -117.0 Z" fill="url(#sageGrad)" stroke="#1B2533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M 0.0 -194.0 L 168.0 -97.0 L 168.0 97.0 L 0.0 194.0 L -168.0 97.0 L -168.0 -97.0 Z" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M 0.0 -166.0 L 143.8 -83.0 L 143.8 83.0 L 0.0 166.0 L -143.8 83.0 L -143.8 -83.0 Z" fill="none" stroke="#285946" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 0 -132.0 Q 1.7 -113.7 20.0 -112 Q 1.7 -110.3 0 -92.0 Q -1.7 -110.3 -20.0 -112 Q -1.7 -113.7 0 -132.0 Z" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <path d="M 0 92.0 Q 1.7 110.3 20.0 112 Q 1.7 113.7 0 132.0 Q -1.7 113.7 -20.0 112 Q -1.7 110.3 0 92.0 Z" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <line x1="-105" y1="-26" x2="105" y2="-26" stroke="#285946" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-105" y1="26" x2="105" y2="26" stroke="#285946" stroke-width="5" stroke-linecap="round"/>
+  </g><g id="badge_4_arch_pill_label" transform="translate(620, 1460)">
+    <path d="M -178 205 L -178 -42 C -178 -155, -98 -228, 0 -228 C 98 -228, 178 -155, 178 -42 L 178 205 Z" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M -148 175 L -148 -38 C -148 -132, -82 -196, 0 -196 C 82 -196, 148 -132, 148 -38 L 148 175 Z" fill="none" stroke="url(#goldGrad)" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M -148 112 L 148 112" stroke="#1B2533" stroke-width="5.5"/>
+    <circle cx="0" cy="-126" r="24" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="5.5"/>
+    <circle cx="-112" cy="144" r="7" fill="#1B2533"/>
+    <circle cx="112" cy="144" r="7" fill="#1B2533"/>
+  </g><g id="badge_5_starburst_sticker" transform="translate(1500, 1460)">
+    <path d="M 0.0 -236.0 L 41.4 -181.3 L 102.4 -212.6 L 116.0 -145.4 L 184.5 -147.1 L 167.6 -80.7 L 230.1 -52.5 L 186.0 0.0 L 230.1 52.5 L 167.6 80.7 L 184.5 147.1 L 116.0 145.4 L 102.4 212.6 L 41.4 181.3 L 0.0 236.0 L -41.4 181.3 L -102.4 212.6 L -116.0 145.4 L -184.5 147.1 L -167.6 80.7 L -230.1 52.5 L -186.0 0.0 L -230.1 -52.5 L -167.6 -80.7 L -184.5 -147.1 L -116.0 -145.4 L -102.4 -212.6 L -41.4 -181.3 Z" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="154" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="130" fill="none" stroke="#B57E1C" stroke-width="4" stroke-dasharray="10 10"/>
+    <circle cx="0" cy="-84" r="9" fill="#B57E1C"/>
+    <circle cx="0" cy="84" r="9" fill="#B57E1C"/>
+  </g><g id="badge_6_heritage_shield" transform="translate(2380, 1460)">
+    <path d="M -182 -208 L 182 -208 L 182 -16 C 182 114, 96 196, 0 232 C -96 196, -182 114, -182 -16 Z" fill="url(#indigoGrad)" stroke="#1B2533" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M -148 -174 L 148 -174 L 148 -18 C 148 92, 78 162, 0 194 C -78 162, -148 92, -148 -18 Z" fill="url(#creamGrad)" stroke="#1B2533" stroke-width="6.5" stroke-linejoin="round"/>
+    <path d="M -148 -98 L 148 -98" stroke="#384472" stroke-width="6"/>
+    <path d="M 0 -156.0 Q 1.7 -137.7 20.0 -136 Q 1.7 -134.3 0 -116.0 Q -1.7 -134.3 -20.0 -136 Q -1.7 -137.7 0 -156.0 Z" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+    <circle cx="0" cy="134" r="10" fill="url(#goldGrad)" stroke="#1B2533" stroke-width="3.5"/>
+  </g></g>
+</svg>

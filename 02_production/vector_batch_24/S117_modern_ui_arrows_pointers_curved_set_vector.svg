@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="blueArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A89DC"/>
+      <stop offset="100%" stop-color="#2255A4"/>
+    </linearGradient>
+    <linearGradient id="tealArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3FB89B"/>
+      <stop offset="100%" stop-color="#1E7B66"/>
+    </linearGradient>
+    <linearGradient id="coralArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F27666"/>
+      <stop offset="100%" stop-color="#C44234"/>
+    </linearGradient>
+    <linearGradient id="goldArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9D976"/>
+      <stop offset="100%" stop-color="#D49524"/>
+    </linearGradient>
+    <linearGradient id="navyArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3C547A"/>
+      <stop offset="100%" stop-color="#1B2B44"/>
+    </linearGradient>
+    <linearGradient id="terraArr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E08156"/>
+      <stop offset="100%" stop-color="#AE4E27"/>
+    </linearGradient>
+  </defs>
+<g id="modern_ui_arrows_pointers_set"><g id="arrow_1_curved_arc" transform="translate(620, 540)">
+    <path d="M -215 112 C -172 -96, -8 -154, 118 -64 L 154 -116 L 222 46 L 46 38 L 82 -14 C -8 -74, -122 -32, -162 126 Z" fill="url(#blueArr)" stroke="#192432" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M -165 56 C -115 -58, -10 -94, 88 -40" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.45"/>
+  </g><g id="arrow_2_geometric_pill" transform="translate(1500, 540)">
+    <path d="M -226 -46 L 42 -46 L 42 -136 L 234 0 L 42 136 L 42 46 L -226 46 C -252 46, -252 -46, -226 -46 Z" fill="url(#tealArr)" stroke="#192432" stroke-width="10" stroke-linejoin="round"/>
+    <line x1="-196" y1="-16" x2="26" y2="-16" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+  </g><g id="arrow_3_looped_callout" transform="translate(2380, 540)">
+    <path d="M -214 114 C -112 138, 12 88, 22 -24 C 30 -114, -68 -134, -92 -66 C -114 -4, -34 52, 86 22 L 172 -4" fill="none" stroke="#192432" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M -214 114 C -112 138, 12 88, 22 -24 C 30 -114, -68 -134, -92 -66 C -114 -4, -34 52, 86 22 L 172 -4" fill="none" stroke="url(#coralArr)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 102 -84 L 228 -18 L 138 92 Z" fill="url(#coralArr)" stroke="#192432" stroke-width="10" stroke-linejoin="round"/>
+  </g><g id="arrow_4_chevron_ribbon" transform="translate(620, 1460)">
+    <path d="M -236 -74 L 68 -74 L 68 -142 L 242 0 L 68 142 L 68 74 L -236 74 L -162 0 Z" fill="url(#goldArr)" stroke="#192432" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M -146 -38 L 96 -38 L 168 0" fill="none" stroke="#FFF9DE" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+  </g><g id="arrow_5_cycle_arrows" transform="translate(1500, 1460)">
+    <!-- Top Arc Arrow -->
+    <path d="M -166 -26 A 170 170 0 0 1 132 -106 L 166 -140 L 182 -16 L 56 -32 L 90 -66 A 116 116 0 0 0 -112 -26 Z" fill="url(#navyArr)" stroke="#192432" stroke-width="9.5" stroke-linejoin="round"/>
+    <!-- Bottom Arc Arrow -->
+    <path d="M 166 26 A 170 170 0 0 1 -132 106 L -166 140 L -182 16 L -56 32 L -90 66 A 116 116 0 0 0 112 26 Z" fill="url(#tealArr)" stroke="#192432" stroke-width="9.5" stroke-linejoin="round"/>
+  </g><g id="arrow_6_ascending_growth" transform="translate(2380, 1460)">
+    <path d="M -226 146 L -74 -6 L 26 74 L 122 -56 L 74 -92 L 222 -148 L 204 8 L 158 -28 L 42 134 C 28 152, 2 154, -14 140 L -74 88 L -182 190 Z" fill="url(#terraArr)" stroke="#192432" stroke-width="10" stroke-linejoin="round"/>
+  </g></g>
+</svg>

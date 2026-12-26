@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="swiss_geometric_2027_banner">
+    <!-- Warm Gallery Cream Canvas -->
+    <rect x="0" y="0" width="3000" height="2000" fill="#F7F1E3"/>
+
+    <!-- Left Architectural Bauhaus Column (x: 0..1080) -->
+    <g id="left_geometric_composition">
+      <rect x="0" y="0" width="540" height="540" fill="#2554BA"/>
+      <path d="M 0 540 A 540 540 0 0 1 540 0 L 540 540 Z" fill="#F4B93B"/>
+      <circle cx="270" cy="270" r="115" fill="#171E2E"/>
+
+      <rect x="540" y="0" width="540" height="540" fill="#E64D38"/>
+      <polygon points="540,0 1080,0 540,540" fill="#1B7361"/>
+      <path d="M 875 217 Q 875 305.5 993 335 Q 875 364.5 875 453 Q 875 364.5 757 335 Q 875 305.5 875 217 Z" fill="#F7F1E3"/>
+
+      <rect x="0" y="540" width="540" height="920" fill="#171E2E"/>
+      <circle cx="270" cy="860" r="195" fill="#E64D38"/>
+      <path d="M 75 1460 A 195 195 0 0 1 465 1460 Z" fill="#1B7361"/>
+
+      <rect x="0" y="1460" width="1080" height="540" fill="#1B7361"/>
+      <path d="M 0 1460 L 540 1460 A 540 540 0 0 1 0 2000 Z" fill="#F4B93B"/>
+      <circle cx="810" cy="1730" r="168" fill="#2554BA"/>
+      <path d="M 810 1648 Q 810 1709.5 892 1730 Q 810 1750.5 810 1812 Q 810 1750.5 728 1730 Q 810 1709.5 810 1648 Z" fill="#F7F1E3"/>
+    </g>
+
+    <!-- Right-Edge Vertical Geometric Accent Strip (x: 2680..3000) -->
+    <g id="right_edge_accent">
+      <rect x="2680" y="0" width="320" height="660" fill="#E64D38"/>
+      <path d="M 2680 660 A 320 320 0 0 1 3000 340 L 3000 660 Z" fill="#171E2E"/>
+      <rect x="2680" y="660" width="320" height="680" fill="#F4B93B"/>
+      <circle cx="2840" cy="1000" r="105" fill="#2554BA"/>
+      <rect x="2680" y="1340" width="320" height="660" fill="#171E2E"/>
+      <polygon points="2680,1340 3000,1340 3000,2000" fill="#1B7361"/>
+    </g>
+
+    <!-- Clean Right-Center Swiss Typography & Copy-Space Zone (x: 1180..2580) -->
+    <g id="swiss_2027_hero_typography">
+      <!-- Pill Tag "HAPPY NEW YEAR" -->
+      <rect x="1335" y="455" width="1090" height="148" rx="74" fill="#171E2E"/>
+      <g transform="translate(1880.0,529.0) scale(0.72)"><path d="M 8 4 L 8 96 M 58 4 L 58 96 M 8 50 L 58 50" transform="translate(-585.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 96 L 35 4 L 64 96 M 17 66 L 53 66" transform="translate(-495.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(-401.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 44, 52 54, 36 54 L 8 54" transform="translate(-315.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 4 L 32 50 L 58 4 M 32 50 L 32 96" transform="translate(-229.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 60 94 L 60 4" transform="translate(-85.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 52 6 L 8 6 L 8 94 L 52 94 M 8 50 L 44 50" transform="translate(7.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 4 L 22 94 L 44 34 L 66 94 L 82 4" transform="translate(89.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 4 L 32 50 L 58 4 M 32 50 L 32 96" transform="translate(257.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 52 6 L 8 6 L 8 94 L 52 94 M 8 50 L 44 50" transform="translate(345.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 96 L 35 4 L 64 96 M 17 66 L 53 66" transform="translate(427.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 96 L 8 6 L 36 6 C 52 6, 58 18, 58 30 C 58 42, 52 52, 36 52 L 8 52 M 36 52 L 58 96" transform="translate(521.0, -50)" fill="none" stroke="#F4B93B" stroke-width="15" stroke-linecap="butt" stroke-linejoin="round"/></g>
+
+      <!-- Giant Flat Geometric "2027" with Crisp Hard-Edge Offset Drop Shadow -->
+      <g transform="translate(1902.0,982.0) scale(3.95)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-173.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-81.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(17.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(109.0, -50)" fill="none" stroke="#E64D38" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/></g>
+      <g transform="translate(1880.0,960.0) scale(3.95)"><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(-173.0, -50)" fill="none" stroke="#171E2E" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 36 6 C 14 6, 6 24, 6 50 C 6 76, 14 94, 36 94 C 58 94, 66 76, 66 50 C 66 24, 58 6, 36 6 Z" transform="translate(-81.0, -50)" fill="none" stroke="#171E2E" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 8 28 C 8 10, 22 6, 36 6 C 50 6, 60 14, 60 28 C 60 44, 46 54, 26 70 L 8 94 L 62 94" transform="translate(17.0, -50)" fill="none" stroke="#171E2E" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/><path d="M 6 6 L 60 6 L 24 96" transform="translate(109.0, -50)" fill="none" stroke="#171E2E" stroke-width="18" stroke-linecap="butt" stroke-linejoin="round"/></g>
+
+      <!-- Clean Horizontal Swiss Rule & Copy-Space Breathing Room below (y: 1320..1820) -->
+      <rect x="1335" y="1285" width="1090" height="18" fill="#2554BA"/>
+      <circle cx="1335" cy="1294" r="24" fill="#E64D38"/>
+      <circle cx="1880" cy="1294" r="24" fill="#F4B93B"/>
+      <circle cx="2425" cy="1294" r="24" fill="#1B7361"/>
+
+      <!-- Minimal Floating Confetti Shapes Cleanly Framing Copy Space (zero overlap!) -->
+      <path d="M 1220 481 Q 1220 517 1268 529 Q 1220 541 1220 577 Q 1220 541 1172 529 Q 1220 517 1220 481 Z" fill="#F4B93B"/>
+      <path d="M 2540 481 Q 2540 517 2588 529 Q 2540 541 2540 577 Q 2540 541 2492 529 Q 2540 517 2540 481 Z" fill="#1B7361"/>
+      <circle cx="2505" cy="1485" r="24" fill="#E64D38"/>
+      <polygon points="1245,1485 1295,1435 1295,1535" fill="#2554BA"/>
+    </g>
+  </g>
+</svg>

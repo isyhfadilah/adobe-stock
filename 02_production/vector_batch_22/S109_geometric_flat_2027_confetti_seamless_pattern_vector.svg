@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <pattern id="bauhausFlatConfettiTile" x="0" y="0" width="500" height="500" patternUnits="userSpaceOnUse">
+      
+    <rect x="0" y="0" width="500" height="500" fill="#F7F1E3"/>
+    <!-- Subtle Swiss Grid Hairlines -->
+    <path d="M 250 0 L 250 500 M 0 250 L 500 250" stroke="#E5DAC4" stroke-width="3"/>
+
+    <!-- Quadrant 1 (Top-Left): Cobalt Quarter-Circle & Coral Star -->
+    <path d="M 0 0 L 145 0 A 145 145 0 0 1 0 145 Z" fill="#2554BA"/>
+    <circle cx="175" cy="78" r="32" fill="#F4B93B"/>
+    <polygon points="72,205 142,145 182,218" fill="#E64D38"/>
+
+    <!-- Quadrant 2 (Top-Right): Teal Semicircle Arch & Navy Star -->
+    <path d="M 285 165 A 95 95 0 0 1 475 165 Z" fill="#1B7361"/>
+    <circle cx="380" cy="195" r="24" fill="#E64D38"/>
+    <path d="M 318 20 Q 318 51.5 360 62 Q 318 72.5 318 104 Q 318 72.5 276 62 Q 318 51.5 318 20 Z" fill="#181E2E"/>
+
+    <!-- Quadrant 3 (Bottom-Left): Marigold Diamond & Navy Confetti Pill -->
+    <polygon points="125,285 205,365 125,445 45,365" fill="#F4B93B"/>
+    <circle cx="125" cy="365" r="28" fill="#F7F1E3"/>
+    <rect x="28" y="458" width="96" height="24" rx="12" fill="#1B7361"/>
+    <circle cx="212" cy="455" r="18" fill="#2554BA"/>
+
+    <!-- Quadrant 4 (Bottom-Right): Coral Arch, Cobalt Circle & Marigold Star -->
+    <path d="M 500 500 L 355 500 A 145 145 0 0 1 500 355 Z" fill="#E64D38"/>
+    <circle cx="335" cy="345" r="46" fill="#181E2E"/>
+    <path d="M 335 317 Q 335 338 363 345 Q 335 352 335 373 Q 335 352 307 345 Q 335 338 335 317 Z" fill="#F4B93B"/>
+    <rect x="385" y="275" width="78" height="22" rx="11" fill="#2554BA" transform="rotate(-32 424 286)"/>
+
+    <!-- Center Interlocking Bauhaus Starburst (250, 250) -->
+    <circle cx="250" cy="250" r="46" fill="#181E2E"/>
+    <path d="M 250 218 Q 250 242 282 250 Q 250 258 250 282 Q 250 258 218 250 Q 250 242 250 218 Z" fill="#F7F1E3"/>
+
+    <!-- Wrapped Edge-Midpoint Confetti Dots -->
+    <circle cx="250" cy="0" r="22" fill="#E64D38"/>
+    <circle cx="250" cy="500" r="22" fill="#E64D38"/>
+    <circle cx="0" cy="250" r="22" fill="#1B7361"/>
+    <circle cx="500" cy="250" r="22" fill="#1B7361"/>
+  
+    </pattern>
+  </defs>
+
+  <g id="bauhaus_flat_confetti_seamless_pattern">
+    <rect x="0" y="0" width="3000" height="2000" fill="url(#bauhausFlatConfettiTile)"/>
+  </g>
+</svg>

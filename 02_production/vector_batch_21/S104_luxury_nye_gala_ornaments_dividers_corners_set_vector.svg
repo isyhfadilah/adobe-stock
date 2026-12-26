@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="g104" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C8"/>
+      <stop offset="45%" stop-color="#E5B74C"/>
+      <stop offset="100%" stop-color="#9A6B19"/>
+    </linearGradient>
+    <linearGradient id="o104" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E3240"/>
+      <stop offset="100%" stop-color="#11131B"/>
+    </linearGradient>
+  </defs>
+
+  <g id="luxury_art_deco_nye_ornaments_6in1_pack">
+    
+  <g id="orn_1_art_deco_sunburst_header" transform="translate(560, 615)">
+    <polygon points="-365,0 -115,-12 -115,12" fill="url(#g104)" stroke="#14161D" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="365,0 115,-12 115,12" fill="url(#g104)" stroke="#14161D" stroke-width="6" stroke-linejoin="round"/>
+    <g transform="rotate(-72)">
+      <polygon points="0,0 -12,-79.1 0,-113 12,-79.1" fill="url(#g104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(-54)">
+      <polygon points="0,0 -12,-91.69999999999999 0,-131 12,-91.69999999999999" fill="url(#o104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(-36)">
+      <polygon points="0,0 -12,-104.3 0,-149 12,-104.3" fill="url(#g104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(-18)">
+      <polygon points="0,0 -12,-116.89999999999999 0,-167 12,-116.89999999999999" fill="url(#o104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(0)">
+      <polygon points="0,0 -12,-129.5 0,-185 12,-129.5" fill="url(#g104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(18)">
+      <polygon points="0,0 -12,-116.89999999999999 0,-167 12,-116.89999999999999" fill="url(#o104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(36)">
+      <polygon points="0,0 -12,-104.3 0,-149 12,-104.3" fill="url(#g104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(54)">
+      <polygon points="0,0 -12,-91.69999999999999 0,-131 12,-91.69999999999999" fill="url(#o104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g><g transform="rotate(72)">
+      <polygon points="0,0 -12,-79.1 0,-113 12,-79.1" fill="url(#g104)" stroke="#14161D" stroke-width="5.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M -126 0 A 126 126 0 0 1 126 0 Z" fill="url(#o104)" stroke="#14161D" stroke-width="8.5"/>
+    <path d="M -92 0 A 92 92 0 0 1 92 0 Z" fill="none" stroke="url(#g104)" stroke-width="5"/>
+    <path d="M 0 -86 Q 0 -60.16 34 -52 Q 0 -43.84 0 -18 Q 0 -43.84 -34 -52 Q 0 -60.16 0 -86 Z" fill="url(#g104)" stroke="#14161D" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="orn_2_stepped_gala_divider" transform="translate(1500, 525)">
+    <polygon points="-375,0 -112,-14 -112,14" fill="url(#g104)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+    <polygon points="375,0 112,-14 112,14" fill="url(#g104)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+    <rect x="-255" y="-34" width="128" height="12" rx="4" fill="url(#o104)" stroke="#14161D" stroke-width="4.5"/>
+    <rect x="-255" y="22" width="128" height="12" rx="4" fill="url(#o104)" stroke="#14161D" stroke-width="4.5"/>
+    <rect x="127" y="-34" width="128" height="12" rx="4" fill="url(#o104)" stroke="#14161D" stroke-width="4.5"/>
+    <rect x="127" y="22" width="128" height="12" rx="4" fill="url(#o104)" stroke="#14161D" stroke-width="4.5"/>
+    <polygon points="0,-96 112,0 0,96 -112,0" fill="url(#o104)" stroke="#14161D" stroke-width="9" stroke-linejoin="round"/>
+    <polygon points="0,-68 78,0 0,68 -78,0" fill="none" stroke="url(#g104)" stroke-width="5.5"/>
+    <path d="M 0 -40 Q 0 -9.6 40 0 Q 0 9.6 0 40 Q 0 9.6 -40 0 Q 0 -9.6 0 -40 Z" fill="url(#g104)" stroke="#14161D" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="-298" cy="0" r="14" fill="url(#g104)" stroke="#14161D" stroke-width="5"/>
+    <circle cx="298" cy="0" r="14" fill="url(#g104)" stroke="#14161D" stroke-width="5"/>
+  </g>
+    
+  <g id="orn_3_gatsby_corner_brackets" transform="translate(2440, 525)">
+    <g transform="translate(-235,-185) scale(1,1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 84 44 L 84 84 L 44 84 L 44 215 Z" fill="url(#o104)" stroke="#14161D" stroke-width="8.5" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#g104)" stroke-width="6"/>
+      <polygon points="44,44 136,44 92,92 44,136" fill="url(#g104)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+    <g transform="translate(235,185) scale(-1,-1)">
+      <path d="M 0 215 L 0 0 L 215 0 L 215 44 L 84 44 L 84 84 L 44 84 L 44 215 Z" fill="url(#o104)" stroke="#14161D" stroke-width="8.5" stroke-linejoin="round"/>
+      <path d="M 18 195 L 18 18 L 195 18" fill="none" stroke="url(#g104)" stroke-width="6"/>
+      <polygon points="44,44 136,44 92,92 44,136" fill="url(#g104)" stroke="#14161D" stroke-width="6.5" stroke-linejoin="round"/>
+      <circle cx="24" cy="24" r="9" fill="#FFF5C8"/>
+    </g>
+    <path d="M 0 -48 Q 0 -11.52 48 0 Q 0 11.52 0 48 Q 0 11.52 -48 0 Q 0 -11.52 0 -48 Z" fill="url(#g104)" stroke="#14161D" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="orn_4_chandelier_star_pendant" transform="translate(560, 1475)">
+    <!-- Vertical hanging chain (solid hex color, never vertical gradient stroke!) -->
+    <line x1="0" y1="-265" x2="0" y2="205" stroke="#14161D" stroke-width="14" stroke-linecap="round"/>
+    <line x1="0" y1="-265" x2="0" y2="205" stroke="#E5B74C" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="0" cy="-265" r="22" fill="url(#g104)" stroke="#14161D" stroke-width="6.5"/>
+    <!-- Upper Diamond Jewel -->
+    <polygon points="0,-195 42,-142 0,-89 -42,-142" fill="url(#o104)" stroke="#14161D" stroke-width="7.5" stroke-linejoin="round"/>
+    <polygon points="0,-170 22,-142 0,-114 -22,-142" fill="url(#g104)"/>
+    <!-- Center 8-Point Celestial Starburst -->
+    <g transform="translate(0, 24)">
+      <path d="M 0 -122 Q 22 -22 122 0 Q 22 22 0 122 Q -22 22 -122 0 Q -22 -22 0 -122 Z" fill="url(#g104)" stroke="#14161D" stroke-width="8.5" stroke-linejoin="round"/>
+      <circle cx="0" cy="0" r="34" fill="url(#o104)" stroke="#14161D" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="14" fill="#FFF5C8"/>
+    </g>
+    <!-- Bottom Teardrop Finial -->
+    <polygon points="0,178 30,228 0,276 -30,228" fill="url(#g104)" stroke="#14161D" stroke-width="7.5" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="orn_5_blank_monogram_crest" transform="translate(1500, 1475)">
+    <polygon points="0,-245 212,-122 212,122 0,245 -212,122 -212,-122" fill="url(#o104)" stroke="#14161D" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="0,-212 184,-106 184,106 0,212 -184,106 -184,-106" fill="none" stroke="url(#g104)" stroke-width="7.5" stroke-linejoin="round"/>
+    <polygon points="0,-184 158,-92 158,92 0,184 -158,92 -158,-92" fill="#FFFDF8" stroke="#14161D" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Small top & bottom stars leaving 75% center completely blank for monogram/logo! -->
+    <path d="M 0 -162 Q 0 -143.76 24 -138 Q 0 -132.24 0 -114 Q 0 -132.24 -24 -138 Q 0 -143.76 0 -162 Z" fill="url(#g104)" stroke="#14161D" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 0 114 Q 0 132.24 24 138 Q 0 143.76 0 162 Q 0 143.76 -24 138 Q 0 132.24 0 114 Z" fill="url(#g104)" stroke="#14161D" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+    
+  <g id="orn_6_scalloped_footer_flourish" transform="translate(2440, 1475)">
+    <path d="M -345 -18 C -215 -92, -95 72, 0 0 C 95 72, 215 -92, 345 -18" fill="none" stroke="#14161D" stroke-width="20" stroke-linecap="round"/>
+    <path d="M -345 -18 C -215 -92, -95 72, 0 0 C 95 72, 215 -92, 345 -18" fill="none" stroke="url(#g104)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M -265 42 C -145 108, -65 -18, 0 38 C 65 -18, 145 108, 265 42" fill="none" stroke="#14161D" stroke-width="14" stroke-linecap="round"/>
+    <path d="M -265 42 C -145 108, -65 -18, 0 38 C 65 -18, 145 108, 265 42" fill="none" stroke="#E5B74C" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 0 -100 Q 0 -60.480000000000004 52 -48 Q 0 -35.519999999999996 0 4 Q 0 -35.519999999999996 -52 -48 Q 0 -60.480000000000004 0 -100 Z" fill="url(#g104)" stroke="#14161D" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="-185" cy="-32" r="14" fill="url(#o104)" stroke="url(#g104)" stroke-width="5"/>
+    <circle cx="185" cy="-32" r="14" fill="url(#o104)" stroke="url(#g104)" stroke-width="5"/>
+    <circle cx="-355" cy="-18" r="12" fill="url(#g104)" stroke="#14161D" stroke-width="4.5"/>
+    <circle cx="355" cy="-18" r="12" fill="url(#g104)" stroke="#14161D" stroke-width="4.5"/>
+  </g>
+  </g>
+</svg>
