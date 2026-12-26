@@ -292,10 +292,10 @@ function buildS71() {
 
     <!-- Foreground Botanical Shamrock Clusters & Golden Berries -->
     <g id="foreground_shamrock_clusters">
-      ${shamrockSvg(1145, 1545, 108, -26, 3, 'url(#emeraldGrad)', '#77C992', ink, 6, true)}
-      ${shamrockSvg(1275, 1618, 92, 14, 4, 'url(#emeraldGrad)', '#77C992', ink, 5.5, true)}
-      ${shamrockSvg(1855, 1540, 104, 28, 3, 'url(#emeraldGrad)', '#77C992', ink, 6, true)}
-      ${shamrockSvg(1735, 1622, 86, -16, 3, 'url(#emeraldGrad)', '#77C992', ink, 5.5, true)}
+      ${shamrockSvg(1145, 1545, 108, -26, 3, 'url(#emeraldGrad)', '#77C992', ink, 6, false)}
+      ${shamrockSvg(1275, 1612, 92, 14, 4, 'url(#emeraldGrad)', '#77C992', ink, 5.5, false)}
+      ${shamrockSvg(1855, 1540, 104, 28, 3, 'url(#emeraldGrad)', '#77C992', ink, 6, false)}
+      ${shamrockSvg(1735, 1616, 86, -16, 3, 'url(#emeraldGrad)', '#77C992', ink, 5.5, false)}
       <!-- Subtle Golden Botanical Dots -->
       <circle cx="1055" cy="1445" r="14" fill="url(#brassRim)" stroke="${ink}" stroke-width="4.5"/>
       <circle cx="1028" cy="1495" r="10" fill="url(#brassRim)" stroke="${ink}" stroke-width="4"/>
@@ -414,9 +414,9 @@ function buildS72() {
 
     <!-- Braided Celtic Side Pillars & Bottom Bar -->
     <g id="celtic_braid_pillars">
-      ${verticalBraid(512, 690, 1650, 20, 10)}
-      ${verticalBraid(2488, 690, 1650, 20, 10)}
-      ${horizontalBraid(630, 2370, 1740, 18, 16)}
+      ${verticalBraid(512, 650, 1690, 20, 10)}
+      ${verticalBraid(2488, 650, 1690, 20, 10)}
+      ${horizontalBraid(570, 2430, 1740, 18, 16)}
     </g>
 
     <!-- Crown Celtic Triquetra Medallion & Symmetrical Botanical Sprays -->
@@ -582,10 +582,14 @@ function buildS73() {
     <path d="M -112 -185 L -8 -185 L 18 -38 C 98 15, 118 112, 92 225 L -212 225 C -238 112, -218 15, -138 -38 Z" fill="url(#copperGrad)" stroke="${ink}" stroke-width="10" stroke-linejoin="round"/>
     <!-- Brass Base Pedestal -->
     <path d="M -230 225 L 110 225 L 128 272 L -248 272 Z" fill="url(#walnutGrad)" stroke="${ink}" stroke-width="9" stroke-linejoin="round"/>
-    <!-- Brass Neck Collar & Rivets -->
+    <!-- Brass Neck Collar & Riveted Waist Band -->
     <rect x="-126" y="-198" width="132" height="28" rx="10" fill="url(#brassGrad)" stroke="${ink}" stroke-width="7"/>
-    <path d="M -146 -38 L 26 -38" fill="none" stroke="url(#brassGrad)" stroke-width="18" stroke-linecap="round"/>
-    <path d="M -146 -38 L 26 -38" fill="none" stroke="${ink}" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/>
+    <rect x="-148" y="-47" width="176" height="20" rx="8" fill="url(#brassGrad)" stroke="${ink}" stroke-width="6"/>
+    <circle cx="-126" cy="-37" r="3.8" fill="${ink}"/>
+    <circle cx="-93" cy="-37" r="3.8" fill="${ink}"/>
+    <circle cx="-60" cy="-37" r="3.8" fill="${ink}"/>
+    <circle cx="-27" cy="-37" r="3.8" fill="${ink}"/>
+    <circle cx="6" cy="-37" r="3.8" fill="${ink}"/>
     <!-- Brass Hatch / Sight Glass on Belly -->
     <circle cx="-60" cy="96" r="56" fill="url(#brassGrad)" stroke="${ink}" stroke-width="7.5"/>
     <circle cx="-60" cy="96" r="34" fill="#32180C" stroke="${ink}" stroke-width="5"/>
@@ -599,8 +603,8 @@ function buildS73() {
   const elem4 = `
   <g id="elem_4_gilded_celtic_harp_emblem" transform="translate(560, 1465)">
     <!-- Strings (solid hex color, zero gradient stroke!) -->
-    <line x1="-108" y1="-128" x2="-36" y2="165" stroke="#D8A338" stroke-width="4.5"/>
-    <line x1="-82" y1="-155" x2="-12" y2="152" stroke="#D8A338" stroke-width="4.5"/>
+    <line x1="-96" y1="-132" x2="-34" y2="165" stroke="#D8A338" stroke-width="4.5"/>
+    <line x1="-72" y1="-152" x2="-12" y2="152" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="-54" y1="-168" x2="12" y2="136" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="-26" y1="-166" x2="36" y2="118" stroke="#D8A338" stroke-width="4.5"/>
     <line x1="2" y1="-156" x2="60" y2="96" stroke="#D8A338" stroke-width="4.5"/>
@@ -844,22 +848,20 @@ function buildS75() {
       <stop offset="100%" stop-color="#0E3E23"/>
     </linearGradient>`;
 
-  // Generate 16 crisp angled metallic harp strings (solid hex colors — zero gradient strokes!)
+  // Generate 15 crisp angled metallic harp strings (solid hex colors — zero gradient strokes!)
   let stringsSvg = '';
-  const numStrings = 16;
+  const numStrings = 15;
   for (let i = 0; i < numStrings; i++) {
     const t = i / (numStrings - 1);
-    // Top attachment along S-curved harmonic neck
-    const x1 = 1175 + t * 575;
-    const y1 = 560 - Math.sin(t * Math.PI * 1.15) * 95 + t * 48;
+    // Top attachment anchored cleanly inside the harmonic neck body
+    const x1 = 1235 + t * 515;
+    const y1 = 448 + t * 82 - Math.sin(t * Math.PI) * 28;
     // Bottom attachment along slanted mahogany soundbox spine
-    const x2 = 1368 + t * 476;
-    const y2 = 1495 - t * 885;
+    const x2 = 1388 + t * 435;
+    const y2 = 1475 - t * 845;
     const strColor = i % 5 === 0 ? '#D99F32' : '#E7D7AE';
     stringsSvg += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${ink}" stroke-width="7.5" opacity="0.45"/>`;
     stringsSvg += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${strColor}" stroke-width="4"/>`;
-    // Brass tuning pin on neck
-    stringsSvg += `<circle cx="${x1.toFixed(1)}" cy="${(y1 - 24).toFixed(1)}" r="7.5" fill="url(#gildedBrass)" stroke="${ink}" stroke-width="3.2"/>`;
   }
 
   const body = `
