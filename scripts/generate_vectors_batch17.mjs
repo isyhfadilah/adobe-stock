@@ -275,8 +275,8 @@ function buildS82() {
 
     <!-- Top, Bottom & Side Center Art-Deco Diamond Crests -->
     <g id="deco_center_crests">
-      ${centerCrest(1500, 240, 0)}
-      ${centerCrest(1500, 1760, 0)}
+      ${centerCrest(1500, 240, 0, true)}
+      ${centerCrest(1500, 1760, 0, true)}
       ${centerCrest(360, 1000, 90)}
       ${centerCrest(2640, 1000, 90)}
     </g>
