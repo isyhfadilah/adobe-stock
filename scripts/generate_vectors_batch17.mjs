@@ -228,15 +228,18 @@ function buildS82() {
       <path d="M 48 48 L 138 78 M 48 48 L 118 118 M 48 48 L 78 138" stroke="${ink}" stroke-width="5" stroke-linecap="round"/>
       <path d="M 48 48 L 96 48 A 48 48 0 0 1 48 96 Z" fill="url(#midnightPine)" stroke="${ink}" stroke-width="6"/>
       <circle cx="64" cy="64" r="9" fill="#FFF2C2"/>
-      <!-- Subtle Pine Sprig accent tucked outside corner -->
-      ${pineSprigSvg(24, 24, 142, 135, '#1A4837', '#357E60', ink, 3.6)}
-      <circle cx="14" cy="14" r="14" fill="#962436" stroke="${ink}" stroke-width="4.5"/>
+      <!-- Subtle ruby corner jewel -->
+      <circle cx="24" cy="24" r="12" fill="#962436" stroke="${ink}" stroke-width="4.5"/>
     </g>`;
   }
 
   // Symmetrical Art-Deco Diamond Crest (for top & bottom center)
-  function centerCrest(cx, cy, rot = 0) {
+  function centerCrest(cx, cy, rot = 0, withPine = false) {
+    const sprigs = withPine
+      ? `${pineSprigSvg(-115, 0, 140, -90, '#1A4837', '#357E60', ink, 3.6)}${pineSprigSvg(115, 0, 140, 90, '#1A4837', '#357E60', ink, 3.6)}`
+      : '';
     return `<g transform="translate(${cx},${cy}) rotate(${rot})">
+      ${sprigs}
       <polygon points="0,-62 128,0 0,62 -128,0" fill="url(#midnightPine)" stroke="${ink}" stroke-width="9" stroke-linejoin="round"/>
       <polygon points="0,-42 92,0 0,42 -92,0" fill="none" stroke="url(#decoGold)" stroke-width="5.5" stroke-linejoin="round"/>
       <path d="M 0 -30 Q 6 -6 30 0 Q 6 6 0 30 Q -6 6 -30 0 Q -6 -6 0 -30 Z" fill="url(#decoGold)" stroke="${ink}" stroke-width="4"/>
