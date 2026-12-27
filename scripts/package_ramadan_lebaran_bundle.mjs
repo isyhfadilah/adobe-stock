@@ -321,14 +321,14 @@ async function renderSlides(browser) {
     .wrap { padding: 30px 42px; height: 100%; display: flex; flex-direction: column; }
     .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
     h2 { font-size: 28px; color: #fff8e7; }
-    .grid { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(5, 1fr); gap: 10px; }
+    .grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 10px; }
     .thumb {
       background: #faf6ed; border-radius: 8px; padding: 6px;
       display: flex; align-items: center; justify-content: center;
       position: relative; border: 1px solid rgba(229,179,66,0.45);
-      overflow: hidden;
+      overflow: hidden; min-height: 0; min-width: 0;
     }
-    .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .thumb img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; }
     .num {
       position: absolute; top: 4px; left: 5px;
       font-size: 10px; font-weight: 800; color: #07221b;
@@ -488,6 +488,7 @@ function createZip() {
 }
 
 async function main() {
+  const slidesOnly = process.argv.includes('--slides-only');
   ensureDirs();
   const browser = await puppeteer.launch({
     executablePath: CHROME_PATH,
@@ -495,13 +496,17 @@ async function main() {
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
   try {
-    await renderPngs(browser);
+    if (!slidesOnly) {
+      await renderPngs(browser);
+    }
     await renderSlides(browser);
   } finally {
     await browser.close();
   }
-  writeDocs();
-  createZip();
+  if (!slidesOnly) {
+    writeDocs();
+    createZip();
+  }
   console.log('ALL DONE!');
 }
 
