@@ -230,12 +230,12 @@ async function renderSlides(browser) {
       opacity: 0.18; z-index: 1; overflow: hidden;
     }
     .top-bar {
-      position: absolute; top: 34px; left: 96px; right: 48px;
-      display: flex; justify-content: space-between; align-items: center;
+      position: absolute; top: 34px; left: 96px;
+      display: flex; align-items: center; gap: 28px;
       z-index: 20;
     }
     .top-bar span { font-size: 11px; letter-spacing: 0.22em; color: #5C5549; }
-    .top-bar .on-dark { color: rgba(237, 230, 216, 0.72); }
+    .top-bar .dot { width: 4px; height: 4px; border-radius: 50%; background: #B45332; }
 
     /* Giant expressive editorial typography */
     .title-block {
@@ -306,7 +306,8 @@ async function renderSlides(browser) {
 
       <div class="top-bar">
         <span class="cond">Vol. 01 — Editable Vector Kit</span>
-        <span class="cond on-dark">Commercial License Included</span>
+        <span class="dot"></span>
+        <span class="cond">Commercial License</span>
       </div>
 
       <div class="title-block">
@@ -671,8 +672,9 @@ async function renderSlides(browser) {
       align-items: center; justify-content: center;
       min-height: 0; min-width: 0;
     }
-    .art { flex: 1; width: 100%; min-height: 0; padding: 2px 4px; }
-    .num { font-size: 9px; color: #8C6D32; margin-top: 3px; letter-spacing: 0.14em; }
+    .art { flex: 1; width: 100%; min-height: 0; padding: 2px 4px; overflow: hidden; }
+    .art .vec-slot, .art .vec-slot svg { overflow: hidden; }
+    .num { font-size: 9px; color: #8C6D32; margin-top: 5px; letter-spacing: 0.14em; }
     .ftr {
       margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(20, 38, 32, 0.22);
       display: flex; justify-content: space-between; align-items: baseline;
@@ -842,9 +844,6 @@ async function main() {
     await browser.close();
   }
   if (!slidesOnly) {
-    writeDocs();
-    createZip();
-  } else {
     writeDocs();
     createZip();
   }
