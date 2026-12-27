@@ -317,7 +317,7 @@ async function renderSlides(browser) {
       </div>
 
       <p class="sub-copy">
-        30 layered artboards &amp; 90+ scalable illustrations for greeting cards, hamper boxes, festive menus, and seasonal brand campaigns.
+        30 layered artboards &amp; 85+ scalable illustrations for greeting cards, hamper boxes, festive menus, and seasonal brand campaigns.
       </p>
 
       <div class="colophon">
@@ -326,7 +326,7 @@ async function renderSlides(browser) {
           <div class="c-lbl">Artboards</div>
         </div>
         <div>
-          <div class="c-num serif">90+</div>
+          <div class="c-num serif">85+</div>
           <div class="c-lbl">Elements</div>
         </div>
         <div>
@@ -608,7 +608,7 @@ async function renderSlides(browser) {
     }
   </style></head><body>
     <div class="canvas">
-      <div class="big-num serif">90+</div>
+      <div class="big-num serif">85+</div>
 
       <div class="hdr-block">
         <div class="hdr-k cond">04 / Modular Clipart Sets</div>
@@ -703,7 +703,7 @@ async function renderSlides(browser) {
 
 function writeDocs() {
   const readme = `RAMADAN, EID & LEBARAN VECTOR KIT (v1.0)
-30 Master Artboards | 90+ Elements | SVG, EPS & 3000px PNG
+30 Master Artboards | 85+ Elements | SVG, EPS & 3000px PNG
 ================================================================================
 
 Thanks for picking up this kit! Everything is organized by format and category
@@ -773,7 +773,7 @@ All copyrights remain the property of the creator.
 **Ramadan, Eid & Lebaran Vector Kit — 30 Artboards (SVG, EPS, PNG)**
 
 ## Short Summary (Gumroad Card / Subtitle)
-90+ editable vector elements across 30 artboards. Built for Eid cards, hamper packaging, festive menus, and social campaigns. SVG, EPS & 3000px transparent PNG included.
+85+ editable vector elements across 30 artboards. Built for Eid cards, hamper packaging, festive menus, and social campaigns. SVG, EPS & 3000px transparent PNG included.
 
 ## Pricing Tiers
 - **Standard Commercial License:** **$15** *(Launch price: $12)*
@@ -844,6 +844,9 @@ async function main() {
     await browser.close();
   }
   if (!slidesOnly) {
+    writeDocs();
+    createZip();
+  } else {
     writeDocs();
     createZip();
   }
