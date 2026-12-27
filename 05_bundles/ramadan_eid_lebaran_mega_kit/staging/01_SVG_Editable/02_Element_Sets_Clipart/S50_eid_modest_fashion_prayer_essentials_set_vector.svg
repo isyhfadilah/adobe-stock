@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s50_plum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9A4E63"/>
+      <stop offset="100%" stop-color="#612839"/>
+    </linearGradient>
+    <linearGradient id="s50_em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#357A67"/>
+      <stop offset="100%" stop-color="#19473B"/>
+    </linearGradient>
+    <linearGradient id="s50_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC88"/>
+      <stop offset="50%" stop-color="#D4A039"/>
+      <stop offset="100%" stop-color="#8A5E14"/>
+    </linearGradient>
+    <linearGradient id="s50_sand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7ECDC"/>
+      <stop offset="100%" stop-color="#D9C1A3"/>
+    </linearGradient>
+    <linearGradient id="s50_wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B87342"/>
+      <stop offset="100%" stop-color="#6E3B1A"/>
+    </linearGradient>
+  </defs>
+
+    <g id="item_1_prayer_mat_sajadah" transform="translate(550, 540)">
+      <line x1="-135" y1="-215" x2="-135" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-135" y1="215" x2="-135" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-105" y1="-215" x2="-105" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-105" y1="215" x2="-105" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-75" y1="-215" x2="-75" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-75" y1="215" x2="-75" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-45" y1="-215" x2="-45" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-45" y1="215" x2="-45" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-15" y1="-215" x2="-15" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="-15" y1="215" x2="-15" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="15" y1="-215" x2="15" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="15" y1="215" x2="15" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="45" y1="-215" x2="45" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="45" y1="215" x2="45" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="75" y1="-215" x2="75" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="75" y1="215" x2="75" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="105" y1="-215" x2="105" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="105" y1="215" x2="105" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="135" y1="-215" x2="135" y2="-248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/><line x1="135" y1="215" x2="135" y2="248" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <rect x="-155" y="-215" width="310" height="430" rx="14" fill="url(#s50_em)" stroke="#261E19" stroke-width="8"/>
+      <rect x="-128" y="-188" width="256" height="376" rx="8" fill="none" stroke="#F7DC88" stroke-width="5"/>
+      <!-- Inner Mihrab Arch -->
+      <path d="M -98 158 L -98 -45 C -98 -115, -45 -145, 0 -168 C 45 -145, 98 -115, 98 -45 L 98 158 Z" fill="url(#s50_plum)" stroke="#F7DC88" stroke-width="6" stroke-linejoin="round"/>
+      <polygon points="42.0,-15.0 16.6,-8.1 29.7,14.7 6.9,1.6 0.0,27.0 -6.9,1.6 -29.7,14.7 -16.6,-8.1 -42.0,-15.0 -16.6,-21.9 -29.7,-44.7 -6.9,-31.6 -0.0,-57.0 6.9,-31.6 29.7,-44.7 16.6,-21.9" fill="url(#s50_gold)" stroke="#261E19" stroke-width="4"/>
+    </g>
+
+    <g id="item_2_tasbih_prayer_beads" transform="translate(1500, 545)">
+      <circle cx="0" cy="-35" r="145" fill="none" stroke="#8A5E14" stroke-width="7"/>
+      <circle cx="145.0" cy="-35.0" r="22" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/><circle cx="136.3" cy="14.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="111.1" cy="58.2" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="72.5" cy="90.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="25.2" cy="107.8" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-25.2" cy="107.8" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-72.5" cy="90.6" r="22" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/><circle cx="-111.1" cy="58.2" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-136.3" cy="14.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-145.0" cy="-35.0" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-136.3" cy="-84.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-111.1" cy="-128.2" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="-72.5" cy="-160.6" r="22" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/><circle cx="-25.2" cy="-177.8" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="25.2" cy="-177.8" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="72.5" cy="-160.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="111.1" cy="-128.2" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/><circle cx="136.3" cy="-84.6" r="22" fill="url(#s50_sand)" stroke="#261E19" stroke-width="6"/>
+      <!-- Imam Elongated Bead & Tassel -->
+      <rect x="-22" y="105" width="44" height="58" rx="18" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
+      <path d="M 0 163 L 48 248 L -48 248 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="7" stroke-linejoin="round"/>
+      <line x1="-14" y1="185" x2="-22" y2="242" stroke="#F7DC88" stroke-width="4"/>
+      <line x1="14" y1="185" x2="22" y2="242" stroke="#F7DC88" stroke-width="4"/>
+    </g>
+
+    <g id="item_3_velvet_peci_songkok" transform="translate(2450, 555)">
+      <path d="M -205 115 L -185 -115 C -180 -145, 180 -145, 185 -115 L 205 115 C 125 155, -125 155, -205 115 Z" fill="#2A2C32" stroke="#181615" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Top Velvet Fold Crease -->
+      <path d="M -165 -115 Q 0 -85 165 -115" fill="none" stroke="#484B54" stroke-width="8" stroke-linecap="round"/>
+      <!-- Gold Embroidered Trim Band -->
+      <path d="M -200 65 C -120 105, 120 105, 200 65 L 205 102 C 120 142, -120 142, -205 102 Z" fill="url(#s50_gold)" stroke="#181615" stroke-width="6" stroke-linejoin="round"/>
+      <polygon points="24.0,95.0 9.2,98.8 17.0,112.0 3.8,104.2 0.0,119.0 -3.8,104.2 -17.0,112.0 -9.2,98.8 -24.0,95.0 -9.2,91.2 -17.0,78.0 -3.8,85.8 -0.0,71.0 3.8,85.8 17.0,78.0 9.2,91.2" fill="url(#s50_em)" stroke="#181615" stroke-width="3.5"/>
+    </g>
+
+    <g id="item_4_oud_perfume_bottle" transform="translate(550, 1465)">
+      <!-- Ornate Octagonal Crystal Body -->
+      <polygon points="-105,-45 105,-45 165,35 135,205 -135,205 -165,35" fill="#FBF2DE" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Golden Amber Oud Liquid Inside -->
+      <polygon points="-92,15 92,15 142,45 118,185 -118,185 -142,45" fill="url(#s50_gold)" opacity="0.85"/>
+      <!-- Center Brass Filigree Plaque -->
+      <polygon points="58.0,95.0 24.0,104.9 41.0,136.0 9.9,119.0 0.0,153.0 -9.9,119.0 -41.0,136.0 -24.0,104.9 -58.0,95.0 -24.0,85.1 -41.0,54.0 -9.9,71.0 -0.0,37.0 9.9,71.0 41.0,54.0 24.0,85.1" fill="url(#s50_plum)" stroke="#F7DC88" stroke-width="5"/>
+      <circle cx="0" cy="95" r="18" fill="#F7DC88"/>
+      <!-- Bottle Neck & Sculpted Dome Stopper -->
+      <rect x="-42" y="-105" width="84" height="62" rx="8" fill="url(#s50_gold)" stroke="#261E19" stroke-width="7"/>
+      <path d="M -62 -105 C -62 -175, -25 -205, 0 -225 C 25 -205, 62 -175, 62 -105 Z" fill="url(#s50_gold)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+
+    <g id="item_5_book_rehal_stand" transform="translate(1500, 1485)">
+      <!-- Crossed Wooden Rehal Stand -->
+      <polygon points="-185,185 -125,185 165,-65 105,-65" fill="url(#s50_wood)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <polygon points="185,185 125,185 -165,-65 -105,-65" fill="url(#s50_wood)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Open Illuminated Book Pages -->
+      <path d="M 0 15 C -65 -35, -145 -55, -215 -45 L -185 -175 C -115 -185, -45 -145, 0 -105 Z" fill="#FAF4E8" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M 0 15 C 65 -35, 145 -55, 215 -45 L 185 -175 C 115 -185, 45 -145, 0 -105 Z" fill="#FAF4E8" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <!-- Decorative Gold Page Borders & Geometric Lines (Zero Text) -->
+      <line x1="-155" y1="-132" x2="-48" y2="-102" stroke="#D4A039" stroke-width="7" stroke-linecap="round"/>
+      <line x1="-165" y1="-100" x2="-52" y2="-70" stroke="#357A67" stroke-width="6" stroke-linecap="round"/>
+      <line x1="155" y1="-132" x2="48" y2="-102" stroke="#D4A039" stroke-width="7" stroke-linecap="round"/>
+      <line x1="165" y1="-100" x2="52" y2="-70" stroke="#357A67" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <g id="item_6_silk_hijab_scarf" transform="translate(2450, 1475)">
+      <!-- Back Flowing Tail with Fringes -->
+      <path d="M 35 -105 C 125 -85, 165 45, 155 195 L 35 195 C 45 75, 15 -25, -15 -85 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="55" y1="195" x2="55" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="85" y1="195" x2="85" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="115" y1="195" x2="115" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="142" y1="195" x2="142" y2="232" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Front Draped Pashmina Tail on Left -->
+      <path d="M -35 -105 C -125 -85, -165 45, -155 175 L -35 175 C -45 65, -15 -25, 15 -85 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <line x1="-138" y1="175" x2="-138" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-108" y1="175" x2="-108" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-78" y1="175" x2="-78" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <line x1="-50" y1="175" x2="-50" y2="212" stroke="#D4A039" stroke-width="6" stroke-linecap="round"/>
+      <!-- Soft Draped Neck Collar Loop -->
+      <path d="M -145 -95 C -145 -205, 145 -205, 145 -95 C 145 -15, 75 28, 0 28 C -75 28, -145 -15, -145 -95 Z" fill="url(#s50_plum)" stroke="#261E19" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M -95 -105 C -95 -158, 95 -158, 95 -105 C 95 -58, 55 -32, 0 -32 C -55 -32, -95 -58, -95 -105 Z" fill="url(#s50_sand)" stroke="#261E19" stroke-width="7"/>
+      <!-- Gold & Pearl Brooch Pin at Collar -->
+      <circle cx="0" cy="22" r="26" fill="url(#s50_gold)" stroke="#261E19" stroke-width="6"/>
+      <circle cx="0" cy="22" r="11" fill="#FFFFFF"/>
+    </g>
+</svg>

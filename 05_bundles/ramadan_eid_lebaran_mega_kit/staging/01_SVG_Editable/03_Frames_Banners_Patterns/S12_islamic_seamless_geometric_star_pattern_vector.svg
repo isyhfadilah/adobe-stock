@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s12_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1d3a"/>
+      <stop offset="50%" stop-color="#112b54"/>
+      <stop offset="100%" stop-color="#08152b"/>
+    </linearGradient>
+    <linearGradient id="s12_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1bd"/>
+      <stop offset="35%" stop-color="#e5b85c"/>
+      <stop offset="70%" stop-color="#b27e22"/>
+      <stop offset="100%" stop-color="#f7dc8d"/>
+    </linearGradient>
+    <linearGradient id="s12_teal_facet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#115e59"/>
+      <stop offset="100%" stop-color="#0a3242"/>
+    </linearGradient>
+    <linearGradient id="s12_amber_facet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+  </defs>
+
+  <g id="sapphire_bg">
+    <rect width="3000" height="2000" fill="url(#s12_bg)"/>
+  </g>
+  <g id="interlocking_mid_rosettes">
+
+      <g transform="translate(250,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(750,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1250,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1750,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2250,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2750,250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(250,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(750,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1250,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1750,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2250,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2750,750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(250,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(750,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1250,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1750,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2250,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2750,1250)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(250,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(750,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1250,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1750,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2250,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2750,1750)">
+        <!-- Connecting Gold Lattice Diamonds -->
+        <polygon points="0,-250 250,0 0,250 -250,0" fill="none" stroke="url(#s12_gold)" stroke-width="4" opacity="0.55"/>
+        <!-- Cross-bar petals -->
+        <polygon points="0,-168 48,-82 0,-28 -48,-82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="0,168 48,82 0,28 -48,82" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="-168,0 -82,-48 -28,0 -82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <polygon points="168,0 82,-48 28,0 82,48" fill="#133863" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <!-- Center 8-Point Rosette -->
+        <polygon points="103.5,42.9 41.0,41.0 42.9,103.5 0.0,58.0 -42.9,103.5 -41.0,41.0 -103.5,42.9 -58.0,0.0 -103.5,-42.9 -41.0,-41.0 -42.9,-103.5 -0.0,-58.0 42.9,-103.5 41.0,-41.0 103.5,-42.9 58.0,-0.0" fill="#0d2a4f" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="56.0,0.0 24.0,9.9 39.6,39.6 9.9,24.0 0.0,56.0 -9.9,24.0 -39.6,39.6 -24.0,9.9 -56.0,0.0 -24.0,-9.9 -39.6,-39.6 -9.9,-24.0 -0.0,-56.0 9.9,-24.0 39.6,-39.6 24.0,-9.9" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="14" fill="#0b1d3a"/>
+      </g>
+  </g>
+  <g id="primary_star_tessellation">
+
+      <g transform="translate(0,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(500,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1000,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1500,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2000,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2500,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(3000,0)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(0,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(500,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1000,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1500,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2000,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2500,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(3000,500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(0,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(500,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1000,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1500,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2000,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2500,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(3000,1000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(0,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(500,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1000,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1500,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2000,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2500,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(3000,1500)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(0,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(500,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1000,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(1500,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2000,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(2500,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+      <g transform="translate(3000,2000)">
+        <polygon points="164.5,68.1 87.7,87.7 68.1,164.5 0.0,124.0 -68.1,164.5 -87.7,87.7 -164.5,68.1 -124.0,0.0 -164.5,-68.1 -87.7,-87.7 -68.1,-164.5 -0.0,-124.0 68.1,-164.5 87.7,-87.7 164.5,-68.1 124.0,-0.0" fill="url(#s12_teal_facet)" stroke="url(#s12_gold)" stroke-width="5"/>
+        <polygon points="136.0,0.0 66.5,27.6 96.2,96.2 27.6,66.5 0.0,136.0 -27.6,66.5 -96.2,96.2 -66.5,27.6 -136.0,0.0 -66.5,-27.6 -96.2,-96.2 -27.6,-66.5 -0.0,-136.0 27.6,-66.5 96.2,-96.2 66.5,-27.6" fill="#0e254a" stroke="url(#s12_gold)" stroke-width="4.5"/>
+        <polygon points="75.8,31.4 29.7,29.7 31.4,75.8 0.0,42.0 -31.4,75.8 -29.7,29.7 -75.8,31.4 -42.0,0.0 -75.8,-31.4 -29.7,-29.7 -31.4,-75.8 -0.0,-42.0 31.4,-75.8 29.7,-29.7 75.8,-31.4 42.0,-0.0" fill="url(#s12_amber_facet)" stroke="url(#s12_gold)" stroke-width="3.5"/>
+        <circle cx="0" cy="0" r="24" fill="url(#s12_gold)"/>
+        <circle cx="0" cy="0" r="10" fill="#0b1d3a"/>
+      </g>
+  </g>
+
+</svg>

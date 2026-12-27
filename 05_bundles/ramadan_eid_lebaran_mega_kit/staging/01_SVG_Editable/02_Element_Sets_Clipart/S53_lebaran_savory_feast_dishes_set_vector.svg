@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s53_bowl_t" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#226B6E"/>
+      <stop offset="50%" stop-color="#3E9699"/>
+      <stop offset="100%" stop-color="#174D50"/>
+    </linearGradient>
+    <linearGradient id="s53_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC88"/>
+      <stop offset="100%" stop-color="#B88324"/>
+    </linearGradient>
+  </defs>
+
+    <g id="dish_1_opor_ayam" transform="translate(550, 560)">
+      <path d="M -205 15 L 205 15 C 195 165, 115 215, 0 215 C -115 215, -195 165, -205 15 Z" fill="url(#s53_bowl_t)" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="15" rx="205" ry="72" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="18" rx="178" ry="56" fill="#F2CF72"/>
+      <!-- Chicken Drumstick & Egg -->
+      <ellipse cx="-48" cy="-8" rx="76" ry="42" transform="rotate(-14 -48 -8)" fill="#DDA864" stroke="#231D1A" stroke-width="7"/>
+      <ellipse cx="78" cy="-5" rx="52" ry="36" fill="#FFFFFF" stroke="#231D1A" stroke-width="6"/>
+      <circle cx="82" cy="-3" r="22" fill="#F5B82E"/>
+      <ellipse cx="8" cy="24" rx="18" ry="8" fill="#D94534" stroke="#231D1A" stroke-width="3.5"/>
+    </g>
+
+    <g id="dish_2_rendang_daging" transform="translate(1500, 560)">
+      <ellipse cx="0" cy="65" rx="225" ry="88" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="58" rx="182" ry="66" fill="#8A3E21"/>
+      <rect x="-125" y="-12" width="102" height="62" rx="22" fill="#5E2612" stroke="#231D1A" stroke-width="7"/>
+      <rect x="18" y="-16" width="104" height="64" rx="22" fill="#6E2E17" stroke="#231D1A" stroke-width="7"/>
+      <rect x="-52" y="25" width="108" height="64" rx="22" fill="#4D1E0D" stroke="#231D1A" stroke-width="7"/>
+      <path d="M -55 -22 Q 0 -48 55 -18" fill="none" stroke="#E03E2D" stroke-width="14" stroke-linecap="round"/>
+      <g transform="translate(118.0,22.0) rotate(42.0)">
+    <path d="M 0 0 C -20.0 -21.6, -17.0 -56.2, 0 -72.0 C 17.0 -56.2, 20.0 -21.6, 0 0 Z" fill="#4F8A5B" stroke="#231D1A" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -59.0" fill="none" stroke="#231D1A" stroke-width="2.9" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <g id="dish_3_sambal_goreng_ati" transform="translate(2450, 560)">
+      <path d="M -195 25 L 195 25 C 185 165, 110 212, 0 212 C -110 212, -185 165, -195 25 Z" fill="#C9684F" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="25" rx="195" ry="68" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="28" rx="168" ry="52" fill="#C93B2B"/>
+      <rect x="-97" y="-36" width="44" height="36" rx="9" fill="#F2BE54" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="-4" y="-40" width="44" height="36" rx="9" fill="#7A3524" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="-50" y="-70" width="44" height="36" rx="9" fill="#F2BE54" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="50" y="-26" width="44" height="36" rx="9" fill="#F2BE54" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="-117" y="0" width="44" height="36" rx="9" fill="#7A3524" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="-17" y="-2" width="44" height="36" rx="9" fill="#F2BE54" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="73" y="4" width="44" height="36" rx="9" fill="#7A3524" stroke="#231D1A" stroke-width="5.5"/>
+<rect x="-60" y="10" width="44" height="36" rx="9" fill="#5FA662" stroke="#231D1A" stroke-width="5.5"/>
+    </g>
+
+    <g id="dish_4_ketupat_sliced_plate" transform="translate(550, 1485)">
+      <ellipse cx="0" cy="75" rx="225" ry="78" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="70" rx="178" ry="55" fill="#E8F0EB"/>
+      <!-- Whole Woven Ketupat on Left -->
+      <g transform="translate(-75, 12) rotate(-14)">
+        <polygon points="0,-95 95,0 0,95 -95,0" fill="#7FA665" stroke="#231D1A" stroke-width="7.5" stroke-linejoin="round"/>
+        <line x1="-47" y1="-47" x2="47" y2="47" stroke="#231D1A" stroke-width="5"/>
+        <line x1="47" y1="-47" x2="-47" y2="47" stroke="#231D1A" stroke-width="5"/>
+      </g>
+      <!-- Open White Rice Slices on Right -->
+      <polygon points="75,-22 145,28 75,78 5,28" fill="#FFFFFF" stroke="#231D1A" stroke-width="7" stroke-linejoin="round"/>
+      <polygon points="5,28 75,78 75,112 5,62" fill="#DFD8C8" stroke="#231D1A" stroke-width="7" stroke-linejoin="round"/>
+      <polygon points="145,28 75,78 75,112 145,62" fill="#C9C0AD" stroke="#231D1A" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+
+    <g id="dish_5_sate_ayam_plate" transform="translate(1500, 1485)">
+      <ellipse cx="0" cy="72" rx="228" ry="82" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="65" rx="175" ry="52" fill="#8C481E" opacity="0.85"/>
+      <g transform="translate(0,-18)">
+      <line x1="-185" y1="0" x2="185" y2="0" stroke="#A67638" stroke-width="10" stroke-linecap="round"/>
+      <rect x="-135" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+      <rect x="-48" y="-22" width="68" height="44" rx="16" fill="#9E4E1E" stroke="#231D1A" stroke-width="6"/>
+      <rect x="38" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+    </g>
+      <g transform="translate(0,32)">
+      <line x1="-185" y1="0" x2="185" y2="0" stroke="#A67638" stroke-width="10" stroke-linecap="round"/>
+      <rect x="-135" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+      <rect x="-48" y="-22" width="68" height="44" rx="16" fill="#9E4E1E" stroke="#231D1A" stroke-width="6"/>
+      <rect x="38" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+    </g>
+      <g transform="translate(0,82)">
+      <line x1="-185" y1="0" x2="185" y2="0" stroke="#A67638" stroke-width="10" stroke-linecap="round"/>
+      <rect x="-135" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+      <rect x="-48" y="-22" width="68" height="44" rx="16" fill="#9E4E1E" stroke="#231D1A" stroke-width="6"/>
+      <rect x="38" y="-22" width="68" height="44" rx="16" fill="#B56028" stroke="#231D1A" stroke-width="6"/>
+    </g>
+      <!-- Lime Wedge -->
+      <path d="M 115 112 A 42 42 0 0 0 185 78 Z" fill="#7FC45A" stroke="#231D1A" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+
+    <g id="dish_6_bakso_semur_bowl" transform="translate(2450, 1485)">
+      <path d="M -195 25 L 195 25 C 185 165, 110 212, 0 212 C -110 212, -185 165, -195 25 Z" fill="#4B6B56" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="25" rx="195" ry="68" fill="#FAF4E8" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="0" cy="28" rx="168" ry="52" fill="#D99B4E"/>
+      <circle cx="-68" cy="12" r="46" fill="#9E6E54" stroke="#231D1A" stroke-width="7"/>
+      <circle cx="68" cy="12" r="46" fill="#8C5D45" stroke="#231D1A" stroke-width="7"/>
+      <circle cx="0" cy="-12" r="52" fill="#A8785E" stroke="#231D1A" stroke-width="7"/>
+      <!-- Chopped Green Scallions -->
+      <circle cx="-18" cy="42" r="10" fill="#4F8A5B" stroke="#231D1A" stroke-width="3.5"/>
+      <circle cx="28" cy="45" r="10" fill="#4F8A5B" stroke="#231D1A" stroke-width="3.5"/>
+      <circle cx="8" cy="56" r="9" fill="#7FC45A" stroke="#231D1A" stroke-width="3.5"/>
+    </g>
+</svg>
