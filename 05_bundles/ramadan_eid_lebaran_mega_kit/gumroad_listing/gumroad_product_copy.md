@@ -4,7 +4,7 @@
 **Ramadan, Eid & Lebaran Vector Kit — 30 Artboards (SVG, EPS, PNG)**
 
 ## Short Summary (Gumroad Card / Subtitle)
-90+ editable vector elements across 30 artboards. Built for Eid cards, hamper packaging, festive menus, and social campaigns. SVG, EPS & 3000px transparent PNG included.
+85+ editable vector elements across 30 artboards. Built for Eid cards, hamper packaging, festive menus, and social campaigns. SVG, EPS & 3000px transparent PNG included.
 
 ## Pricing Tiers
 - **Standard Commercial License:** **$15** *(Launch price: $12)*

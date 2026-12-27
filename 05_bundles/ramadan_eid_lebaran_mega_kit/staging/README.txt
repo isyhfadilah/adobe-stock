@@ -1,5 +1,5 @@
 RAMADAN, EID & LEBARAN VECTOR KIT (v1.0)
-30 Master Artboards | 90+ Elements | SVG, EPS & 3000px PNG
+30 Master Artboards | 85+ Elements | SVG, EPS & 3000px PNG
 ================================================================================
 
 Thanks for picking up this kit! Everything is organized by format and category
