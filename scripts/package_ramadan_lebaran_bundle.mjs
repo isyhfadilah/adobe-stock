@@ -701,6 +701,112 @@ async function renderSlides(browser) {
   await page.close();
 }
 
+async function renderThumbnail(browser) {
+  const page = await browser.newPage();
+  await page.setViewport({ width: 600, height: 600, deviceScaleFactor: 2 });
+
+  const byBase = Object.fromEntries(ASSETS.map((a) => [a.base, a]));
+  const slot = (base) => `<div class="vec-slot" data-crop="tight">${svgRaw(byBase[base])}</div>`;
+
+  const thumbHtml = `<!DOCTYPE html><html><head><style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 600px; height: 600px; overflow: hidden;
+      background: #EDE6D8; color: #132821;
+      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+    .grain-svg {
+      position: fixed; inset: 0; width: 600px; height: 600px;
+      pointer-events: none; z-index: 999; mix-blend-mode: multiply;
+    }
+    .serif { font-family: 'Bodoni MT', 'Baskerville Old Face', 'Garamond', Georgia, serif; font-weight: 400; }
+    .cond { font-family: 'Bahnschrift Condensed', 'Bahnschrift', sans-serif; text-transform: uppercase; letter-spacing: 0.18em; }
+    .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    .sh-deep { filter: drop-shadow(0 16px 24px rgba(10, 22, 18, 0.34)); }
+    .sh-soft { filter: drop-shadow(0 12px 18px rgba(18, 36, 29, 0.18)); }
+
+    /* Deep emerald arch rising from bottom */
+    .arch {
+      position: absolute; left: 32px; right: 32px; bottom: -20px; height: 395px;
+      background: #132821; border-radius: 270px 270px 0 0; z-index: 1;
+    }
+    /* Subtle zellige accent bar on top edge */
+    .top-meta {
+      position: absolute; top: 24px; left: 36px; right: 36px; z-index: 20;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 10px; color: #6B6356;
+    }
+    .title-wrap {
+      position: absolute; top: 52px; left: 0; right: 0; text-align: center; z-index: 15;
+    }
+    .t1 { font-size: 62px; line-height: 0.9; letter-spacing: -0.025em; color: #132821; }
+    .t2 { font-size: 56px; line-height: 0.94; letter-spacing: -0.02em; color: #B45332; font-style: italic; }
+
+    /* Focal overlapping collage */
+    .el-mosque {
+      position: absolute; left: 72px; top: 215px; width: 355px; height: 235px; z-index: 8;
+    }
+    .el-lantern {
+      position: absolute; right: 42px; top: 132px; width: 148px; height: 255px;
+      z-index: 16; transform: rotate(3.5deg);
+    }
+    .el-hamper {
+      position: absolute; left: 48px; bottom: 48px; width: 205px; height: 185px;
+      z-index: 17; transform: rotate(-5deg);
+    }
+    .el-opor {
+      position: absolute; right: 44px; bottom: 50px; width: 225px; height: 170px;
+      z-index: 18; transform: rotate(3.5deg);
+    }
+    .el-ketupat {
+      position: absolute; left: 42px; top: 158px; width: 104px; height: 130px;
+      z-index: 14; transform: rotate(-12deg);
+    }
+    .bottom-bar {
+      position: absolute; left: 0; right: 0; bottom: 16px; z-index: 25;
+      text-align: center; font-size: 10.5px; letter-spacing: 0.22em;
+      color: rgba(242, 235, 224, 0.85);
+    }
+  </style></head><body>
+    <div class="arch"></div>
+
+    <div class="top-meta cond">
+      <span>Editable Vector Kit</span>
+      <span>30 Artboards · 85+ Elements</span>
+    </div>
+
+    <div class="title-wrap">
+      <div class="t1 serif">Ramadan,</div>
+      <div class="t2 serif">Eid &amp; Lebaran</div>
+    </div>
+
+    <div class="el-mosque sh-deep">${slot('S22_grand_islamic_mosque_architectural_hero_vector')}</div>
+    <div class="el-ketupat sh-soft">${slot('S23_woven_ketupat_festive_ribbon_hero_vector')}</div>
+    <div class="el-lantern sh-deep">${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}</div>
+    <div class="el-hamper sh-deep">${slot('S42_luxury_eid_gift_hamper_box_hero_vector')}</div>
+    <div class="el-opor sh-deep">${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}</div>
+
+    <div class="bottom-bar cond">SVG · EPS · 3000PX TRANSPARENT PNG</div>
+
+    <svg class="grain-svg" xmlns="http://www.w3.org/2000/svg" width="600" height="600">
+      <filter id="paperGrain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="4" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="600" height="600" filter="url(#paperGrain)" opacity="0.065"/>
+    </svg>
+    ${TIGHT_CROP_SCRIPT}
+  </body></html>`;
+
+  await page.setContent(thumbHtml, { waitUntil: 'load' });
+  await page.screenshot({ path: path.join(LISTING_DIR, '00_thumbnail_square_1200x1200.png') });
+  console.log('Rendered 1:1 thumbnail: 00_thumbnail_square_1200x1200.png');
+  await page.close();
+}
+
 function writeDocs() {
   const readme = `RAMADAN, EID & LEBARAN VECTOR KIT (v1.0)
 30 Master Artboards | 85+ Elements | SVG, EPS & 3000px PNG
@@ -829,6 +935,7 @@ function createZip() {
 
 async function main() {
   const slidesOnly = process.argv.includes('--slides-only');
+  const thumbOnly = process.argv.includes('--thumb-only');
   ensureDirs();
   const browser = await puppeteer.launch({
     executablePath: CHROME_PATH,
@@ -836,17 +943,19 @@ async function main() {
     args: ['--no-sandbox', '--disable-setuid-sandbox'],
   });
   try {
-    if (!slidesOnly) {
-      await renderPngs(browser);
+    if (thumbOnly) {
+      await renderThumbnail(browser);
+    } else {
+      if (!slidesOnly) {
+        await renderPngs(browser);
+      }
+      await renderSlides(browser);
+      await renderThumbnail(browser);
     }
-    await renderSlides(browser);
   } finally {
     await browser.close();
   }
-  if (!slidesOnly) {
-    writeDocs();
-    createZip();
-  } else {
+  if (!thumbOnly) {
     writeDocs();
     createZip();
   }
