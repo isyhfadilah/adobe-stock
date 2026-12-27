@@ -202,9 +202,10 @@ async function renderSlides(browser) {
   // SLIDE 1: Editorial Studio Cover (Swiss Asymmetric Grid — Clean & Luxury)
   // =========================================================================
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .page { display: grid; grid-template-columns: 510px 1fr; width: 1280px; height: 720px; }
+    .page { display: grid; grid-template-columns: 510px 770px; width: 1280px; height: 720px; overflow: hidden; }
     .left {
-      padding: 46px 48px 42px 54px;
+      height: 720px; overflow: hidden;
+      padding: 44px 48px 40px 54px;
       display: flex; flex-direction: column; justify-content: space-between;
       border-right: 1px solid #DDD5C7;
       background: #F5F1E9;
@@ -235,42 +236,43 @@ async function renderSlides(browser) {
     .spec-lbl { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #787166; }
 
     .right {
+      height: 720px; overflow: hidden;
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      grid-template-rows: 1.08fr 0.92fr;
+      grid-template-columns: 385px 385px;
+      grid-template-rows: 396px 324px;
       background: #EFE9DD;
     }
     .cell {
       position: relative; padding: 28px;
       display: flex; align-items: center; justify-content: center;
-      overflow: hidden;
+      overflow: hidden; min-height: 0; min-width: 0;
     }
     .c1 {
       grid-column: 1 / 3; grid-row: 1 / 2;
       background: #132822;
-      padding: 30px 56px 26px;
+      padding: 34px 52px 42px;
       border-bottom: 1px solid #DDD5C7;
     }
     .c2 {
       grid-column: 1 / 2; grid-row: 2 / 3;
       background: #F9F6F0;
       border-right: 1px solid #DDD5C7;
-      padding: 24px 36px;
+      padding: 26px 46px 40px;
     }
     .c3 {
       grid-column: 2 / 3; grid-row: 2 / 3;
       background: #EFE9DD;
-      padding: 24px 32px;
+      padding: 26px 44px 40px;
     }
     .cell-tag {
-      position: absolute; bottom: 12px; left: 18px;
+      position: absolute; bottom: 13px; left: 20px;
       font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase;
       color: #7D766A;
     }
     .c1 .cell-tag { color: rgba(245,241,233,0.55); }
     .c1-inner {
-      width: 100%; height: 100%;
-      display: grid; grid-template-columns: 1.45fr 0.55fr; gap: 20px; align-items: center;
+      width: 100%; height: 100%; min-height: 0;
+      display: grid; grid-template-columns: 1.45fr 0.55fr; gap: 24px; align-items: center;
     }
   </style></head><body>
     <div class="page">
