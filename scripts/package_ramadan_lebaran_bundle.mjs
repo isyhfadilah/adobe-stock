@@ -178,416 +178,523 @@ async function renderSlides(browser) {
     return `<div class="vec-slot ${extraClass}" data-crop="${mode}">${svgRaw(byBase[base])}</div>`;
   };
 
+  const PAPER_GRAIN_OVERLAY = `
+    <svg class="grain-svg" xmlns="http://www.w3.org/2000/svg" width="1280" height="720">
+      <filter id="paperGrain">
+        <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="4" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+      </filter>
+      <rect width="1280" height="720" filter="url(#paperGrain)" opacity="0.065"/>
+    </svg>
+  `;
+
   const baseCss = `
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       width: 1280px; height: 720px; overflow: hidden;
-      background: #F5F1E9;
-      color: #161917;
+      background: #EDE6D8;
+      color: #14251F;
       font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
       -webkit-font-smoothing: antialiased;
+      position: relative;
     }
-    .serif { font-family: 'Baskerville Old Face', 'Bodoni MT', 'Garamond', Georgia, serif; font-weight: 400; }
-    .sans-caps {
-      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
-      font-size: 11px; font-weight: 400;
-      letter-spacing: 0.2em; text-transform: uppercase;
-      color: #6B655B;
+    .grain-svg {
+      position: fixed; inset: 0; width: 1280px; height: 720px;
+      pointer-events: none; z-index: 999; mix-blend-mode: multiply;
     }
-    .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .vec-slot svg { width: 100%; height: 100%; display: block; }
+    .serif { font-family: 'Bodoni MT', 'Baskerville Old Face', 'Garamond', Georgia, serif; font-weight: 400; }
+    .serif-bold { font-family: 'Bodoni MT Black', 'Bodoni MT', 'Baskerville Old Face', Georgia, serif; font-weight: 700; }
+    .cond { font-family: 'Bahnschrift Condensed', 'Bahnschrift', sans-serif; text-transform: uppercase; letter-spacing: 0.16em; }
+    .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
+    .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
+    .shadow-soft { filter: drop-shadow(0 18px 26px rgba(18, 36, 29, 0.16)); }
+    .shadow-deep { filter: drop-shadow(0 24px 36px rgba(10, 22, 18, 0.32)); }
   `;
 
   // =========================================================================
-  // SLIDE 1: Editorial Studio Cover (Swiss Asymmetric Grid — Clean & Luxury)
+  // SLIDE 1: Editorial Poster / Bold Collage Cover
   // =========================================================================
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .page { display: grid; grid-template-columns: 510px 770px; width: 1280px; height: 720px; overflow: hidden; }
-    .left {
-      height: 720px; overflow: hidden;
-      padding: 44px 48px 40px 54px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      border-right: 1px solid #DDD5C7;
-      background: #F5F1E9;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EDE6D8; }
+    /* Organic arch backdrop bleeding off right edge */
+    .arch-bg {
+      position: absolute; right: -40px; top: 44px;
+      width: 635px; height: 740px;
+      background: #132821;
+      border-radius: 320px 320px 0 0;
+      z-index: 1;
     }
-    .top-meta {
+    /* Subtle zellige pattern strip tucked behind bottom-left */
+    .pattern-strip {
+      position: absolute; left: 0; bottom: 0; width: 64px; height: 720px;
+      opacity: 0.18; z-index: 1; overflow: hidden;
+    }
+    .top-bar {
+      position: absolute; top: 34px; left: 96px; right: 48px;
       display: flex; justify-content: space-between; align-items: center;
-      padding-bottom: 16px; border-bottom: 1px solid #DDD5C7;
+      z-index: 20;
     }
-    .hero-copy { margin: auto 0; padding: 12px 0; }
-    .kicker {
-      font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase;
-      color: #8C6D32; margin-bottom: 18px; font-weight: 600;
-    }
-    h1 {
-      font-size: 62px; line-height: 0.98; letter-spacing: -0.02em;
-      color: #142620; margin-bottom: 22px;
-    }
-    h1 em { font-style: italic; color: #8C6D32; }
-    .lead {
-      font-size: 15px; line-height: 1.65; color: #524E46;
-      max-width: 390px; font-weight: 300;
-    }
-    .specs {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      border-top: 1px solid #DDD5C7; padding-top: 18px; gap: 14px;
-    }
-    .spec-val { font-size: 22px; color: #142620; margin-bottom: 3px; }
-    .spec-lbl { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #787166; }
+    .top-bar span { font-size: 11px; letter-spacing: 0.22em; color: #5C5549; }
+    .top-bar .on-dark { color: rgba(237, 230, 216, 0.72); }
 
-    .right {
-      height: 720px; overflow: hidden;
-      display: grid;
-      grid-template-columns: 385px 385px;
-      grid-template-rows: 396px 324px;
-      background: #EFE9DD;
+    /* Giant expressive editorial typography */
+    .title-block {
+      position: absolute; top: 96px; left: 92px; z-index: 10;
     }
-    .cell {
-      position: relative; padding: 28px;
-      display: flex; align-items: center; justify-content: center;
-      overflow: hidden; min-height: 0; min-width: 0;
+    .t-line1 {
+      font-size: 116px; line-height: 0.86; letter-spacing: -0.03em;
+      color: #132821;
     }
-    .c1 {
-      grid-column: 1 / 3; grid-row: 1 / 2;
-      background: #132822;
-      padding: 34px 52px 42px;
-      border-bottom: 1px solid #DDD5C7;
+    .t-line2 {
+      font-size: 110px; line-height: 0.88; letter-spacing: -0.025em;
+      color: #B45332; font-style: italic;
+      margin-left: 18px;
     }
-    .c2 {
-      grid-column: 1 / 2; grid-row: 2 / 3;
-      background: #F9F6F0;
-      border-right: 1px solid #DDD5C7;
-      padding: 26px 46px 40px;
+    .t-line3 {
+      font-size: 108px; line-height: 0.88; letter-spacing: -0.03em;
+      color: #132821; margin-top: 2px;
     }
-    .c3 {
-      grid-column: 2 / 3; grid-row: 2 / 3;
-      background: #EFE9DD;
-      padding: 26px 44px 40px;
+    .sub-copy {
+      position: absolute; left: 96px; top: 438px; width: 410px; z-index: 10;
+      font-size: 15px; line-height: 1.6; color: #4A443B; font-weight: 300;
     }
-    .cell-tag {
-      position: absolute; bottom: 13px; left: 20px;
-      font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase;
-      color: #7D766A;
+
+    /* Editorial print colophon (no boxes, no pills) */
+    .colophon {
+      position: absolute; left: 96px; bottom: 42px; z-index: 10;
+      display: flex; align-items: baseline; gap: 36px;
     }
-    .c1 .cell-tag { color: rgba(245,241,233,0.55); }
-    .c1-inner {
-      width: 100%; height: 100%; min-height: 0;
-      display: grid; grid-template-columns: 1.45fr 0.55fr; gap: 24px; align-items: center;
+    .c-num { font-size: 32px; color: #132821; line-height: 1; }
+    .c-lbl { font-size: 10px; letter-spacing: 0.2em; color: #787062; margin-top: 4px; text-transform: uppercase; }
+
+    /* Bold overlapping collage elements */
+    .el-lantern {
+      position: absolute; top: -22px; right: 54px; width: 220px; height: 390px;
+      z-index: 15; transform: rotate(2.5deg);
     }
+    .el-mosque {
+      position: absolute; right: 120px; top: 185px; width: 470px; height: 310px;
+      z-index: 8;
+    }
+    .el-hamper {
+      position: absolute; right: 340px; bottom: -18px; width: 285px; height: 265px;
+      z-index: 16; transform: rotate(-5.5deg);
+    }
+    .el-ketupat {
+      position: absolute; left: 505px; top: 245px; width: 155px; height: 195px;
+      z-index: 14; transform: rotate(11deg);
+    }
+    .el-opor {
+      position: absolute; right: 24px; bottom: 20px; width: 295px; height: 230px;
+      z-index: 17; transform: rotate(4deg);
+    }
+    /* Hand-drawn-style circular stamp */
+    .stamp {
+      position: absolute; left: 455px; bottom: 38px; z-index: 18;
+      width: 96px; height: 96px; border-radius: 50%;
+      border: 1.5px solid #B45332;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      transform: rotate(-12deg);
+      color: #B45332; background: rgba(237, 230, 216, 0.85);
+    }
+    .stamp-big { font-size: 18px; line-height: 1; font-weight: 700; letter-spacing: 0.06em; }
+    .stamp-sm { font-size: 8.5px; letter-spacing: 0.16em; margin-top: 3px; text-transform: uppercase; }
   </style></head><body>
-    <div class="page">
-      <div class="left">
-        <div class="top-meta">
-          <span class="sans-caps">Vol. 01 — Vector Collection</span>
-          <span class="sans-caps">Commercial License</span>
+    <div class="canvas">
+      <div class="pattern-strip">${slot('S45_eid_zellige_moroccan_tile_seamless_pattern_vector')}</div>
+      <div class="arch-bg"></div>
+
+      <div class="top-bar">
+        <span class="cond">Vol. 01 — Editable Vector Kit</span>
+        <span class="cond on-dark">Commercial License Included</span>
+      </div>
+
+      <div class="title-block">
+        <div class="t-line1 serif">Ramadan,</div>
+        <div class="t-line2 serif">Eid &amp;</div>
+        <div class="t-line3 serif">Lebaran</div>
+      </div>
+
+      <p class="sub-copy">
+        30 layered artboards &amp; 90+ scalable illustrations for greeting cards, hamper boxes, festive menus, and seasonal brand campaigns.
+      </p>
+
+      <div class="colophon">
+        <div>
+          <div class="c-num serif">30</div>
+          <div class="c-lbl">Artboards</div>
         </div>
-        <div class="hero-copy">
-          <div class="kicker">Editable Vector Kit</div>
-          <h1 class="serif">Ramadan,<br/>Eid <em>&amp;</em> Lebaran</h1>
-          <p class="lead">Scalable illustrations, ornaments, and seamless patterns built for greeting cards, hamper packaging, menus, and seasonal campaigns.</p>
+        <div>
+          <div class="c-num serif">90+</div>
+          <div class="c-lbl">Elements</div>
         </div>
-        <div class="specs">
-          <div>
-            <div class="spec-val serif">30</div>
-            <div class="spec-lbl">Master Sheets</div>
-          </div>
-          <div>
-            <div class="spec-val serif">90+</div>
-            <div class="spec-lbl">Vector Elements</div>
-          </div>
-          <div>
-            <div class="spec-val serif">SVG·EPS</div>
-            <div class="spec-lbl">+ 3000px PNG</div>
-          </div>
+        <div>
+          <div class="c-num serif">3000px</div>
+          <div class="c-lbl">SVG · EPS · PNG</div>
         </div>
       </div>
 
-      <div class="right">
-        <div class="cell c1">
-          <div class="c1-inner">
-            ${slot('S22_grand_islamic_mosque_architectural_hero_vector')}
-            ${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}
-          </div>
-          <div class="cell-tag">01 / Architectural Heroes &amp; Lanterns</div>
-        </div>
-        <div class="cell c2">
-          ${slot('S42_luxury_eid_gift_hamper_box_hero_vector')}
-          <div class="cell-tag">02 / Luxury Hampers &amp; Gifting</div>
-        </div>
-        <div class="cell c3">
-          ${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}
-          <div class="cell-tag">03 / Authentic Lebaran Feast</div>
-        </div>
+      <div class="stamp">
+        <div class="stamp-big cond">SVG·EPS</div>
+        <div class="stamp-sm cond">+ 300 DPI PNG</div>
       </div>
+
+      <div class="el-mosque shadow-deep">${slot('S22_grand_islamic_mosque_architectural_hero_vector')}</div>
+      <div class="el-lantern shadow-deep">${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}</div>
+      <div class="el-ketupat shadow-soft">${slot('S23_woven_ketupat_festive_ribbon_hero_vector')}</div>
+      <div class="el-hamper shadow-deep">${slot('S42_luxury_eid_gift_hamper_box_hero_vector')}</div>
+      <div class="el-opor shadow-deep">${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}</div>
     </div>
+    ${PAPER_GRAIN_OVERLAY}
     ${TIGHT_CROP_SCRIPT}
   </body></html>`;
 
   await page.setContent(coverHtml, { waitUntil: 'load' });
   await page.screenshot({ path: path.join(LISTING_DIR, '01_cover_hero_1280x720.png') });
-  console.log('Rendered slide 1: 01_cover_hero_1280x720.png');
+  console.log('Rendered slide 1 (Bold Collage Cover): 01_cover_hero_1280x720.png');
 
   // =========================================================================
-  // SLIDE 2: Real-World Design Applications (Greeting Card, Tag, Social Post)
+  // SLIDE 2: Terracotta & Cream Editorial Spread — Culture & Feast Collage
   // =========================================================================
-  const mockupHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .page { padding: 40px 54px 44px; display: flex; flex-direction: column; height: 720px; background: #EFEAE0; }
-    .hdr {
-      display: flex; justify-content: space-between; align-items: baseline;
-      padding-bottom: 16px; border-bottom: 1px solid #D5CDC0; margin-bottom: 30px;
+  const feastHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F2EBE0; }
+    .left-band {
+      position: absolute; left: 0; top: 0; width: 455px; height: 720px;
+      background: #A94B2E; z-index: 1;
     }
-    .hdr h2 { font-size: 32px; color: #142620; letter-spacing: -0.01em; }
-    .hdr h2 em { font-style: italic; color: #8C6D32; }
-    .stage {
-      flex: 1; display: grid; grid-template-columns: 1.05fr 0.72fr 1.05fr;
-      gap: 34px; align-items: center; min-height: 0;
+    .watermark {
+      position: absolute; left: 370px; top: -25px; z-index: 2;
+      font-size: 240px; line-height: 0.85; letter-spacing: -0.04em;
+      color: rgba(19, 40, 33, 0.055); pointer-events: none; white-space: nowrap;
     }
-    .mock-wrap { display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: center; }
-    .mock-lbl { margin-top: 14px; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E675C; }
+    .v-label {
+      position: absolute; right: 26px; top: 40px; bottom: 40px; z-index: 20;
+      writing-mode: vertical-rl; transform: rotate(180deg);
+      display: flex; justify-content: space-between;
+      font-size: 10.5px; letter-spacing: 0.24em; color: #756B5E;
+    }
+    .copy-block {
+      position: absolute; left: 52px; top: 52px; width: 350px; z-index: 15; color: #F5EFE4;
+    }
+    .copy-kicker { font-size: 10.5px; letter-spacing: 0.24em; opacity: 0.78; margin-bottom: 14px; }
+    .copy-title { font-size: 58px; line-height: 0.94; letter-spacing: -0.02em; margin-bottom: 18px; }
+    .copy-title em { font-style: italic; color: #F4D58D; }
+    .copy-p { font-size: 14px; line-height: 1.6; opacity: 0.88; font-weight: 300; }
 
-    /* Mockup 1: 5x7 Editorial Eid Greeting Card */
-    .card-5x7 {
-      width: 318px; height: 446px; background: #FCF9F2;
-      border: 1px solid #DFD7C8;
-      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.12);
-      padding: 26px 26px 30px;
-      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-      position: relative;
+    /* Freeform collage — NO grid boxes! */
+    .el-flatlay {
+      position: absolute; left: -65px; bottom: -55px; width: 410px; height: 410px;
+      z-index: 10; transform: rotate(-8deg);
     }
-    .card-5x7::after {
-      content: ''; position: absolute; inset: 12px;
-      border: 1px solid rgba(140,109,50,0.32); pointer-events: none;
+    .el-bedug {
+      position: absolute; left: 365px; top: 48px; width: 355px; height: 315px;
+      z-index: 12; transform: rotate(-3deg);
     }
-    .card-art { width: 210px; height: 220px; margin-top: 14px; }
-    .card-title { font-size: 30px; color: #142620; letter-spacing: 0.02em; text-align: center; }
-    .card-sub { font-size: 9.5px; letter-spacing: 0.24em; text-transform: uppercase; color: #8C6D32; margin-top: 6px; text-align: center; }
-
-    /* Mockup 2: Boutique Hamper Hang-Tag */
-    .hang-tag {
-      width: 218px; height: 410px; background: #132822;
-      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.22);
-      padding: 22px 22px 28px;
-      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-      position: relative;
+    .el-dallah {
+      position: absolute; right: 110px; top: 36px; width: 285px; height: 305px;
+      z-index: 11; transform: rotate(4deg);
     }
-    .tag-hole {
-      width: 14px; height: 14px; border-radius: 50%;
-      background: #EFEAE0; border: 2px solid #B5924C;
+    .el-mudik {
+      position: absolute; left: 375px; bottom: 38px; width: 390px; height: 265px;
+      z-index: 14; transform: rotate(2.5deg);
     }
-    .tag-art { width: 145px; height: 210px; }
-    .tag-title { font-size: 21px; color: #F5F1E9; text-align: center; line-height: 1.15; }
-    .tag-sub { font-size: 8.5px; letter-spacing: 0.22em; text-transform: uppercase; color: #D4B472; text-align: center; margin-top: 6px; }
-
-    /* Mockup 3: Square Social Media / Menu Post */
-    .ig-post {
-      width: 380px; height: 380px; background: #FAF7F0;
-      border: 1px solid #DFD7C8;
-      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.12);
-      position: relative; overflow: hidden;
-      display: flex; align-items: center; justify-content: center;
+    .el-rendang {
+      position: absolute; right: 75px; bottom: 32px; width: 355px; height: 280px;
+      z-index: 13; transform: rotate(-4deg);
     }
-    .ig-bg { position: absolute; inset: 0; opacity: 0.22; }
-    .ig-inner {
-      position: relative; z-index: 2;
-      width: 312px; height: 312px; background: #FCF9F2;
-      border: 1px solid #C9B58C;
-      padding: 22px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    .el-kawaii {
+      position: absolute; left: 715px; top: 270px; width: 220px; height: 165px;
+      z-index: 16; transform: rotate(-6deg);
     }
-    .ig-art { width: 195px; height: 155px; }
-    .ig-title { font-size: 24px; color: #142620; text-align: center; }
-    .ig-kicker { font-size: 9px; letter-spacing: 0.24em; text-transform: uppercase; color: #8C6D32; }
   </style></head><body>
-    <div class="page">
-      <div class="hdr">
-        <h2 class="serif">Designed for <em>Real-World</em> Applications</h2>
-        <span class="sans-caps">02 / Print, Packaging &amp; Social Media</span>
-      </div>
-      <div class="stage">
-        <div class="mock-wrap">
-          <div class="card-5x7">
-            <div class="sans-caps" style="font-size:9px; color:#8C6D32;">1448 H · Celebration</div>
-            <div class="card-art">${slot('S25_luxury_golden_crescent_moon_arabesque_hero_vector')}</div>
-            <div>
-              <div class="card-title serif">Eid Mubarak</div>
-              <div class="card-sub">Warm Wishes &amp; Peace</div>
-            </div>
-          </div>
-          <div class="mock-lbl">5×7 Greeting Card</div>
-        </div>
+    <div class="canvas">
+      <div class="left-band"></div>
+      <div class="watermark serif">LEBARAN</div>
 
-        <div class="mock-wrap">
-          <div class="hang-tag">
-            <div class="tag-hole"></div>
-            <div class="tag-art">${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}</div>
-            <div>
-              <div class="tag-title serif">Artisanal<br/>Eid Hampers</div>
-              <div class="tag-sub">Hand-Packed with Care</div>
-            </div>
-          </div>
-          <div class="mock-lbl">Hamper Gift Tag</div>
-        </div>
-
-        <div class="mock-wrap">
-          <div class="ig-post">
-            <div class="ig-bg">${slot('S45_eid_zellige_moroccan_tile_seamless_pattern_vector')}</div>
-            <div class="ig-inner">
-              <div class="ig-kicker">Lebaran Special Menu</div>
-              <div class="ig-art">${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}</div>
-              <div class="ig-title serif">Festive Family Feast</div>
-            </div>
-          </div>
-          <div class="mock-lbl">Social Media &amp; Menu Layout</div>
-        </div>
+      <div class="copy-block">
+        <div class="copy-kicker cond">02 / Culture &amp; Festive Heritage</div>
+        <h2 class="copy-title serif">Beyond<br/><em>Generic</em><br/>Clipart.</h2>
+        <p class="copy-p">From Moroccan dallah pots to authentic Southeast Asian traditions—bedug drums, mudik road trips, ketupat, rendang, and festive dining tables.</p>
       </div>
+
+      <div class="v-label cond">
+        <span>Hero Illustrations · Clean Vector Paths</span>
+        <span>Ramadan &amp; Lebaran Kit</span>
+      </div>
+
+      <div class="el-flatlay shadow-deep">${slot('S55_lebaran_dining_table_feast_flatlay_hero_vector')}</div>
+      <div class="el-bedug shadow-soft">${slot('S43_traditional_wooden_bedug_drum_hero_vector')}</div>
+      <div class="el-dallah shadow-soft">${slot('S24_ornate_arabic_dallah_coffee_pot_hero_vector')}</div>
+      <div class="el-mudik shadow-soft">${slot('S46_mudik_lebaran_travel_car_luggage_hero_vector')}</div>
+      <div class="el-rendang shadow-soft">${slot('S52_beef_rendang_banana_leaf_platter_hero_vector')}</div>
+      <div class="el-kawaii shadow-soft">${slot('S48_cute_kawaii_lebaran_mascot_stickers_set_vector')}</div>
     </div>
+    ${PAPER_GRAIN_OVERLAY}
     ${TIGHT_CROP_SCRIPT}
   </body></html>`;
 
-  await page.setContent(mockupHtml, { waitUntil: 'load' });
+  await page.setContent(feastHtml, { waitUntil: 'load' });
   await page.screenshot({ path: path.join(LISTING_DIR, '02_preview_ramadan_heroes_1280x720.png') });
-  console.log('Rendered slide 2 (In-Use Mockups): 02_preview_ramadan_heroes_1280x720.png');
+  console.log('Rendered slide 2 (Culture Collage): 02_preview_ramadan_heroes_1280x720.png');
 
-  // Helper: Clean Museum-Plate Swiss Grid (zero rounded cards, zero drop-shadows)
-  async function renderSpecimenPlate(filename, sectionLabel, titleHtml, items) {
-    const cells = items.map((it, i) => `
-      <div class="cell ${it.dark ? 'dark' : ''}">
-        <div class="art">${slot(it.base)}</div>
-        <div class="meta">
-          <span class="idx">${String(i + 1).padStart(2, '0')}</span>
-          <span class="name">${byBase[it.base].label}</span>
+  // =========================================================================
+  // SLIDE 3: Tactile Print Spread (Overlapping Cards & Tags at Natural Angles)
+  // =========================================================================
+  const printSpreadHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #E7DFD0; }
+    /* Diagonal sunlit shadow cast across studio table */
+    .sun-beam {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: linear-gradient(125deg, rgba(255,252,244,0.45) 0%, rgba(255,252,244,0) 48%, rgba(20,38,32,0.08) 100%);
+    }
+    .top-note {
+      position: absolute; top: 38px; left: 52px; z-index: 20;
+    }
+    .top-note h2 { font-size: 46px; line-height: 0.96; color: #132821; }
+    .top-note h2 em { font-style: italic; color: #A94B2E; }
+    .top-note .k { font-size: 10.5px; letter-spacing: 0.22em; color: #6E665A; margin-bottom: 10px; }
+
+    /* Seamless pattern print swatch peeking under bottom-left */
+    .swatch-sheet {
+      position: absolute; left: 46px; bottom: -40px; width: 340px; height: 340px;
+      transform: rotate(-7deg); z-index: 4;
+      box-shadow: 0 24px 48px rgba(18, 36, 29, 0.18);
+      border: 10px solid #FAF6EE; overflow: hidden;
+    }
+
+    /* 5x7 Eid Greeting Card */
+    .card-eid {
+      position: absolute; left: 325px; top: 155px; width: 340px; height: 475px;
+      background: #FCF9F2; transform: rotate(-3.5deg); z-index: 10;
+      box-shadow: 0 28px 54px rgba(18, 36, 29, 0.22), 0 4px 12px rgba(18,36,29,0.08);
+      padding: 28px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    }
+    .card-eid::after {
+      content: ''; position: absolute; inset: 14px; border: 1px solid rgba(158, 120, 56, 0.35);
+    }
+    .card-art { width: 235px; height: 245px; margin-top: 10px; }
+
+    /* Deep Forest Boutique Hamper Hang-Tag overlapping the card */
+    .hang-tag {
+      position: absolute; left: 625px; top: 82px; width: 242px; height: 465px;
+      background: #122821; transform: rotate(5.5deg); z-index: 14;
+      box-shadow: 0 32px 60px rgba(10, 22, 18, 0.32);
+      padding: 24px 24px 32px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    }
+    .hole {
+      width: 16px; height: 16px; border-radius: 50%;
+      background: #E7DFD0; border: 2px solid #C8A252;
+    }
+    .tag-art { width: 165px; height: 245px; }
+
+    /* Square Menu / Social Card overlapping on right */
+    .menu-card {
+      position: absolute; right: 42px; bottom: 52px; width: 375px; height: 375px;
+      background: #FAF6EE; transform: rotate(-2.5deg); z-index: 12;
+      box-shadow: 0 26px 52px rgba(18, 36, 29, 0.2);
+      overflow: hidden; display: flex; align-items: center; justify-content: center;
+    }
+    .menu-bg { position: absolute; inset: 0; opacity: 0.26; }
+    .menu-inner {
+      position: relative; z-index: 2; width: 306px; height: 306px;
+      background: #FCF9F2; border: 1px solid #CBB78E;
+      padding: 22px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    }
+    .menu-art { width: 205px; height: 160px; }
+
+    .right-caption {
+      position: absolute; right: 52px; top: 44px; width: 310px; text-align: right; z-index: 20;
+    }
+    .right-caption p { font-size: 13.5px; line-height: 1.55; color: #534C42; font-weight: 300; }
+  </style></head><body>
+    <div class="canvas">
+      <div class="sun-beam"></div>
+
+      <div class="top-note">
+        <div class="k cond">03 / Print &amp; Packaging In Use</div>
+        <h2 class="serif">Ready for <em>Real</em><br/>Client Work</h2>
+      </div>
+
+      <div class="right-caption">
+        <p>Drop directly into greeting cards, hamper hang-tags, wrapping paper, and social menus—every path scales cleanly for print.</p>
+      </div>
+
+      <div class="swatch-sheet">${slot('S12_islamic_seamless_geometric_star_pattern_vector')}</div>
+
+      <div class="card-eid">
+        <div class="cond" style="font-size:9px; color:#8C6D32;">1448 H · Season of Peace</div>
+        <div class="card-art">${slot('S25_luxury_golden_crescent_moon_arabesque_hero_vector')}</div>
+        <div style="text-align:center;">
+          <div class="serif" style="font-size:34px; color:#132821;">Eid Mubarak</div>
+          <div class="cond" style="font-size:9px; color:#8C6D32; margin-top:4px;">Wishing You Joy &amp; Warmth</div>
         </div>
       </div>
-    `).join('');
 
-    const html = `<!DOCTYPE html><html><head><style>${baseCss}
-      .page { padding: 38px 54px 40px; height: 720px; display: flex; flex-direction: column; background: #F5F1E9; }
-      .hdr {
-        display: flex; justify-content: space-between; align-items: baseline;
-        padding-bottom: 14px; border-bottom: 1px solid #142620; margin-bottom: 0;
-      }
-      .hdr h2 { font-size: 32px; color: #142620; }
-      .hdr h2 em { font-style: italic; color: #8C6D32; }
-      .grid {
-        flex: 1; min-height: 0;
-        display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
-        grid-template-rows: repeat(2, minmax(0, 1fr));
-        border-left: 1px solid #DDD5C7;
-        border-bottom: 1px solid #DDD5C7;
-      }
-      .cell {
-        border-right: 1px solid #DDD5C7;
-        border-top: 1px solid #DDD5C7;
-        padding: 20px 26px 14px;
-        display: flex; flex-direction: column; justify-content: space-between;
-        min-height: 0; min-width: 0;
-        background: #F9F6F0;
-      }
-      .cell.dark { background: #132822; }
-      .art { flex: 1; min-height: 0; width: 100%; padding: 6px 8px 10px; }
-      .meta {
-        display: flex; justify-content: space-between; align-items: center;
-        padding-top: 8px; border-top: 1px solid rgba(120,113,102,0.2);
-      }
-      .idx { font-size: 10px; letter-spacing: 0.16em; color: #8C6D32; font-weight: 600; }
-      .name { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #3D3B36; }
-      .cell.dark .name { color: #E8E2D5; }
-      .cell.dark .meta { border-top-color: rgba(245,241,233,0.16); }
-    </style></head><body>
-      <div class="page">
-        <div class="hdr">
-          <h2 class="serif">${titleHtml}</h2>
-          <span class="sans-caps">${sectionLabel}</span>
+      <div class="hang-tag">
+        <div class="hole"></div>
+        <div class="tag-art">${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}</div>
+        <div style="text-align:center;">
+          <div class="serif" style="font-size:24px; color:#F5EFE4; line-height:1.1;">Artisanal<br/>Eid Hampers</div>
+          <div class="cond" style="font-size:8.5px; color:#D6B46C; margin-top:6px;">Hand-Packed With Care</div>
         </div>
-        <div class="grid">${cells}</div>
       </div>
-      ${TIGHT_CROP_SCRIPT}
-    </body></html>`;
 
-    await page.setContent(html, { waitUntil: 'load' });
-    await page.screenshot({ path: path.join(LISTING_DIR, filename) });
-    console.log(`Rendered specimen plate: ${filename}`);
-  }
+      <div class="menu-card">
+        <div class="menu-bg">${slot('S45_eid_zellige_moroccan_tile_seamless_pattern_vector')}</div>
+        <div class="menu-inner">
+          <div class="cond" style="font-size:9px; color:#A94B2E;">Lebaran Table</div>
+          <div class="menu-art">${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}</div>
+          <div class="serif" style="font-size:25px; color:#132821;">Festive Family Feast</div>
+        </div>
+      </div>
+    </div>
+    ${PAPER_GRAIN_OVERLAY}
+    ${TIGHT_CROP_SCRIPT}
+  </body></html>`;
 
-  // SLIDE 3: Hero & Cultural Illustrations Plate
-  await renderSpecimenPlate(
-    '03_preview_element_sets_1280x720.png',
-    '03 / Hero Illustrations · SVG + EPS + PNG',
-    'Iconic Ramadan <em>&amp;</em> Lebaran Heroes',
-    [
-      { base: 'S24_ornate_arabic_dallah_coffee_pot_hero_vector' },
-      { base: 'S23_woven_ketupat_festive_ribbon_hero_vector' },
-      { base: 'S43_traditional_wooden_bedug_drum_hero_vector' },
-      { base: 'S46_mudik_lebaran_travel_car_luggage_hero_vector' },
-      { base: 'S52_beef_rendang_banana_leaf_platter_hero_vector' },
-      { base: 'S49_islamic_mashrabiya_window_arch_copy_space_hero_vector' },
-    ]
-  );
+  await page.setContent(printSpreadHtml, { waitUntil: 'load' });
+  await page.screenshot({ path: path.join(LISTING_DIR, '03_preview_element_sets_1280x720.png') });
+  console.log('Rendered slide 3 (Tactile Print Spread): 03_preview_element_sets_1280x720.png');
 
-  // SLIDE 4: Multi-Element Clipart & Seamless Patterns Plate
-  await renderSpecimenPlate(
-    '04_preview_lebaran_feast_culture_1280x720.png',
-    '04 / Multi-Element Sets & Seamless Patterns',
-    '70+ Mix-and-Match <em>Ornaments</em> &amp; Tiles',
-    [
-      { base: 'S16_ramadan_fanoos_lanterns_isolated_set_vector' },
-      { base: 'S18_islamic_mosque_domes_arches_isolated_set_vector' },
-      { base: 'S47_eid_ornamental_corner_dividers_ribbons_set_vector' },
-      { base: 'S48_cute_kawaii_lebaran_mascot_stickers_set_vector' },
-      { base: 'S12_islamic_seamless_geometric_star_pattern_vector' },
-      { base: 'S45_eid_zellige_moroccan_tile_seamless_pattern_vector' },
-    ]
-  );
+  // =========================================================================
+  // SLIDE 4: Deep Forest Poster — Freeform Ornaments, Frames & Sets Collage
+  // =========================================================================
+  const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #12261F; color: #F2EBE0; }
+    .big-num {
+      position: absolute; left: 48px; top: 24px; z-index: 3;
+      font-size: 190px; line-height: 0.85; letter-spacing: -0.04em;
+      color: rgba(242, 235, 224, 0.09);
+    }
+    .hdr-block {
+      position: absolute; left: 56px; top: 56px; z-index: 15; width: 420px;
+    }
+    .hdr-k { font-size: 10.5px; letter-spacing: 0.24em; color: #D8B66E; margin-bottom: 12px; }
+    .hdr-t { font-size: 56px; line-height: 0.94; color: #F6F0E4; margin-bottom: 14px; }
+    .hdr-t em { font-style: italic; color: #E2C078; }
+    .hdr-p { font-size: 14px; line-height: 1.6; color: rgba(242, 235, 224, 0.78); font-weight: 300; }
 
-  // SLIDE 5: Complete 30-Artboard Architectural Index Sheet
+    /* Floating warm parchment specimen cards (asymmetric, rotated, organic) */
+    .paper-a {
+      position: absolute; left: 56px; bottom: 42px; width: 385px; height: 270px;
+      background: #F6F0E4; padding: 20px; transform: rotate(-2.5deg); z-index: 10;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.38);
+    }
+    .paper-b {
+      position: absolute; left: 465px; top: 44px; width: 390px; height: 280px;
+      background: #F6F0E4; padding: 20px; transform: rotate(2deg); z-index: 11;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.38);
+    }
+    .paper-c {
+      position: absolute; right: 44px; top: 68px; width: 355px; height: 255px;
+      background: #EFE7D6; padding: 18px; transform: rotate(-3deg); z-index: 9;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.38);
+    }
+    .paper-d {
+      position: absolute; left: 472px; bottom: 38px; width: 385px; height: 275px;
+      background: #EFE7D6; padding: 18px; transform: rotate(-1.5deg); z-index: 12;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.38);
+    }
+    .paper-e {
+      position: absolute; right: 42px; bottom: 42px; width: 355px; height: 265px;
+      background: #F6F0E4; padding: 18px; transform: rotate(2.8deg); z-index: 13;
+      box-shadow: 0 24px 48px rgba(0,0,0,0.38);
+    }
+    .mini-cap {
+      position: absolute; bottom: 8px; right: 12px;
+      font-size: 9px; letter-spacing: 0.16em; color: #7C7365;
+    }
+  </style></head><body>
+    <div class="canvas">
+      <div class="big-num serif">90+</div>
+
+      <div class="hdr-block">
+        <div class="hdr-k cond">04 / Modular Clipart Sets</div>
+        <h2 class="hdr-t serif">Mix, Match <em>&amp;</em><br/>Build Fast</h2>
+        <p class="hdr-p">12 multi-element sheets packed with lanterns, domes, crescents, dividers, ribbons, badges, cookies, drinks, and kawaii stickers.</p>
+      </div>
+
+      <div class="paper-a">
+        ${slot('S47_eid_ornamental_corner_dividers_ribbons_set_vector')}
+        <div class="mini-cap cond">Corners &amp; Dividers</div>
+      </div>
+      <div class="paper-b">
+        ${slot('S16_ramadan_fanoos_lanterns_isolated_set_vector')}
+        <div class="mini-cap cond">6 Fanoos Lanterns</div>
+      </div>
+      <div class="paper-c">
+        ${slot('S18_islamic_mosque_domes_arches_isolated_set_vector')}
+        <div class="mini-cap cond">Domes &amp; Arches</div>
+      </div>
+      <div class="paper-d">
+        ${slot('S19_ramadan_crescent_moons_stars_ornaments_set_vector')}
+        <div class="mini-cap cond">Crescents &amp; Stars</div>
+      </div>
+      <div class="paper-e">
+        ${slot('S20_islamic_ornamental_frames_badges_isolated_set_vector')}
+        <div class="mini-cap cond">Frames &amp; Badges</div>
+      </div>
+    </div>
+    ${PAPER_GRAIN_OVERLAY}
+    ${TIGHT_CROP_SCRIPT}
+  </body></html>`;
+
+  await page.setContent(setsPosterHtml, { waitUntil: 'load' });
+  await page.screenshot({ path: path.join(LISTING_DIR, '04_preview_lebaran_feast_culture_1280x720.png') });
+  console.log('Rendered slide 4 (Freeform Sets Poster): 04_preview_lebaran_feast_culture_1280x720.png');
+
+  // =========================================================================
+  // SLIDE 5: Borderless Print Archive Index Sheet (All 30 Artboards, No Boxes)
+  // =========================================================================
   const allThumbs = ASSETS.map((a, idx) => `
-    <div class="cell">
-      <div class="num">${String(idx + 1).padStart(2, '0')}</div>
+    <div class="item">
       <div class="art">${slot(a.base)}</div>
+      <div class="num cond">${String(idx + 1).padStart(2, '0')}</div>
     </div>
   `).join('');
 
   const catalogHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .page { padding: 30px 44px 34px; height: 720px; display: flex; flex-direction: column; background: #F5F1E9; }
-    .hdr {
-      display: flex; justify-content: space-between; align-items: baseline;
-      padding-bottom: 12px; border-bottom: 1px solid #142620; margin-bottom: 14px;
+    .canvas {
+      width: 1280px; height: 720px; padding: 34px 48px 30px;
+      display: flex; flex-direction: column; background: #EDE6D8;
     }
-    .hdr h2 { font-size: 27px; color: #142620; }
-    .hdr h2 em { font-style: italic; color: #8C6D32; }
     .grid {
       flex: 1; min-height: 0;
-      display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
       grid-template-rows: repeat(5, minmax(0, 1fr));
-      border-top: 1px solid #DDD5C7; border-left: 1px solid #DDD5C7;
+      column-gap: 22px; row-gap: 14px;
     }
-    .cell {
-      border-right: 1px solid #DDD5C7; border-bottom: 1px solid #DDD5C7;
-      background: #FAF7F1;
-      padding: 14px 12px 10px;
-      position: relative;
-      display: flex; align-items: center; justify-content: center;
-      min-height: 0; min-width: 0; overflow: hidden;
+    .item {
+      position: relative; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      min-height: 0; min-width: 0;
     }
-    .art { width: 100%; height: 100%; min-height: 0; min-width: 0; }
-    .num {
-      position: absolute; top: 5px; left: 7px; z-index: 3;
-      font-size: 9px; letter-spacing: 0.1em; color: #8C6D32; font-weight: 600;
-      background: rgba(250,247,241,0.85); padding: 0 3px;
+    .art { flex: 1; width: 100%; min-height: 0; padding: 2px 4px; }
+    .num { font-size: 9px; color: #8C6D32; margin-top: 3px; letter-spacing: 0.14em; }
+    .ftr {
+      margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(20, 38, 32, 0.22);
+      display: flex; justify-content: space-between; align-items: baseline;
     }
+    .ftr-title { font-size: 26px; color: #132821; }
+    .ftr-title em { font-style: italic; color: #A94B2E; }
+    .ftr-meta { font-size: 10.5px; letter-spacing: 0.2em; color: #6B6458; }
   </style></head><body>
-    <div class="page">
-      <div class="hdr">
-        <h2 class="serif">Complete <em>30-Artboard</em> Index Sheet</h2>
-        <span class="sans-caps">05 / 30 SVG · 30 EPS · 30 Transparent PNG (90 Files)</span>
-      </div>
+    <div class="canvas">
       <div class="grid">${allThumbs}</div>
+      <div class="ftr">
+        <div class="ftr-title serif">Complete Archive — <em>30 Master Artboards</em></div>
+        <div class="ftr-meta cond">05 / 30 SVG · 30 EPS · 30 Transparent PNG (90 Files Total)</div>
+      </div>
     </div>
+    ${PAPER_GRAIN_OVERLAY}
     ${TIGHT_CROP_SCRIPT}
   </body></html>`;
 
   await page.setContent(catalogHtml, { waitUntil: 'load' });
   await page.screenshot({ path: path.join(LISTING_DIR, '05_preview_full_catalog_30_assets_1280x720.png') });
-  console.log('Rendered slide 5: 05_preview_full_catalog_30_assets_1280x720.png');
+  console.log('Rendered slide 5 (Borderless Archive Index): 05_preview_full_catalog_30_assets_1280x720.png');
 
   await page.close();
 }
