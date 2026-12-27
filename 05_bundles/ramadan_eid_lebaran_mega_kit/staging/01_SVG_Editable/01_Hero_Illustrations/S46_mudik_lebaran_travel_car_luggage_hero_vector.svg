@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s46_car" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A948A"/>
+      <stop offset="55%" stop-color="#316E66"/>
+      <stop offset="100%" stop-color="#1E4B45"/>
+    </linearGradient>
+    <linearGradient id="s46_roof" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#E8DEC8"/>
+    </linearGradient>
+    <linearGradient id="s46_window" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2F4F7"/>
+      <stop offset="55%" stop-color="#B0D9E2"/>
+      <stop offset="100%" stop-color="#79B1BE"/>
+    </linearGradient>
+    <linearGradient id="s46_leather" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D98B52"/>
+      <stop offset="100%" stop-color="#9A5324"/>
+    </linearGradient>
+    <linearGradient id="s46_mustard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5CA62"/>
+      <stop offset="100%" stop-color="#CC9628"/>
+    </linearGradient>
+    <linearGradient id="s46_coral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5826B"/>
+      <stop offset="100%" stop-color="#B84B35"/>
+    </linearGradient>
+    <linearGradient id="s46_chrome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D0D8DC"/>
+      <stop offset="100%" stop-color="#8A969C"/>
+    </linearGradient>
+  </defs>
+
+  <g id="hero_mudik_lebaran_car">
+    <!-- Roof Rack & Stacked Mudik Luggage + Eid Hampers -->
+    <g id="roof_luggage_stack">
+      <!-- Back Suitcase (Mustard Vintage Trunk) -->
+      <rect x="920" y="615" width="435" height="195" rx="26" fill="url(#s46_mustard)" stroke="#231F1D" stroke-width="10"/>
+      <rect x="965" y="615" width="42" height="195" fill="#8A481E" stroke="#231F1D" stroke-width="6"/>
+      <rect x="1265" y="615" width="42" height="195" fill="#8A481E" stroke="#231F1D" stroke-width="6"/>
+      <!-- Top Leather Suitcase -->
+      <rect x="1035" y="455" width="355" height="162" rx="24" fill="url(#s46_leather)" stroke="#231F1D" stroke-width="10"/>
+      <path d="M 1165 455 C 1165 405, 1265 405, 1265 455" fill="none" stroke="#231F1D" stroke-width="14" stroke-linecap="round"/>
+      <rect x="1035" y="455" width="46" height="46" rx="8" fill="#F5CA62" stroke="#231F1D" stroke-width="6"/>
+      <rect x="1344" y="455" width="46" height="46" rx="8" fill="#F5CA62" stroke="#231F1D" stroke-width="6"/>
+      <!-- Eid Gift Hamper Box on Right of Rack -->
+      <rect x="1415" y="565" width="325" height="245" rx="20" fill="url(#s46_coral)" stroke="#231F1D" stroke-width="10"/>
+      <rect x="1398" y="525" width="359" height="54" rx="14" fill="#FAF3E8" stroke="#231F1D" stroke-width="9"/>
+      <rect x="1552" y="525" width="52" height="285" fill="#F5CA62" stroke="#231F1D" stroke-width="7"/>
+      <!-- Gift Bow on Top -->
+      <path d="M 1572 522 C 1505 435, 1435 485, 1475 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 1584 522 C 1651 435, 1721 485, 1681 522 Z" fill="#F5CA62" stroke="#231F1D" stroke-width="7" stroke-linejoin="round"/>
+      <!-- Roof Rack Metal Rail & Tie-Down Straps -->
+      <rect x="855" y="795" width="935" height="34" rx="14" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="8"/>
+      <line x1="945" y1="829" x2="945" y2="875" stroke="#231F1D" stroke-width="14"/>
+      <line x1="1325" y1="829" x2="1325" y2="875" stroke="#231F1D" stroke-width="14"/>
+      <line x1="1705" y1="829" x2="1705" y2="875" stroke="#231F1D" stroke-width="14"/>
+      <!-- Diagonal Bungee Cord Securing Luggage -->
+      <path d="M 885 805 Q 1345 455 1765 805" fill="none" stroke="#231F1D" stroke-width="9" stroke-dasharray="22 14" stroke-linecap="round"/>
+    </g>
+
+    <!-- Retro Station Wagon Upper Cabin -->
+    <g id="car_cabin">
+      <path d="M 735 1205 L 865 885 C 885 855, 925 845, 975 845 L 1755 845 C 1815 845, 1855 865, 1895 925 L 2045 1205 Z" fill="url(#s46_roof)" stroke="#231F1D" stroke-width="11" stroke-linejoin="round"/>
+      <!-- 3 Side Windows -->
+      <path d="M 825 1175 L 915 925 C 925 905, 945 895, 975 895 L 1185 895 L 1185 1175 Z" fill="url(#s46_window)" stroke="#231F1D" stroke-width="9" stroke-linejoin="round"/>
+      <rect x="1235" y="895" width="325" height="280" rx="14" fill="url(#s46_window)" stroke="#231F1D" stroke-width="9"/>
+      <path d="M 1610 895 L 1755 895 C 1795 895, 1825 910, 1855 955 L 1975 1175 L 1610 1175 Z" fill="url(#s46_window)" stroke="#231F1D" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Diagonal Glass Sheen -->
+      <line x1="1315" y1="925" x2="1265" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+      <line x1="1705" y1="925" x2="1655" y2="1145" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.6"/>
+      <!-- Small Woven Ketupat Dangling Freely from Rear Rack -->
+      <g transform="translate(830, 865) rotate(16)">
+        <line x1="0" y1="-48" x2="0" y2="0" stroke="#231F1D" stroke-width="6"/>
+        <polygon points="0,0 46,46 0,92 -46,46" fill="#7FA665" stroke="#231F1D" stroke-width="6" stroke-linejoin="round"/>
+        <line x1="-23" y1="23" x2="23" y2="69" stroke="#231F1D" stroke-width="4"/>
+        <line x1="23" y1="23" x2="-23" y2="69" stroke="#231F1D" stroke-width="4"/>
+      </g>
+    </g>
+
+    <!-- Main Lower Car Body -->
+    <g id="car_lower_body">
+      <path d="M 605 1255 C 605 1215, 655 1195, 735 1195 L 2245 1195 C 2345 1195, 2415 1255, 2425 1355 L 2435 1515 C 2435 1545, 2405 1565, 2365 1565 L 645 1565 C 605 1565, 585 1535, 585 1495 Z" fill="url(#s46_car)" stroke="#231F1D" stroke-width="11" stroke-linejoin="round"/>
+      <!-- Retro Cream & Chrome Side Trim Stripe -->
+      <rect x="615" y="1315" width="1805" height="44" rx="14" fill="#FAF3E8" stroke="#231F1D" stroke-width="7"/>
+      <!-- Door Seams & Chrome Handles -->
+      <line x1="1210" y1="1195" x2="1210" y2="1555" stroke="#183834" stroke-width="6"/>
+      <line x1="1585" y1="1195" x2="1585" y2="1555" stroke="#183834" stroke-width="6"/>
+      <rect x="1255" y="1255" width="76" height="22" rx="10" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="5"/>
+      <rect x="1635" y="1255" width="76" height="22" rx="10" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="5"/>
+      <!-- Headlight & Taillight -->
+      <rect x="2355" y="1275" width="78" height="72" rx="22" fill="#FFF2B8" stroke="#231F1D" stroke-width="8"/>
+      <rect x="578" y="1275" width="52" height="78" rx="14" fill="#E05A47" stroke="#231F1D" stroke-width="8"/>
+      <!-- Front & Rear Chrome Bumpers -->
+      <rect x="545" y="1475" width="135" height="54" rx="22" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="8"/>
+      <rect x="2345" y="1475" width="135" height="54" rx="22" fill="url(#s46_chrome)" stroke="#231F1D" stroke-width="8"/>
+      <!-- Wheel Wells -->
+      <path d="M 855 1565 A 172 172 0 0 1 1199 1565 Z" fill="#182B28" stroke="#231F1D" stroke-width="9"/>
+      <path d="M 1835 1565 A 172 172 0 0 1 2179 1565 Z" fill="#182B28" stroke="#231F1D" stroke-width="9"/>
+    </g>
+
+    <!-- Front & Rear Whitewall Wheels -->
+    <g id="car_wheels">
+      <g transform="translate(1027,1555)">
+      <circle cx="0" cy="0" r="145" fill="#2A2D30" stroke="#181A1C" stroke-width="10"/>
+      <circle cx="0" cy="0" r="102" fill="#FAF5EB" stroke="#181A1C" stroke-width="7"/>
+      <circle cx="0" cy="0" r="76" fill="url(#s46_chrome)" stroke="#181A1C" stroke-width="7"/>
+      <circle cx="0" cy="0" r="32" fill="#316E66" stroke="#181A1C" stroke-width="6"/>
+      <circle cx="0" cy="0" r="10" fill="#FAF5EB"/>
+    </g>
+      <g transform="translate(2007,1555)">
+      <circle cx="0" cy="0" r="145" fill="#2A2D30" stroke="#181A1C" stroke-width="10"/>
+      <circle cx="0" cy="0" r="102" fill="#FAF5EB" stroke="#181A1C" stroke-width="7"/>
+      <circle cx="0" cy="0" r="76" fill="url(#s46_chrome)" stroke="#181A1C" stroke-width="7"/>
+      <circle cx="0" cy="0" r="32" fill="#316E66" stroke="#181A1C" stroke-width="6"/>
+      <circle cx="0" cy="0" r="10" fill="#FAF5EB"/>
+    </g>
+    </g>
+  </g>
+</svg>

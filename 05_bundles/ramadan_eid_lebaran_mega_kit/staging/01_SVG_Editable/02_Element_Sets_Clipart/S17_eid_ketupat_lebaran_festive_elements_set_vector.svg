@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="k_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e7d47"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </linearGradient>
+    <linearGradient id="k_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="k_gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="k_gold2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+    <linearGradient id="k_wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a16207"/>
+      <stop offset="45%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="k_date" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9a3412"/>
+      <stop offset="100%" stop-color="#431407"/>
+    </linearGradient>
+  </defs>
+
+  <g id="ketupat_green" transform="translate(580,540)">
+    <path d="M -22 -190 L 0 -305 L 22 -190" fill="none" stroke="#14532d" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M -20 185 Q -85 265 -132 315 L -78 326 Q -42 275 0 205 Z" fill="url(#k_light)" stroke="#14532d" stroke-width="6"/>
+    <path d="M 20 185 Q 85 265 132 315 L 78 326 Q 42 275 0 205 Z" fill="url(#k_dark)" stroke="#14532d" stroke-width="6"/>
+    <g transform="rotate(45)">
+      <rect x="-145.0" y="-145.0" width="290.0" height="290.0" rx="22" fill="#14532d"/>
+        <rect x="-135.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_light)" stroke="#14532d" stroke-width="4"/>
+        <rect x="-45.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_dark)" stroke="#14532d" stroke-width="4"/>
+        <rect x="45.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_light)" stroke="#14532d" stroke-width="4"/>
+        <rect x="-135.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_dark)" stroke="#14532d" stroke-width="4"/>
+        <rect x="-45.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_light)" stroke="#14532d" stroke-width="4"/>
+        <rect x="45.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_dark)" stroke="#14532d" stroke-width="4"/>
+        <rect x="-135.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_light)" stroke="#14532d" stroke-width="4"/>
+        <rect x="-45.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_dark)" stroke="#14532d" stroke-width="4"/>
+        <rect x="45.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_light)" stroke="#14532d" stroke-width="4"/>
+
+    </g>
+  </g>
+
+  <g id="ketupat_gold" transform="translate(1500,540)">
+    <path d="M -22 -190 L 0 -305 L 22 -190" fill="none" stroke="#713f12" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M -20 185 Q -85 265 -132 315 L -78 326 Q -42 275 0 205 Z" fill="url(#k_gold1)" stroke="#713f12" stroke-width="6"/>
+    <path d="M 20 185 Q 85 265 132 315 L 78 326 Q 42 275 0 205 Z" fill="url(#k_gold2)" stroke="#713f12" stroke-width="6"/>
+    <g transform="rotate(45)">
+      <rect x="-145.0" y="-145.0" width="290.0" height="290.0" rx="22" fill="#713f12"/>
+        <rect x="-135.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold1)" stroke="#713f12" stroke-width="4"/>
+        <rect x="-45.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold2)" stroke="#713f12" stroke-width="4"/>
+        <rect x="45.0" y="-135.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold1)" stroke="#713f12" stroke-width="4"/>
+        <rect x="-135.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold2)" stroke="#713f12" stroke-width="4"/>
+        <rect x="-45.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold1)" stroke="#713f12" stroke-width="4"/>
+        <rect x="45.0" y="-45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold2)" stroke="#713f12" stroke-width="4"/>
+        <rect x="-135.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold1)" stroke="#713f12" stroke-width="4"/>
+        <rect x="-45.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold2)" stroke="#713f12" stroke-width="4"/>
+        <rect x="45.0" y="45.0" width="85.0" height="85.0" rx="9" fill="url(#k_gold1)" stroke="#713f12" stroke-width="4"/>
+
+    </g>
+  </g>
+
+  <g id="bedug_drum" transform="translate(2420,540)">
+    <!-- X-Frame Wooden Stand -->
+    <line x1="-220" y1="270" x2="120" y2="-120" stroke="#78350f" stroke-width="34" stroke-linecap="round"/>
+    <line x1="220" y1="270" x2="-120" y2="-120" stroke="#78350f" stroke-width="34" stroke-linecap="round"/>
+    <rect x="-250" y="248" width="500" height="32" rx="12" fill="#451a03"/>
+    <!-- Drum Barrel -->
+    <path d="M -205 -150 Q 0 -215 205 -150 L 205 140 Q 0 205 -205 140 Z" fill="url(#k_wood)" stroke="#291002" stroke-width="7"/>
+    <!-- Gold Drum Bands -->
+    <path d="M -115 -172 Q -95 0 -115 164" fill="none" stroke="#eab308" stroke-width="14"/>
+    <path d="M 115 -172 Q 95 0 115 164" fill="none" stroke="#eab308" stroke-width="14"/>
+    <!-- Drumhead Leather Face (Right) -->
+    <ellipse cx="205" cy="-5" rx="68" ry="145" fill="#fef3c7" stroke="#78350f" stroke-width="10"/>
+    <ellipse cx="205" cy="-5" rx="46" ry="110" fill="none" stroke="#d97706" stroke-width="5" stroke-dasharray="10 10"/>
+    <!-- Wooden Drumstick -->
+    <line x1="-185" y1="-265" x2="95" y2="-185" stroke="#b45309" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="98" cy="-184" r="30" fill="#fef3c7" stroke="#78350f" stroke-width="6"/>
+  </g>
+
+  <g id="arabic_dallah_pot" transform="translate(580,1460)">
+    <!-- Curved Handle (Right) -->
+    <path d="M 85 -115 C 245 -135, 265 110, 128 165" fill="none" stroke="#a16207" stroke-width="26" stroke-linecap="round"/>
+    <path d="M 85 -115 C 245 -135, 265 110, 128 165" fill="none" stroke="#fef08a" stroke-width="10" stroke-linecap="round"/>
+    <!-- Long Swept Spout (Left) -->
+    <path d="M -98 65 C -225 45, -265 -140, -295 -195 L -235 -168 C -205 -110, -175 -18, -82 -25 Z" fill="url(#k_gold1)" stroke="#713f12" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Pot Body & Waisted Neck -->
+    <path d="M -85 -145 L 85 -145 Q 68 -45 142 95 Q 175 210 112 272 L -112 272 Q -175 210 -142 95 Q -68 -45 -85 -145 Z" fill="url(#k_gold1)" stroke="#713f12" stroke-width="7"/>
+    <!-- Decorative Waist Belt -->
+    <rect x="-112" y="18" width="224" height="24" rx="10" fill="#b45309" stroke="#713f12" stroke-width="4"/>
+    <!-- Domed Lid & Spire -->
+    <path d="M -94 -145 Q -90 -240 0 -275 Q 90 -240 94 -145 Z" fill="url(#k_gold2)" stroke="#713f12" stroke-width="6"/>
+    <line x1="0" y1="-275" x2="0" y2="-335" stroke="#713f12" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="0" cy="-315" r="16" fill="#fef08a" stroke="#713f12" stroke-width="5"/>
+    <!-- Pedestal Foot -->
+    <rect x="-132" y="272" width="264" height="32" rx="12" fill="url(#k_gold2)" stroke="#713f12" stroke-width="6"/>
+  </g>
+
+  <g id="dates_kurma_bowl" transform="translate(1500,1460)">
+    <!-- Palm Leaf Accent Behind -->
+    <path d="M 45 15 Q 175 -165 260 -195 Q 215 -45 85 45 Z" fill="url(#k_dark)" stroke="#14532d" stroke-width="5"/>
+    <path d="M -45 15 Q -175 -155 -245 -180 Q -205 -35 -85 45 Z" fill="url(#k_light)" stroke="#14532d" stroke-width="5"/>
+    <!-- Mound of Glossy Dates -->
+    <ellipse cx="-115" cy="-15" rx="78" ry="44" transform="rotate(-18 -115 -15)" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <ellipse cx="110" cy="-12" rx="78" ry="44" transform="rotate(20 110 -12)" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <ellipse cx="-55" cy="-78" rx="74" ry="42" transform="rotate(-10 -55 -78)" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <ellipse cx="60" cy="-76" rx="74" ry="42" transform="rotate(14 60 -76)" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <ellipse cx="0" cy="-125" rx="72" ry="40" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <ellipse cx="0" cy="-22" rx="82" ry="46" fill="url(#k_date)" stroke="#290c04" stroke-width="5"/>
+    <!-- Specular highlights on dates -->
+    <ellipse cx="-10" cy="-136" rx="28" ry="8" fill="#fdba74" opacity="0.45"/>
+    <ellipse cx="-8" cy="-35" rx="34" ry="9" fill="#fdba74" opacity="0.45"/>
+    <!-- Ornate Emerald & Gold Ceramic Bowl -->
+    <path d="M -255 15 L 255 15 Q 225 225 0 245 Q -225 225 -255 15 Z" fill="url(#k_dark)" stroke="#064e3b" stroke-width="7"/>
+    <rect x="-268" y="0" width="536" height="34" rx="14" fill="url(#k_gold1)" stroke="#713f12" stroke-width="6"/>
+    <!-- Gold geometric band on bowl -->
+    <path d="M -210 105 Q 0 142 210 105" fill="none" stroke="#fef08a" stroke-width="8" stroke-dasharray="18 14"/>
+    <rect x="-118" y="235" width="236" height="34" rx="12" fill="url(#k_gold2)" stroke="#713f12" stroke-width="6"/>
+  </g>
+
+  <g id="tasbih_prayer_beads" transform="translate(2420,1460)">
+    <ellipse cx="0" cy="-45" rx="195" ry="215" fill="none" stroke="#a16207" stroke-width="8"/>
+    <circle cx="0.0" cy="-260.0" r="28" fill="url(#k_gold1)" stroke="#713f12" stroke-width="5"/>
+    <circle cx="-7.0" cy="-267.0" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="54.9" cy="-251.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="47.9" cy="-258.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="105.4" cy="-225.9" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="98.4" cy="-232.9" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="147.4" cy="-185.8" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="140.4" cy="-192.8" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="177.4" cy="-134.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="170.4" cy="-141.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="193.0" cy="-75.6" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="186.0" cy="-82.6" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="193.0" cy="-14.4" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="186.0" cy="-21.4" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="177.4" cy="44.3" r="28" fill="url(#k_gold1)" stroke="#713f12" stroke-width="5"/>
+    <circle cx="170.4" cy="37.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="147.4" cy="95.8" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="140.4" cy="88.8" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="105.4" cy="135.9" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="98.4" cy="128.9" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="54.9" cy="161.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="47.9" cy="154.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="0.0" cy="170.0" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-7.0" cy="163.0" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-54.9" cy="161.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-61.9" cy="154.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-105.4" cy="135.9" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-112.4" cy="128.9" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-147.4" cy="95.8" r="28" fill="url(#k_gold1)" stroke="#713f12" stroke-width="5"/>
+    <circle cx="-154.4" cy="88.8" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-177.4" cy="44.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-184.4" cy="37.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-193.0" cy="-14.4" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-200.0" cy="-21.4" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-193.0" cy="-75.6" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-200.0" cy="-82.6" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-177.4" cy="-134.3" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-184.4" cy="-141.3" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-147.4" cy="-185.8" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-154.4" cy="-192.8" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-105.4" cy="-225.9" r="24" fill="url(#k_dark)" stroke="#064e3b" stroke-width="5"/>
+    <circle cx="-112.4" cy="-232.9" r="7" fill="#ffffff" opacity="0.45"/>
+    <circle cx="-54.9" cy="-251.3" r="28" fill="url(#k_gold1)" stroke="#713f12" stroke-width="5"/>
+    <circle cx="-61.9" cy="-258.3" r="7" fill="#ffffff" opacity="0.45"/>
+
+    <!-- Imam Bead & Gold Tassel -->
+    <rect x="-22" y="162" width="44" height="68" rx="16" fill="url(#k_gold1)" stroke="#713f12" stroke-width="5"/>
+    <path d="M -18 230 L 18 230 L 42 335 L -42 335 Z" fill="url(#k_gold2)" stroke="#713f12" stroke-width="5"/>
+    <line x1="-16" y1="250" x2="-24" y2="330" stroke="#fef08a" stroke-width="4" opacity="0.7"/>
+    <line x1="0" y1="250" x2="0" y2="330" stroke="#fef08a" stroke-width="4" opacity="0.7"/>
+    <line x1="16" y1="250" x2="24" y2="330" stroke="#fef08a" stroke-width="4" opacity="0.7"/>
+  </g>
+</svg>

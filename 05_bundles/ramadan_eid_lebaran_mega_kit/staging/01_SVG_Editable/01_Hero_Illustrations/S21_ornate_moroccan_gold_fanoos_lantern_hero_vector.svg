@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s21_gold_h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#85580f"/>
+      <stop offset="22%" stop-color="#f5d576"/>
+      <stop offset="44%" stop-color="#fff7cc"/>
+      <stop offset="68%" stop-color="#c99228"/>
+      <stop offset="90%" stop-color="#9a6814"/>
+      <stop offset="100%" stop-color="#613d08"/>
+    </linearGradient>
+    <linearGradient id="s21_gold_d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="42%" stop-color="#d99b26"/>
+      <stop offset="100%" stop-color="#784b0a"/>
+    </linearGradient>
+    <linearGradient id="s21_em" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <radialGradient id="s21_glass_c" cx="50%" cy="58%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#fef08a"/>
+      <stop offset="72%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="s21_glass_side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+
+  <g id="hero_moroccan_fanoos_lantern">
+    <!-- Top Suspension Ring & Finial Spire -->
+    <g id="top_crown_spire">
+      <circle cx="1500" cy="148" r="56" fill="none" stroke="#85580f" stroke-width="20"/>
+      <circle cx="1500" cy="148" r="56" fill="none" stroke="#fef08a" stroke-width="7"/>
+      <rect x="1474" y="198" width="52" height="34" rx="10" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+      <circle cx="1500" cy="256" r="28" fill="url(#s21_em)" stroke="#613d08" stroke-width="5"/>
+      <circle cx="1492" cy="248" r="7" fill="#a7f3d0" opacity="0.7"/>
+      <!-- Pointed Spire Neck -->
+      <path d="M 1500 282 L 1542 355 L 1458 355 Z" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="5" stroke-linejoin="round"/>
+      <rect x="1438" y="352" width="124" height="24" rx="10" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+    </g>
+
+    <!-- Multi-Tiered Scalloped Dome Canopy -->
+    <g id="ornate_dome_canopy">
+      <!-- Main Ribbed Dome -->
+      <path d="M 1185 615 C 1210 465, 1345 385, 1500 374 C 1655 385, 1790 465, 1815 615 Z" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="7"/>
+      <!-- Embossed Structural Ribs on Dome -->
+      <path d="M 1310 615 C 1330 480, 1415 395, 1500 374" fill="none" stroke="#784b0a" stroke-width="6"/>
+      <path d="M 1690 615 C 1670 480, 1585 395, 1500 374" fill="none" stroke="#784b0a" stroke-width="6"/>
+      <line x1="1500" y1="376" x2="1500" y2="615" stroke="#784b0a" stroke-width="5" opacity="0.7"/>
+      <!-- Emerald Jewel Cabochons inlaid on Dome -->
+      <ellipse cx="1500" cy="508" rx="44" ry="56" fill="url(#s21_em)" stroke="#fef08a" stroke-width="6"/>
+      <polygon points="1524.0,508.0 1509.2,511.8 1517.0,525.0 1503.8,517.2 1500.0,532.0 1496.2,517.2 1483.0,525.0 1490.8,511.8 1476.0,508.0 1490.8,504.2 1483.0,491.0 1496.2,498.8 1500.0,484.0 1503.8,498.8 1517.0,491.0 1509.2,504.2" fill="#fef08a"/>
+      <ellipse cx="1312" cy="530" rx="28" ry="38" transform="rotate(-14 1312 530)" fill="url(#s21_em)" stroke="#fef08a" stroke-width="4.5"/>
+      <ellipse cx="1688" cy="530" rx="28" ry="38" transform="rotate(14 1688 530)" fill="url(#s21_em)" stroke="#fef08a" stroke-width="4.5"/>
+
+      <!-- Upper Stepped Brass Cornice -->
+      <rect x="1125" y="615" width="750" height="58" rx="18" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="6"/>
+      <rect x="1155" y="673" width="690" height="32" rx="8" fill="url(#s21_em)" stroke="#022c22" stroke-width="5"/>
+      <!-- Scalloped Hanging Valance Border -->
+      <path d="M 1165 705 Q 1215 745 1265 705 Q 1315 745 1365 705 Q 1415 745 1465 705 Q 1500 745 1535 705 Q 1585 745 1635 705 Q 1685 745 1735 705 Q 1785 745 1835 705" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+    </g>
+
+    <!-- 3-PANEL PERSPECTIVE GLASS CHAMBER -->
+    <g id="glass_chamber">
+      <!-- Left Angled Side Glass Panel -->
+      <polygon points="1182,705 1332,705 1362,1315 1236,1315" fill="url(#s21_glass_side)" stroke="#613d08" stroke-width="8"/>
+      <path d="M 1222 1315 L 1205 910 Q 1205 805 1265 775 Q 1315 805 1318 910 L 1335 1315" fill="none" stroke="#613d08" stroke-width="9"/>
+      <polygon points="1302.0,965.0 1281.9,970.7 1292.0,989.0 1273.7,978.9 1268.0,999.0 1262.3,978.9 1244.0,989.0 1254.1,970.7 1234.0,965.0 1254.1,959.3 1244.0,941.0 1262.3,951.1 1268.0,931.0 1273.7,951.1 1292.0,941.0 1281.9,959.3" fill="url(#s21_em)" stroke="#fef08a" stroke-width="3.5"/>
+
+      <!-- Right Angled Side Glass Panel -->
+      <polygon points="1668,705 1818,705 1764,1315 1638,1315" fill="url(#s21_glass_side)" stroke="#613d08" stroke-width="8"/>
+      <path d="M 1665 1315 L 1682 910 Q 1685 805 1735 775 Q 1795 805 1795 910 L 1778 1315" fill="none" stroke="#613d08" stroke-width="9"/>
+      <polygon points="1766.0,965.0 1745.9,970.7 1756.0,989.0 1737.7,978.9 1732.0,999.0 1726.3,978.9 1708.0,989.0 1718.1,970.7 1698.0,965.0 1718.1,959.3 1708.0,941.0 1726.3,951.1 1732.0,931.0 1737.7,951.1 1756.0,941.0 1745.9,959.3" fill="url(#s21_em)" stroke="#fef08a" stroke-width="3.5"/>
+
+      <!-- Center Main Glass Panel -->
+      <polygon points="1332,705 1668,705 1638,1315 1362,1315" fill="url(#s21_glass_c)" stroke="#613d08" stroke-width="10"/>
+
+      <!-- Glowing Pillar Candle Inside Center Chamber -->
+      <rect x="1445" y="1065" width="110" height="248" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="4"/>
+      <path d="M 1445 1085 Q 1475 1112 1500 1090 Q 1525 1120 1555 1088" fill="none" stroke="#fde68a" stroke-width="6"/>
+      <!-- Multi-Layer Candle Flame -->
+      <path d="M 1500 945 Q 1546 1018 1500 1062 Q 1454 1018 1500 945 Z" fill="#f97316"/>
+      <path d="M 1500 975 Q 1526 1022 1500 1052 Q 1474 1022 1500 975 Z" fill="#fef08a"/>
+      <circle cx="1500" cy="1032" r="10" fill="#ffffff"/>
+
+      <!-- Ornate Moorish Arch Filigree Frame over Center Panel -->
+      <path d="M 1362 1315 L 1362 705 L 1638 705 L 1638 1315 L 1600 1315 L 1600 940 Q 1600 818 1500 765 Q 1400 818 1400 940 L 1400 1315 Z" fill="url(#s21_em)" stroke="#613d08" stroke-width="7"/>
+      <path d="M 1400 1315 L 1400 940 Q 1400 818 1500 765 Q 1600 818 1600 940 L 1600 1315" fill="none" stroke="#fef08a" stroke-width="6"/>
+      <!-- Upper Spandrel Gold Stars -->
+      <polygon points="1432.0,765.0 1417.2,768.8 1425.0,782.0 1411.8,774.2 1408.0,789.0 1404.2,774.2 1391.0,782.0 1398.8,768.8 1384.0,765.0 1398.8,761.2 1391.0,748.0 1404.2,755.8 1408.0,741.0 1411.8,755.8 1425.0,748.0 1417.2,761.2" fill="#fef08a"/>
+      <polygon points="1616.0,765.0 1601.2,768.8 1609.0,782.0 1595.8,774.2 1592.0,789.0 1588.2,774.2 1575.0,782.0 1582.8,768.8 1568.0,765.0 1582.8,761.2 1575.0,748.0 1588.2,755.8 1592.0,741.0 1595.8,755.8 1609.0,748.0 1601.2,761.2" fill="#fef08a"/>
+
+      <!-- Vertical Corner Brass Mullion Pillars -->
+      <polygon points="1316,705 1348,705 1378,1315 1346,1315" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+      <polygon points="1652,705 1684,705 1654,1315 1622,1315" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+    </g>
+
+    <!-- STEPPED HEXAGONAL BASE & SILK TASSEL -->
+    <g id="ornate_base">
+      <rect x="1190" y="1315" width="620" height="62" rx="18" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="6"/>
+      <polygon points="1225,1377 1775,1377 1715,1515 1285,1515" fill="url(#s21_em)" stroke="#022c22" stroke-width="7"/>
+      <!-- Geometric Diamond Vents on Base -->
+      <polygon points="1500,1405 1542,1446 1500,1487 1458,1446" fill="url(#s21_gold_d)" stroke="#fef08a" stroke-width="4"/>
+      <polygon points="1365,1412 1398,1446 1365,1480 1332,1446" fill="url(#s21_gold_d)" stroke="#fef08a" stroke-width="3.5"/>
+      <polygon points="1635,1412 1668,1446 1635,1480 1602,1446" fill="url(#s21_gold_d)" stroke="#fef08a" stroke-width="3.5"/>
+
+      <!-- Lower Molded Pedestal -->
+      <rect x="1255" y="1515" width="490" height="44" rx="14" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="6"/>
+      <polygon points="1335,1559 1665,1559 1565,1630 1435,1630" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="6"/>
+
+      <!-- Braided Gold Silk Tassel -->
+      <circle cx="1500" cy="1655" r="30" fill="url(#s21_em)" stroke="#fef08a" stroke-width="5"/>
+      <rect x="1465" y="1675" width="70" height="24" rx="10" fill="url(#s21_gold_h)" stroke="#613d08" stroke-width="4"/>
+    <line x1="1455" y1="1685" x2="1430" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1464" y1="1685" x2="1444" y2="1880" stroke="#f5d576" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1473" y1="1685" x2="1458" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1482" y1="1685" x2="1472" y2="1880" stroke="#f5d576" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1491" y1="1685" x2="1486" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1500" y1="1685" x2="1500" y2="1880" stroke="#f5d576" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1509" y1="1685" x2="1514" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1518" y1="1685" x2="1528" y2="1880" stroke="#f5d576" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1527" y1="1685" x2="1542" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1536" y1="1685" x2="1556" y2="1880" stroke="#f5d576" stroke-width="4" stroke-linecap="round"/>
+    <line x1="1545" y1="1685" x2="1570" y2="1880" stroke="#a87416" stroke-width="4" stroke-linecap="round"/>
+
+    </g>
+
+    <!-- Brass Rivet Accents -->
+    <g id="rivets">
+    <circle cx="1170" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1225" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1280" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1335" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1390" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1445" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1500" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1555" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1610" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1665" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1720" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1775" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1830" cy="645" r="7" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1230" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1284" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1338" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1392" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1446" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1500" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1554" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1608" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1662" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1716" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+    <circle cx="1770" cy="1352" r="6.5" fill="#fff7cc" stroke="#613d08" stroke-width="2"/>
+
+    </g>
+  </g>
+
+</svg>

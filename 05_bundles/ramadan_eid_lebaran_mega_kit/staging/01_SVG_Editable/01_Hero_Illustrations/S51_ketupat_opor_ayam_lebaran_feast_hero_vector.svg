@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+    <linearGradient id="s51_bowl" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E5F63"/>
+      <stop offset="40%" stop-color="#358C8F"/>
+      <stop offset="80%" stop-color="#226B6E"/>
+      <stop offset="100%" stop-color="#144548"/>
+    </linearGradient>
+    <radialGradient id="s51_curry" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#FFF4C2"/>
+      <stop offset="65%" stop-color="#F2CF72"/>
+      <stop offset="100%" stop-color="#D9A842"/>
+    </radialGradient>
+    <linearGradient id="s51_chicken" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DFB2"/>
+      <stop offset="55%" stop-color="#DDA864"/>
+      <stop offset="100%" stop-color="#B07234"/>
+    </linearGradient>
+    <linearGradient id="s51_gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4A039"/>
+      <stop offset="50%" stop-color="#F7DC88"/>
+      <stop offset="100%" stop-color="#9A6C1E"/>
+    </linearGradient>
+  </defs>
+
+  <g id="hero_opor_ayam_ketupat_bowl">
+    <!-- Ceramic Bowl Lower Body & Foot -->
+    <g id="ceramic_bowl_base">
+      <rect x="1175" y="1595" width="650" height="88" rx="28" fill="#144548" stroke="#231D1A" stroke-width="11"/>
+      <path d="M 755 955 L 2245 955 C 2215 1415, 1945 1625, 1500 1625 C 1055 1625, 785 1415, 755 955 Z" fill="url(#s51_bowl)" stroke="#231D1A" stroke-width="12" stroke-linejoin="round"/>
+      <!-- Decorative Gold Wave Trim on Bowl Exterior -->
+      <path d="M 855 1195 Q 1500 1325 2145 1195" fill="none" stroke="url(#s51_gold)" stroke-width="14" stroke-linecap="round"/>
+      <path d="M 925 1315 Q 1500 1435 2075 1315" fill="none" stroke="#F7DC88" stroke-width="7" stroke-dasharray="24 18" stroke-linecap="round"/>
+    </g>
+
+    <!-- Bowl Rim & Creamy Golden Opor Curry Surface -->
+    <g id="opor_curry_surface">
+      <ellipse cx="1500" cy="955" rx="745" ry="255" fill="#FAF4E8" stroke="#231D1A" stroke-width="12"/>
+      <ellipse cx="1500" cy="965" rx="685" ry="218" fill="url(#s51_curry)" stroke="#B8882C" stroke-width="7"/>
+      <!-- Subtle Oil Sheen Droplets -->
+      <ellipse cx="1115" cy="995" rx="44" ry="18" fill="#FFF9DE" opacity="0.65"/>
+      <ellipse cx="1875" cy="945" rx="52" ry="20" fill="#FFF9DE" opacity="0.65"/>
+    </g>
+
+    <!-- Braised Chicken Drumstick & Thigh -->
+    <g id="opor_chicken_pieces">
+      <!-- Drumstick Bone -->
+      <path d="M 1015 745 L 1145 815 L 1115 865 L 985 795 Z" fill="#FAF3E8" stroke="#231D1A" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="985" cy="765" r="28" fill="#FAF3E8" stroke="#231D1A" stroke-width="8"/>
+      <circle cx="1015" cy="738" r="24" fill="#FAF3E8" stroke="#231D1A" stroke-width="8"/>
+      <!-- Plump Chicken Drumstick Meat -->
+      <path d="M 1115 805 C 1185 715, 1385 715, 1455 815 C 1495 885, 1445 975, 1325 995 C 1205 1015, 1085 925, 1115 805 Z" fill="url(#s51_chicken)" stroke="#231D1A" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M 1215 815 Q 1305 785 1375 835" fill="none" stroke="#FFF4D8" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+    </g>
+
+    <!-- Half-Cut Boiled Egg (Telur Pindang) -->
+    <g id="boiled_egg_half" transform="translate(1745, 835) rotate(14)">
+      <ellipse cx="0" cy="0" rx="145" ry="105" fill="#FBF8F1" stroke="#231D1A" stroke-width="9"/>
+      <ellipse cx="14" cy="6" rx="74" ry="56" fill="#F5B82E" stroke="#C47D18" stroke-width="6"/>
+      <ellipse cx="-8" cy="-12" rx="22" ry="12" transform="rotate(-20 -8 -12)" fill="#FFE79E" opacity="0.75"/>
+    </g>
+
+    <!-- Sliced Diamond White Ketupat Rice Cakes -->
+    <g id="sliced_ketupat_pieces">
+      <polygon points="1500,665 1625,755 1500,845 1375,755" fill="#FAF8F2" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="1375,755 1500,845 1500,905 1375,815" fill="#E3DAC8" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+      <polygon points="1625,755 1500,845 1500,905 1625,815" fill="#CFC4AE" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+      <!-- Second Ketupat Slice Nestled in Front-Right Curry -->
+      <g transform="translate(55, 365) scale(0.82)">
+        <polygon points="1500,665 1625,755 1500,845 1375,755" fill="#FAF8F2" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+        <polygon points="1375,755 1500,845 1500,905 1375,815" fill="#E3DAC8" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+        <polygon points="1625,755 1500,845 1500,905 1625,815" fill="#CFC4AE" stroke="#231D1A" stroke-width="9" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- Garnishes: Fried Shallots, Red Chili Slices & Kaffir Lime Leaves -->
+    <g id="opor_garnishes">
+      <ellipse cx="1365" cy="865" rx="20" ry="9" transform="rotate(-22 1365 865)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1455" cy="815" rx="20" ry="9" transform="rotate(18 1455 815)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1565" cy="855" rx="20" ry="9" transform="rotate(-14 1565 855)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1645" cy="925" rx="20" ry="9" transform="rotate(32 1645 925)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1415" cy="975" rx="20" ry="9" transform="rotate(12 1415 975)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1525" cy="1015" rx="20" ry="9" transform="rotate(-28 1525 1015)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1295" cy="945" rx="20" ry="9" transform="rotate(25 1295 945)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+<ellipse cx="1695" cy="835" rx="20" ry="9" transform="rotate(-15 1695 835)" fill="#8C481E" stroke="#2A1F1A" stroke-width="3.5"/>
+      <ellipse cx="1595" cy="965" rx="34" ry="18" transform="rotate(-24 1595 965)" fill="#D94534" stroke="#231D1A" stroke-width="5"/>
+      <ellipse cx="1475" cy="915" rx="32" ry="16" transform="rotate(28 1475 915)" fill="#D94534" stroke="#231D1A" stroke-width="5"/>
+      <g transform="translate(1945.0,925.0) rotate(35.0)">
+    <path d="M 0 0 C -42.0 -43.5, -35.7 -113.1, 0 -145.0 C 35.7 -113.1, 42.0 -43.5, 0 0 Z" fill="#4F8A5B" stroke="#231D1A" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -118.9" fill="none" stroke="#231D1A" stroke-width="3.9" stroke-linecap="round"/>
+  </g>
+      <g transform="translate(1975.0,965.0) rotate(68.0)">
+    <path d="M 0 0 C -36.0 -37.5, -30.6 -97.5, 0 -125.0 C 30.6 -97.5, 36.0 -37.5, 0 0 Z" fill="#386B43" stroke="#231D1A" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M 0 -5 L 0 -102.5" fill="none" stroke="#231D1A" stroke-width="3.9" stroke-linecap="round"/>
+  </g>
+    </g>
+
+    <!-- Crispy Emping Crackers Resting on Bowl Edge -->
+    <g id="emping_crackers" transform="translate(1015, 1025)">
+      <ellipse cx="-25" cy="18" rx="95" ry="52" transform="rotate(-14 -25 18)" fill="#F7DC94" stroke="#231D1A" stroke-width="8"/>
+      <ellipse cx="62" cy="42" rx="92" ry="48" transform="rotate(10 62 42)" fill="#F2CA6B" stroke="#231D1A" stroke-width="8"/>
+      <circle cx="48" cy="36" r="6" fill="#C99235"/>
+      <circle cx="85" cy="48" r="5" fill="#C99235"/>
+      <circle cx="-35" cy="15" r="6" fill="#C99235"/>
+    </g>
+  </g>
+</svg>
