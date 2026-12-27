@@ -117,232 +117,470 @@ async function renderPngs(browser) {
   await page.close();
 }
 
-function pngDataUri(asset) {
-  const p = path.join(STAGING_DIR, '03_PNG_Transparent_3000px', asset.cat, `${asset.base}.png`);
-  return `data:image/png;base64,${fs.readFileSync(p).toString('base64')}`;
+function svgRaw(asset) {
+  const p = path.join(STAGING_DIR, '01_SVG_Editable', asset.cat, `${asset.base}.svg`);
+  let txt = fs.readFileSync(p, 'utf8').replace(/<\?xml[^>]*\?>/g, '').trim();
+  // Prefix all IDs inside each inline SVG so multiple inline SVGs never collide on gradient IDs
+  const prefix = asset.base.slice(0, 4).toLowerCase() + '_';
+  txt = txt
+    .replace(/\bid="([^"]+)"/g, `id="${prefix}$1"`)
+    .replace(/url\(#([^)]+)\)/g, `url(#${prefix}$1)`)
+    .replace(/href="#([^"]+)"/g, `href="#${prefix}$1"`);
+  return txt;
 }
+
+const TIGHT_CROP_SCRIPT = `
+  <script>
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.vec-slot[data-crop="tight"] svg').forEach((svg) => {
+        try {
+          const bbox = svg.getBBox();
+          if (bbox && bbox.width > 10 && bbox.height > 10) {
+            const padX = bbox.width * 0.06;
+            const padY = bbox.height * 0.06;
+            svg.setAttribute('viewBox', [
+              bbox.x - padX,
+              bbox.y - padY,
+              bbox.width + padX * 2,
+              bbox.height + padY * 2
+            ].join(' '));
+            svg.removeAttribute('width');
+            svg.removeAttribute('height');
+            svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+          }
+        } catch (e) {}
+      });
+      document.querySelectorAll('.vec-slot[data-crop="full"] svg').forEach((svg) => {
+        svg.removeAttribute('width');
+        svg.removeAttribute('height');
+        svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+      });
+    });
+  </script>
+`;
 
 async function renderSlides(browser) {
   const page = await browser.newPage();
-  await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 1 });
+  await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 2 });
 
   const byBase = Object.fromEntries(ASSETS.map((a) => [a.base, a]));
+  const FULL_BG_BASES = new Set([
+    'S11_ramadan_hanging_gold_lanterns_arch_banner_vector',
+    'S12_islamic_seamless_geometric_star_pattern_vector',
+    'S13_eid_mubarak_ivory_gold_mosque_silhouette_frame_vector',
+    'S14_ramadan_ketupat_crescent_festive_garland_vector',
+    'S15_ramadan_crescent_moon_ornate_mandala_emblem_vector',
+    'S45_eid_zellige_moroccan_tile_seamless_pattern_vector',
+  ]);
 
-  const commonCss = `
+  const slot = (base, extraClass = '') => {
+    const mode = FULL_BG_BASES.has(base) ? 'full' : 'tight';
+    return `<div class="vec-slot ${extraClass}" data-crop="${mode}">${svgRaw(byBase[base])}</div>`;
+  };
+
+  const baseCss = `
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       width: 1280px; height: 720px; overflow: hidden;
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at 20% 20%, #0d3b2e 0%, #07221b 55%, #041511 100%);
-      color: #f8f3e6;
-      position: relative;
+      background: #F5F1E9;
+      color: #161917;
+      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-    .gold-border {
-      position: absolute; inset: 18px;
-      border: 1.5px solid rgba(229, 179, 66, 0.42);
-      border-radius: 16px;
-      pointer-events: none;
+    .serif { font-family: 'Baskerville Old Face', 'Bodoni MT', 'Garamond', Georgia, serif; font-weight: 400; }
+    .sans-caps {
+      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
+      font-size: 11px; font-weight: 400;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: #6B655B;
     }
-    .pill {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(229, 179, 66, 0.14);
-      border: 1px solid rgba(229, 179, 66, 0.45);
-      color: #f5d576;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-    }
-    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .vec-slot svg { width: 100%; height: 100%; display: block; }
   `;
 
-  // SLIDE 1: Hero Cover (1280x720)
-  const coverHtml = `<!DOCTYPE html><html><head><style>${commonCss}
-    .wrap { display: flex; height: 100%; padding: 48px 56px; gap: 36px; align-items: center; }
-    .left { width: 47%; z-index: 2; }
-    h1 { font-size: 52px; line-height: 1.08; margin: 18px 0 16px; color: #fff8e7; font-weight: 700; }
-    h1 span { color: #f5d576; }
-    .sub { font-size: 17px; line-height: 1.55; color: #c7dcd3; margin-bottom: 26px; }
-    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
-    .badge {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(245,213,118,0.28);
-      padding: 9px 14px; border-radius: 10px;
-      font-size: 13px; font-weight: 600; color: #f8f3e6;
+  // =========================================================================
+  // SLIDE 1: Editorial Studio Cover (Swiss Asymmetric Grid — Clean & Luxury)
+  // =========================================================================
+  const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .page { display: grid; grid-template-columns: 510px 1fr; width: 1280px; height: 720px; }
+    .left {
+      padding: 46px 48px 42px 54px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      border-right: 1px solid #DDD5C7;
+      background: #F5F1E9;
     }
-    .badge strong { color: #f5d576; }
-    .footer-note { font-size: 13px; color: #9ab9ad; letter-spacing: 0.4px; }
-    .right { width: 53%; height: 100%; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; z-index: 2; }
-    .card {
-      background: linear-gradient(145deg, rgba(255,250,240,0.97), rgba(246,238,220,0.95));
-      border-radius: 16px;
-      padding: 12px;
+    .top-meta {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 16px; border-bottom: 1px solid #DDD5C7;
+    }
+    .hero-copy { margin: auto 0; padding: 12px 0; }
+    .kicker {
+      font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase;
+      color: #8C6D32; margin-bottom: 18px; font-weight: 600;
+    }
+    h1 {
+      font-size: 62px; line-height: 0.98; letter-spacing: -0.02em;
+      color: #142620; margin-bottom: 22px;
+    }
+    h1 em { font-style: italic; color: #8C6D32; }
+    .lead {
+      font-size: 15px; line-height: 1.65; color: #524E46;
+      max-width: 390px; font-weight: 300;
+    }
+    .specs {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid #DDD5C7; padding-top: 18px; gap: 14px;
+    }
+    .spec-val { font-size: 22px; color: #142620; margin-bottom: 3px; }
+    .spec-lbl { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #787166; }
+
+    .right {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-rows: 1.08fr 0.92fr;
+      background: #EFE9DD;
+    }
+    .cell {
+      position: relative; padding: 28px;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 16px 36px rgba(0,0,0,0.38);
-      border: 1.5px solid rgba(229,179,66,0.5);
-      position: relative;
       overflow: hidden;
     }
-    .card.dark {
-      background: linear-gradient(145deg, #0b2d23, #071e17);
+    .c1 {
+      grid-column: 1 / 3; grid-row: 1 / 2;
+      background: #132822;
+      padding: 30px 56px 26px;
+      border-bottom: 1px solid #DDD5C7;
     }
-    .card img { max-width: 100%; max-height: 100%; object-fit: contain; }
+    .c2 {
+      grid-column: 1 / 2; grid-row: 2 / 3;
+      background: #F9F6F0;
+      border-right: 1px solid #DDD5C7;
+      padding: 24px 36px;
+    }
+    .c3 {
+      grid-column: 2 / 3; grid-row: 2 / 3;
+      background: #EFE9DD;
+      padding: 24px 32px;
+    }
+    .cell-tag {
+      position: absolute; bottom: 12px; left: 18px;
+      font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: #7D766A;
+    }
+    .c1 .cell-tag { color: rgba(245,241,233,0.55); }
+    .c1-inner {
+      width: 100%; height: 100%;
+      display: grid; grid-template-columns: 1.45fr 0.55fr; gap: 20px; align-items: center;
+    }
   </style></head><body>
-    <div class="gold-border"></div>
-    <div class="wrap">
+    <div class="page">
       <div class="left">
-        <div class="pill">100% Non-AI • Pure Editable Vectors</div>
-        <h1 class="serif">Ramadan, Eid &amp; <span>Lebaran</span> Mega Vector Kit</h1>
-        <p class="sub">30 master artboards &amp; 90+ individual vector elements — lanterns, mosques, ketupat, hampers, festive feasts, frames &amp; seamless patterns.</p>
-        <div class="badges">
-          <div class="badge"><strong>30</strong> Master Sheets</div>
-          <div class="badge"><strong>90</strong> Total Files</div>
-          <div class="badge"><strong>SVG + EPS + PNG</strong></div>
-          <div class="badge"><strong>3000px</strong> Transparent</div>
+        <div class="top-meta">
+          <span class="sans-caps">Vol. 01 — Editorial Archive</span>
+          <span class="sans-caps">100% Non-AI</span>
         </div>
-        <div class="footer-note">Ready for Adobe Illustrator, Canva, Figma, Affinity, CorelDRAW &amp; Print (300 DPI)</div>
+        <div class="hero-copy">
+          <div class="kicker">Curated Editable Vector Kit</div>
+          <h1 class="serif">Ramadan,<br/>Eid <em>&amp;</em> Lebaran</h1>
+          <p class="lead">Hand-crafted geometric &amp; illustrated vector collection for greeting cards, boutique hampers packaging, festive menus, and brand campaigns.</p>
+        </div>
+        <div class="specs">
+          <div>
+            <div class="spec-val serif">30</div>
+            <div class="spec-lbl">Master Sheets</div>
+          </div>
+          <div>
+            <div class="spec-val serif">90+</div>
+            <div class="spec-lbl">Vector Elements</div>
+          </div>
+          <div>
+            <div class="spec-val serif">SVG·EPS</div>
+            <div class="spec-lbl">+ 3000px PNG</div>
+          </div>
+        </div>
       </div>
+
       <div class="right">
-        <div class="card"><img src="${pngDataUri(byBase['S21_ornate_moroccan_gold_fanoos_lantern_hero_vector'])}" /></div>
-        <div class="card"><img src="${pngDataUri(byBase['S22_grand_islamic_mosque_architectural_hero_vector'])}" /></div>
-        <div class="card"><img src="${pngDataUri(byBase['S42_luxury_eid_gift_hamper_box_hero_vector'])}" /></div>
-        <div class="card"><img src="${pngDataUri(byBase['S51_ketupat_opor_ayam_lebaran_feast_hero_vector'])}" /></div>
+        <div class="cell c1">
+          <div class="c1-inner">
+            ${slot('S22_grand_islamic_mosque_architectural_hero_vector')}
+            ${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}
+          </div>
+          <div class="cell-tag">01 / Architectural Heroes &amp; Lanterns</div>
+        </div>
+        <div class="cell c2">
+          ${slot('S42_luxury_eid_gift_hamper_box_hero_vector')}
+          <div class="cell-tag">02 / Luxury Hampers &amp; Gifting</div>
+        </div>
+        <div class="cell c3">
+          ${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}
+          <div class="cell-tag">03 / Authentic Lebaran Feast</div>
+        </div>
       </div>
     </div>
+    ${TIGHT_CROP_SCRIPT}
   </body></html>`;
 
   await page.setContent(coverHtml, { waitUntil: 'load' });
   await page.screenshot({ path: path.join(LISTING_DIR, '01_cover_hero_1280x720.png') });
   console.log('Rendered slide 1: 01_cover_hero_1280x720.png');
 
-  // Helper for showcase slides (6-up grid)
-  async function renderShowcase(filename, pillText, title, subtitle, bases) {
-    const cards = bases.map((b) => {
-      const a = byBase[b];
-      return `<div class="item">
-        <div class="img-box"><img src="${pngDataUri(a)}" /></div>
-        <div class="cap">${a.label}</div>
-      </div>`;
-    }).join('');
+  // =========================================================================
+  // SLIDE 2: Real-World Design Applications (Greeting Card, Tag, Social Post)
+  // =========================================================================
+  const mockupHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .page { padding: 40px 54px 44px; display: flex; flex-direction: column; height: 720px; background: #EFEAE0; }
+    .hdr {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 16px; border-bottom: 1px solid #D5CDC0; margin-bottom: 30px;
+    }
+    .hdr h2 { font-size: 32px; color: #142620; letter-spacing: -0.01em; }
+    .hdr h2 em { font-style: italic; color: #8C6D32; }
+    .stage {
+      flex: 1; display: grid; grid-template-columns: 1.05fr 0.72fr 1.05fr;
+      gap: 34px; align-items: center; min-height: 0;
+    }
+    .mock-wrap { display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: center; }
+    .mock-lbl { margin-top: 14px; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: #6E675C; }
 
-    const html = `<!DOCTYPE html><html><head><style>${commonCss}
-      .wrap { padding: 38px 48px; height: 100%; display: flex; flex-direction: column; }
-      .hdr { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 22px; }
-      h2 { font-size: 32px; color: #fff8e7; margin-top: 8px; }
-      .sub { font-size: 14px; color: #b5cfc4; max-width: 420px; text-align: right; }
-      .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 16px; }
-      .item {
-        background: #faf6ed; border-radius: 14px; padding: 12px 12px 8px;
-        display: flex; flex-direction: column; align-items: center;
-        border: 1.5px solid rgba(229,179,66,0.45);
-        box-shadow: 0 10px 24px rgba(0,0,0,0.3);
-      }
-      .img-box { flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-      .img-box img { max-width: 100%; max-height: 190px; object-fit: contain; }
-      .cap { font-size: 12px; font-weight: 700; color: #153c2f; margin-top: 6px; letter-spacing: 0.3px; }
-    </style></head><body>
-      <div class="gold-border"></div>
-      <div class="wrap">
-        <div class="hdr">
-          <div>
-            <div class="pill">${pillText}</div>
-            <h2 class="serif">${title}</h2>
-          </div>
-          <div class="sub">${subtitle}</div>
-        </div>
-        <div class="grid">${cards}</div>
+    /* Mockup 1: 5x7 Editorial Eid Greeting Card */
+    .card-5x7 {
+      width: 318px; height: 446px; background: #FCF9F2;
+      border: 1px solid #DFD7C8;
+      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.12);
+      padding: 26px 26px 30px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      position: relative;
+    }
+    .card-5x7::after {
+      content: ''; position: absolute; inset: 12px;
+      border: 1px solid rgba(140,109,50,0.32); pointer-events: none;
+    }
+    .card-art { width: 210px; height: 220px; margin-top: 14px; }
+    .card-title { font-size: 30px; color: #142620; letter-spacing: 0.02em; text-align: center; }
+    .card-sub { font-size: 9.5px; letter-spacing: 0.24em; text-transform: uppercase; color: #8C6D32; margin-top: 6px; text-align: center; }
+
+    /* Mockup 2: Boutique Hamper Hang-Tag */
+    .hang-tag {
+      width: 218px; height: 410px; background: #132822;
+      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.22);
+      padding: 22px 22px 28px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      position: relative;
+    }
+    .tag-hole {
+      width: 14px; height: 14px; border-radius: 50%;
+      background: #EFEAE0; border: 2px solid #B5924C;
+    }
+    .tag-art { width: 145px; height: 210px; }
+    .tag-title { font-size: 21px; color: #F5F1E9; text-align: center; line-height: 1.15; }
+    .tag-sub { font-size: 8.5px; letter-spacing: 0.22em; text-transform: uppercase; color: #D4B472; text-align: center; margin-top: 6px; }
+
+    /* Mockup 3: Square Social Media / Menu Post */
+    .ig-post {
+      width: 380px; height: 380px; background: #FAF7F0;
+      border: 1px solid #DFD7C8;
+      box-shadow: 0 22px 44px rgba(20, 38, 32, 0.12);
+      position: relative; overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .ig-bg { position: absolute; inset: 0; opacity: 0.22; }
+    .ig-inner {
+      position: relative; z-index: 2;
+      width: 312px; height: 312px; background: #FCF9F2;
+      border: 1px solid #C9B58C;
+      padding: 22px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    }
+    .ig-art { width: 195px; height: 155px; }
+    .ig-title { font-size: 24px; color: #142620; text-align: center; }
+    .ig-kicker { font-size: 9px; letter-spacing: 0.24em; text-transform: uppercase; color: #8C6D32; }
+  </style></head><body>
+    <div class="page">
+      <div class="hdr">
+        <h2 class="serif">Designed for <em>Real-World</em> Applications</h2>
+        <span class="sans-caps">02 / Print, Packaging &amp; Social Media</span>
       </div>
+      <div class="stage">
+        <div class="mock-wrap">
+          <div class="card-5x7">
+            <div class="sans-caps" style="font-size:9px; color:#8C6D32;">1448 H · Celebration</div>
+            <div class="card-art">${slot('S25_luxury_golden_crescent_moon_arabesque_hero_vector')}</div>
+            <div>
+              <div class="card-title serif">Eid Mubarak</div>
+              <div class="card-sub">Warm Wishes &amp; Peace</div>
+            </div>
+          </div>
+          <div class="mock-lbl">5×7 Greeting Card</div>
+        </div>
+
+        <div class="mock-wrap">
+          <div class="hang-tag">
+            <div class="tag-hole"></div>
+            <div class="tag-art">${slot('S21_ornate_moroccan_gold_fanoos_lantern_hero_vector')}</div>
+            <div>
+              <div class="tag-title serif">Artisanal<br/>Eid Hampers</div>
+              <div class="tag-sub">Hand-Packed with Care</div>
+            </div>
+          </div>
+          <div class="mock-lbl">Hamper Gift Tag</div>
+        </div>
+
+        <div class="mock-wrap">
+          <div class="ig-post">
+            <div class="ig-bg">${slot('S45_eid_zellige_moroccan_tile_seamless_pattern_vector')}</div>
+            <div class="ig-inner">
+              <div class="ig-kicker">Lebaran Special Menu</div>
+              <div class="ig-art">${slot('S51_ketupat_opor_ayam_lebaran_feast_hero_vector')}</div>
+              <div class="ig-title serif">Festive Family Feast</div>
+            </div>
+          </div>
+          <div class="mock-lbl">Social Media &amp; Menu Layout</div>
+        </div>
+      </div>
+    </div>
+    ${TIGHT_CROP_SCRIPT}
+  </body></html>`;
+
+  await page.setContent(mockupHtml, { waitUntil: 'load' });
+  await page.screenshot({ path: path.join(LISTING_DIR, '02_preview_ramadan_heroes_1280x720.png') });
+  console.log('Rendered slide 2 (In-Use Mockups): 02_preview_ramadan_heroes_1280x720.png');
+
+  // Helper: Clean Museum-Plate Swiss Grid (zero rounded cards, zero drop-shadows)
+  async function renderSpecimenPlate(filename, sectionLabel, titleHtml, items) {
+    const cells = items.map((it, i) => `
+      <div class="cell ${it.dark ? 'dark' : ''}">
+        <div class="art">${slot(it.base)}</div>
+        <div class="meta">
+          <span class="idx">${String(i + 1).padStart(2, '0')}</span>
+          <span class="name">${byBase[it.base].label}</span>
+        </div>
+      </div>
+    `).join('');
+
+    const html = `<!DOCTYPE html><html><head><style>${baseCss}
+      .page { padding: 38px 54px 40px; height: 720px; display: flex; flex-direction: column; background: #F5F1E9; }
+      .hdr {
+        display: flex; justify-content: space-between; align-items: baseline;
+        padding-bottom: 14px; border-bottom: 1px solid #142620; margin-bottom: 0;
+      }
+      .hdr h2 { font-size: 32px; color: #142620; }
+      .hdr h2 em { font-style: italic; color: #8C6D32; }
+      .grid {
+        flex: 1; min-height: 0;
+        display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, minmax(0, 1fr));
+        border-left: 1px solid #DDD5C7;
+        border-bottom: 1px solid #DDD5C7;
+      }
+      .cell {
+        border-right: 1px solid #DDD5C7;
+        border-top: 1px solid #DDD5C7;
+        padding: 20px 26px 14px;
+        display: flex; flex-direction: column; justify-content: space-between;
+        min-height: 0; min-width: 0;
+        background: #F9F6F0;
+      }
+      .cell.dark { background: #132822; }
+      .art { flex: 1; min-height: 0; width: 100%; padding: 6px 8px 10px; }
+      .meta {
+        display: flex; justify-content: space-between; align-items: center;
+        padding-top: 8px; border-top: 1px solid rgba(120,113,102,0.2);
+      }
+      .idx { font-size: 10px; letter-spacing: 0.16em; color: #8C6D32; font-weight: 600; }
+      .name { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #3D3B36; }
+      .cell.dark .name { color: #E8E2D5; }
+      .cell.dark .meta { border-top-color: rgba(245,241,233,0.16); }
+    </style></head><body>
+      <div class="page">
+        <div class="hdr">
+          <h2 class="serif">${titleHtml}</h2>
+          <span class="sans-caps">${sectionLabel}</span>
+        </div>
+        <div class="grid">${cells}</div>
+      </div>
+      ${TIGHT_CROP_SCRIPT}
     </body></html>`;
 
     await page.setContent(html, { waitUntil: 'load' });
     await page.screenshot({ path: path.join(LISTING_DIR, filename) });
-    console.log(`Rendered slide: ${filename}`);
+    console.log(`Rendered specimen plate: ${filename}`);
   }
 
-  // SLIDE 2: Ramadan & Islamic Iconic Heroes
-  await renderShowcase(
-    '02_preview_ramadan_heroes_1280x720.png',
-    'Part 1 • Iconic Hero Illustrations',
-    'Ramadan & Eid Architectural Heroes',
-    'Crisp, infinitely scalable SVG + EPS + 3000px transparent PNGs for posters, greeting cards & packaging.',
-    [
-      'S21_ornate_moroccan_gold_fanoos_lantern_hero_vector',
-      'S22_grand_islamic_mosque_architectural_hero_vector',
-      'S24_ornate_arabic_dallah_coffee_pot_hero_vector',
-      'S25_luxury_golden_crescent_moon_arabesque_hero_vector',
-      'S15_ramadan_crescent_moon_ornate_mandala_emblem_vector',
-      'S49_islamic_mashrabiya_window_arch_copy_space_hero_vector',
-    ]
-  );
-
-  // SLIDE 3: Multi-Element Clipart & Ornament Sets
-  await renderShowcase(
+  // SLIDE 3: Hero & Cultural Illustrations Plate
+  await renderSpecimenPlate(
     '03_preview_element_sets_1280x720.png',
-    'Part 2 • Multi-Element Clipart Sets',
-    '70+ Mix-and-Match Ornaments & Badges',
-    '12 organized clipart sheets packed with lanterns, domes, crescents, dividers, frames & festive stickers.',
+    '03 / Hero Illustrations · SVG + EPS + PNG',
+    'Iconic Ramadan <em>&amp;</em> Lebaran Heroes',
     [
-      'S16_ramadan_fanoos_lanterns_isolated_set_vector',
-      'S18_islamic_mosque_domes_arches_isolated_set_vector',
-      'S19_ramadan_crescent_moons_stars_ornaments_set_vector',
-      'S20_islamic_ornamental_frames_badges_isolated_set_vector',
-      'S47_eid_ornamental_corner_dividers_ribbons_set_vector',
-      'S48_cute_kawaii_lebaran_mascot_stickers_set_vector',
+      { base: 'S24_ornate_arabic_dallah_coffee_pot_hero_vector' },
+      { base: 'S23_woven_ketupat_festive_ribbon_hero_vector' },
+      { base: 'S43_traditional_wooden_bedug_drum_hero_vector' },
+      { base: 'S46_mudik_lebaran_travel_car_luggage_hero_vector' },
+      { base: 'S52_beef_rendang_banana_leaf_platter_hero_vector' },
+      { base: 'S49_islamic_mashrabiya_window_arch_copy_space_hero_vector' },
     ]
   );
 
-  // SLIDE 4: Authentic Lebaran Feast, Hampers & Culture
-  await renderShowcase(
+  // SLIDE 4: Multi-Element Clipart & Seamless Patterns Plate
+  await renderSpecimenPlate(
     '04_preview_lebaran_feast_culture_1280x720.png',
-    'Part 3 • Authentic Lebaran & Festive Culture',
-    'Hampers, Ketupat, Feast Dishes & Patterns',
-    'Unique Southeast Asian & Eid festive artwork — hampers, opor ayam, rendang, mudik, bedug & zellige tiles.',
+    '04 / Multi-Element Sets & Seamless Patterns',
+    '70+ Mix-and-Match <em>Ornaments</em> &amp; Tiles',
     [
-      'S42_luxury_eid_gift_hamper_box_hero_vector',
-      'S43_traditional_wooden_bedug_drum_hero_vector',
-      'S46_mudik_lebaran_travel_car_luggage_hero_vector',
-      'S51_ketupat_opor_ayam_lebaran_feast_hero_vector',
-      'S52_beef_rendang_banana_leaf_platter_hero_vector',
-      'S45_eid_zellige_moroccan_tile_seamless_pattern_vector',
+      { base: 'S16_ramadan_fanoos_lanterns_isolated_set_vector' },
+      { base: 'S18_islamic_mosque_domes_arches_isolated_set_vector' },
+      { base: 'S47_eid_ornamental_corner_dividers_ribbons_set_vector' },
+      { base: 'S48_cute_kawaii_lebaran_mascot_stickers_set_vector' },
+      { base: 'S12_islamic_seamless_geometric_star_pattern_vector' },
+      { base: 'S45_eid_zellige_moroccan_tile_seamless_pattern_vector' },
     ]
   );
 
-  // SLIDE 5: Full 30-Sheet Visual Catalog Index
+  // SLIDE 5: Complete 30-Artboard Architectural Index Sheet
   const allThumbs = ASSETS.map((a, idx) => `
-    <div class="thumb">
-      <img src="${pngDataUri(a)}" />
+    <div class="cell">
       <div class="num">${String(idx + 1).padStart(2, '0')}</div>
+      <div class="art">${slot(a.base)}</div>
     </div>
   `).join('');
 
-  const catalogHtml = `<!DOCTYPE html><html><head><style>${commonCss}
-    .wrap { padding: 30px 42px; height: 100%; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-    h2 { font-size: 28px; color: #fff8e7; }
-    .grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 10px; }
-    .thumb {
-      background: #faf6ed; border-radius: 8px; padding: 6px;
-      display: flex; align-items: center; justify-content: center;
-      position: relative; border: 1px solid rgba(229,179,66,0.45);
-      overflow: hidden; min-height: 0; min-width: 0;
+  const catalogHtml = `<!DOCTYPE html><html><head><style>${baseCss}
+    .page { padding: 30px 44px 34px; height: 720px; display: flex; flex-direction: column; background: #F5F1E9; }
+    .hdr {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 12px; border-bottom: 1px solid #142620; margin-bottom: 14px;
     }
-    .thumb img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; }
+    .hdr h2 { font-size: 27px; color: #142620; }
+    .hdr h2 em { font-style: italic; color: #8C6D32; }
+    .grid {
+      flex: 1; min-height: 0;
+      display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-rows: repeat(5, minmax(0, 1fr));
+      border-top: 1px solid #DDD5C7; border-left: 1px solid #DDD5C7;
+    }
+    .cell {
+      border-right: 1px solid #DDD5C7; border-bottom: 1px solid #DDD5C7;
+      background: #FAF7F1;
+      padding: 14px 12px 10px;
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 0; min-width: 0; overflow: hidden;
+    }
+    .art { width: 100%; height: 100%; min-height: 0; min-width: 0; }
     .num {
-      position: absolute; top: 4px; left: 5px;
-      font-size: 10px; font-weight: 800; color: #07221b;
-      background: rgba(245,213,118,0.85); padding: 1px 5px; border-radius: 4px;
+      position: absolute; top: 5px; left: 7px; z-index: 3;
+      font-size: 9px; letter-spacing: 0.1em; color: #8C6D32; font-weight: 600;
+      background: rgba(250,247,241,0.85); padding: 0 3px;
     }
   </style></head><body>
-    <div class="gold-border"></div>
-    <div class="wrap">
+    <div class="page">
       <div class="hdr">
-        <h2 class="serif">Complete 30-Artboard Visual Index (90 Files Included)</h2>
-        <div class="pill">SVG • EPS • 3000px PNG</div>
+        <h2 class="serif">Complete <em>30-Artboard</em> Index Sheet</h2>
+        <span class="sans-caps">05 / 30 SVG · 30 EPS · 30 Transparent PNG (90 Files)</span>
       </div>
       <div class="grid">${allThumbs}</div>
     </div>
+    ${TIGHT_CROP_SCRIPT}
   </body></html>`;
 
   await page.setContent(catalogHtml, { waitUntil: 'load' });
