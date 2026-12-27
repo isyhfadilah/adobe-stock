@@ -1,42 +1,38 @@
-# Gumroad / Etsy / Creative Market Product Listing Copy
+# Gumroad Product Listing Copy
 
 ## Product Title
-**Ramadan, Eid & Lebaran Mega Vector Kit — 30 Master Sheets (90+ Editable Elements | SVG, EPS, PNG)**
+**Ramadan, Eid & Lebaran Vector Kit — 30 Artboards (SVG, EPS, PNG)**
 
-## Short Tagline / Subtitle
-100% Non-AI, pure editable vectors for Eid greeting cards, luxury hampers packaging, social media & print. Includes SVG + EPS + 3000px Transparent PNG (90 files total).
+## Short Summary (Gumroad Card / Subtitle)
+90+ editable vector elements across 30 artboards. Built for Eid cards, hamper packaging, festive menus, and social campaigns. SVG, EPS & 3000px transparent PNG included.
 
-## Recommended Pricing Tiers (Gumroad)
-- **Personal / Standard Commercial License:** **$15** (Launch Promo: **$12**)
-- **Extended / Agency License (Up to 5 seats / POD unlimited):** **$29**
+## Pricing Tiers
+- **Standard Commercial License:** **$15** *(Launch price: $12)*
+- **Extended / Studio License (up to 5 seats + POD):** **$29**
 
 ---
 
 ## Product Description (Copy-Paste Ready)
 
-Create cohesive, luxury Ramadan, Eid Mubarak, and Lebaran designs in minutes — without wrestling with messy AI-generated PNGs that can't be edited or scaled.
+If you are putting together Eid hamper packaging, Ramadan campaign visuals, greeting cards, or festive menus this season, this kit gives you a full matching set of clean vectors ready to drop straight into your files.
 
-The **Ramadan, Eid & Lebaran Mega Vector Kit** is a curated collection of **30 master vector artboards** containing **90+ individual hand-crafted geometric & illustrated elements**, delivered in **3 ready-to-use formats (90 files total)**.
+Every illustration shares the same emerald, gold, and warm ivory palette, so you can mix a lantern, a frame, and a pattern on the same layout without spending hours fixing mismatched styles.
 
-### What's Inside (30 Master Artboards = 90 Files)
-- **12 Hero Illustrations:** Moroccan Gold Fanoos Lantern, Grand Islamic Mosque, Woven Ketupat Ribbon, Arabic Dallah Coffee Pot, Golden Arabesque Crescent, Crescent Mandala Emblem, Luxury Eid Gift Hamper Box, Traditional Wooden Bedug Drum, Mudik Travel Car, Ketupat & Opor Ayam Feast, Beef Rendang Platter, and Lebaran Dining Table Flatlay.
-- **12 Multi-Element Clipart Sets (70+ isolated items):** Fanoos Lanterns, Ketupat & Festive Elements, Mosque Domes & Arches, Crescent Moons & Stars, Ornamental Frames & Badges, Hampers & THR Envelopes, Eid Cookies (Nastar & Dates), Ornamental Corners & Dividers, Cute Kawaii Lebaran Stickers, Modest Fashion & Prayer Essentials, Savory Feast Dishes, and Festive Drinks.
-- **6 Frames, Banners & Seamless Patterns:** Hanging Gold Lanterns Arch Banner, Islamic Seamless Geometric Star Pattern, Ivory & Gold Mosque Frame, Ketupat Festive Garland, Moroccan Zellige Seamless Tile Pattern, and Mashrabiya Window Arch (with copy space).
+### What you get (30 artboards · 90 files total)
+- **12 Hero Illustrations:** Moroccan fanoos lantern, grand mosque, woven ketupat with ribbon, Arabic dallah coffee pot, golden crescent, mandala emblem, luxury Eid hamper box, traditional bedug drum, mudik travel car, ketupat & opor ayam bowl, beef rendang platter, and Lebaran dining flatlay.
+- **12 Clipart & Ornament Sets (70+ individual pieces):** Fanoos lanterns, ketupat & festive motifs, mosque domes & arches, crescents & stars, ornamental frames & badges, hampers & THR envelopes, Eid cookies & dates, corner dividers & ribbons, kawaii Lebaran stickers, prayer essentials, savory feast dishes, and festive drinks.
+- **6 Frames, Banners & Seamless Patterns:** Hanging lanterns arch banner, geometric star tile (seamless), ivory & gold mosque frame, ketupat garland, Moroccan zellige tile (seamless), and mashrabiya window arch with clean copy space.
 
-### 3 Professional Formats Included
-1. **30 Editable SVG Files** — Infinitely scalable, clean vector paths for Adobe Illustrator, Figma, Canva, Affinity Designer & Inkscape.
-2. **30 Clean EPS Vector Files** — Print-shop and agency ready for Illustrator & CorelDRAW.
-3. **30 High-Res Transparent PNGs (3000×2000px, 300 DPI)** — Instant drag-and-drop for Canva, Photoshop, PowerPoint, CapCut & Procreate.
+### File formats included
+- **30 SVG files** — clean, editable paths for Illustrator, Figma, Canva, Affinity Designer, and Inkscape.
+- **30 EPS files** — ready for print shops, packaging die-lines, Illustrator, and CorelDRAW.
+- **30 Transparent PNG files (3000×2000px, 300 DPI)** — drag-and-drop ready for Canva, Photoshop, PowerPoint, and Procreate.
 
-### Why Designers Choose This Kit
-- **100% Non-AI, Pure Editable Vector** — Recolor, ungroup, and scale to billboard size with zero pixelation.
-- **Cohesive Emerald & Gold Art Direction** — Every asset matches seamlessly across social feeds, packaging, and print campaigns.
-- **Global Eid + Authentic Lebaran Coverage** — Includes both classic Islamic luxury motifs AND rare cultural favorites (Ketupat, Hampers, Bedug, Nastar, Opor Ayam, Rendang, Mudik, Kawaii Mascots).
-
-### Commercial License Included
-Use for client work, Eid hamper packaging, greeting cards, social media campaigns, stickers, invitations, and commercial end products. *(Reselling or redistributing raw source files as clipart/stock is not permitted.)*
+### Licensing (plain English)
+- **Yes:** Client projects, Eid hamper boxes & tags, greeting cards, social media posts, restaurant menus, stickers, invitations, and commercial campaigns.
+- **No:** Reselling or redistributing the raw SVG/EPS/PNG files as stock assets or inside another clipart bundle.
 
 ---
 
-## Suggested SEO Tags (Gumroad / Etsy / Creative Market)
-`ramadan vector`, `eid mubarak clipart`, `lebaran vector bundle`, `islamic geometric pattern`, `fanoos lantern svg`, `ketupat vector`, `eid hamper packaging`, `ramadan kareem svg`, `editable vector bundle`, `eid greeting card design`
+## Tags
+`ramadan vector`, `eid mubarak`, `lebaran`, `eid packaging`, `islamic pattern`, `fanoos lantern`, `ketupat svg`, `vector kit`, `eid card`, `editable svg`
