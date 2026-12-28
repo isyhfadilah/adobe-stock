@@ -315,8 +315,8 @@ function buildS133() {
   }
 
   // Place symmetric Bauhaus roses & tulips around the wreath
-  const pTopR = heartPt(0.52);
-  const pTopL = heartPt(-0.52);
+  const pTopR = heartPt(0.76);
+  const pTopL = heartPt(-0.76);
   const pMidR = heartPt(1.38);
   const pMidL = heartPt(-1.38);
   const pLowR = heartPt(2.35);
@@ -355,8 +355,8 @@ function buildS133() {
       ${flatLeaf(pBot.x, pBot.y + 10, 175, 46, 125, C.sage, C.sageLight)}
       ${flatRose(pBot.x, pBot.y - 12, 92, C.crimson, C.blush, C.gold)}
 
-      <!-- Top Cleft Accent Split Heart -->
-      ${flatHeart(1500, 645, 76, C.crimson, C.coral)}
+      <!-- Top Cleft Accent Split Heart (Cleanly Covers Cleft Tip) -->
+      ${flatHeart(1500, 685, 86, C.crimson, C.coral)}
     </g>
 
     <!-- Golden Berries & Floating 4-Point Stars -->
@@ -425,22 +425,22 @@ function buildS134() {
       <rect x="-215" y="138" width="430" height="22" rx="11" fill="${C.plum}"/>
       ${flatLeaf(-165, 148, 86, 24, -125, C.sage, C.sageLight)}
       ${flatLeaf(165, 148, 86, 24, 125, C.sage, C.sageLight)}
-      <!-- Left Lovebird (Crimson/Blush facing right) -->
-      <g transform="translate(-82, 48)">
+      <!-- Left Lovebird (Crimson/Blush facing right, beaks kissing cleanly) -->
+      <g transform="translate(-96, 48)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="${C.plumMid}"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="${C.crimson}"/>
         <circle cx="38" cy="-42" r="54" fill="${C.crimson}"/>
         <path d="M -16 32 C 8 2, 54 12, 56 62 C 26 76, -8 66, -16 32 Z" fill="${C.blush}"/>
-        <polygon points="84,-52 118,-38 84,-24" fill="${C.gold}"/>
+        <polygon points="84,-52 114,-38 84,-24" fill="${C.gold}"/>
         <circle cx="52" cy="-48" r="9" fill="${C.plum}"/>
       </g>
       <!-- Right Lovebird (Blush/Coral facing left) -->
-      <g transform="translate(82, 48) scale(-1, 1)">
+      <g transform="translate(96, 48) scale(-1, 1)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="${C.plumMid}"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="${C.coral}"/>
         <circle cx="38" cy="-42" r="54" fill="${C.coral}"/>
         <path d="M -16 32 C 8 2, 54 12, 56 62 C 26 76, -8 66, -16 32 Z" fill="${C.blush}"/>
-        <polygon points="84,-52 118,-38 84,-24" fill="${C.gold}"/>
+        <polygon points="84,-52 114,-38 84,-24" fill="${C.gold}"/>
         <circle cx="52" cy="-48" r="9" fill="${C.plum}"/>
       </g>
       <!-- Floating Love Heart Above Beaks -->
