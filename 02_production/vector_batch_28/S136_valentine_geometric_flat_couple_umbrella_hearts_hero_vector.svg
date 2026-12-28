@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_couple_umbrella_hearts_hero">
+    <!-- Ground Shadow Ellipse -->
+    <ellipse cx="1500" cy="1775" rx="720" ry="52" fill="#EDE0CE"/>
+
+    <!-- Background Soft Blush Arch Aura -->
+    <path d="M 1025 1765 L 1025 1035 A 475 475 0 0 1 1975 1035 L 1975 1765 Z" fill="#FAF3E8"/>
+
+    <!-- Umbrella Shaft & Curved Handle -->
+    <rect x="1488" y="345" width="24" height="825" fill="#2B1429"/>
+    <path d="M 1500 1165 L 1500 1235 C 1500 1278, 1435 1278, 1435 1235" fill="none" stroke="#F4B942" stroke-width="24" stroke-linecap="round"/>
+
+    <!-- LEFT CHARACTER (Standing Partner in Tailored Plum Coat & Gold Scarf) -->
+    <g id="partner_left_umbrella" transform="translate(1315, 1345)">
+      <!-- Legs & Shoes -->
+      <rect x="-78" y="185" width="44" height="215" rx="22" fill="#4A2146"/>
+      <rect x="18" y="185" width="44" height="215" rx="22" fill="#2B1429"/>
+      <path d="M -92 405 C -92 375, -24 375, -18 405 Z" fill="#E56B4E"/>
+      <path d="M 8 405 C 8 375, 76 375, 82 405 Z" fill="#E56B4E"/>
+      <!-- Tailored Coat Torso -->
+      <path d="M -112 -215 C -112 -265, 112 -265, 112 -215 L 138 205 L -138 205 Z" fill="#2B1429"/>
+      <path d="M 0 -252 L 112 -215 L 138 205 L 0 205 Z" fill="#4A2146"/>
+      <!-- Gold Scarf Wrap -->
+      <rect x="-82" y="-255" width="164" height="54" rx="27" fill="#F4B942"/>
+      <rect x="-62" y="-215" width="48" height="175" rx="20" fill="#F4B942"/>
+      <!-- Right Arm Reaching Across to Umbrella Handle -->
+      <path d="M 76 -165 C 128 -145, 168 -135, 185 -165" fill="none" stroke="#4A2146" stroke-width="46" stroke-linecap="round"/>
+      <circle cx="185" cy="-165" r="24" fill="#D69676"/>
+      <!-- Neck & Head -->
+      <rect x="-24" y="-298" width="48" height="58" rx="18" fill="#D69676"/>
+      <circle cx="0" cy="-352" r="76" fill="#D69676"/>
+      <!-- Styled Geometric Hair -->
+      <path d="M -78 -355 C -82 -435, 32 -455, 72 -395 C 45 -378, -12 -382, -32 -345 C -46 -320, -68 -325, -78 -355 Z" fill="#2B1429"/>
+      <!-- Subtle Smiling Eye & Blush Cheek -->
+      <circle cx="32" cy="-355" r="7" fill="#2B1429"/>
+      <circle cx="42" cy="-332" r="14" fill="#F28CA2" opacity="0.65"/>
+    </g>
+
+    <!-- RIGHT CHARACTER (Partner in Coral Coat & Cream Beret Holding Rose) -->
+    <g id="partner_right_umbrella" transform="translate(1675, 1375)">
+      <!-- Legs & Shoes -->
+      <rect x="-62" y="165" width="40" height="205" rx="20" fill="#2B1429"/>
+      <rect x="24" y="165" width="40" height="205" rx="20" fill="#4A2146"/>
+      <path d="M -78 375 C -78 348, -16 348, -12 375 Z" fill="#D6334E"/>
+      <path d="M 14 375 C 14 348, 76 348, 82 375 Z" fill="#D6334E"/>
+      <!-- A-Line Coat Silhouette (Split Coral / Crimson) -->
+      <path d="M -96 -205 C -96 -248, 96 -248, 96 -205 L 152 185 L -152 185 Z" fill="#E56B4E"/>
+      <path d="M 0 -238 L 96 -205 L 152 185 L 0 185 Z" fill="#D6334E"/>
+      <!-- Blush Collar & Heart Button -->
+      <path d="M -68 -235 L 0 -175 L 68 -235 Z" fill="#F28CA2"/>
+      <!-- Left Arm Linked with Partner -->
+      <path d="M -76 -145 C -125 -125, -155 -135, -172 -175" fill="none" stroke="#E56B4E" stroke-width="42" stroke-linecap="round"/>
+      <circle cx="-172" cy="-175" r="22" fill="#F3C7AE"/>
+      <!-- Right Hand Holding Rose Sprig -->
+      <g transform="translate(125, -45) rotate(18)">
+        <rect x="-5" y="-145" width="10" height="155" fill="#2D7A62"/>
+        <g transform="translate(0.0,-68.0) rotate(-42)">
+    <path d="M 0 0 C -20.0 -21.6, -18.0 -56.2, 0 -72.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 20.0 -21.6, 18.0 -56.2, 0 -72.0 Z" fill="#5BA38A"/>
+  </g>
+        <g transform="translate(0.0,-148.0)">
+    <circle cx="0" cy="0" r="42" fill="#D6334E"/>
+    <path d="M -35.7 0 A 35.7 35.7 0 0 1 35.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="5.0" r="23.5" fill="#D6334E"/>
+    <path d="M 0 -17.6 A 17.6 17.6 0 1 0 0 17.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="10.1" fill="#F4B942"/>
+  </g>
+      </g>
+      <!-- Hair Back Bob -->
+      <path d="M -74 -345 C -82 -265, -48 -235, 0 -235 C 62 -235, 92 -275, 78 -355 Z" fill="#2B1429"/>
+      <!-- Neck & Head -->
+      <rect x="-22" y="-282" width="44" height="52" rx="16" fill="#F3C7AE"/>
+      <circle cx="0" cy="-335" r="72" fill="#F3C7AE"/>
+      <!-- Hair Bangs & Chic Cream Beret -->
+      <path d="M -68 -355 C -48 -405, 48 -405, 74 -352 C 42 -362, 12 -375, -18 -365 C -42 -356, -58 -342, -68 -355 Z" fill="#2B1429"/>
+      <path d="M -74 -382 C -55 -448, 65 -448, 86 -388 C 52 -372, -38 -368, -74 -382 Z" fill="#FAF3E8"/>
+      <circle cx="8" cy="-432" r="14" fill="#F4B942"/>
+      <!-- Smiling Eye & Blush Cheek -->
+      <circle cx="-30" cy="-338" r="7" fill="#2B1429"/>
+      <circle cx="-38" cy="-315" r="14" fill="#F28CA2" opacity="0.72"/>
+    </g>
+
+    <!-- LARGE SCULPTED GEOMETRIC UMBRELLA DOME (Top Layer Over Couple) -->
+    <g id="geometric_umbrella_dome" transform="translate(1500, 775)">
+      <!-- Gold Tip Finial -->
+      <polygon points="0,-455 18,-395 -18,-395" fill="#F4B942"/>
+      <!-- Outer Umbrella Dome (Crimson) -->
+      <path d="M -545 0 C -545 -295, -295 -405, 0 -405 C 295 -405, 545 -295, 545 0 Z" fill="#D6334E"/>
+      <!-- Mid Striped Panel (Blush) -->
+      <path d="M -315 0 C -315 -265, -165 -405, 0 -405 C 165 -405, 315 -265, 315 0 Z" fill="#F28CA2"/>
+      <!-- Center Stripe Panel (Coral) -->
+      <path d="M -115 0 C -115 -245, -55 -405, 0 -405 C 55 -405, 115 -245, 115 0 Z" fill="#E56B4E"/>
+      <!-- Gold Scallop Rim Accent -->
+      <rect x="-545" y="-16" width="1090" height="22" rx="11" fill="#F4B942"/>
+    </g>
+
+    <!-- Falling Geometric Hearts & Rain Sparkles Around Umbrella -->
+    <g id="falling_hearts_rain">
+      <g transform="translate(1500.0,215.0) rotate(0) scale(0.760)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(935.0,425.0) rotate(-16) scale(0.680)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <g transform="translate(2065.0,425.0) rotate(16) scale(0.680)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <g transform="translate(785.0,815.0) rotate(-12) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <g transform="translate(2215.0,815.0) rotate(14) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1495.0,925.0) rotate(0) scale(0.540)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <path d="M 1145 251 Q 1145 284 1189 295 Q 1145 306 1145 339 Q 1145 306 1101 295 Q 1145 284 1145 251 Z" fill="#F4B942"/>
+      <path d="M 1855 251 Q 1855 284 1899 295 Q 1855 306 1855 339 Q 1855 306 1811 295 Q 1855 284 1855 251 Z" fill="#F4B942"/>
+      <path d="M 835 1177 Q 835 1205.5 873 1215 Q 835 1224.5 835 1253 Q 835 1224.5 797 1215 Q 835 1205.5 835 1177 Z" fill="#F4B942"/>
+      <path d="M 2165 1177 Q 2165 1205.5 2203 1215 Q 2165 1224.5 2165 1253 Q 2165 1224.5 2127 1215 Q 2165 1205.5 2165 1177 Z" fill="#F4B942"/>
+      <circle cx="885" cy="615" r="14" fill="#F4B942"/>
+      <circle cx="2115" cy="615" r="14" fill="#F28CA2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_couple_stargazing_picnic_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="845" ry="52" fill="#EDE0CE"/>
+
+    <!-- Sculpted Deep Plum Night-Sky Arch Portal (Transparent Outside!) -->
+    <path d="M 795 1745 L 795 925 C 795 495, 1115 245, 1500 245 C 1885 245, 2205 495, 2205 925 L 2205 1745 Z" fill="#2B1429"/>
+    <!-- Subtle Inner Gold Arch Trim -->
+    <path d="M 845 1705 L 845 935 C 845 535, 1145 295, 1500 295 C 1855 295, 2155 535, 2155 935 L 2155 1705 Z" fill="none" stroke="#F4B942" stroke-width="10"/>
+
+    <!-- Glowing Crescent Moon & Starry Night Sky -->
+    <g id="stargazing_sky">
+      <circle cx="1500" cy="645" r="155" fill="#F4B942"/>
+      <circle cx="1568" cy="595" r="138" fill="#2B1429"/>
+      <path d="M 1635 541 Q 1635 574 1679 585 Q 1635 596 1635 629 Q 1635 596 1591 585 Q 1635 574 1635 541 Z" fill="#FAF3E8"/>
+      <path d="M 1145 573 Q 1145 604.5 1187 615 Q 1145 625.5 1145 657 Q 1145 625.5 1103 615 Q 1145 604.5 1145 573 Z" fill="#F4B942"/>
+      <path d="M 1865 647 Q 1865 675.5 1903 685 Q 1865 694.5 1865 723 Q 1865 694.5 1827 685 Q 1865 675.5 1865 647 Z" fill="#F4B942"/>
+      <path d="M 1265 415 Q 1265 437.5 1295 445 Q 1265 452.5 1265 475 Q 1265 452.5 1235 445 Q 1265 437.5 1265 415 Z" fill="#F28CA2"/>
+      <path d="M 1755 425 Q 1755 447.5 1785 455 Q 1755 462.5 1755 485 Q 1755 462.5 1725 455 Q 1755 447.5 1755 425 Z" fill="#F28CA2"/>
+      <g transform="translate(1500.0,915.0) rotate(0) scale(0.680)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <circle cx="1045" cy="835" r="14" fill="#FAF3E8"/>
+      <circle cx="1955" cy="855" r="14" fill="#FAF3E8"/>
+      <circle cx="1365" cy="785" r="10" fill="#F4B942"/>
+      <circle cx="1655" cy="795" r="10" fill="#F4B942"/>
+    </g>
+
+    <!-- Rolling Mid-Century Botanical Hill Silhouette Inside Arch -->
+    <path d="M 795 1445 C 1065 1335, 1345 1355, 1545 1415 C 1765 1485, 1985 1375, 2205 1425 L 2205 1745 L 795 1745 Z" fill="#2D7A62"/>
+    <path d="M 795 1535 C 1125 1455, 1565 1495, 2205 1515 L 2205 1745 L 795 1745 Z" fill="#5BA38A"/>
+
+    <!-- Geometric Checkered Picnic Blanket -->
+    <path d="M 965 1745 L 1115 1535 L 1885 1535 L 2035 1745 Z" fill="#FAF3E8"/>
+    <path d="M 1035 1745 L 1165 1565 L 1835 1565 L 1965 1745 Z" fill="#D6334E"/>
+    <rect x="1145" y="1615" width="710" height="28" fill="#F28CA2"/>
+    <rect x="1085" y="1675" width="830" height="28" fill="#FAF3E8"/>
+
+    <!-- COUPLE SITTING SIDE-BY-SIDE LEANING SHOULDERS (BACK/3-QUARTER VIEW) -->
+    <g id="stargazing_couple" transform="translate(1500, 1465)">
+      <!-- Left Partner (Cream Sweater, Arm Around Right Partner) -->
+      <path d="M -195 195 C -195 25, -145 -35, -65 -35 C 15 -35, 45 25, 45 195 Z" fill="#FAF3E8"/>
+      <circle cx="-82" cy="-115" r="76" fill="#2B1429"/>
+      <circle cx="-62" cy="-115" r="62" fill="#D69676"/>
+      <path d="M -142 -118 C -142 -192, -32 -202, -12 -142 C -42 -142, -92 -132, -112 -95 Z" fill="#2B1429"/>
+
+      <!-- Right Partner (Coral Sweater, Head Leaning Gently on Partner's Shoulder) -->
+      <path d="M -25 195 C -25 25, 25 -25, 105 -25 C 185 -25, 215 35, 215 195 Z" fill="#E56B4E"/>
+      <circle cx="72" cy="-98" r="72" fill="#2B1429"/>
+      <circle cx="52" cy="-98" r="58" fill="#F3C7AE"/>
+      <path d="M 122 -102 C 122 -175, 18 -182, -2 -122 C 28 -128, 72 -118, 92 -82 Z" fill="#2B1429"/>
+      <!-- Flowing Hair Bun -->
+      <circle cx="132" cy="-138" r="34" fill="#2B1429"/>
+      <circle cx="118" cy="-126" r="14" fill="#F4B942"/>
+    </g>
+
+    <!-- Woven Picnic Basket & Warm Mugs on Blanket Edge -->
+    <g id="picnic_basket_mini" transform="translate(1845, 1595)">
+      <path d="M -68 -25 C -68 -105, 68 -105, 68 -25" fill="none" stroke="#2B1429" stroke-width="14"/>
+      <polygon points="-85,-25 85,-25 68,78 -68,78" fill="#F4B942"/>
+      <rect x="-94" y="-35" width="188" height="22" rx="11" fill="#E56B4E"/>
+    </g>
+    <g id="picnic_mug_left" transform="translate(1165, 1625)">
+      <rect x="-32" y="-32" width="64" height="68" rx="12" fill="#F4B942"/>
+      <path d="M -32 -14 C -54 -14, -54 16, -32 16" fill="none" stroke="#FAF3E8" stroke-width="10"/>
+    </g>
+  </g>
+</svg>
