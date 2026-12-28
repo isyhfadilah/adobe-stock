@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_velvet_ring_box_perfume_hero">
+    <!-- Subtle Geometric Ground Shadow -->
+    <ellipse cx="1500" cy="1745" rx="890" ry="64" fill="#EDE0CE"/>
+
+    <!-- Background Botanical Leaves Framing Keepsakes -->
+    <g id="keepsakes_botanicals">
+      <g transform="translate(775.0,1525.0) rotate(-46)">
+    <path d="M 0 0 C -82.0 -100.5, -73.8 -261.3, 0 -335.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 82.0 -100.5, 73.8 -261.3, 0 -335.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2215.0,1515.0) rotate(48)">
+    <path d="M 0 0 C -84.0 -103.5, -75.6 -269.1, 0 -345.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 84.0 -103.5, 75.6 -269.1, 0 -345.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1455.0,1145.0) rotate(-14)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(2195.0,1565.0)">
+    <circle cx="0" cy="0" r="96" fill="#D6334E"/>
+    <path d="M -81.6 0 A 81.6 81.6 0 0 1 81.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.5" r="53.8" fill="#D6334E"/>
+    <path d="M 0 -40.3 A 40.3 40.3 0 1 0 0 40.3 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.0" fill="#F4B942"/>
+  </g>
+      <g transform="translate(825.0,1595.0)">
+    <circle cx="0" cy="0" r="82" fill="#E56B4E"/>
+    <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.8" r="45.9" fill="#E56B4E"/>
+    <path d="M 0 -34.4 A 34.4 34.4 0 1 0 0 34.4 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="19.7" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Right Hero: Sculpted Parisian Crystal Perfume Flacon -->
+    <g id="parisian_perfume_bottle" transform="translate(1855, 1165)">
+      <!-- Geometric Gold Atomizer Cap -->
+      <rect x="-125" y="-615" width="250" height="175" rx="28" fill="#F4B942"/>
+      <path d="M 0 -615 L 97 -615 Q 125 -615 125 -587 L 125 -468 Q 125 -440 97 -440 L 0 -440 Z" fill="#E56B4E"/>
+      <!-- Neck Collar -->
+      <rect x="-76" y="-440" width="152" height="72" fill="#2B1429"/>
+      <rect x="-92" y="-395" width="184" height="22" rx="11" fill="#F4B942"/>
+      <!-- Faceted Outer Glass Bottle (Cream / CreamDark) -->
+      <rect x="-315" y="-368" width="630" height="845" rx="68" fill="#FAF3E8"/>
+      <path d="M 0 -368 L 247 -368 Q 315 -368 315 -300 L 315 409 Q 315 477 247 477 L 0 477 Z" fill="#EDE0CE"/>
+      <!-- Inner Rose Perfume Liquid (Split Blush / Crimson) -->
+      <rect x="-265" y="-265" width="530" height="685" rx="44" fill="#F28CA2"/>
+      <path d="M 0 -265 L 221 -265 Q 265 -265 265 -221 L 265 376 Q 265 420 221 420 L 0 420 Z" fill="#D6334E"/>
+      <!-- Editorial Cream Square Perfume Label -->
+      <rect x="-185" y="-115" width="370" height="390" rx="24" fill="#FAF3E8"/>
+      <rect x="-158" y="-88" width="316" height="336" rx="14" fill="none" stroke="#F4B942" stroke-width="10"/>
+      <g transform="translate(0.0,68.0) rotate(0) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <rect x="-92" y="185" width="184" height="14" rx="7" fill="#2B1429"/>
+    </g>
+
+    <!-- Left-Center Foreground Hero: Open Velvet Solitaire Diamond Ring Box -->
+    <g id="velvet_diamond_ring_box" transform="translate(1155, 1345)">
+      <!-- Open Tilted Back Velvet Lid -->
+      <path d="M -295 -465 L 295 -465 C 335 -465, 355 -425, 345 -375 L 285 -65 L -285 -65 L -345 -375 C -355 -425, -335 -465, -295 -465 Z" fill="#2B1429"/>
+      <!-- Inner Blush Satin Lid Lining -->
+      <path d="M -255 -425 L 255 -425 C 285 -425, 302 -395, 294 -355 L 248 -95 L -248 -95 L -294 -355 C -302 -395, -285 -425, -255 -425 Z" fill="#F28CA2"/>
+      <!-- Cream Diamond Arch Accent on Lid Lining -->
+      <path d="M -185 -95 L -185 -225 A 185 185 0 0 1 185 -225 L 185 -95 Z" fill="#FAF3E8" opacity="0.65"/>
+
+      <!-- Solitaire Diamond Ring Seated Upright in Box -->
+      <g id="solitaire_diamond_ring" transform="translate(0, -145)">
+        <!-- Gold Ring Band -->
+        <circle cx="0" cy="48" r="105" fill="none" stroke="#F4B942" stroke-width="34"/>
+        <!-- Prong Setting -->
+        <polygon points="-46,-55 46,-55 24,-10 -24,-10" fill="#F4B942"/>
+        <!-- Faceted Geometric Solitaire Diamond (Cream / Blush / Gold Spark) -->
+        <polygon points="-98,-115 98,-115 0,-42" fill="#EDE0CE"/>
+        <polygon points="-58,-168 58,-168 98,-115 -98,-115" fill="#FAF3E8"/>
+        <polygon points="0,-168 58,-168 98,-115 0,-115" fill="#F28CA2"/>
+        <polygon points="0,-115 98,-115 0,-42" fill="#FAF3E8"/>
+        <polygon points="-42,-115 42,-115 0,-42" fill="#FAF3E8"/>
+      </g>
+
+      <!-- Velvet Cushion Pad Holding Ring -->
+      <path d="M -275 -65 C -275 -115, 275 -115, 275 -65 L 275 45 L -275 45 Z" fill="#4A2146"/>
+      <line x1="-225" y1="-65" x2="225" y2="-65" stroke="#2B1429" stroke-width="10"/>
+
+      <!-- Lower Velvet Box Base (Split Plum / PlumMid with Gold Clasp) -->
+      <rect x="-325" y="-42" width="650" height="370" rx="38" fill="#2B1429"/>
+      <path d="M 0 -42 L 287 -42 Q 325 -42 325 -4 L 325 290 Q 325 328 287 328 L 0 328 Z" fill="#4A2146"/>
+      <!-- Gold Horizontal Trim & Center Clasp Button -->
+      <rect x="-325" y="-42" width="650" height="24" rx="12" fill="#F4B942"/>
+      <rect x="-68" y="-56" width="136" height="52" rx="26" fill="#F4B942"/>
+      <circle cx="0" cy="-30" r="14" fill="#D6334E"/>
+    </g>
+
+    <!-- Floating Geometric Stars & Hearts -->
+    <g id="keepsakes_sparkles">
+      <path d="M 1155 707 Q 1155 750.5 1213 765 Q 1155 779.5 1155 823 Q 1155 779.5 1097 765 Q 1155 750.5 1155 707 Z" fill="#F4B942"/>
+      <path d="M 915 825 Q 915 855 955 865 Q 915 875 915 905 Q 915 875 875 865 Q 915 855 915 825 Z" fill="#F4B942"/>
+      <path d="M 1395 825 Q 1395 855 1435 865 Q 1395 875 1395 905 Q 1395 875 1355 865 Q 1395 855 1395 825 Z" fill="#F4B942"/>
+      <path d="M 2285 633 Q 2285 672 2337 685 Q 2285 698 2285 737 Q 2285 698 2233 685 Q 2285 672 2285 633 Z" fill="#F4B942"/>
+      <g transform="translate(1535.0,545.0) rotate(-10) scale(0.720)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <g transform="translate(725.0,1115.0) rotate(-18) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <circle cx="1715" cy="415" r="18" fill="#F4B942"/>
+      <circle cx="2325" cy="1065" r="18" fill="#F28CA2"/>
+    </g>
+  </g>
+</svg>
