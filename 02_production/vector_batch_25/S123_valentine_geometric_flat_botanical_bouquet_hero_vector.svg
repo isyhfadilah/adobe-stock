@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_bouquet_hero">
+    <!-- Floating Romance Sparkles & Hearts Around Bouquet -->
+    <path d="M 985 481 Q 985 529 1049 545 Q 985 561 985 609 Q 985 561 921 545 Q 985 529 985 481 Z" fill="#F4B942"/>
+    <path d="M 2015 481 Q 2015 529 2079 545 Q 2015 561 2015 609 Q 2015 561 1951 545 Q 2015 529 2015 481 Z" fill="#F4B942"/>
+    <g transform="translate(925.0,925.0) rotate(-18) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    <g transform="translate(2075.0,925.0) rotate(18) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    <circle cx="1065" cy="365" r="24" fill="#F28CA2"/>
+    <circle cx="1935" cy="365" r="24" fill="#5BA38A"/>
+
+    <!-- Back Sage Botanical Leaves Fanning Out -->
+    <g id="bouquet_back_leaves">
+      <g transform="translate(1365.0,1085.0) rotate(-46)">
+    <path d="M 0 0 C -118.0 -156.0, -106.2 -405.6, 0 -520.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 118.0 -156.0, 106.2 -405.6, 0 -520.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1635.0,1085.0) rotate(46)">
+    <path d="M 0 0 C -118.0 -156.0, -106.2 -405.6, 0 -520.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 118.0 -156.0, 106.2 -405.6, 0 -520.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1435.0,1045.0) rotate(-22)">
+    <path d="M 0 0 C -115.0 -174.0, -103.5 -452.4, 0 -580.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 115.0 -174.0, 103.5 -452.4, 0 -580.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1565.0,1045.0) rotate(22)">
+    <path d="M 0 0 C -115.0 -174.0, -103.5 -452.4, 0 -580.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 115.0 -174.0, 103.5 -452.4, 0 -580.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1500.0,1025.0) rotate(0)">
+    <path d="M 0 0 C -122.0 -186.0, -109.8 -483.6, 0 -620.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 122.0 -186.0, 109.8 -483.6, 0 -620.0 Z" fill="#5BA38A"/>
+  </g>
+    </g>
+
+    <!-- Back Kraft/Cream Geometric Cone Collar Behind Flowers -->
+    <polygon points="1035,885 1500,665 1965,885 1500,1465" fill="#EDE0CE"/>
+
+    <!-- Geometric Stems Connecting Blooms to Wrap -->
+    <rect x="1488" y="645" width="24" height="520" fill="#2D7A62"/>
+    <rect x="1315" y="725" width="22" height="440" fill="#2D7A62" transform="rotate(-18 1326 945)"/>
+    <rect x="1665" y="725" width="22" height="440" fill="#2D7A62" transform="rotate(18 1676 945)"/>
+
+    <!-- Mid-Century Geometric Roses & Tulips Cluster -->
+    <g id="bouquet_flowers">
+      <g transform="translate(1215.0,785.0) rotate(-26) scale(2.150)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1785.0,785.0) rotate(26) scale(2.150)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1500.0,565.0) rotate(0) scale(2.250)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F4B942"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#E56B4E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#D6334E"/>
+  </g>
+      <g transform="translate(1365.0,745.0)">
+    <circle cx="0" cy="0" r="125" fill="#D6334E"/>
+    <path d="M -106.3 0 A 106.3 106.3 0 0 1 106.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="15.0" r="70.0" fill="#D6334E"/>
+    <path d="M 0 -52.5 A 52.5 52.5 0 1 0 0 52.5 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="30.0" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1635.0,745.0)">
+    <circle cx="0" cy="0" r="125" fill="#F28CA2"/>
+    <path d="M -106.3 0 A 106.3 106.3 0 0 1 106.3 0 Z" fill="#D6334E"/>
+    <circle cx="0" cy="15.0" r="70.0" fill="#F28CA2"/>
+    <path d="M 0 -52.5 A 52.5 52.5 0 1 0 0 52.5 Z" fill="#D6334E"/>
+    <circle cx="0" cy="0" r="30.0" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1500.0,885.0)">
+    <circle cx="0" cy="0" r="138" fill="#D6334E"/>
+    <path d="M -117.3 0 A 117.3 117.3 0 0 1 117.3 0 Z" fill="#E56B4E"/>
+    <circle cx="0" cy="16.6" r="77.3" fill="#D6334E"/>
+    <path d="M 0 -58.0 A 58.0 58.0 0 1 0 0 58.0 Z" fill="#E56B4E"/>
+    <circle cx="0" cy="0" r="33.1" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1265.0,925.0)">
+    <circle cx="0" cy="0" r="98" fill="#E56B4E"/>
+    <path d="M -83.3 0 A 83.3 83.3 0 0 1 83.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.8" r="54.9" fill="#E56B4E"/>
+    <path d="M 0 -41.2 A 41.2 41.2 0 1 0 0 41.2 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.5" fill="#FAF3E8"/>
+  </g>
+      <g transform="translate(1735.0,925.0)">
+    <circle cx="0" cy="0" r="98" fill="#E56B4E"/>
+    <path d="M -83.3 0 A 83.3 83.3 0 0 1 83.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.8" r="54.9" fill="#E56B4E"/>
+    <path d="M 0 -41.2 A 41.2 41.2 0 1 0 0 41.2 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.5" fill="#FAF3E8"/>
+  </g>
+    </g>
+
+    <!-- Geometric Two-Tone Conical Paper Wrap -->
+    <g id="bouquet_geometric_wrap">
+      <!-- Left Wrap Fold -->
+      <polygon points="1085,965 1500,1045 1500,1745 1395,1745" fill="#FAF3E8"/>
+      <!-- Right Wrap Fold -->
+      <polygon points="1915,965 1500,1045 1500,1745 1605,1745" fill="#F28CA2"/>
+      <!-- Center Geometric Accent Chevron -->
+      <polygon points="1225,1185 1500,1265 1775,1185 1715,1345 1500,1415 1285,1345" fill="#2B1429"/>
+    </g>
+
+    <!-- Bold Flat Plum & Gold Bow Tied Around Bouquet Waist -->
+    <g id="bouquet_flat_bow" transform="translate(1500, 1425)">
+      <!-- Ribbon Tails -->
+      <polygon points="-24,20 -165,245 -85,225 -55,285 0,40" fill="#D6334E"/>
+      <polygon points="24,20 165,245 85,225 55,285 0,40" fill="#E56B4E"/>
+      <!-- Geometric Half-Circle Bow Loops -->
+      <path d="M -20 0 C -145 -115, -245 -25, -215 48 C -185 108, -85 75, -20 22 Z" fill="#D6334E"/>
+      <path d="M 20 0 C 145 -115, 245 -25, 215 48 C 185 108, 85 75, 20 22 Z" fill="#E56B4E"/>
+      <!-- Center Knot Circle -->
+      <circle cx="0" cy="10" r="46" fill="#F4B942"/>
+      <circle cx="0" cy="10" r="22" fill="#2B1429"/>
+    </g>
+  </g>
+</svg>

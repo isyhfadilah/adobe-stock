@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_love_letter_arch_hero">
+    <!-- Outer Architectural Deep Plum Arch Card (Transparent outside!) -->
+    <path d="M 885 1745 L 885 835 C 885 455, 1175 245, 1500 245 C 1825 245, 2115 455, 2115 835 L 2115 1745 Z" fill="#2B1429"/>
+    <!-- Inner Warm Cream Arch Portal -->
+    <path d="M 955 1675 L 955 855 C 955 515, 1215 325, 1500 325 C 1785 325, 2045 515, 2045 855 L 2045 1675 Z" fill="#FAF3E8"/>
+
+    <!-- Geometric Sun/Aura Semicircle Behind Envelope -->
+    <path d="M 1055 1125 A 445 445 0 0 1 1945 1125 Z" fill="#F28CA2" opacity="0.45"/>
+    <circle cx="1500" cy="615" r="145" fill="#F4B942"/>
+    <g transform="translate(1500.0,620.0) rotate(0) scale(0.880)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <path d="M 1225 537 Q 1225 573 1273 585 Q 1225 597 1225 633 Q 1225 597 1177 585 Q 1225 573 1225 537 Z" fill="#F4B942"/>
+    <path d="M 1775 537 Q 1775 573 1823 585 Q 1775 597 1775 633 Q 1775 597 1727 585 Q 1775 573 1775 537 Z" fill="#F4B942"/>
+    <circle cx="1155" cy="765" r="18" fill="#D6334E"/>
+    <circle cx="1845" cy="765" r="18" fill="#D6334E"/>
+
+    <!-- Blooming Geometric Botanicals Rising Behind Love Letter -->
+    <g id="arch_blooming_botanicals">
+      <g transform="translate(1215.0,1085.0) rotate(-42)">
+    <path d="M 0 0 C -68.0 -79.5, -61.2 -206.7, 0 -265.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 68.0 -79.5, 61.2 -206.7, 0 -265.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1785.0,1085.0) rotate(42)">
+    <path d="M 0 0 C -68.0 -79.5, -61.2 -206.7, 0 -265.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 68.0 -79.5, 61.2 -206.7, 0 -265.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1325.0,1035.0) rotate(-18)">
+    <path d="M 0 0 C -62.0 -73.5, -55.8 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 62.0 -73.5, 55.8 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1675.0,1035.0) rotate(18)">
+    <path d="M 0 0 C -62.0 -73.5, -55.8 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 62.0 -73.5, 55.8 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1245.0,1015.0) rotate(-24) scale(1.450)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1755.0,1015.0) rotate(24) scale(1.450)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1385.0,935.0)">
+    <circle cx="0" cy="0" r="78" fill="#D6334E"/>
+    <path d="M -66.3 0 A 66.3 66.3 0 0 1 66.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.4" r="43.7" fill="#D6334E"/>
+    <path d="M 0 -32.8 A 32.8 32.8 0 1 0 0 32.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.7" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1615.0,935.0)">
+    <circle cx="0" cy="0" r="78" fill="#E56B4E"/>
+    <path d="M -66.3 0 A 66.3 66.3 0 0 1 66.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.4" r="43.7" fill="#E56B4E"/>
+    <path d="M 0 -32.8 A 32.8 32.8 0 1 0 0 32.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.7" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Sculpted Bauhaus Flat Love Letter Envelope -->
+    <g id="flat_love_letter_envelope" transform="translate(1500, 1295)">
+      <!-- Envelope Back Shadow Block -->
+      <rect x="-415" y="-215" width="830" height="495" rx="24" fill="#4A2146"/>
+      <!-- Envelope Front Panel -->
+      <rect x="-415" y="-235" width="830" height="495" rx="24" fill="#EDE0CE"/>
+      <!-- Bottom Fold Triangles -->
+      <polygon points="-415,260 0,-35 415,260" fill="#F28CA2"/>
+      <polygon points="-415,-235 -415,260 -45,25" fill="#FAF3E8"/>
+      <polygon points="415,-235 415,260 45,25" fill="#FAF3E8"/>
+      <!-- Top Closed Triangular Flap -->
+      <polygon points="-415,-235 415,-235 0,68" fill="#D6334E"/>
+      <!-- Split Right Half Highlight on Flap -->
+      <polygon points="0,-235 415,-235 0,68" fill="#E56B4E"/>
+      <!-- Circular Gold & Plum Heart Seal at Flap Tip -->
+      <circle cx="0" cy="58" r="82" fill="#F4B942"/>
+      <circle cx="0" cy="58" r="64" fill="#2B1429"/>
+      <g transform="translate(0.0,62.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+  </g>
+</svg>

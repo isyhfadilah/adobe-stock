@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_6in1_pack">
+    
+  <g id="val_1_split_heart_medallion" transform="translate(560, 525)">
+    <circle cx="0" cy="0" r="245" fill="#2B1429"/>
+    <path d="M -245 0 A 245 245 0 0 1 245 0 Z" fill="#4A2146"/>
+    <g transform="translate(0.0,12.0) rotate(0) scale(1.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M -135 -171 Q -135 -144 -99 -135 Q -135 -126 -135 -99 Q -135 -126 -171 -135 Q -135 -144 -135 -171 Z" fill="#F4B942"/>
+    <path d="M 135 99 Q 135 126 171 135 Q 135 144 135 171 Q 135 144 99 135 Q 135 126 135 99 Z" fill="#F4B942"/>
+  </g>
+    
+  <g id="val_2_flat_love_letter" transform="translate(1500, 535)">
+    <rect x="-255" y="-158" width="510" height="316" rx="18" fill="#EDE0CE"/>
+    <polygon points="-255,158 0,-28 255,158" fill="#F28CA2"/>
+    <polygon points="-255,-158 -255,158 -28,15" fill="#FAF3E8"/>
+    <polygon points="255,-158 255,158 28,15" fill="#FAF3E8"/>
+    <polygon points="-255,-158 255,-158 0,48" fill="#D6334E"/>
+    <polygon points="0,-158 255,-158 0,48" fill="#E56B4E"/>
+    <circle cx="0" cy="42" r="56" fill="#F4B942"/>
+    <g transform="translate(0.0,46.0) rotate(0) scale(0.340)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
+  </g>
+  </g>
+    
+  <g id="val_3_flat_perfume_bottle" transform="translate(2440, 535)">
+    <!-- Cap & Sprayer Neck -->
+    <rect x="-64" y="-248" width="128" height="82" rx="16" fill="#2B1429"/>
+    <rect x="-42" y="-166" width="84" height="44" fill="#F4B942"/>
+    <!-- Sculpted Bottle Body -->
+    <rect x="-185" y="-122" width="370" height="368" rx="64" fill="#F28CA2"/>
+    <!-- Right Half Split Shading -->
+    <path d="M 0 -122 L 121 -122 C 156 -122, 185 -93, 185 -58 L 185 182 C 185 217, 156 246, 121 246 L 0 246 Z" fill="#E56B4E"/>
+    <!-- Minimalist Cream Label with Heart -->
+    <rect x="-112" y="-24" width="224" height="172" rx="18" fill="#FAF3E8"/>
+    <g transform="translate(0.0,66.0) rotate(0) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
+  </g>
+  </g>
+    
+  <g id="val_4_diamond_ring_box" transform="translate(560, 1495)">
+    <!-- Open Velvet Box Lid (Top Arch) -->
+    <path d="M -215 -18 L -215 -115 C -215 -215, 215 -215, 215 -115 L 215 -18 Z" fill="#2B1429"/>
+    <path d="M -175 -18 L -175 -105 C -175 -175, 175 -175, 175 -105 L 175 -18 Z" fill="#FAF3E8"/>
+    <!-- Gold Ring Band -->
+    <circle cx="0" cy="-18" r="88" fill="none" stroke="#F4B942" stroke-width="24"/>
+    <!-- Faceted Geometric Diamond -->
+    <polygon points="0,-168 62,-112 0,-64 -62,-112" fill="#5BA38A"/>
+    <polygon points="0,-168 62,-112 0,-64" fill="#F28CA2"/>
+    <polygon points="-42,-142 42,-142 62,-112 -62,-112" fill="#FAF3E8" opacity="0.55"/>
+    <!-- Velvet Box Lower Base -->
+    <rect x="-235" y="-12" width="470" height="215" rx="34" fill="#D6334E"/>
+    <rect x="-235" y="-12" width="470" height="44" fill="#4A2146"/>
+    <rect x="-46" y="12" width="92" height="28" rx="14" fill="#F4B942"/>
+  </g>
+    
+  <g id="val_5_cupid_heart_arrow" transform="translate(1500, 1480)">
+    <!-- Diagonal Arrow Shaft -->
+    <rect x="-295" y="-12" width="590" height="24" rx="12" fill="#F4B942" transform="rotate(-38)"/>
+    <!-- Fletching Feathers (Bottom-Left) -->
+    <g transform="translate(-195, 152) rotate(-38)">
+      <polygon points="0,0 -52,-42 -12,-42 32,0 -12,42 -52,42" fill="#2D7A62"/>
+      <polygon points="48,0 -4,-42 36,-42 80,0 36,42 -4,42" fill="#5BA38A"/>
+    </g>
+    <!-- Central Split Heart Pierced by Arrow -->
+    <g transform="translate(0.0,10.0) rotate(0) scale(1.650)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <!-- Arrowhead Tip (Top-Right) -->
+    <g transform="translate(215, -168) rotate(-38)">
+      <polygon points="56,0 -24,-44 -6,0 -24,44" fill="#2B1429"/>
+    </g>
+    <path d="M -145 -183 Q -145 -154.5 -107 -145 Q -145 -135.5 -145 -107 Q -145 -135.5 -183 -145 Q -145 -154.5 -145 -183 Z" fill="#F4B942"/>
+    <path d="M 165 111 Q 165 136.5 199 145 Q 165 153.5 165 179 Q 165 153.5 131 145 Q 165 136.5 165 111 Z" fill="#F28CA2"/>
+  </g>
+    
+  <g id="val_6_heart_padlock_key" transform="translate(2440, 1490)">
+    <!-- Padlock Shackle Arch -->
+    <path d="M -112 -45 L -112 -145 A 112 112 0 0 1 112 -145 L 112 -45" fill="none" stroke="#F4B942" stroke-width="34" stroke-linecap="round"/>
+    <!-- Heart-Shaped Padlock Body -->
+    <g transform="translate(0.0,48.0) rotate(0) scale(2.050)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
+  </g>
+    <!-- Keyhole Silhouette -->
+    <circle cx="0" cy="36" r="32" fill="#F4B942"/>
+    <polygon points="-18,52 18,52 28,128 -28,128" fill="#F4B942"/>
+    <!-- Small Companion Key Floating Right -->
+    <g transform="translate(225, 18) rotate(24)">
+      <circle cx="0" cy="-86" r="44" fill="none" stroke="#2D7A62" stroke-width="20"/>
+      <rect x="-11" y="-42" width="22" height="158" rx="8" fill="#2D7A62"/>
+      <rect x="11" y="54" width="34" height="18" fill="#2D7A62"/>
+      <rect x="11" y="88" width="26" height="18" fill="#2D7A62"/>
+    </g>
+  </g>
+  </g>
+</svg>

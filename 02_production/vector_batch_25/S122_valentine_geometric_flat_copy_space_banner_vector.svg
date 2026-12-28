@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_swiss_flat_copy_space_banner">
+    <!-- Warm Gallery Cream Canvas -->
+    <rect x="0" y="0" width="3000" height="2000" fill="#FAF3E8"/>
+
+    <!-- Left Asymmetric Bauhaus Romance Column (x: 0..1240) -->
+    <g id="left_valentine_bauhaus_grid">
+      <!-- Top-Left Plum Tile with Split Heart -->
+      <rect x="0" y="0" width="620" height="660" fill="#2B1429"/>
+      <g transform="translate(310.0,330.0) rotate(0) scale(2.150)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <path d="M 515 67 Q 515 103 563 115 Q 515 127 515 163 Q 515 127 467 115 Q 515 103 515 67 Z" fill="#F4B942"/>
+
+      <!-- Top-Mid Blush Arch & Geometric Rose -->
+      <rect x="620" y="0" width="620" height="660" fill="#F28CA2"/>
+      <path d="M 620 660 L 620 310 A 310 310 0 0 1 1240 310 L 1240 660 Z" fill="#2D7A62"/>
+      <g transform="translate(930.0,375.0)">
+    <circle cx="0" cy="0" r="148" fill="#D6334E"/>
+    <path d="M -125.8 0 A 125.8 125.8 0 0 1 125.8 0 Z" fill="#E56B4E"/>
+    <circle cx="0" cy="17.8" r="82.9" fill="#D6334E"/>
+    <path d="M 0 -62.2 A 62.2 62.2 0 1 0 0 62.2 Z" fill="#E56B4E"/>
+    <circle cx="0" cy="0" r="35.5" fill="#F4B942"/>
+  </g>
+
+      <!-- Mid-Left Coral & Overlapping Semicircle Arches -->
+      <rect x="0" y="660" width="1240" height="680" fill="#E56B4E"/>
+      <path d="M 120 1340 A 500 500 0 0 1 1120 1340 Z" fill="#FAF3E8"/>
+      <path d="M 300 1340 A 320 320 0 0 1 940 1340 Z" fill="#D6334E"/>
+      <path d="M 460 1340 A 160 160 0 0 1 780 1340 Z" fill="#F4B942"/>
+      <path d="M 165 757 Q 165 800.5 223 815 Q 165 829.5 165 873 Q 165 829.5 107 815 Q 165 800.5 165 757 Z" fill="#F4B942"/>
+      <path d="M 1075 757 Q 1075 800.5 1133 815 Q 1075 829.5 1075 873 Q 1075 829.5 1017 815 Q 1075 800.5 1075 757 Z" fill="#2B1429"/>
+
+      <!-- Bottom-Left Geometric Leaves & Heart Tiles -->
+      <rect x="0" y="1340" width="620" height="660" fill="#2D7A62"/>
+      <path d="M 0 1340 L 620 1340 A 620 620 0 0 1 0 1960 Z" fill="#F4B942"/>
+      <circle cx="445" cy="1805" r="108" fill="#2B1429"/>
+      <g transform="translate(445.0,1810.0) rotate(0) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+
+      <rect x="620" y="1340" width="620" height="660" fill="#2B1429"/>
+      <polygon points="620,2000 930,1340 1240,2000" fill="#D6334E"/>
+      <path d="M 930 1669 Q 930 1733.5 1016 1755 Q 930 1776.5 930 1841 Q 930 1776.5 844 1755 Q 930 1733.5 930 1669 Z" fill="#FAF3E8"/>
+    </g>
+
+    <!-- Right-Side Open Copy-Space Framing Accents (55% completely clean for buyer text!) -->
+    <g id="right_copy_space_accents">
+      <!-- Top-Right Delicate Floating Hearts & Stars -->
+      <g transform="translate(2725.0,265.0) rotate(14) scale(0.820)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <g transform="translate(2565.0,365.0) rotate(-12) scale(0.520)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <path d="M 2435 183 Q 2435 214.5 2477 225 Q 2435 235.5 2435 267 Q 2435 235.5 2393 225 Q 2435 214.5 2435 183 Z" fill="#F4B942"/>
+      <path d="M 1495 209 Q 1495 243.5 1541 255 Q 1495 266.5 1495 301 Q 1495 266.5 1449 255 Q 1495 243.5 1495 209 Z" fill="#2D7A62"/>
+
+      <!-- Bottom-Right Clean Swiss Structural Rule -->
+      <rect x="1485" y="1765" width="1240" height="18" fill="#2B1429"/>
+      <circle cx="1485" cy="1774" r="24" fill="#D6334E"/>
+      <circle cx="2105" cy="1774" r="24" fill="#F4B942"/>
+      <circle cx="2725" cy="1774" r="24" fill="#2D7A62"/>
+      <g transform="translate(2105.0,1655.0) rotate(0) scale(0.540)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+  </g>
+</svg>
