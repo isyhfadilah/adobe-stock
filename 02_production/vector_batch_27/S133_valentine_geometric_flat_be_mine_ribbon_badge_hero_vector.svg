@@ -78,7 +78,7 @@
       <!-- Gold Top & Bottom Trim Stripes -->
       <rect x="825" y="885" width="1350" height="14" fill="#F4B942"/>
       <rect x="825" y="1091" width="1350" height="14" fill="#F4B942"/>
-      <!-- Outlined Vector Path Lettering: "BE MINE" (0 <text> tags!) -->
+      <!-- Outlined Vector Path Lettering: BE MINE (pure path glyphs) -->
       <g transform="translate(1500.0, 995.0) scale(1.4200)"><g transform="translate(-275.0, -50)">
       <path d="M 0 0 L 42 0 C 62 0, 70 11, 70 25 C 70 36, 63 44, 53 47 C 66 51, 72 60, 72 73 C 72 90, 60 100, 40 100 L 0 100 Z M 20 17 L 20 41 L 39 41 C 47 41, 51 36, 51 29 C 51 21, 46 17, 39 17 Z M 20 57 L 20 83 L 41 83 C 49 83, 53 78, 53 70 C 53 62, 48 57, 40 57 Z" fill="#FAF3E8" fill-rule="evenodd"/></g><g transform="translate(-181.0, -50)">
       <rect x="0" y="0" width="20" height="100" fill="#FAF3E8"/>
