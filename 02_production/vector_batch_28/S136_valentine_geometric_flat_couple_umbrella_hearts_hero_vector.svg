@@ -76,10 +76,10 @@
       <!-- Neck & Head -->
       <rect x="-22" y="-282" width="44" height="52" rx="16" fill="#F3C7AE"/>
       <circle cx="0" cy="-335" r="72" fill="#F3C7AE"/>
-      <!-- Hair Bangs & Chic Cream Beret -->
+      <!-- Hair Bangs & Chic Crimson Beret (High Contrast on Cream Arch!) -->
       <path d="M -68 -355 C -48 -405, 48 -405, 74 -352 C 42 -362, 12 -375, -18 -365 C -42 -356, -58 -342, -68 -355 Z" fill="#2B1429"/>
-      <path d="M -74 -382 C -55 -448, 65 -448, 86 -388 C 52 -372, -38 -368, -74 -382 Z" fill="#FAF3E8"/>
-      <circle cx="8" cy="-432" r="14" fill="#F4B942"/>
+      <path d="M -78 -382 C -58 -452, 68 -452, 88 -388 C 52 -372, -38 -368, -78 -382 Z" fill="#D6334E"/>
+      <circle cx="8" cy="-436" r="14" fill="#F4B942"/>
       <!-- Smiling Eye & Blush Cheek -->
       <circle cx="-30" cy="-338" r="7" fill="#2B1429"/>
       <circle cx="-38" cy="-315" r="14" fill="#F28CA2" opacity="0.72"/>

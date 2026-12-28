@@ -69,8 +69,9 @@
       <path d="M -25 175 L 72 305 L 32 445" fill="none" stroke="#2B1429" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
       <!-- Torso -->
       <path d="M -65 -85 C -65 -145, 78 -145, 88 -75 L 68 185 L -78 185 Z" fill="#E56B4E"/>
-      <!-- Arm Holding Front Rider's Waist / Handle -->
-      <path d="M 48 -45 L 195 25" fill="none" stroke="#F28CA2" stroke-width="40" stroke-linecap="round"/>
+      <!-- Arm Holding Rear Tandem Handlebar -->
+      <path d="M 48 -45 L 245 25" fill="none" stroke="#F28CA2" stroke-width="40" stroke-linecap="round"/>
+      <circle cx="252" cy="28" r="22" fill="#F3C7AE"/>
       <!-- Hair Ponytail Flowing Back -->
       <path d="M -45 -225 C -125 -245, -165 -185, -125 -145 C -88 -145, -55 -175, -45 -225 Z" fill="#2B1429"/>
       <!-- Head -->
@@ -94,8 +95,9 @@
       <!-- Saddles -->
       <rect x="1155" y="1178" width="145" height="34" rx="17" fill="#2B1429"/>
       <rect x="1655" y="1158" width="145" height="34" rx="17" fill="#2B1429"/>
-      <!-- Handlebars -->
+      <!-- Front & Rear Tandem Handlebars -->
       <path d="M 1885 1015 L 1985 1015 C 2015 1015, 2025 1045, 2005 1065" fill="none" stroke="#F4B942" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 1685 1175 L 1545 1045 L 1465 1045" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
       <!-- Pedal Hubs -->
       <circle cx="1285" cy="1515" r="36" fill="#F4B942"/>
       <circle cx="1775" cy="1515" r="36" fill="#F4B942"/>

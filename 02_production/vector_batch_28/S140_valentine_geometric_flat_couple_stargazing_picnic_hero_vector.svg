@@ -42,22 +42,27 @@
     <rect x="1145" y="1615" width="710" height="28" fill="#F28CA2"/>
     <rect x="1085" y="1675" width="830" height="28" fill="#FAF3E8"/>
 
-    <!-- COUPLE SITTING SIDE-BY-SIDE LEANING SHOULDERS (BACK/3-QUARTER VIEW) -->
+    <!-- COUPLE SITTING SIDE-BY-SIDE LEANING SHOULDERS (CLEAR CONTRAST AGAINST NIGHT SKY) -->
     <g id="stargazing_couple" transform="translate(1500, 1465)">
-      <!-- Left Partner (Cream Sweater, Arm Around Right Partner) -->
-      <path d="M -195 195 C -195 25, -145 -35, -65 -35 C 15 -35, 45 25, 45 195 Z" fill="#FAF3E8"/>
-      <circle cx="-82" cy="-115" r="76" fill="#2B1429"/>
-      <circle cx="-62" cy="-115" r="62" fill="#D69676"/>
-      <path d="M -142 -118 C -142 -192, -32 -202, -12 -142 C -42 -142, -92 -132, -112 -95 Z" fill="#2B1429"/>
+      <!-- Soft Warm Moonlight Rim-Glow Behind Couple's Heads -->
+      <circle cx="-68" cy="-115" r="84" fill="#F4B942" opacity="0.22"/>
+      <circle cx="62" cy="-98" r="80" fill="#F4B942" opacity="0.22"/>
 
-      <!-- Right Partner (Coral Sweater, Head Leaning Gently on Partner's Shoulder) -->
+      <!-- Left Partner (Cream Sweater, Looking Up at Moon) -->
+      <path d="M -195 195 C -195 25, -145 -35, -65 -35 C 15 -35, 45 25, 45 195 Z" fill="#FAF3E8"/>
+      <rect x="-86" y="-65" width="42" height="45" rx="14" fill="#D69676"/>
+      <circle cx="-68" cy="-118" r="68" fill="#D69676"/>
+      <!-- Crisp PlumMid Hair with Gold Hairband Accent -->
+      <path d="M -138 -112 C -142 -195, -22 -208, 4 -142 C -26 -148, -76 -138, -96 -95 C -108 -72, -132 -82, -138 -112 Z" fill="#4A2146"/>
+
+      <!-- Right Partner (Coral Sweater, Leaning Gently Toward Partner) -->
       <path d="M -25 195 C -25 25, 25 -25, 105 -25 C 185 -25, 215 35, 215 195 Z" fill="#E56B4E"/>
-      <circle cx="72" cy="-98" r="72" fill="#2B1429"/>
-      <circle cx="52" cy="-98" r="58" fill="#F3C7AE"/>
-      <path d="M 122 -102 C 122 -175, 18 -182, -2 -122 C 28 -128, 72 -118, 92 -82 Z" fill="#2B1429"/>
-      <!-- Flowing Hair Bun -->
-      <circle cx="132" cy="-138" r="34" fill="#2B1429"/>
-      <circle cx="118" cy="-126" r="14" fill="#F4B942"/>
+      <rect x="44" y="-52" width="40" height="42" rx="14" fill="#F3C7AE"/>
+      <circle cx="62" cy="-102" r="64" fill="#F3C7AE"/>
+      <!-- Flowing PlumMid Hair & Bun with Gold Hair Tie -->
+      <circle cx="132" cy="-136" r="34" fill="#4A2146"/>
+      <path d="M 128 -102 C 128 -178, 12 -188, -6 -122 C 26 -128, 72 -118, 92 -82 C 106 -62, 124 -75, 128 -102 Z" fill="#4A2146"/>
+      <circle cx="112" cy="-126" r="14" fill="#F4B942"/>
     </g>
 
     <!-- Woven Picnic Basket & Warm Mugs on Blanket Edge -->
