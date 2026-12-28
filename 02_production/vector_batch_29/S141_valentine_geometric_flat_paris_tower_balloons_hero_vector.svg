@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_paris_tower_balloons_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="810" ry="48" fill="#EDE0CE"/>
+
+    <!-- Sculpted Sunset Arch Backdrop Portal (Transparent Outside!) -->
+    <path d="M 855 1745 L 855 915 C 855 485, 1145 245, 1500 245 C 1855 245, 2145 485, 2145 915 L 2145 1745 Z" fill="#FAF3E8"/>
+    <!-- Sunset Blush Horizon Band & Giant Golden Sun -->
+    <path d="M 855 1285 L 2145 1285 L 2145 1745 L 855 1745 Z" fill="#F28CA2" opacity="0.35"/>
+    <circle cx="1500" cy="1085" r="345" fill="#F4B942" opacity="0.85"/>
+    <circle cx="1500" cy="1085" r="245" fill="#E56B4E" opacity="0.45"/>
+
+    <!-- Soft Geometric Flat Clouds -->
+    <path d="M 965 785 L 1225 785 C 1225 745, 1192 715, 1152 722 C 1138 682, 1072 678, 1052 718 C 1005 712, 965 745, 965 785 Z" fill="#EDE0CE"/>
+    <path d="M 1785 685 L 2015 685 C 2015 650, 1988 625, 1952 630 C 1938 595, 1882 592, 1864 628 C 1822 622, 1785 650, 1785 685 Z" fill="#EDE0CE"/>
+
+    <!-- Striped Romantic Hot Air Balloon (Top-Right Sky) -->
+    <g id="paris_hot_air_balloon" transform="translate(1885, 865) scale(0.85)">
+      <line x1="-26" y1="75" x2="-20" y2="118" stroke="#2B1429" stroke-width="8"/>
+      <line x1="26" y1="75" x2="20" y2="118" stroke="#2B1429" stroke-width="8"/>
+      <rect x="-32" y="116" width="64" height="44" rx="10" fill="#2B1429"/>
+      <path d="M 0 -165 C -96 -165, -124 -85, -102 -20 C -84 35, -48 56, -34 72 L 34 72 C 48 56, 84 35, 102 -20 C 124 -85, 96 -165, 0 -165 Z" fill="#D6334E"/>
+      <path d="M 0 -165 C -46 -165, -62 -85, -52 -20 C -42 35, -24 56, -16 72 L 16 72 C 24 56, 42 35, 52 -20 C 62 -85, 46 -165, 0 -165 Z" fill="#FAF3E8"/>
+      <circle cx="0" cy="-52" r="34" fill="#F4B942"/>
+      <g transform="translate(0.0,-49.0) rotate(0) scale(0.240)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- GEOMETRIC FLAT PARISIAN IRON TOWER (Daytime Architectural Silhouette) -->
+    <g id="parisian_iron_tower" transform="translate(1500, 1745)">
+      <!-- Spire Antenna -->
+      <rect x="-10" y="-1285" width="20" height="115" rx="10" fill="#2B1429"/>
+      <circle cx="0" cy="-1205" r="24" fill="#F4B942"/>
+      <!-- Upper Tower Shaft (Split Plum / PlumMid) -->
+      <polygon points="-24,-1175 0,-1175 0,-645 -86,-645" fill="#2B1429"/>
+      <polygon points="0,-1175 24,-1175 86,-645 0,-645" fill="#4A2146"/>
+      <!-- Middle Tower Taper -->
+      <polygon points="-108,-645 0,-645 0,-365 -195,-365" fill="#2B1429"/>
+      <polygon points="0,-645 108,-645 195,-365 0,-365" fill="#4A2146"/>
+      <!-- Lower Tower Base Legs -->
+      <polygon points="-225,-365 0,-365 0,0 -335,0" fill="#2B1429"/>
+      <polygon points="0,-365 225,-365 335,0 0,0" fill="#4A2146"/>
+      <!-- Cutout Center Arches & Geometric Lattice Windows -->
+      <path d="M -185 0 A 185 215 0 0 1 185 0 Z" fill="#FAF3E8"/>
+      <path d="M -185 0 A 185 215 0 0 1 185 0 Z" fill="#F28CA2" opacity="0.35"/>
+      <polygon points="-95,-365 95,-365 54,-615 -54,-615" fill="#F4B942" opacity="0.72"/>
+      <!-- Cross-Bracing Geometric Bars -->
+      <line x1="-84" y1="-395" x2="54" y2="-595" stroke="#2B1429" stroke-width="14"/>
+      <line x1="84" y1="-395" x2="-54" y2="-595" stroke="#2B1429" stroke-width="14"/>
+      <!-- Two Viewing Deck Platforms -->
+      <rect x="-245" y="-385" width="490" height="44" rx="14" fill="#F4B942"/>
+      <rect x="-132" y="-665" width="264" height="36" rx="12" fill="#F4B942"/>
+      <rect x="-46" y="-1145" width="92" height="28" rx="10" fill="#F4B942"/>
+    </g>
+
+    <!-- Flanking Parisian Cypress & Botanical Park Trees -->
+    <g id="paris_park_trees">
+      <path d="M 965 1745 C 935 1545, 975 1385, 1025 1335 C 1075 1385, 1115 1545, 1085 1745 Z" fill="#2D7A62"/>
+      <path d="M 1025 1335 C 1075 1385, 1115 1545, 1085 1745 L 1025 1745 Z" fill="#5BA38A"/>
+      <path d="M 1915 1745 C 1885 1545, 1925 1385, 1975 1335 C 2025 1385, 2065 1545, 2035 1745 Z" fill="#2D7A62"/>
+      <path d="M 1975 1335 C 2025 1385, 2065 1545, 2035 1745 L 1975 1745 Z" fill="#5BA38A"/>
+      <circle cx="895" cy="1665" r="82" fill="#5BA38A"/>
+      <circle cx="2105" cy="1665" r="82" fill="#2D7A62"/>
+    </g>
+
+    <!-- Floating Romantic Hearts & Sparkles -->
+    <g transform="translate(1125.0,925.0) rotate(-14) scale(0.720)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <g transform="translate(1500.0,365.0) rotate(0) scale(0.640)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M 1245 543 Q 1245 574.5 1287 585 Q 1245 595.5 1245 627 Q 1245 595.5 1203 585 Q 1245 574.5 1245 543 Z" fill="#F4B942"/>
+    <path d="M 1765 503 Q 1765 534.5 1807 545 Q 1765 555.5 1765 587 Q 1765 555.5 1723 545 Q 1765 534.5 1765 503 Z" fill="#F4B942"/>
+    <circle cx="1015" cy="1125" r="16" fill="#D6334E"/>
+    <circle cx="1985" cy="1145" r="16" fill="#F4B942"/>
+  </g>
+</svg>

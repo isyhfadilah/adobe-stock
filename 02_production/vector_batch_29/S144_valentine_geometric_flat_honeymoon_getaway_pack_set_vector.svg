@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_honeymoon_getaway_pack_set">
+    <!-- ITEM 1 (Top-Left: 560, 540): Retro Travel Suitcase with Heart Tag -->
+    <g id="travel_01_vintage_suitcase" transform="translate(560, 550)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Handle -->
+      <path d="M -58 -115 L -58 -155 C -58 -175, 58 -175, 58 -155 L 58 -115" fill="none" stroke="#2B1429" stroke-width="22"/>
+      <!-- Suitcase Body (Split Crimson / Coral) -->
+      <rect x="-185" y="-115" width="370" height="275" rx="34" fill="#D6334E"/>
+      <path d="M 0 -115 L 151 -115 Q 185 -115 185 -81 L 185 126 Q 185 160 151 160 L 0 160 Z" fill="#E56B4E"/>
+      <!-- Gold Leather Straps & Corner Guards -->
+      <rect x="-118" y="-115" width="36" height="275" fill="#F4B942"/>
+      <rect x="82" y="-115" width="36" height="275" fill="#F4B942"/>
+      <rect x="-185" y="-115" width="46" height="46" rx="14" fill="#2B1429"/>
+      <rect x="139" y="-115" width="46" height="46" rx="14" fill="#2B1429"/>
+      <rect x="-185" y="114" width="46" height="46" rx="14" fill="#2B1429"/>
+      <rect x="139" y="114" width="46" height="46" rx="14" fill="#2B1429"/>
+      <!-- Center Travel Heart Sticker -->
+      <circle cx="0" cy="22" r="56" fill="#FAF3E8"/>
+      <g transform="translate(0.0,26.0) rotate(0) scale(0.380)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <path d="M 175 -173 Q 175 -152 203 -145 Q 175 -138 175 -117 Q 175 -138 147 -145 Q 175 -152 175 -173 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 2 (Top-Center: 1500, 540): Passport & Boarding Pass -->
+    <g id="travel_02_passport_tickets" transform="translate(1500, 550)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Protruding Blush & Gold Boarding Pass (Back Right) -->
+      <g transform="translate(48, -32) rotate(14)">
+        <rect x="-115" y="-155" width="230" height="310" rx="22" fill="#F28CA2"/>
+        <rect x="-115" y="-155" width="230" height="58" rx="16" fill="#F4B942"/>
+        <rect x="-82" y="-65" width="164" height="16" rx="8" fill="#FAF3E8"/>
+        <rect x="-82" y="-32" width="118" height="16" rx="8" fill="#FAF3E8"/>
+      </g>
+      <!-- Front Plum Passport Booklet -->
+      <g transform="translate(-45, 22) rotate(-8)">
+        <rect x="-125" y="-162" width="250" height="324" rx="24" fill="#2B1429"/>
+        <rect x="-98" y="-135" width="196" height="270" rx="14" fill="none" stroke="#F4B942" stroke-width="8"/>
+        <circle cx="0" cy="-18" r="56" fill="#4A2146"/>
+        <g transform="translate(0.0,-14.0) rotate(0) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+        <rect x="-65" y="75" width="130" height="14" rx="7" fill="#F4B942"/>
+      </g>
+    </g>
+
+    <!-- ITEM 3 (Top-Right: 2440, 540): Instant Travel Photo Snapshot -->
+    <g id="travel_03_instant_photo_frame" transform="translate(2440, 550)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <g transform="rotate(-7)">
+        <!-- Crisp CreamDark Instant Photo Border -->
+        <rect x="-158" y="-175" width="316" height="358" rx="20" fill="#EDE0CE"/>
+        <!-- Photo Window (Plum Sky + Sunset + Mountains) -->
+        <rect x="-132" y="-148" width="264" height="238" rx="10" fill="#2B1429"/>
+        <circle cx="48" cy="-78" r="44" fill="#F4B942"/>
+        <polygon points="-132,90 -42,-28 48,90" fill="#E56B4E"/>
+        <polygon points="-18,90 68,-12 132,90" fill="#D6334E"/>
+        <!-- Bottom Margin Heart Stamp -->
+        <g transform="translate(0.0,134.0) rotate(0) scale(0.340)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      </g>
+      <!-- Gold Pushpin at Top -->
+      <circle cx="0" cy="-168" r="24" fill="#F4B942"/>
+      <circle cx="0" cy="-168" r="10" fill="#D6334E"/>
+      <path d="M 185 -163 Q 185 -142 213 -135 Q 185 -128 185 -107 Q 185 -128 157 -135 Q 185 -142 185 -163 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 4 (Bottom-Left: 560, 1460): Brass Travel Compass with Heart Needle -->
+    <g id="travel_04_compass_heart" transform="translate(560, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Top Compass Ring -->
+      <circle cx="0" cy="-188" r="32" fill="none" stroke="#F4B942" stroke-width="16"/>
+      <!-- Compass Body -->
+      <circle cx="0" cy="10" r="172" fill="#F4B942"/>
+      <circle cx="0" cy="10" r="144" fill="#2B1429"/>
+      <circle cx="0" cy="10" r="124" fill="#FAF3E8"/>
+      <!-- Cardinal Tick Marks -->
+      <rect x="-6" y="-108" width="12" height="26" rx="6" fill="#2B1429"/>
+      <rect x="-6" y="102" width="12" height="26" rx="6" fill="#2B1429"/>
+      <rect x="-118" y="4" width="26" height="12" rx="6" fill="#2B1429"/>
+      <rect x="92" y="4" width="26" height="12" rx="6" fill="#2B1429"/>
+      <!-- Diagonal Compass Needle -->
+      <g transform="translate(0, 10) rotate(32)">
+        <polygon points="0,-95 26,0 -26,0" fill="#D6334E"/>
+        <polygon points="0,95 26,0 -26,0" fill="#2B1429"/>
+        <circle cx="0" cy="0" r="22" fill="#F4B942"/>
+      </g>
+      <g transform="translate(155.0,-135.0) rotate(14) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    </g>
+
+    <!-- ITEM 5 (Bottom-Center: 1500, 1460): Resort Sunset Cocktail -->
+    <g id="travel_05_tropical_cocktail" transform="translate(1500, 1475)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Citrus Wheel on Rim -->
+      <circle cx="-118" cy="-115" r="56" fill="#F4B942"/>
+      <circle cx="-118" cy="-115" r="38" fill="#FAF3E8"/>
+      <!-- Mini Cocktail Parasol -->
+      <g transform="translate(72, -125) rotate(22)">
+        <rect x="-4" y="-65" width="8" height="145" fill="#2B1429"/>
+        <path d="M -78 -32 C -78 -88, 78 -88, 78 -32 Z" fill="#D6334E"/>
+        <path d="M -32 -32 C -32 -88, 32 -88, 32 -32 Z" fill="#F28CA2"/>
+      </g>
+      <!-- Martini / Resort Glass -->
+      <polygon points="-138,-115 138,-115 0,45" fill="#EDE0CE"/>
+      <polygon points="-112,-85 112,-85 0,32" fill="#E56B4E"/>
+      <polygon points="-78,-48 78,-48 0,32" fill="#D6334E"/>
+      <rect x="-10" y="38" width="20" height="145" fill="#2B1429"/>
+      <rect x="-78" y="175" width="156" height="22" rx="11" fill="#2B1429"/>
+      <g transform="translate(0.0,-148.0) rotate(0) scale(0.360)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- ITEM 6 (Bottom-Right: 2440, 1460): Desk Globe with Heart Pin -->
+    <g id="travel_06_globe_heart_route" transform="translate(2440, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Gold Stand Base & Meridian Arc -->
+      <path d="M 0 -178 A 168 168 0 0 1 0 158" fill="none" stroke="#F4B942" stroke-width="20" stroke-linecap="round"/>
+      <rect x="-12" y="152" width="24" height="44" fill="#2B1429"/>
+      <path d="M -88 212 C -88 182, 88 182, 88 212 Z" fill="#2B1429"/>
+      <!-- Globe Sphere (Deep Plum Ocean + Sage Continents) -->
+      <circle cx="0" cy="-10" r="138" fill="#2B1429"/>
+      <path d="M -98 -68 C -65 -98, -12 -92, 12 -52 C 28 -25, -18 12, -55 18 C -92 24, -122 -28, -98 -68 Z" fill="#2D7A62"/>
+      <path d="M 28 18 C 68 -12, 118 8, 108 58 C 98 98, 42 108, 18 78 C 2 58, 8 34, 28 18 Z" fill="#5BA38A"/>
+      <!-- Destination Heart Pin -->
+      <g transform="translate(-18.0,-32.0) rotate(0) scale(0.460)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <path d="M -165 -173 Q -165 -152 -137 -145 Q -165 -138 -165 -117 Q -165 -138 -193 -145 Q -165 -152 -165 -173 Z" fill="#F4B942"/>
+    </g>
+  </g>
+</svg>
