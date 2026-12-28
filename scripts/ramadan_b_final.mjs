@@ -66,10 +66,11 @@ if(s>2.55){c.save();c.beginPath();c.arc(540,1970,2170*(.5-.5*Math.cos(Math.PI*(s
 return canvas.toDataURL('image/jpeg',.97).split(',')[1]}
 },src)
 const file=out+'Ramadan-Eid-Lebaran.mp4'
-const proc=spawn(ff,['-loglevel','error','-y','-f','image2pipe','-framerate','30','-vcodec','mjpeg','-i','-','-i',root+'video-B-revisi/Ramadan-Eid-POV-SFX.mp4','-map','0:v','-map','1:a','-c:a','copy','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',file],{stdio:['pipe','inherit','inherit']})
+const proc=spawn(ff,['-loglevel','error','-y','-f','image2pipe','-framerate','30','-vcodec','mjpeg','-i','-','-i',out+'audio/mix.m4a','-map','0:v','-map','1:a','-c:a','copy','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',file],{stdio:['pipe','inherit','inherit']})
 const done=once(proc,'exit')
 for(let f=0;f<450;f++){const buf=Buffer.from(await p.evaluate(n=>window.frame(n),f),'base64');if(!proc.stdin.write(buf))await once(proc.stdin,'drain')}
 proc.stdin.end();if((await done)[0])throw Error('encode')
 execFileSync(ff,['-y','-i',file,'-vf','select=eq(mod(n\\,90)\\,60),scale=216:384,tile=5x1','-frames:v','1','-q:v','2',out+'preview.jpg'],{stdio:'inherit'})
 }finally{await b.close()}
+
 
