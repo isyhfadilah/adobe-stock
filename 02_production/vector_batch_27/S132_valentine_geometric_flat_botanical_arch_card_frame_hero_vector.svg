@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_botanical_arch_card_frame_hero">
+    <!-- Outer Architectural Deep Plum Arch Frame -->
+    <path d="M 815 1785 L 815 865 C 815 445, 1125 215, 1500 215 C 1875 215, 2185 445, 2185 865 L 2185 1785 Z" fill="#2B1429"/>
+    <!-- Gold Inner Border Band -->
+    <path d="M 865 1735 L 865 875 C 865 485, 1155 265, 1500 265 C 1845 265, 2135 485, 2135 875 L 2135 1735 Z" fill="#F4B942"/>
+    <!-- Large Clean Warm Cream Copy-Space Interior -->
+    <path d="M 895 1705 L 895 885 C 895 515, 1175 295, 1500 295 C 1825 295, 2105 515, 2105 885 L 2105 1705 Z" fill="#FAF3E8"/>
+    <!-- Subtle Blush Hairline Arch Accent Inside Copy Space -->
+    <path d="M 945 1655 L 945 895 C 945 555, 1205 345, 1500 345 C 1795 345, 2055 555, 2055 895 L 2055 1655 Z" fill="none" stroke="#F28CA2" stroke-width="10"/>
+
+    <!-- Top Crown Botanical & Split Heart Medallion -->
+    <g id="frame_top_crown">
+      <g transform="translate(1325.0,315.0) rotate(-62)">
+    <path d="M 0 0 C -52.0 -64.5, -46.8 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 52.0 -64.5, 46.8 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1675.0,315.0) rotate(62)">
+    <path d="M 0 0 C -52.0 -64.5, -46.8 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 52.0 -64.5, 46.8 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1335.0,305.0)">
+    <circle cx="0" cy="0" r="68" fill="#D6334E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#D6334E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1665.0,305.0)">
+    <circle cx="0" cy="0" r="68" fill="#E56B4E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#E56B4E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+      <circle cx="1500" cy="255" r="102" fill="#F4B942"/>
+      <circle cx="1500" cy="255" r="82" fill="#2B1429"/>
+      <g transform="translate(1500.0,262.0) rotate(0) scale(0.640)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- Bottom-Left Botanical Corner Bouquet -->
+    <g id="frame_bottom_left_corner">
+      <g transform="translate(865.0,1695.0) rotate(-16)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(915.0,1735.0) rotate(34)">
+    <path d="M 0 0 C -64.0 -79.5, -57.6 -206.7, 0 -265.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 64.0 -79.5, 57.6 -206.7, 0 -265.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(835.0,1745.0) rotate(-58)">
+    <path d="M 0 0 C -58.0 -70.5, -52.2 -183.3, 0 -235.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -70.5, 52.2 -183.3, 0 -235.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(795.0,1625.0) rotate(-28) scale(1.380)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(915.0,1725.0)">
+    <circle cx="0" cy="0" r="96" fill="#D6334E"/>
+    <path d="M -81.6 0 A 81.6 81.6 0 0 1 81.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.5" r="53.8" fill="#D6334E"/>
+    <path d="M 0 -40.3 A 40.3 40.3 0 1 0 0 40.3 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.0" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1065.0,1755.0)">
+    <circle cx="0" cy="0" r="66" fill="#E56B4E"/>
+    <path d="M -56.1 0 A 56.1 56.1 0 0 1 56.1 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.9" r="37.0" fill="#E56B4E"/>
+    <path d="M 0 -27.7 A 27.7 27.7 0 1 0 0 27.7 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="15.8" fill="#F4B942"/>
+  </g>
+      <g transform="translate(725.0,1415.0) rotate(-18) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- Bottom-Right Botanical Corner Bouquet (Symmetrical) -->
+    <g id="frame_bottom_right_corner">
+      <g transform="translate(2135.0,1695.0) rotate(16)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2085.0,1735.0) rotate(-34)">
+    <path d="M 0 0 C -64.0 -79.5, -57.6 -206.7, 0 -265.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 64.0 -79.5, 57.6 -206.7, 0 -265.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(2165.0,1745.0) rotate(58)">
+    <path d="M 0 0 C -58.0 -70.5, -52.2 -183.3, 0 -235.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -70.5, 52.2 -183.3, 0 -235.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2205.0,1625.0) rotate(28) scale(1.380)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(2085.0,1725.0)">
+    <circle cx="0" cy="0" r="96" fill="#D6334E"/>
+    <path d="M -81.6 0 A 81.6 81.6 0 0 1 81.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.5" r="53.8" fill="#D6334E"/>
+    <path d="M 0 -40.3 A 40.3 40.3 0 1 0 0 40.3 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.0" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1935.0,1755.0)">
+    <circle cx="0" cy="0" r="66" fill="#E56B4E"/>
+    <path d="M -56.1 0 A 56.1 56.1 0 0 1 56.1 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.9" r="37.0" fill="#E56B4E"/>
+    <path d="M 0 -27.7 A 27.7 27.7 0 1 0 0 27.7 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="15.8" fill="#F4B942"/>
+  </g>
+      <g transform="translate(2275.0,1415.0) rotate(18) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- Bottom Center Geometric Gold Diamond & Star Finial -->
+    <polygon points="1500,1665 1575,1735 1500,1805 1425,1735" fill="#F4B942"/>
+    <path d="M 1500 1697 Q 1500 1725.5 1538 1735 Q 1500 1744.5 1500 1773 Q 1500 1744.5 1462 1735 Q 1500 1725.5 1500 1697 Z" fill="#2B1429"/>
+
+    <!-- Outer Floating Sparkles -->
+    <path d="M 725 597 Q 725 633 773 645 Q 725 657 725 693 Q 725 657 677 645 Q 725 633 725 597 Z" fill="#F4B942"/>
+    <path d="M 2275 597 Q 2275 633 2323 645 Q 2275 657 2275 693 Q 2275 657 2227 645 Q 2275 633 2275 597 Z" fill="#F4B942"/>
+    <circle cx="705" cy="965" r="18" fill="#F28CA2"/>
+    <circle cx="2295" cy="965" r="18" fill="#F28CA2"/>
+  </g>
+</svg>
