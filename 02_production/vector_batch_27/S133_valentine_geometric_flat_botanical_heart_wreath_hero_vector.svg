@@ -146,14 +146,14 @@
     <!-- Symmetrical Bauhaus Roses & Mid-Century Tulips -->
     <g id="heart_wreath_blooms">
       <!-- Top Lobes Roses -->
-      <g transform="translate(1413.6,569.5)">
+      <g transform="translate(1269.8,470.5)">
     <circle cx="0" cy="0" r="82" fill="#D6334E"/>
     <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="9.8" r="45.9" fill="#D6334E"/>
     <path d="M 0 -34.4 A 34.4 34.4 0 1 0 0 34.4 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="19.7" fill="#F4B942"/>
   </g>
-      <g transform="translate(1586.4,569.5)">
+      <g transform="translate(1730.2,470.5)">
     <circle cx="0" cy="0" r="82" fill="#D6334E"/>
     <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="9.8" r="45.9" fill="#D6334E"/>
@@ -206,8 +206,8 @@
     <circle cx="0" cy="0" r="22.1" fill="#F4B942"/>
   </g>
 
-      <!-- Top Cleft Accent Split Heart -->
-      <g transform="translate(1500.0,645.0) rotate(0) scale(0.760)">
+      <!-- Top Cleft Accent Split Heart (Cleanly Covers Cleft Tip) -->
+      <g transform="translate(1500.0,685.0) rotate(0) scale(0.860)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>

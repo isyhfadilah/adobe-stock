@@ -60,22 +60,22 @@
     <path d="M 0 0 C -24.0 -25.8, -21.6 -67.1, 0 -86.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 24.0 -25.8, 21.6 -67.1, 0 -86.0 Z" fill="#5BA38A"/>
   </g>
-      <!-- Left Lovebird (Crimson/Blush facing right) -->
-      <g transform="translate(-82, 48)">
+      <!-- Left Lovebird (Crimson/Blush facing right, beaks kissing cleanly) -->
+      <g transform="translate(-96, 48)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="#4A2146"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="#D6334E"/>
         <circle cx="38" cy="-42" r="54" fill="#D6334E"/>
         <path d="M -16 32 C 8 2, 54 12, 56 62 C 26 76, -8 66, -16 32 Z" fill="#F28CA2"/>
-        <polygon points="84,-52 118,-38 84,-24" fill="#F4B942"/>
+        <polygon points="84,-52 114,-38 84,-24" fill="#F4B942"/>
         <circle cx="52" cy="-48" r="9" fill="#2B1429"/>
       </g>
       <!-- Right Lovebird (Blush/Coral facing left) -->
-      <g transform="translate(82, 48) scale(-1, 1)">
+      <g transform="translate(96, 48) scale(-1, 1)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="#4A2146"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="#E56B4E"/>
         <circle cx="38" cy="-42" r="54" fill="#E56B4E"/>
         <path d="M -16 32 C 8 2, 54 12, 56 62 C 26 76, -8 66, -16 32 Z" fill="#F28CA2"/>
-        <polygon points="84,-52 118,-38 84,-24" fill="#F4B942"/>
+        <polygon points="84,-52 114,-38 84,-24" fill="#F4B942"/>
         <circle cx="52" cy="-48" r="9" fill="#2B1429"/>
       </g>
       <!-- Floating Love Heart Above Beaks -->
