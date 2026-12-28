@@ -317,7 +317,7 @@ async function renderSlides(browser) {
       </div>
 
       <p class="sub-copy">
-        30 layered artboards &amp; 85+ scalable illustrations for greeting cards, hamper boxes, festive menus, and seasonal brand campaigns.
+        Illustrations, ornaments, and seamless patterns built for greeting cards, hamper boxes, festive menus, and seasonal campaigns.
       </p>
 
       <div class="colophon">
@@ -331,13 +331,13 @@ async function renderSlides(browser) {
         </div>
         <div>
           <div class="c-num serif">3000px</div>
-          <div class="c-lbl">SVG · EPS · PNG</div>
+          <div class="c-lbl">300 DPI Print</div>
         </div>
       </div>
 
       <div class="stamp">
         <div class="stamp-big cond">SVG·EPS</div>
-        <div class="stamp-sm cond">+ 300 DPI PNG</div>
+        <div class="stamp-sm cond">+ PNG</div>
       </div>
 
       <div class="el-mosque shadow-deep">${slot('S22_grand_islamic_mosque_architectural_hero_vector')}</div>
@@ -955,7 +955,7 @@ async function main() {
   } finally {
     await browser.close();
   }
-  if (!thumbOnly) {
+  if (!thumbOnly && !slidesOnly) {
     writeDocs();
     createZip();
   }
