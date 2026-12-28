@@ -141,10 +141,10 @@ function buildS136() {
       <!-- Neck & Head -->
       <rect x="-22" y="-282" width="44" height="52" rx="16" fill="${C.skinLight}"/>
       <circle cx="0" cy="-335" r="72" fill="${C.skinLight}"/>
-      <!-- Hair Bangs & Chic Cream Beret -->
+      <!-- Hair Bangs & Chic Crimson Beret (High Contrast on Cream Arch!) -->
       <path d="M -68 -355 C -48 -405, 48 -405, 74 -352 C 42 -362, 12 -375, -18 -365 C -42 -356, -58 -342, -68 -355 Z" fill="${C.plum}"/>
-      <path d="M -74 -382 C -55 -448, 65 -448, 86 -388 C 52 -372, -38 -368, -74 -382 Z" fill="${C.cream}"/>
-      <circle cx="8" cy="-432" r="14" fill="${C.gold}"/>
+      <path d="M -78 -382 C -58 -452, 68 -452, 88 -388 C 52 -372, -38 -368, -78 -382 Z" fill="${C.crimson}"/>
+      <circle cx="8" cy="-436" r="14" fill="${C.gold}"/>
       <!-- Smiling Eye & Blush Cheek -->
       <circle cx="-30" cy="-338" r="7" fill="${C.plum}"/>
       <circle cx="-38" cy="-315" r="14" fill="${C.blush}" opacity="0.72"/>
@@ -350,8 +350,9 @@ function buildS138() {
       <path d="M -25 175 L 72 305 L 32 445" fill="none" stroke="${C.plum}" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
       <!-- Torso -->
       <path d="M -65 -85 C -65 -145, 78 -145, 88 -75 L 68 185 L -78 185 Z" fill="${C.coral}"/>
-      <!-- Arm Holding Front Rider's Waist / Handle -->
-      <path d="M 48 -45 L 195 25" fill="none" stroke="${C.blush}" stroke-width="40" stroke-linecap="round"/>
+      <!-- Arm Holding Rear Tandem Handlebar -->
+      <path d="M 48 -45 L 245 25" fill="none" stroke="${C.blush}" stroke-width="40" stroke-linecap="round"/>
+      <circle cx="252" cy="28" r="22" fill="${C.skinLight}"/>
       <!-- Hair Ponytail Flowing Back -->
       <path d="M -45 -225 C -125 -245, -165 -185, -125 -145 C -88 -145, -55 -175, -45 -225 Z" fill="${C.plum}"/>
       <!-- Head -->
@@ -375,8 +376,9 @@ function buildS138() {
       <!-- Saddles -->
       <rect x="1155" y="1178" width="145" height="34" rx="17" fill="${C.plum}"/>
       <rect x="1655" y="1158" width="145" height="34" rx="17" fill="${C.plum}"/>
-      <!-- Handlebars -->
+      <!-- Front & Rear Tandem Handlebars -->
       <path d="M 1885 1015 L 1985 1015 C 2015 1015, 2025 1045, 2005 1065" fill="none" stroke="${C.gold}" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 1685 1175 L 1545 1045 L 1465 1045" fill="none" stroke="${C.gold}" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
       <!-- Pedal Hubs -->
       <circle cx="1285" cy="1515" r="36" fill="${C.gold}"/>
       <circle cx="1775" cy="1515" r="36" fill="${C.gold}"/>
@@ -560,22 +562,27 @@ function buildS140() {
     <rect x="1145" y="1615" width="710" height="28" fill="${C.blush}"/>
     <rect x="1085" y="1675" width="830" height="28" fill="${C.cream}"/>
 
-    <!-- COUPLE SITTING SIDE-BY-SIDE LEANING SHOULDERS (BACK/3-QUARTER VIEW) -->
+    <!-- COUPLE SITTING SIDE-BY-SIDE LEANING SHOULDERS (CLEAR CONTRAST AGAINST NIGHT SKY) -->
     <g id="stargazing_couple" transform="translate(1500, 1465)">
-      <!-- Left Partner (Cream Sweater, Arm Around Right Partner) -->
-      <path d="M -195 195 C -195 25, -145 -35, -65 -35 C 15 -35, 45 25, 45 195 Z" fill="${C.cream}"/>
-      <circle cx="-82" cy="-115" r="76" fill="${C.plum}"/>
-      <circle cx="-62" cy="-115" r="62" fill="${C.skinWarm}"/>
-      <path d="M -142 -118 C -142 -192, -32 -202, -12 -142 C -42 -142, -92 -132, -112 -95 Z" fill="${C.plum}"/>
+      <!-- Soft Warm Moonlight Rim-Glow Behind Couple's Heads -->
+      <circle cx="-68" cy="-115" r="84" fill="${C.gold}" opacity="0.22"/>
+      <circle cx="62" cy="-98" r="80" fill="${C.gold}" opacity="0.22"/>
 
-      <!-- Right Partner (Coral Sweater, Head Leaning Gently on Partner's Shoulder) -->
+      <!-- Left Partner (Cream Sweater, Looking Up at Moon) -->
+      <path d="M -195 195 C -195 25, -145 -35, -65 -35 C 15 -35, 45 25, 45 195 Z" fill="${C.cream}"/>
+      <rect x="-86" y="-65" width="42" height="45" rx="14" fill="${C.skinWarm}"/>
+      <circle cx="-68" cy="-118" r="68" fill="${C.skinWarm}"/>
+      <!-- Crisp PlumMid Hair with Gold Hairband Accent -->
+      <path d="M -138 -112 C -142 -195, -22 -208, 4 -142 C -26 -148, -76 -138, -96 -95 C -108 -72, -132 -82, -138 -112 Z" fill="${C.plumMid}"/>
+
+      <!-- Right Partner (Coral Sweater, Leaning Gently Toward Partner) -->
       <path d="M -25 195 C -25 25, 25 -25, 105 -25 C 185 -25, 215 35, 215 195 Z" fill="${C.coral}"/>
-      <circle cx="72" cy="-98" r="72" fill="${C.plum}"/>
-      <circle cx="52" cy="-98" r="58" fill="${C.skinLight}"/>
-      <path d="M 122 -102 C 122 -175, 18 -182, -2 -122 C 28 -128, 72 -118, 92 -82 Z" fill="${C.plum}"/>
-      <!-- Flowing Hair Bun -->
-      <circle cx="132" cy="-138" r="34" fill="${C.plum}"/>
-      <circle cx="118" cy="-126" r="14" fill="${C.gold}"/>
+      <rect x="44" y="-52" width="40" height="42" rx="14" fill="${C.skinLight}"/>
+      <circle cx="62" cy="-102" r="64" fill="${C.skinLight}"/>
+      <!-- Flowing PlumMid Hair & Bun with Gold Hair Tie -->
+      <circle cx="132" cy="-136" r="34" fill="${C.plumMid}"/>
+      <path d="M 128 -102 C 128 -178, 12 -188, -6 -122 C 26 -128, 72 -118, 92 -82 C 106 -62, 124 -75, 128 -102 Z" fill="${C.plumMid}"/>
+      <circle cx="112" cy="-126" r="14" fill="${C.gold}"/>
     </g>
 
     <!-- Woven Picnic Basket & Warm Mugs on Blanket Edge -->
