@@ -401,7 +401,7 @@ function buildS133() {
       <!-- Gold Top & Bottom Trim Stripes -->
       <rect x="825" y="885" width="1350" height="14" fill="${C.gold}"/>
       <rect x="825" y="1091" width="1350" height="14" fill="${C.gold}"/>
-      <!-- Outlined Vector Path Lettering: "BE MINE" (0 <text> tags!) -->
+      <!-- Outlined Vector Path Lettering: BE MINE (pure path glyphs) -->
       ${drawGeoWord('BE MINE', 1500, 995, 142, C.cream, 22)}
     </g>
 
