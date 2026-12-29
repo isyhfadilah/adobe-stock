@@ -76,8 +76,8 @@
       <path d="M -225 195 L -225 -25 A 225 225 0 0 1 225 -25 L 225 195 Z" fill="#E56B4E"/>
       <path d="M -155 195 L -155 15 A 155 155 0 0 1 155 15 L 155 195 Z" fill="#2B1429"/>
       <path d="M -85 195 L -85 65 A 85 85 0 0 1 85 65 L 85 195 Z" fill="#FAF3E8"/>
-      <circle cx="0" cy="-125" r="82" fill="#F4B942"/>
-      <circle cx="32" cy="-148" r="70" fill="#FAF3E8"/>
+      <circle cx="0" cy="-125" r="76" fill="#F4B942"/>
+      <circle cx="30" cy="-148" r="64" fill="#E56B4E"/>
       <g transform="translate(0.0,118.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
