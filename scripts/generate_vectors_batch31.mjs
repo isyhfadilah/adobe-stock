@@ -134,7 +134,7 @@ function buildS151() {
 
     <!-- FRONT-LEFT SMALL BLUSH GIFT BAG -->
     <g id="bag_front_blush" transform="translate(1035, 1515)">
-      <path d="M -82 -215 L -82 -305 A 82 82 0 0 1 82 -305 L 82 -215" fill="none" stroke="${C.plum}" stroke-width="22" stroke-linecap="round"/>
+      <path d="M -82 -215 L -82 -305 A 82 82 0 0 1 82 -305 L 82 -215" fill="none" stroke="${C.gold}" stroke-width="22" stroke-linecap="round"/>
       <rect x="-215" y="-215" width="430" height="445" rx="24" fill="${C.blush}"/>
       <rect x="-215" y="-215" width="430" height="32" rx="12" fill="${C.cream}"/>
       ${flatHeart(0, 18, 92, C.plum, C.crimson)}
@@ -203,9 +203,10 @@ function buildS152() {
       <path d="M 1555 1275 L 2225 1275 C 2255 1275, 2275 1315, 2275 1365 L 2275 1575 C 2275 1605, 2245 1625, 2215 1625 L 1555 1625 Z" fill="${C.coral}"/>
       <!-- Iconic Gold Waist Trim Stripe -->
       <rect x="755" y="1265" width="1495" height="36" rx="14" fill="${C.gold}"/>
-      <!-- Side Panel Emblem Circle -->
-      <circle cx="1165" cy="1445" r="105" fill="${C.cream}"/>
-      ${flatHeart(1165, 1452, 66, C.plum, C.crimson)}
+      <!-- Side Panel Emblem Circle (Cleanly Centered on Upper Cream Cargo Wall!) -->
+      <circle cx="1185" cy="1105" r="112" fill="${C.blush}"/>
+      <circle cx="1185" cy="1105" r="92" fill="${C.cream}"/>
+      ${flatHeart(1185, 1110, 62, C.crimson, C.coral)}
 
       <!-- Bumpers, Headlight & Taillight -->
       <rect x="715" y="1545" width="115" height="44" rx="22" fill="${C.gold}"/>
@@ -435,13 +436,13 @@ function buildS155() {
       <rect x="875" y="520" width="72" height="1195" fill="${C.plumMid}"/>
       <rect x="2053" y="520" width="72" height="1195" fill="${C.plumMid}"/>
 
-      <!-- Striped Scalloped Boutique Awning -->
+      <!-- Striped Scalloped Boutique Awning (High-Contrast Stripes on Cream Wall!) -->
       <g id="boutique_awning">
         <polygon points="815,835 2185,835 2125,625 875,625" fill="${C.crimson}"/>
-        <!-- Alternating Cream & Blush Awning Stripes -->
-        <polygon points="1035,835 1235,835 1235,625 1065,625" fill="${C.cream}"/>
+        <!-- Alternating CreamDark & Blush Awning Stripes -->
+        <polygon points="1035,835 1235,835 1235,625 1065,625" fill="${C.creamDark}"/>
         <polygon points="1405,835 1595,835 1595,625 1405,625" fill="${C.blush}"/>
-        <polygon points="1765,835 1965,835 1935,625 1765,625" fill="${C.cream}"/>
+        <polygon points="1765,835 1965,835 1935,625 1765,625" fill="${C.creamDark}"/>
         <!-- Scalloped Fringe -->
         <circle cx="915" cy="835" r="95" fill="${C.crimson}"/>
         <circle cx="1135" cy="835" r="95" fill="${C.creamDark}"/>
@@ -450,6 +451,7 @@ function buildS155() {
         <circle cx="1685" cy="835" r="95" fill="${C.crimson}"/>
         <circle cx="1865" cy="835" r="95" fill="${C.creamDark}"/>
         <circle cx="2085" cy="835" r="95" fill="${C.crimson}"/>
+        <rect x="865" y="615" width="1270" height="22" rx="11" fill="${C.plum}"/>
         <rect x="815" y="815" width="1370" height="22" fill="${C.gold}"/>
       </g>
 
