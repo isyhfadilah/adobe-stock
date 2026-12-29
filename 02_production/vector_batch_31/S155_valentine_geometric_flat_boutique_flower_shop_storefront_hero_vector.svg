@@ -28,13 +28,13 @@
       <rect x="875" y="520" width="72" height="1195" fill="#4A2146"/>
       <rect x="2053" y="520" width="72" height="1195" fill="#4A2146"/>
 
-      <!-- Striped Scalloped Boutique Awning -->
+      <!-- Striped Scalloped Boutique Awning (High-Contrast Stripes on Cream Wall!) -->
       <g id="boutique_awning">
         <polygon points="815,835 2185,835 2125,625 875,625" fill="#D6334E"/>
-        <!-- Alternating Cream & Blush Awning Stripes -->
-        <polygon points="1035,835 1235,835 1235,625 1065,625" fill="#FAF3E8"/>
+        <!-- Alternating CreamDark & Blush Awning Stripes -->
+        <polygon points="1035,835 1235,835 1235,625 1065,625" fill="#EDE0CE"/>
         <polygon points="1405,835 1595,835 1595,625 1405,625" fill="#F28CA2"/>
-        <polygon points="1765,835 1965,835 1935,625 1765,625" fill="#FAF3E8"/>
+        <polygon points="1765,835 1965,835 1935,625 1765,625" fill="#EDE0CE"/>
         <!-- Scalloped Fringe -->
         <circle cx="915" cy="835" r="95" fill="#D6334E"/>
         <circle cx="1135" cy="835" r="95" fill="#EDE0CE"/>
@@ -43,6 +43,7 @@
         <circle cx="1685" cy="835" r="95" fill="#D6334E"/>
         <circle cx="1865" cy="835" r="95" fill="#EDE0CE"/>
         <circle cx="2085" cy="835" r="95" fill="#D6334E"/>
+        <rect x="865" y="615" width="1270" height="22" rx="11" fill="#2B1429"/>
         <rect x="815" y="815" width="1370" height="22" fill="#F4B942"/>
       </g>
 

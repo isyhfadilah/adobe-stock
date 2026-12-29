@@ -47,11 +47,12 @@
       <path d="M 1555 1275 L 2225 1275 C 2255 1275, 2275 1315, 2275 1365 L 2275 1575 C 2275 1605, 2245 1625, 2215 1625 L 1555 1625 Z" fill="#E56B4E"/>
       <!-- Iconic Gold Waist Trim Stripe -->
       <rect x="755" y="1265" width="1495" height="36" rx="14" fill="#F4B942"/>
-      <!-- Side Panel Emblem Circle -->
-      <circle cx="1165" cy="1445" r="105" fill="#FAF3E8"/>
-      <g transform="translate(1165.0,1452.0) rotate(0) scale(0.660)">
-    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
-    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+      <!-- Side Panel Emblem Circle (Cleanly Centered on Upper Cream Cargo Wall!) -->
+      <circle cx="1185" cy="1105" r="112" fill="#F28CA2"/>
+      <circle cx="1185" cy="1105" r="92" fill="#FAF3E8"/>
+      <g transform="translate(1185.0,1110.0) rotate(0) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
 
       <!-- Bumpers, Headlight & Taillight -->

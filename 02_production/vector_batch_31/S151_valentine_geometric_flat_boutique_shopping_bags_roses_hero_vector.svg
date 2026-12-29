@@ -82,7 +82,7 @@
 
     <!-- FRONT-LEFT SMALL BLUSH GIFT BAG -->
     <g id="bag_front_blush" transform="translate(1035, 1515)">
-      <path d="M -82 -215 L -82 -305 A 82 82 0 0 1 82 -305 L 82 -215" fill="none" stroke="#2B1429" stroke-width="22" stroke-linecap="round"/>
+      <path d="M -82 -215 L -82 -305 A 82 82 0 0 1 82 -305 L 82 -215" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round"/>
       <rect x="-215" y="-215" width="430" height="445" rx="24" fill="#F28CA2"/>
       <rect x="-215" y="-215" width="430" height="32" rx="12" fill="#FAF3E8"/>
       <g transform="translate(0.0,18.0) rotate(0) scale(0.920)">
