@@ -265,7 +265,9 @@ function buildS143() {
       <rect x="-22" y="-65" width="44" height="145" fill="${C.gold}"/>
       <rect x="-102" y="-82" width="204" height="32" rx="10" fill="${C.plum}"/>
       <rect x="-22" y="-82" width="44" height="32" fill="${C.gold}"/>
-      <!-- Metal Rear Rack Frame -->
+      <!-- Metal Rear Rack Frame & Physical Mounting Struts to Fender -->
+      <line x1="-45" y1="88" x2="48" y2="195" stroke="${C.plum}" stroke-width="18" stroke-linecap="round"/>
+      <line x1="65" y1="88" x2="145" y2="145" stroke="${C.plum}" stroke-width="18" stroke-linecap="round"/>
       <rect x="-115" y="75" width="230" height="22" rx="11" fill="${C.plum}"/>
     </g>
 
