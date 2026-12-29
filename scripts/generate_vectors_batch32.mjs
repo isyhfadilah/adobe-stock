@@ -212,8 +212,8 @@ function buildS157() {
       <rect x="-95" y="118" width="190" height="16" rx="8" fill="${C.plum}"/>
     </g>
 
-    <!-- FOREGROUND DIAGONAL SAGE JADE FACIAL ROLLER -->
-    <g id="jade_facial_roller" transform="translate(1485, 1615) rotate(-22)">
+    <!-- FOREGROUND HORIZONTAL SAGE JADE FACIAL ROLLER (Unobstructed Labels!) -->
+    <g id="jade_facial_roller" transform="translate(1515, 1735) rotate(-5) scale(0.86)">
       <!-- Gold Center Handle Stem -->
       <rect x="-265" y="-18" width="530" height="36" rx="18" fill="${C.gold}"/>
       <rect x="-95" y="-24" width="190" height="48" rx="24" fill="${C.sage}"/>
