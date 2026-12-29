@@ -449,78 +449,91 @@ function buildS144() {
 }
 
 // ============================================================================
-// S145: STARRY ROMANTIC CITYSCAPE SEAMLESS PATTERN (500x500 TILE ON 3000x2000)
+// S145: HONEYMOON STACKED VINTAGE LUGGAGE, DESK GLOBE & BALLOONS HERO
 // ============================================================================
 function buildS145() {
-  const wrapCorner = (fn) => `${fn(0, 0)}${fn(500, 0)}${fn(0, 500)}${fn(500, 500)}`;
-  const wrapEdgeY = (fn) => `${fn(0, 0)}${fn(0, 500)}`;
-  const wrapEdgeX = (fn) => `${fn(0, 0)}${fn(500, 0)}`;
-
-  // Mini geometric Parisian Tower motif
-  const miniTower = (x, y) => `
-    <g transform="translate(${x},${y})">
-      <polygon points="-6,-68 6,-68 42,58 -42,58" fill="${C.gold}"/>
-      <path d="M -22 58 A 22 26 0 0 1 22 58 Z" fill="${C.plum}"/>
-      <rect x="-32" y="14" width="64" height="10" rx="5" fill="${C.coral}"/>
-      <rect x="-18" y="-18" width="36" height="8" rx="4" fill="${C.coral}"/>
-    </g>`;
-
-  // Mini striped Hot Air Balloon motif
-  const miniBalloon = (x, y) => `
-    <g transform="translate(${x},${y})">
-      <rect x="-12" y="42" width="24" height="16" rx="4" fill="${C.gold}"/>
-      <path d="M 0 -54 C -36 -54, -46 -22, -36 4 C -28 22, -16 32, -10 38 L 10 38 C 16 32, 28 22, 36 4 C 46 -22, 36 -54, 0 -54 Z" fill="${C.crimson}"/>
-      <path d="M 0 -54 C -16 -54, -22 -22, -18 4 C -14 22, -8 32, -5 38 L 5 38 C 8 32, 14 22, 18 4 C 22 -22, 16 -54, 0 -54 Z" fill="${C.blush}"/>
-    </g>`;
-
-  // Mini Crescent Moon motif
-  const miniMoon = (x, y) => `
-    <g transform="translate(${x},${y})">
-      <circle cx="0" cy="0" r="34" fill="${C.gold}"/>
-      <circle cx="14" cy="-10" r="28" fill="${C.plum}"/>
-    </g>`;
-
-  const defs = `
-    <pattern id="romanticCityTile" width="500" height="500" patternUnits="userSpaceOnUse">
-      <!-- Deep Night Plum Background -->
-      <rect x="0" y="0" width="500" height="500" fill="${C.plum}"/>
-
-      <!-- Soft PlumMid Architectural Dots -->
-      <circle cx="125" cy="125" r="52" fill="${C.plumMid}"/>
-      <circle cx="375" cy="375" r="52" fill="${C.plumMid}"/>
-
-      <!-- Hero Travel Motifs Inside Tile -->
-      ${miniTower(125, 128)}
-      ${miniTower(375, 378)}
-      ${miniBalloon(375, 125)}
-      ${miniBalloon(125, 375)}
-
-      <!-- Center Tile Crescent Moon & Split Heart -->
-      ${miniMoon(245, 250)}
-      ${flatHeart(285, 232, 24, C.crimson, C.coral, 12)}
-
-      <!-- 4-Corner & Edge Wrapped Split Hearts (100% Seamless!) -->
-      ${wrapCorner((ox, oy) => flatHeart(0 + ox, 0 + oy, 40, C.crimson, C.coral))}
-      ${wrapEdgeY((ox, oy) => flatHeart(250 + ox, 0 + oy, 30, C.blush, C.gold, -12))}
-      ${wrapEdgeX((ox, oy) => flatHeart(0 + ox, 250 + oy, 30, C.coral, C.blush, 12))}
-
-      <!-- Twinkling 4-Point Stars & Gold Dots -->
-      ${flatStar(250, 125, 20, C.cream)}
-      ${flatStar(250, 375, 20, C.cream)}
-      ${flatStar(125, 250, 18, C.gold)}
-      ${flatStar(375, 250, 18, C.gold)}
-      <circle cx="62" cy="188" r="6" fill="${C.blush}"/>
-      <circle cx="438" cy="188" r="6" fill="${C.gold}"/>
-      <circle cx="62" cy="312" r="6" fill="${C.cream}"/>
-      <circle cx="438" cy="312" r="6" fill="${C.crimson}"/>
-    </pattern>`;
-
   const body = `
-  <g id="valentine_geometric_flat_starry_cityscape_seamless_pattern">
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#romanticCityTile)"/>
+  <g id="valentine_geometric_flat_vintage_luggage_stack_globe_hero">
+    <!-- Subtle Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="870" ry="52" fill="${C.creamDark}"/>
+
+    <!-- Floating Heart Balloons Tied to Suitcase Handle -->
+    <g id="luggage_balloons">
+      <path d="M 1925 1135 C 2045 925, 2095 745, 2085 575" fill="none" stroke="${C.plumMid}" stroke-width="8"/>
+      <path d="M 1925 1135 C 2115 955, 2225 835, 2265 695" fill="none" stroke="${C.plumMid}" stroke-width="8"/>
+      ${flatHeart(2085, 515, 118, C.crimson, C.coral, 10)}
+      ${flatHeart(2275, 645, 92, C.blush, C.gold, 18)}
+    </g>
+
+    <!-- Background Botanical Leaves & Rose -->
+    ${flatLeaf(865, 1595, 295, 72, -48, C.sage, C.sageLight)}
+    ${flatLeaf(2085, 1595, 285, 68, 48, C.sage, C.sageLight)}
+    ${flatRose(885, 1645, 86, C.crimson, C.blush, C.gold)}
+
+    <!-- BOTTOM LARGE SUITCASE (Deep Plum with Gold Straps & Corner Guards) -->
+    <g id="suitcase_bottom" transform="translate(1485, 1525)">
+      <rect x="-525" y="-175" width="1050" height="350" rx="38" fill="${C.plum}"/>
+      <path d="M 0 -175 L 487 -175 Q 525 -175 525 -137 L 525 137 Q 525 175 487 175 L 0 175 Z" fill="${C.plumMid}"/>
+      <!-- Gold Straps -->
+      <rect x="-345" y="-175" width="64" height="350" fill="${C.gold}"/>
+      <rect x="281" y="-175" width="64" height="350" fill="${C.gold}"/>
+      <!-- Corner Protectors -->
+      <rect x="-525" y="-175" width="68" height="68" rx="18" fill="${C.coral}"/>
+      <rect x="457" y="-175" width="68" height="68" rx="18" fill="${C.coral}"/>
+      <rect x="-525" y="107" width="68" height="68" rx="18" fill="${C.coral}"/>
+      <rect x="457" y="107" width="68" height="68" rx="18" fill="${C.coral}"/>
+      <!-- Vintage Travel Sticker & Heart Tag -->
+      <circle cx="-115" cy="0" r="78" fill="${C.cream}"/>
+      ${flatHeart(-115, 6, 54, C.crimson, C.coral)}
+      <rect x="65" y="-48" width="155" height="96" rx="18" fill="${C.blush}"/>
+      ${flatStar(142, 0, 28, C.cream)}
+    </g>
+
+    <!-- MIDDLE SUITCASE (Crimson / Coral Split, Slightly Offset Left) -->
+    <g id="suitcase_middle" transform="translate(1425, 1195)">
+      <!-- Side Handle -->
+      <path d="M 415 -48 L 475 -48 C 495 -48, 495 48, 475 48 L 415 48" fill="none" stroke="${C.plum}" stroke-width="24"/>
+      <rect x="-425" y="-155" width="850" height="310" rx="36" fill="${C.crimson}"/>
+      <path d="M 0 -155 L 389 -155 Q 425 -155 425 -119 L 425 119 Q 425 155 389 155 L 0 155 Z" fill="${C.coral}"/>
+      <rect x="-265" y="-155" width="54" height="310" fill="${C.cream}"/>
+      <rect x="211" y="-155" width="54" height="310" fill="${C.cream}"/>
+      <!-- Gold Buckles -->
+      <rect x="-275" y="-32" width="74" height="64" rx="14" fill="${C.gold}"/>
+      <rect x="201" y="-32" width="74" height="64" rx="14" fill="${C.gold}"/>
+      <!-- Center Diamond Emblem -->
+      <polygon points="0,-78 78,0 0,78 -78,0" fill="${C.plum}"/>
+      ${flatHeart(0, 4, 42, C.gold, C.blush)}
+    </g>
+
+    <!-- TOP MINI VANITY CASE (Blush / Cream, Resting Above Middle Suitcase) -->
+    <g id="suitcase_top" transform="translate(1245, 915)">
+      <path d="M -78 -125 L -78 -175 C -78 -195, 78 -195, 78 -175 L 78 -125" fill="none" stroke="${C.plum}" stroke-width="24"/>
+      <rect x="-235" y="-125" width="470" height="250" rx="32" fill="${C.blush}"/>
+      <rect x="-235" y="-22" width="470" height="34" fill="${C.gold}"/>
+      <rect x="-52" y="-38" width="104" height="66" rx="16" fill="${C.plum}"/>
+      <circle cx="0" cy="-5" r="16" fill="${C.gold}"/>
+    </g>
+
+    <!-- BRASS DESK GLOBE PERCHED ON RIGHT SIDE OF MIDDLE SUITCASE -->
+    <g id="luggage_desk_globe" transform="translate(1735, 815)">
+      <path d="M 0 -225 A 212 212 0 0 1 0 198" fill="none" stroke="${C.gold}" stroke-width="24" stroke-linecap="round"/>
+      <rect x="-16" y="192" width="32" height="44" fill="${C.plum}"/>
+      <path d="M -112 245 C -112 212, 112 212, 112 245 Z" fill="${C.plum}"/>
+      <circle cx="0" cy="-14" r="172" fill="${C.plum}"/>
+      <path d="M -122 -85 C -82 -122, -16 -115, 16 -65 C 34 -32, -22 16, -68 24 C -114 32, -152 -34, -122 -85 Z" fill="${C.sage}"/>
+      <path d="M 34 22 C 85 -16, 148 10, 134 72 C 122 122, 54 134, 22 96 C 2 72, 10 42, 34 22 Z" fill="${C.sageLight}"/>
+      ${flatHeart(-22, -42, 58, C.crimson, C.gold)}
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    ${flatStar(1245, 545, 52, C.gold)}
+    ${flatStar(845, 865, 44, C.gold)}
+    ${flatHeart(995, 685, 64, C.crimson, C.blush, -14)}
+    <circle cx="1475" cy="465" r="18" fill="${C.blush}"/>
+    <circle cx="2225" cy="1065" r="18" fill="${C.gold}"/>
   </g>`;
 
-  return wrapSvg(defs, body);
+  return wrapSvg('', body);
 }
 
 // ============================================================================
@@ -531,7 +544,7 @@ const ASSETS = [
   { id: 'S142', file: 'S142_valentine_geometric_flat_venetian_gondola_canal_hero_vector.svg', build: buildS142 },
   { id: 'S143', file: 'S143_valentine_geometric_flat_retro_scooter_roses_hero_vector.svg', build: buildS143 },
   { id: 'S144', file: 'S144_valentine_geometric_flat_honeymoon_getaway_pack_set_vector.svg', build: buildS144 },
-  { id: 'S145', file: 'S145_valentine_geometric_flat_starry_cityscape_seamless_pattern_vector.svg', build: buildS145 },
+  { id: 'S145', file: 'S145_valentine_geometric_flat_vintage_luggage_stack_globe_hero_vector.svg', build: buildS145 },
 ];
 
 const FORBIDDEN = /<(image|filter|feGaussianBlur|feDropShadow|script|foreignObject|text|tspan|style)\b/i;

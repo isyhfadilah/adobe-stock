@@ -273,53 +273,81 @@ function buildS123() {
 }
 
 // ============================================================================
-// S124: MODERN GEOMETRIC FLAT HEARTS & ROSES SEAMLESS PATTERN
+// S124: ORNATE HEART PADLOCK, VINTAGE SKELETON KEY & BLOOMING ROSES HERO
 // ============================================================================
 function buildS124() {
-  // Exact 500x500 mathematically seamless tile on 3000x2000 (6x4 grid!)
-  const tile = `
-    <rect x="0" y="0" width="500" height="500" fill="${C.plum}"/>
-    <!-- Subtle Arch Lattice -->
-    <path d="M 0 250 A 250 250 0 0 1 500 250" fill="none" stroke="${C.plumMid}" stroke-width="6"/>
-    <path d="M 0 500 A 250 250 0 0 1 250 250 A 250 250 0 0 1 500 500" fill="none" stroke="${C.plumMid}" stroke-width="6"/>
-
-    <!-- Center Split-Tone Bauhaus Heart (250, 250) -->
-    ${flatHeart(250, 250, 96, C.crimson, C.blush)}
-
-    <!-- Wrapped Corner Geometric Roses (exact 4-corner wrap) -->
-    ${flatRose(0, 0, 68, C.coral, C.blush, C.gold)}
-    ${flatRose(500, 0, 68, C.coral, C.blush, C.gold)}
-    ${flatRose(0, 500, 68, C.coral, C.blush, C.gold)}
-    ${flatRose(500, 500, 68, C.coral, C.blush, C.gold)}
-
-    <!-- Wrapped Edge-Midpoint Botanical Sage Leaves & Cream Arches -->
-    ${flatLeaf(250, 48, 82, 24, 0, C.sage, C.sageLight)}
-    ${flatLeaf(250, 548, 82, 24, 0, C.sage, C.sageLight)}
-    ${flatHeart(0, 250, 56, C.gold, C.coral)}
-    ${flatHeart(500, 250, 56, C.gold, C.coral)}
-
-    <!-- Diagonal Stars & Geometric Dots -->
-    ${flatStar(125, 125, 32, C.gold)}
-    ${flatStar(375, 125, 32, C.gold)}
-    ${flatStar(125, 375, 32, C.cream)}
-    ${flatStar(375, 375, 32, C.cream)}
-    <circle cx="125" cy="250" r="12" fill="${C.sageLight}"/>
-    <circle cx="375" cy="250" r="12" fill="${C.sageLight}"/>
-    <circle cx="250" cy="118" r="11" fill="${C.blush}"/>
-    <circle cx="250" cy="395" r="11" fill="${C.blush}"/>
-  `;
-
-  const defs = `
-    <pattern id="valentineFlatGeometricTile" x="0" y="0" width="500" height="500" patternUnits="userSpaceOnUse">
-      ${tile}
-    </pattern>`;
-
   const body = `
-  <g id="valentine_geometric_flat_seamless_pattern">
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#valentineFlatGeometricTile)"/>
+  <g id="valentine_geometric_flat_heart_padlock_key_roses_hero">
+    <!-- Subtle Geometric Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="795" ry="52" fill="${C.creamDark}"/>
+
+    <!-- Lush Botanical Leaves & Bauhaus Roses Framing Padlock -->
+    <g id="padlock_botanicals">
+      ${flatLeaf(965, 1465, 315, 76, -48, C.sage, C.sageLight)}
+      ${flatLeaf(1795, 1465, 315, 76, 48, C.sage, C.sageLight)}
+      ${flatLeaf(1035, 1025, 255, 62, -36, C.sageLight, C.sage)}
+      ${flatLeaf(1725, 1025, 255, 62, 36, C.sageLight, C.sage)}
+      ${flatTulip(915, 1215, 138, -32, C.crimson, C.coral, C.blush)}
+      ${flatRose(965, 1545, 98, C.crimson, C.blush, C.gold)}
+      ${flatRose(1795, 1555, 92, C.coral, C.blush, C.gold)}
+    </g>
+
+    <!-- HERO ORNATE HEART-SHAPED LOVE PADLOCK (Center-Left) -->
+    <g id="ornate_heart_padlock" transform="translate(1365, 1185)">
+      <!-- Tall Brass Shackle Arch -->
+      <path d="M -215 -145 L -215 -435 A 215 215 0 0 1 215 -435 L 215 -145" fill="none" stroke="${C.gold}" stroke-width="76" stroke-linecap="round"/>
+      <path d="M -215 -145 L -215 -435 A 215 215 0 0 1 215 -435 L 215 -145" fill="none" stroke="${C.cream}" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+      <!-- Shackle Collar Rings -->
+      <rect x="-265" y="-175" width="102" height="44" rx="22" fill="${C.coral}"/>
+      <rect x="163" y="-175" width="102" height="44" rx="22" fill="${C.coral}"/>
+
+      <!-- Sculpted Heart Padlock Body (Deep Plum Outer Rim + Crimson/Coral Split Face) -->
+      <g transform="translate(0, 38)">
+        ${flatHeart(0, 0, 625, C.plum, C.plumMid)}
+      </g>
+      ${flatHeart(0, 0, 625, C.crimson, C.coral)}
+      <!-- Inner Gold Architectural Trim Heart -->
+      ${flatHeart(0, 0, 525, C.gold, C.gold)}
+      ${flatHeart(0, 0, 492, C.crimson, C.coral)}
+      <!-- Central Keyhole Escutcheon Plate -->
+      <circle cx="0" cy="-15" r="125" fill="${C.plum}"/>
+      <circle cx="0" cy="-15" r="102" fill="${C.gold}"/>
+      <!-- Keyhole Cutout -->
+      <circle cx="0" cy="-35" r="36" fill="${C.plum}"/>
+      <polygon points="-22,-12 22,-12 34,62 -34,62" fill="${C.plum}"/>
+    </g>
+
+    <!-- VINTAGE GEOMETRIC SKELETON KEY (Leaning Right with Satin Ribbon Bow) -->
+    <g id="vintage_skeleton_key" transform="translate(2065, 1145) rotate(18)">
+      <!-- Ornate Heart-Shaped Key Bow (Handle) -->
+      <circle cx="0" cy="-335" r="145" fill="${C.gold}"/>
+      <circle cx="0" cy="-335" r="96" fill="${C.cream}"/>
+      ${flatHeart(0, -330, 74, C.crimson, C.coral)}
+      <!-- Key Collar & Shaft -->
+      <rect x="-56" y="-205" width="112" height="34" rx="17" fill="${C.coral}"/>
+      <rect x="-26" y="-175" width="52" height="545" rx="20" fill="${C.gold}"/>
+      <rect x="0" y="-175" width="26" height="545" rx="10" fill="${C.coral}"/>
+      <!-- Geometric Key Bit Teeth -->
+      <rect x="24" y="215" width="115" height="44" rx="12" fill="${C.gold}"/>
+      <rect x="24" y="285" width="88" height="44" rx="12" fill="${C.coral}"/>
+      <rect x="78" y="245" width="32" height="52" fill="${C.gold}"/>
+      <!-- Crimson Satin Ribbon Tied Around Key Neck -->
+      <path d="M -22 -188 C -112 -245, -172 -185, -132 -135 C -98 -105, -45 -145, -22 -175 Z" fill="${C.crimson}"/>
+      <path d="M 22 -188 C 112 -245, 172 -185, 132 -135 C 98 -105, 45 -145, 22 -175 Z" fill="${C.blush}"/>
+      <circle cx="0" cy="-182" r="28" fill="${C.plum}"/>
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    ${flatStar(1365, 315, 56, C.gold)}
+    ${flatStar(835, 685, 46, C.gold)}
+    ${flatStar(2285, 645, 48, C.gold)}
+    ${flatHeart(815, 925, 66, C.blush, C.crimson, -16)}
+    ${flatHeart(1845, 545, 62, C.crimson, C.coral, 14)}
+    <circle cx="1015" cy="485" r="18" fill="${C.blush}"/>
+    <circle cx="2295" cy="1125" r="18" fill="${C.crimson}"/>
   </g>`;
 
-  return wrapSvg(defs, body);
+  return wrapSvg('', body);
 }
 
 // ============================================================================
@@ -438,7 +466,7 @@ const ASSETS = [
   { id: 'S121', file: 'S121_valentine_geometric_flat_love_letter_arch_hero_vector.svg', build: buildS121, transparent: true },
   { id: 'S122', file: 'S122_valentine_geometric_flat_copy_space_banner_vector.svg', build: buildS122, transparent: false },
   { id: 'S123', file: 'S123_valentine_geometric_flat_botanical_bouquet_hero_vector.svg', build: buildS123, transparent: true },
-  { id: 'S124', file: 'S124_valentine_geometric_flat_hearts_floral_seamless_pattern_vector.svg', build: buildS124, transparent: false },
+  { id: 'S124', file: 'S124_valentine_geometric_flat_heart_padlock_key_roses_hero_vector.svg', build: buildS124, transparent: true },
   { id: 'S125', file: 'S125_valentine_geometric_flat_romance_elements_set_vector.svg', build: buildS125, transparent: true },
 ];
 

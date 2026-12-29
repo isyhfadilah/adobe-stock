@@ -491,61 +491,81 @@ function buildS129() {
 }
 
 // ============================================================================
-// S130: PASTEL CREAM PATISSERIE SEAMLESS PATTERN (500x500 TILE ON 3000x2000)
+// S130: ARTISANAL 2-TIER VALENTINE BERRY & GANACHE LAYER CAKE HERO (TRANSPARENT)
 // ============================================================================
 function buildS130() {
-  // Helper to duplicate corner & edge-crossing motifs for 100% mathematical seamlessness
-  const wrapCorner = (fn) => `${fn(0, 0)}${fn(500, 0)}${fn(0, 500)}${fn(500, 500)}`;
-  const wrapEdgeY = (fn) => `${fn(0, 0)}${fn(0, 500)}`;
-  const wrapEdgeX = (fn) => `${fn(0, 0)}${fn(500, 0)}`;
-
-  const defs = `
-    <pattern id="patisserieFlatTile" width="500" height="500" patternUnits="userSpaceOnUse">
-      <!-- Warm Gallery Cream Background (Contrasts with S124 Dark Plum Pattern!) -->
-      <rect x="0" y="0" width="500" height="500" fill="${C.cream}"/>
-
-      <!-- Soft Geometric Sand Polka Accents -->
-      <circle cx="125" cy="125" r="56" fill="${C.creamDark}"/>
-      <circle cx="375" cy="375" r="56" fill="${C.creamDark}"/>
-
-      <!-- Hero French Macarons (Centered Inside Tile) -->
-      ${flatMacaron(125, 125, 132, 66, C.blush, C.blush, C.plum, -14)}
-      ${flatMacaron(375, 375, 132, 66, C.gold, C.coral, C.cream, 12)}
-
-      <!-- Chocolate-Dipped Strawberries -->
-      ${flatStrawberry(375, 125, 54, 16, C.plum, C.gold)}
-      ${flatStrawberry(125, 375, 54, -18, C.plum, C.blush)}
-
-      <!-- Edge-Wrapped Split Hearts (4-Corner & Edge Seamless Continuity) -->
-      ${wrapCorner((ox, oy) => flatHeart(0 + ox, 0 + oy, 46, C.crimson, C.coral, 0))}
-      ${wrapEdgeY((ox, oy) => flatHeart(250 + ox, 0 + oy, 34, C.blush, C.crimson, 14))}
-      ${wrapEdgeX((ox, oy) => flatHeart(0 + ox, 250 + oy, 34, C.coral, C.gold, -14))}
-
-      <!-- Center Tile Split Heart & Leaves -->
-      ${flatLeaf(215, 270, 58, 16, -42, C.sage, C.sageLight)}
-      ${flatLeaf(285, 270, 58, 16, 42, C.sage, C.sageLight)}
-      ${flatHeart(250, 250, 48, C.crimson, C.blush, 0)}
-
-      <!-- Geometric 4-Point Stars & Sprinkles -->
-      ${flatStar(250, 125, 22, C.gold)}
-      ${flatStar(250, 375, 22, C.gold)}
-      ${flatStar(125, 250, 20, C.sage)}
-      ${flatStar(375, 250, 20, C.sage)}
-
-      <circle cx="62" cy="188" r="7" fill="${C.plum}"/>
-      <circle cx="438" cy="188" r="7" fill="${C.crimson}"/>
-      <circle cx="62" cy="312" r="7" fill="${C.gold}"/>
-      <circle cx="438" cy="312" r="7" fill="${C.blush}"/>
-      <rect x="178" y="54" width="22" height="8" rx="4" transform="rotate(-28 189 58)" fill="${C.coral}"/>
-      <rect x="302" y="438" width="22" height="8" rx="4" transform="rotate(28 313 442)" fill="${C.plum}"/>
-    </pattern>`;
-
   const body = `
-  <g id="valentine_geometric_flat_pastel_patisserie_seamless_pattern">
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#patisserieFlatTile)"/>
+  <g id="valentine_geometric_flat_berry_layer_cake_stand_hero">
+    <!-- Subtle Ground Shadow -->
+    <ellipse cx="1500" cy="1795" rx="720" ry="52" fill="${C.creamDark}"/>
+
+    <!-- Sculpted Pedestal Cake Stand -->
+    <g id="cake_stand_s130">
+      <path d="M 1185 1785 C 1215 1665, 1345 1625, 1500 1625 C 1655 1625, 1785 1665, 1815 1785 Z" fill="${C.plum}"/>
+      <path d="M 1500 1625 C 1655 1625, 1785 1665, 1815 1785 L 1500 1785 Z" fill="${C.plumMid}"/>
+      <rect x="1445" y="1465" width="110" height="175" fill="${C.plum}"/>
+      <rect x="1415" y="1525" width="170" height="36" rx="18" fill="${C.gold}"/>
+      <rect x="855" y="1425" width="1290" height="48" rx="24" fill="${C.creamDark}"/>
+      <rect x="855" y="1425" width="1290" height="18" rx="9" fill="${C.gold}"/>
+    </g>
+
+    <!-- Background Botanical Leaves Framing Cake -->
+    ${flatLeaf(975, 1385, 285, 68, -48, C.sage, C.sageLight)}
+    ${flatLeaf(2025, 1385, 285, 68, 48, C.sage, C.sageLight)}
+
+    <!-- BOTTOM CAKE TIER (Blush / Crimson with Berry Filling & Plum Ganache Drip) -->
+    <g id="cake_bottom_tier">
+      <rect x="1015" y="1065" width="970" height="360" rx="28" fill="${C.blush}"/>
+      <path d="M 1500 1065 L 1957 1065 Q 1985 1065 1985 1093 L 1985 1397 Q 1985 1425 1957 1425 L 1500 1425 Z" fill="${C.coral}"/>
+      <!-- Center Cream & Gold Ribbon Trim -->
+      <rect x="1015" y="1245" width="970" height="46" fill="${C.cream}"/>
+      <rect x="1015" y="1395" width="970" height="30" rx="10" fill="${C.gold}"/>
+      <!-- Glossy Plum Chocolate Ganache Drips on Bottom Tier -->
+      <path d="M 1015 1065 L 1985 1065 L 1985 1135 C 1935 1135, 1915 1185, 1875 1185 C 1835 1185, 1815 1115, 1765 1115 C 1715 1115, 1695 1205, 1645 1205 C 1595 1205, 1575 1125, 1500 1125 C 1425 1125, 1405 1195, 1355 1195 C 1305 1195, 1285 1115, 1235 1115 C 1185 1115, 1165 1185, 1125 1185 C 1085 1185, 1065 1135, 1015 1135 Z" fill="${C.plum}"/>
+      <!-- Mini Hearts Along Bottom Tier Front -->
+      ${flatHeart(1215, 1335, 42, C.crimson, C.cream)}
+      ${flatHeart(1500, 1335, 48, C.plum, C.gold)}
+      ${flatHeart(1785, 1335, 42, C.crimson, C.cream)}
+    </g>
+
+    <!-- TOP CAKE TIER (Warm Cream Sponge with Crimson Ganache Drip) -->
+    <g id="cake_top_tier">
+      <rect x="1175" y="755" width="650" height="310" rx="26" fill="${C.cream}"/>
+      <path d="M 1500 755 L 1799 755 Q 1825 755 1825 781 L 1825 1039 Q 1825 1065 1799 1065 L 1500 1065 Z" fill="${C.creamDark}"/>
+      <!-- Crimson Berry Glaze Drip on Top Tier -->
+      <path d="M 1175 755 L 1825 755 L 1825 815 C 1785 815, 1765 865, 1725 865 C 1685 865, 1665 805, 1615 805 C 1565 805, 1545 885, 1500 885 C 1455 885, 1435 805, 1385 805 C 1335 805, 1315 865, 1275 865 C 1235 865, 1215 815, 1175 815 Z" fill="${C.crimson}"/>
+      <!-- Gold Pearl Trim Base -->
+      <rect x="1175" y="1038" width="650" height="27" rx="10" fill="${C.gold}"/>
+    </g>
+
+    <!-- Crown Garnish: Dipped Strawberries, Macarons & Gold Heart Cake Topper -->
+    <g id="cake_topper_garnish">
+      <!-- Gold Heart Topper Stem & Split Heart -->
+      <rect x="1490" y="455" width="20" height="305" rx="10" fill="${C.gold}"/>
+      <circle cx="1500" cy="445" r="118" fill="${C.gold}"/>
+      <circle cx="1500" cy="445" r="96" fill="${C.plum}"/>
+      ${flatHeart(1500, 452, 76, C.crimson, C.blush)}
+
+      <!-- Flanking Chocolate-Dipped Strawberries on Top Tier -->
+      ${flatStrawberry(1315, 675, 108, -18, C.plum, C.gold)}
+      ${flatStrawberry(1685, 675, 108, 18, C.plum, C.blush)}
+
+      <!-- Mini Macarons Resting on Lower Tier Ledge -->
+      ${flatMacaron(1105, 1018, 165, 84, C.gold, C.coral, C.cream, -6)}
+      ${flatMacaron(1895, 1018, 165, 84, C.blush, C.crimson, C.cream, 6)}
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    ${flatStar(1500, 225, 56, C.gold)}
+    ${flatStar(1055, 545, 48, C.gold)}
+    ${flatStar(1945, 545, 48, C.gold)}
+    ${flatHeart(935, 845, 62, C.crimson, C.blush, -14)}
+    ${flatHeart(2065, 845, 62, C.coral, C.crimson, 14)}
+    <circle cx="1215" cy="365" r="16" fill="${C.blush}"/>
+    <circle cx="1785" cy="365" r="16" fill="${C.crimson}"/>
   </g>`;
 
-  return wrapSvg(defs, body);
+  return wrapSvg('', body);
 }
 
 // ============================================================================
@@ -556,7 +576,7 @@ const ASSETS = [
   { id: 'S127', file: 'S127_valentine_geometric_flat_macaron_strawberry_tower_hero_vector.svg', build: buildS127 },
   { id: 'S128', file: 'S128_valentine_geometric_flat_latte_art_cup_croissant_hero_vector.svg', build: buildS128 },
   { id: 'S129', file: 'S129_valentine_geometric_flat_sweet_treats_pack_set_vector.svg', build: buildS129 },
-  { id: 'S130', file: 'S130_valentine_geometric_flat_pastel_patisserie_seamless_pattern_vector.svg', build: buildS130 },
+  { id: 'S130', file: 'S130_valentine_geometric_flat_berry_layer_cake_stand_hero_vector.svg', build: buildS130 },
 ];
 
 const FORBIDDEN = /<(image|filter|feGaussianBlur|feDropShadow|script|foreignObject|text|tspan|style)\b/i;
