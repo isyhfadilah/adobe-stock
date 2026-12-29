@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_cozy_window_heart_plant_frame_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1785" rx="895" ry="48" fill="#EDE0CE"/>
+
+    <!-- ARCHED COZY WINDOW COPY-SPACE FRAME (55%+ CLEAN OPEN CENTER!) -->
+    <g id="cozy_arched_window">
+      <!-- Outer Plum Window Arch Frame -->
+      <path d="M 815 1665 L 815 865 C 815 445, 1125 225, 1500 225 C 1875 225, 2185 445, 2185 865 L 2185 1665 Z" fill="#2B1429"/>
+      <!-- Gold Inner Molding -->
+      <path d="M 865 1625 L 865 875 C 865 485, 1155 275, 1500 275 C 1845 275, 2135 485, 2135 875 L 2135 1625 Z" fill="#F4B942"/>
+      <!-- Large Clean Warm Cream Copy-Space Window Interior -->
+      <path d="M 895 1605 L 895 885 C 895 515, 1175 305, 1500 305 C 1825 305, 2105 515, 2105 885 L 2105 1605 Z" fill="#FAF3E8"/>
+
+      <!-- Soft Tied-Back Geometric Curtains Framing Left & Right Edges -->
+      <path d="M 895 885 C 895 625, 1025 425, 1185 345 C 1115 625, 1045 865, 965 1125 L 1065 1605 L 895 1605 Z" fill="#F28CA2"/>
+      <path d="M 2105 885 C 2105 625, 1975 425, 1815 345 C 1885 625, 1955 865, 2035 1125 L 1935 1605 L 2105 1605 Z" fill="#F28CA2"/>
+      <!-- Gold Curtain Tiebacks -->
+      <rect x="895" y="1105" width="96" height="28" rx="14" fill="#F4B942"/>
+      <rect x="2009" y="1105" width="96" height="28" rx="14" fill="#F4B942"/>
+
+      <!-- Wide Architectural Windowsill Shelf -->
+      <rect x="735" y="1605" width="1530" height="72" rx="24" fill="#2B1429"/>
+      <rect x="735" y="1605" width="1530" height="24" rx="12" fill="#F4B942"/>
+    </g>
+
+    <!-- WINDOWSILL COZY OBJECTS (Bottom-Left Heart Plant + Bottom-Right Mug) -->
+    <!-- Potted Heart-Leaf Botanical Plant (Left Sill) -->
+    <g id="sill_heart_plant" transform="translate(1055, 1505)">
+      <rect x="-6" y="-145" width="12" height="145" fill="#2D7A62"/>
+      <line x1="0" y1="-45" x2="-65" y2="-115" stroke="#2D7A62" stroke-width="10"/>
+      <line x1="0" y1="-65" x2="65" y2="-125" stroke="#2D7A62" stroke-width="10"/>
+      <g transform="translate(0.0,-165.0) rotate(0) scale(0.680)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2D7A62"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(-78.0,-125.0) rotate(-22) scale(0.520)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#5BA38A"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(78.0,-135.0) rotate(22) scale(0.520)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2D7A62"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#5BA38A"/>
+  </g>
+      <polygon points="-78,-15 78,-15 58,100 -58,100" fill="#E56B4E"/>
+      <rect x="-86" y="-28" width="172" height="24" rx="12" fill="#F4B942"/>
+    </g>
+
+    <!-- Steaming Warm Ceramic Mug (Right Sill) -->
+    <g id="sill_cozy_mug" transform="translate(1925, 1525)">
+      <path d="M 58 -45 C 105 -45, 105 35, 58 35" fill="none" stroke="#F4B942" stroke-width="20" stroke-linecap="round"/>
+      <rect x="-65" y="-65" width="130" height="145" rx="22" fill="#D6334E"/>
+      <g transform="translate(0.0,12.0) rotate(0) scale(0.460)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Top Crown Split Heart & Floating Sparkles -->
+    <circle cx="1500" cy="235" r="82" fill="#F4B942"/>
+    <circle cx="1500" cy="235" r="64" fill="#2B1429"/>
+    <g transform="translate(1500.0,240.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M 745 517 Q 745 553 793 565 Q 745 577 745 613 Q 745 577 697 565 Q 745 553 745 517 Z" fill="#F4B942"/>
+    <path d="M 2255 517 Q 2255 553 2303 565 Q 2255 577 2255 613 Q 2255 577 2207 565 Q 2255 553 2255 517 Z" fill="#F4B942"/>
+  </g>
+</svg>
