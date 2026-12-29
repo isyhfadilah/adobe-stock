@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_floral_wedding_ceremony_arch_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1785" rx="845" ry="48" fill="#EDE0CE"/>
+
+    <!-- Double Gold Architectural Ceremony Arch Frame (100% Open Copy-Space Center!) -->
+    <path d="M 925 1745 L 925 895 A 575 575 0 0 1 2075 895 L 2075 1745" fill="none" stroke="#F4B942" stroke-width="34" stroke-linecap="round"/>
+    <path d="M 985 1745 L 985 895 A 515 515 0 0 1 2015 895 L 2015 1745" fill="none" stroke="#2B1429" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Draped Blush Silk Ceremony Curtains Tied to Pillars -->
+    <path d="M 925 895 C 925 665, 1085 455, 1275 375 C 1155 625, 1065 895, 965 1185 L 1055 1745 L 875 1745 Z" fill="#F28CA2" opacity="0.88"/>
+    <path d="M 2075 895 C 2075 665, 1915 455, 1725 375 C 1845 625, 1935 895, 2035 1185 L 1945 1745 L 2125 1745 Z" fill="#F28CA2" opacity="0.88"/>
+    <!-- Gold Tieback Ribbons -->
+    <rect x="895" y="1165" width="96" height="28" rx="14" fill="#F4B942"/>
+    <rect x="2009" y="1165" width="96" height="28" rx="14" fill="#F4B942"/>
+
+    <!-- Left & Right Plum Pedestal Plinths -->
+    <rect x="825" y="1685" width="245" height="72" rx="18" fill="#2B1429"/>
+    <rect x="1930" y="1685" width="245" height="72" rx="18" fill="#2B1429"/>
+
+    <!-- Lush Crown Floral Arrangement at Arch Apex -->
+    <g id="arch_crown_florals">
+      <g transform="translate(1365.0,345.0) rotate(-68)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1635.0,345.0) rotate(68)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1435.0,325.0) rotate(-32)">
+    <path d="M 0 0 C -52.0 -64.5, -46.8 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 52.0 -64.5, 46.8 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(1565.0,325.0) rotate(32)">
+    <path d="M 0 0 C -52.0 -64.5, -46.8 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 52.0 -64.5, 46.8 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(1265.0,385.0) rotate(-48) scale(1.280)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1735.0,385.0) rotate(48) scale(1.280)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1365.0,345.0)">
+    <circle cx="0" cy="0" r="76" fill="#E56B4E"/>
+    <path d="M -64.6 0 A 64.6 64.6 0 0 1 64.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.1" r="42.6" fill="#E56B4E"/>
+    <path d="M 0 -31.9 A 31.9 31.9 0 1 0 0 31.9 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.2" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1635.0,345.0)">
+    <circle cx="0" cy="0" r="76" fill="#E56B4E"/>
+    <path d="M -64.6 0 A 64.6 64.6 0 0 1 64.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.1" r="42.6" fill="#E56B4E"/>
+    <path d="M 0 -31.9 A 31.9 31.9 0 1 0 0 31.9 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.2" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1500.0,315.0)">
+    <circle cx="0" cy="0" r="96" fill="#D6334E"/>
+    <path d="M -81.6 0 A 81.6 81.6 0 0 1 81.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.5" r="53.8" fill="#D6334E"/>
+    <path d="M 0 -40.3 A 40.3 40.3 0 1 0 0 40.3 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.0" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Bottom Plinth Botanical Accents -->
+    <g id="arch_base_florals">
+      <g transform="translate(865.0,1685.0) rotate(-34)">
+    <path d="M 0 0 C -56.0 -70.5, -50.4 -183.3, 0 -235.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 56.0 -70.5, 50.4 -183.3, 0 -235.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(895.0,1665.0)">
+    <circle cx="0" cy="0" r="78" fill="#D6334E"/>
+    <path d="M -66.3 0 A 66.3 66.3 0 0 1 66.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.4" r="43.7" fill="#D6334E"/>
+    <path d="M 0 -32.8 A 32.8 32.8 0 1 0 0 32.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.7" fill="#F4B942"/>
+  </g>
+      <g transform="translate(2135.0,1685.0) rotate(34)">
+    <path d="M 0 0 C -56.0 -70.5, -50.4 -183.3, 0 -235.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 56.0 -70.5, 50.4 -183.3, 0 -235.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2105.0,1665.0)">
+    <circle cx="0" cy="0" r="78" fill="#D6334E"/>
+    <path d="M -66.3 0 A 66.3 66.3 0 0 1 66.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.4" r="43.7" fill="#D6334E"/>
+    <path d="M 0 -32.8 A 32.8 32.8 0 1 0 0 32.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.7" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Hanging Minimalist Gold Heart Medallion at Top Interior -->
+    <line x1="1500" y1="395" x2="1500" y2="515" stroke="#F4B942" stroke-width="10"/>
+    <g transform="translate(1500.0,545.0) rotate(0) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+
+    <!-- Outer Sparkles -->
+    <path d="M 795 597 Q 795 633 843 645 Q 795 657 795 693 Q 795 657 747 645 Q 795 633 795 597 Z" fill="#F4B942"/>
+    <path d="M 2205 597 Q 2205 633 2253 645 Q 2205 657 2205 693 Q 2205 657 2157 645 Q 2205 633 2205 597 Z" fill="#F4B942"/>
+    <circle cx="765" cy="965" r="16" fill="#F28CA2"/>
+    <circle cx="2235" cy="965" r="16" fill="#D6334E"/>
+  </g>
+</svg>
