@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_heart_padlock_key_roses_hero">
+    <!-- Subtle Geometric Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="795" ry="52" fill="#EDE0CE"/>
+
+    <!-- Lush Botanical Leaves & Bauhaus Roses Framing Padlock -->
+    <g id="padlock_botanicals">
+      <g transform="translate(965.0,1465.0) rotate(-48)">
+    <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1795.0,1465.0) rotate(48)">
+    <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1035.0,1025.0) rotate(-36)">
+    <path d="M 0 0 C -62.0 -76.5, -55.8 -198.9, 0 -255.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 62.0 -76.5, 55.8 -198.9, 0 -255.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(1725.0,1025.0) rotate(36)">
+    <path d="M 0 0 C -62.0 -76.5, -55.8 -198.9, 0 -255.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 62.0 -76.5, 55.8 -198.9, 0 -255.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(915.0,1215.0) rotate(-32) scale(1.380)">
+    <!-- Center petal -->
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <!-- Left quarter-circle petal -->
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <!-- Right quarter-circle petal -->
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(965.0,1545.0)">
+    <circle cx="0" cy="0" r="98" fill="#D6334E"/>
+    <path d="M -83.3 0 A 83.3 83.3 0 0 1 83.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.8" r="54.9" fill="#D6334E"/>
+    <path d="M 0 -41.2 A 41.2 41.2 0 1 0 0 41.2 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="23.5" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1795.0,1555.0)">
+    <circle cx="0" cy="0" r="92" fill="#E56B4E"/>
+    <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.0" r="51.5" fill="#E56B4E"/>
+    <path d="M 0 -38.6 A 38.6 38.6 0 1 0 0 38.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="22.1" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- HERO ORNATE HEART-SHAPED LOVE PADLOCK (Center-Left) -->
+    <g id="ornate_heart_padlock" transform="translate(1365, 1185)">
+      <!-- Tall Brass Shackle Arch -->
+      <path d="M -215 -145 L -215 -435 A 215 215 0 0 1 215 -435 L 215 -145" fill="none" stroke="#F4B942" stroke-width="76" stroke-linecap="round"/>
+      <path d="M -215 -145 L -215 -435 A 215 215 0 0 1 215 -435 L 215 -145" fill="none" stroke="#FAF3E8" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+      <!-- Shackle Collar Rings -->
+      <rect x="-265" y="-175" width="102" height="44" rx="22" fill="#E56B4E"/>
+      <rect x="163" y="-175" width="102" height="44" rx="22" fill="#E56B4E"/>
+
+      <!-- Sculpted Heart Padlock Body (Deep Plum Outer Rim + Crimson/Coral Split Face) -->
+      <g transform="translate(0, 38)">
+        <g transform="translate(0.0,0.0) rotate(0) scale(6.250)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
+  </g>
+      </g>
+      <g transform="translate(0.0,0.0) rotate(0) scale(6.250)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <!-- Inner Gold Architectural Trim Heart -->
+      <g transform="translate(0.0,0.0) rotate(0) scale(5.250)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <g transform="translate(0.0,0.0) rotate(0) scale(4.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <!-- Central Keyhole Escutcheon Plate -->
+      <circle cx="0" cy="-15" r="125" fill="#2B1429"/>
+      <circle cx="0" cy="-15" r="102" fill="#F4B942"/>
+      <!-- Keyhole Cutout -->
+      <circle cx="0" cy="-35" r="36" fill="#2B1429"/>
+      <polygon points="-22,-12 22,-12 34,62 -34,62" fill="#2B1429"/>
+    </g>
+
+    <!-- VINTAGE GEOMETRIC SKELETON KEY (Leaning Right with Satin Ribbon Bow) -->
+    <g id="vintage_skeleton_key" transform="translate(2065, 1145) rotate(18)">
+      <!-- Ornate Heart-Shaped Key Bow (Handle) -->
+      <circle cx="0" cy="-335" r="145" fill="#F4B942"/>
+      <circle cx="0" cy="-335" r="96" fill="#FAF3E8"/>
+      <g transform="translate(0.0,-330.0) rotate(0) scale(0.740)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <!-- Key Collar & Shaft -->
+      <rect x="-56" y="-205" width="112" height="34" rx="17" fill="#E56B4E"/>
+      <rect x="-26" y="-175" width="52" height="545" rx="20" fill="#F4B942"/>
+      <rect x="0" y="-175" width="26" height="545" rx="10" fill="#E56B4E"/>
+      <!-- Geometric Key Bit Teeth -->
+      <rect x="24" y="215" width="115" height="44" rx="12" fill="#F4B942"/>
+      <rect x="24" y="285" width="88" height="44" rx="12" fill="#E56B4E"/>
+      <rect x="78" y="245" width="32" height="52" fill="#F4B942"/>
+      <!-- Crimson Satin Ribbon Tied Around Key Neck -->
+      <path d="M -22 -188 C -112 -245, -172 -185, -132 -135 C -98 -105, -45 -145, -22 -175 Z" fill="#D6334E"/>
+      <path d="M 22 -188 C 112 -245, 172 -185, 132 -135 C 98 -105, 45 -145, 22 -175 Z" fill="#F28CA2"/>
+      <circle cx="0" cy="-182" r="28" fill="#2B1429"/>
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    <path d="M 1365 259 Q 1365 301 1421 315 Q 1365 329 1365 371 Q 1365 329 1309 315 Q 1365 301 1365 259 Z" fill="#F4B942"/>
+    <path d="M 835 639 Q 835 673.5 881 685 Q 835 696.5 835 731 Q 835 696.5 789 685 Q 835 673.5 835 639 Z" fill="#F4B942"/>
+    <path d="M 2285 597 Q 2285 633 2333 645 Q 2285 657 2285 693 Q 2285 657 2237 645 Q 2285 633 2285 597 Z" fill="#F4B942"/>
+    <g transform="translate(815.0,925.0) rotate(-16) scale(0.660)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    <g transform="translate(1845.0,545.0) rotate(14) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <circle cx="1015" cy="485" r="18" fill="#F28CA2"/>
+    <circle cx="2295" cy="1125" r="18" fill="#D6334E"/>
+  </g>
+</svg>
