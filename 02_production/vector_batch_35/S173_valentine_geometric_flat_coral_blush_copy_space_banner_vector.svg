@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_coral_blush_copy_space_banner">
+    <!-- Warm Soft Blush Full-Bleed Canvas -->
+    <rect x="0" y="0" width="3000" height="2000" fill="#F28CA2"/>
+
+    <!-- Left Clean Warm Cream Copy-Space Panel (55%+ Open Copy Space!) -->
+    <path d="M 0 0 L 1785 0 C 1665 365, 1665 1635, 1785 2000 L 0 2000 Z" fill="#FAF3E8"/>
+
+    <!-- Subtle Architectural Corner Accents on Copy-Space Side -->
+    <rect x="115" y="115" width="165" height="14" fill="#E56B4E"/>
+    <rect x="115" y="115" width="14" height="165" fill="#E56B4E"/>
+    <rect x="115" y="1871" width="165" height="14" fill="#E56B4E"/>
+    <rect x="115" y="1720" width="14" height="165" fill="#E56B4E"/>
+    <path d="M 1495 203 Q 1495 234.5 1537 245 Q 1495 255.5 1495 287 Q 1495 255.5 1453 245 Q 1495 234.5 1495 203 Z" fill="#F4B942"/>
+    <path d="M 1495 1713 Q 1495 1744.5 1537 1755 Q 1495 1765.5 1495 1797 Q 1495 1765.5 1453 1755 Q 1495 1744.5 1495 1713 Z" fill="#D6334E"/>
+    <circle cx="285" cy="1765" r="16" fill="#F4B942"/>
+
+    <!-- Right Editorial Bauhaus Coral & Botanical Composition (x: 1750..3000) -->
+    <g id="right_coral_editorial_art">
+      <!-- Sweeping Coral & Plum Geometric Arches -->
+      <path d="M 1925 2000 L 1925 785 A 535 535 0 0 1 2995 785 L 2995 2000 Z" fill="#E56B4E"/>
+      <path d="M 2085 2000 L 2085 965 A 375 375 0 0 1 2835 965 L 2835 2000 Z" fill="#2B1429"/>
+      <!-- Giant Golden Sun Circle -->
+      <circle cx="2460" cy="685" r="245" fill="#F4B942"/>
+      <!-- Hero Split Heart Anchoring Right Composition -->
+      <g transform="translate(2460.0,695.0) rotate(0) scale(1.650)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
+  </g>
+
+      <!-- Lush Mid-Century Botanical Bouquet Rising Inside Plum Arch -->
+      <g transform="translate(2245.0,1685.0) rotate(-38)">
+    <path d="M 0 0 C -82.0 -103.5, -73.8 -269.1, 0 -345.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 82.0 -103.5, 73.8 -269.1, 0 -345.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2675.0,1685.0) rotate(38)">
+    <path d="M 0 0 C -82.0 -103.5, -73.8 -269.1, 0 -345.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 82.0 -103.5, 73.8 -269.1, 0 -345.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(2460.0,1645.0) rotate(0)">
+    <path d="M 0 0 C -86.0 -109.5, -77.4 -284.7, 0 -365.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 86.0 -109.5, 77.4 -284.7, 0 -365.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(2265.0,1465.0) rotate(-24) scale(1.650)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(2655.0,1465.0) rotate(24) scale(1.650)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(2460.0,1425.0)">
+    <circle cx="0" cy="0" r="128" fill="#D6334E"/>
+    <path d="M -108.8 0 A 108.8 108.8 0 0 1 108.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="15.4" r="71.7" fill="#D6334E"/>
+    <path d="M 0 -53.8 A 53.8 53.8 0 1 0 0 53.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="30.7" fill="#F4B942"/>
+  </g>
+
+      <!-- Floating Sparkles & Hearts Along Right Column -->
+      <path d="M 2025 273 Q 2025 312 2077 325 Q 2025 338 2025 377 Q 2025 338 1973 325 Q 2025 312 2025 273 Z" fill="#FAF3E8"/>
+      <path d="M 2845 297 Q 2845 333 2893 345 Q 2845 357 2845 393 Q 2845 357 2797 345 Q 2845 333 2845 297 Z" fill="#F4B942"/>
+      <g transform="translate(1965.0,1185.0) rotate(-16) scale(0.760)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <circle cx="2885" cy="1165" r="22" fill="#FAF3E8"/>
+    </g>
+  </g>
+</svg>

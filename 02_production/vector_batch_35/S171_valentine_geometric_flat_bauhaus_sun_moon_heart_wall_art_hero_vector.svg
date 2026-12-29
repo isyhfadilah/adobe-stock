@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_bauhaus_sun_moon_heart_wall_art_hero">
+    <!-- Subtle Gallery Shadow -->
+    <ellipse cx="1500" cy="1825" rx="645" ry="42" fill="#EDE0CE"/>
+
+    <!-- Vertical Gallery Art Print Frame (1140x1580 Centered) -->
+    <rect x="930" y="210" width="1140" height="1580" rx="34" fill="#2B1429"/>
+    <rect x="975" y="255" width="1050" height="1490" rx="20" fill="#FAF3E8"/>
+
+    <!-- Top Deep Plum Celestial Arch -->
+    <path d="M 1035 1045 L 1035 675 A 465 465 0 0 1 1965 675 L 1965 1045 Z" fill="#2B1429"/>
+    <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
+    <circle cx="1500" cy="595" r="165" fill="#F4B942"/>
+    <circle cx="1568" cy="542" r="145" fill="#2B1429"/>
+    <path d="M 1665 483 Q 1665 514.5 1707 525 Q 1665 535.5 1665 567 Q 1665 535.5 1623 525 Q 1665 514.5 1665 483 Z" fill="#FAF3E8"/>
+    <path d="M 1245 509 Q 1245 536 1281 545 Q 1245 554 1245 581 Q 1245 554 1209 545 Q 1245 536 1245 509 Z" fill="#F28CA2"/>
+    <circle cx="1295" cy="745" r="14" fill="#F4B942"/>
+    <circle cx="1745" cy="725" r="14" fill="#F4B942"/>
+
+    <!-- Mid-Section Interlocking Coral/Blush Sunset Half-Disk -->
+    <path d="M 1035 1045 A 465 465 0 0 0 1965 1045 Z" fill="#F28CA2"/>
+    <path d="M 1185 1045 A 315 315 0 0 0 1815 1045 Z" fill="#E56B4E"/>
+    <!-- Central Bauhaus Split Heart Anchoring Horizon -->
+    <circle cx="1500" cy="1045" r="195" fill="#FAF3E8"/>
+    <g transform="translate(1500.0,1055.0) rotate(0) scale(1.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
+  </g>
+
+    <!-- Botanical Symmetrical Leaves Framing Lower Half -->
+    <g transform="translate(1215.0,1495.0) rotate(-42)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+    <g transform="translate(1785.0,1495.0) rotate(42)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+    <g transform="translate(1175.0,1465.0)">
+    <circle cx="0" cy="0" r="68" fill="#D6334E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#D6334E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+    <g transform="translate(1825.0,1465.0)">
+    <circle cx="0" cy="0" r="68" fill="#E56B4E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#E56B4E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+
+    <!-- Bottom Swiss Bauhaus Color-Block Footer Bar -->
+    <rect x="1035" y="1565" width="232" height="120" fill="#2B1429"/>
+    <rect x="1267" y="1565" width="233" height="120" fill="#D6334E"/>
+    <rect x="1500" y="1565" width="233" height="120" fill="#F4B942"/>
+    <rect x="1733" y="1565" width="232" height="120" fill="#2D7A62"/>
+    <path d="M 1151 1597 Q 1151 1618 1179 1625 Q 1151 1632 1151 1653 Q 1151 1632 1123 1625 Q 1151 1618 1151 1597 Z" fill="#F4B942"/>
+    <g transform="translate(1383.0,1628.0) rotate(0) scale(0.340)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <circle cx="1616" cy="1625" r="28" fill="#2B1429"/>
+    <path d="M 1849 1597 Q 1849 1618 1877 1625 Q 1849 1632 1849 1653 Q 1849 1632 1821 1625 Q 1849 1618 1849 1597 Z" fill="#FAF3E8"/>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_bauhaus_abstract_shapes_pack_set">
+    <!-- ITEM 1 (Top-Left: 560, 540): Plum Arch, Gold Sun & Split Heart -->
+    <g id="abs_01_arch_sun_heart" transform="translate(560, 550)">
+      <path d="M -215 215 L -215 -15 A 215 215 0 0 1 215 -15 L 215 215 Z" fill="#2B1429"/>
+      <circle cx="95" cy="-115" r="105" fill="#F4B942"/>
+      <g transform="translate(-25.0,55.0) rotate(0) scale(1.180)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <path d="M -165 -187 Q -165 -163 -133 -155 Q -165 -147 -165 -123 Q -165 -147 -197 -155 Q -165 -163 -165 -187 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 2 (Top-Center: 1500, 540): Stacked Semicircles & Bauhaus Rose -->
+    <g id="abs_02_striped_semicircle_rose" transform="translate(1500, 550)">
+      <path d="M -235 195 A 235 235 0 0 1 235 195 Z" fill="#F28CA2"/>
+      <path d="M -165 195 A 165 165 0 0 1 165 195 Z" fill="#E56B4E"/>
+      <path d="M -95 195 A 95 95 0 0 1 95 195 Z" fill="#2B1429"/>
+      <g transform="translate(-75.0,-15.0) rotate(-38)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(75.0,-15.0) rotate(38)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(0.0,-85.0)">
+    <circle cx="0" cy="0" r="86" fill="#D6334E"/>
+    <path d="M -73.1 0 A 73.1 73.1 0 0 1 73.1 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="10.3" r="48.2" fill="#D6334E"/>
+    <path d="M 0 -36.1 A 36.1 36.1 0 1 0 0 36.1 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="20.6" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- ITEM 3 (Top-Right: 2440, 540): 3x3 Bauhaus Checkerboard & Heart -->
+    <g id="abs_03_checker_grid_heart" transform="translate(2440, 545)">
+      <rect x="-210" y="-210" width="140" height="140" fill="#2B1429"/>
+      <rect x="-70" y="-210" width="140" height="140" fill="#FAF3E8"/>
+      <rect x="70" y="-210" width="140" height="140" fill="#F28CA2"/>
+      <rect x="-210" y="-70" width="140" height="140" fill="#EDE0CE"/>
+      <rect x="-70" y="-70" width="140" height="140" fill="#F4B942"/>
+      <rect x="70" y="-70" width="140" height="140" fill="#E56B4E"/>
+      <rect x="-210" y="70" width="140" height="140" fill="#D6334E"/>
+      <rect x="-70" y="70" width="140" height="140" fill="#4A2146"/>
+      <rect x="70" y="70" width="140" height="140" fill="#FAF3E8"/>
+      <g transform="translate(0.0,4.0) rotate(0) scale(1.180)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
+  </g>
+    </g>
+
+    <!-- ITEM 4 (Bottom-Left: 560, 1460): Organic Blush Blob & Botanicals -->
+    <g id="abs_04_organic_blob_botanical" transform="translate(560, 1470)">
+      <path d="M -185 -85 C -125 -215, 115 -225, 185 -95 C 245 25, 175 195, 25 205 C -135 215, -245 55, -185 -85 Z" fill="#F28CA2"/>
+      <path d="M -125 145 C -65 35, 65 -35, 145 -135" fill="none" stroke="#F4B942" stroke-width="16" stroke-linecap="round"/>
+      <g transform="translate(-35.0,85.0) rotate(-32)">
+    <path d="M 0 0 C -48.0 -55.5, -43.2 -144.3, 0 -185.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 48.0 -55.5, 43.2 -144.3, 0 -185.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(45.0,55.0) rotate(42)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+  </g>
+      <path d="M -135 -179 Q -135 -153.5 -101 -145 Q -135 -136.5 -135 -111 Q -135 -136.5 -169 -145 Q -135 -153.5 -135 -179 Z" fill="#F4B942"/>
+      <path d="M 155 105 Q 155 127.5 185 135 Q 155 142.5 155 165 Q 155 142.5 125 135 Q 155 127.5 155 105 Z" fill="#2B1429"/>
+    </g>
+
+    <!-- ITEM 5 (Bottom-Center: 1500, 1460): Stepped Arches & Crescent Moon -->
+    <g id="abs_05_staircase_arches_moon" transform="translate(1500, 1470)">
+      <path d="M -225 195 L -225 -25 A 225 225 0 0 1 225 -25 L 225 195 Z" fill="#E56B4E"/>
+      <path d="M -155 195 L -155 15 A 155 155 0 0 1 155 15 L 155 195 Z" fill="#2B1429"/>
+      <path d="M -85 195 L -85 65 A 85 85 0 0 1 85 65 L 85 195 Z" fill="#FAF3E8"/>
+      <circle cx="0" cy="-125" r="82" fill="#F4B942"/>
+      <circle cx="32" cy="-148" r="70" fill="#FAF3E8"/>
+      <g transform="translate(0.0,118.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- ITEM 6 (Bottom-Right: 2440, 1460): Concentric Rings & Starburst -->
+    <g id="abs_06_concentric_rings_burst" transform="translate(2440, 1465)">
+      <circle cx="0" cy="0" r="215" fill="#FAF3E8"/>
+      <circle cx="0" cy="0" r="185" fill="none" stroke="#F4B942" stroke-width="22"/>
+      <circle cx="0" cy="0" r="132" fill="#2B1429"/>
+      <circle cx="0" cy="0" r="88" fill="#D6334E"/>
+      <path d="M 0 -74 Q 0 -18.5 74 0 Q 0 18.5 0 74 Q 0 18.5 -74 0 Q 0 -18.5 0 -74 Z" fill="#F4B942"/>
+      <g transform="translate(165.0,-165.0) rotate(14) scale(0.520)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <g transform="translate(-165.0,165.0) rotate(-14) scale(0.520)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+  </g>
+</svg>

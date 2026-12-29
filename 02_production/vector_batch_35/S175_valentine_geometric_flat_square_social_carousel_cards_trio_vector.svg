@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_square_social_carousel_cards_trio">
+    <!-- SQUARE CARD 1 (Left: 540, 1000): Warm Cream Botanical Corner Post -->
+    <g id="square_card_01_cream_botanical" transform="translate(540, 1000)">
+      <rect x="-415" y="-415" width="830" height="830" rx="34" fill="#FAF3E8"/>
+      <rect x="-415" y="-415" width="830" height="830" rx="34" fill="none" stroke="#EDE0CE" stroke-width="14"/>
+      <rect x="-365" y="-365" width="730" height="730" rx="22" fill="none" stroke="#F4B942" stroke-width="8"/>
+      <!-- Top-Left Corner Floral Spray -->
+      <g transform="translate(-325.0,-245.0) rotate(18)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(-245.0,-325.0) rotate(72)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(-315.0,-315.0)">
+    <circle cx="0" cy="0" r="68" fill="#D6334E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#D6334E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+      <!-- Bottom-Right Corner Floral Spray -->
+      <g transform="translate(325.0,245.0) rotate(-162)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(245.0,325.0) rotate(-108)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(315.0,315.0)">
+    <circle cx="0" cy="0" r="68" fill="#E56B4E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#E56B4E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+      <g transform="translate(315.0,-315.0) rotate(14) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <path d="M -315 283 Q -315 307 -283 315 Q -315 323 -315 347 Q -315 323 -347 315 Q -315 307 -315 283 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- SQUARE CARD 2 (Center: 1500, 1000): Deep Plum Gold-Arch Post -->
+    <g id="square_card_02_plum_arch" transform="translate(1500, 1000)">
+      <rect x="-415" y="-415" width="830" height="830" rx="34" fill="#2B1429"/>
+      <!-- Inner Gold Arch Frame (65%+ Clean Open Copy Space!) -->
+      <path d="M -345 355 L -345 -25 A 345 345 0 0 1 345 -25 L 345 355 Z" fill="none" stroke="#F4B942" stroke-width="14"/>
+      <circle cx="0" cy="-355" r="56" fill="#F4B942"/>
+      <circle cx="0" cy="-355" r="44" fill="#2B1429"/>
+      <g transform="translate(0.0,-352.0) rotate(0) scale(0.340)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <path d="M -295 -327 Q -295 -303 -263 -295 Q -295 -287 -295 -263 Q -295 -287 -327 -295 Q -295 -303 -295 -327 Z" fill="#F4B942"/>
+      <path d="M 295 -327 Q 295 -303 327 -295 Q 295 -287 295 -263 Q 295 -287 263 -295 Q 295 -303 295 -327 Z" fill="#F4B942"/>
+      <circle cx="-275" cy="295" r="14" fill="#F28CA2"/>
+      <circle cx="275" cy="295" r="14" fill="#F28CA2"/>
+    </g>
+
+    <!-- SQUARE CARD 3 (Right: 2460, 1000): Coral & Cream Editorial Frame Post -->
+    <g id="square_card_03_coral_editorial" transform="translate(2460, 1000)">
+      <rect x="-415" y="-415" width="830" height="830" rx="34" fill="#E56B4E"/>
+      <!-- Inner Clean Cream Copy-Space Card -->
+      <rect x="-345" y="-345" width="690" height="690" rx="28" fill="#FAF3E8"/>
+      <!-- Top Gold Accent Dots -->
+      <circle cx="-115" cy="-380" r="12" fill="#F4B942"/>
+      <circle cx="0" cy="-380" r="16" fill="#FAF3E8"/>
+      <circle cx="115" cy="-380" r="12" fill="#F4B942"/>
+      <!-- Bottom Center Floral Medallion Finial -->
+      <g transform="translate(-75.0,355.0) rotate(-68)">
+    <path d="M 0 0 C -34.0 -40.5, -30.6 -105.3, 0 -135.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 34.0 -40.5, 30.6 -105.3, 0 -135.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(75.0,355.0) rotate(68)">
+    <path d="M 0 0 C -34.0 -40.5, -30.6 -105.3, 0 -135.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 34.0 -40.5, 30.6 -105.3, 0 -135.0 Z" fill="#5BA38A"/>
+  </g>
+      <circle cx="0" cy="345" r="62" fill="#2B1429"/>
+      <g transform="translate(0.0,348.0) rotate(0) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+  </g>
+</svg>
