@@ -102,19 +102,19 @@ function buildS171() {
     <rect x="930" y="210" width="1140" height="1580" rx="34" fill="${C.plum}"/>
     <rect x="975" y="255" width="1050" height="1490" rx="20" fill="${C.cream}"/>
 
-    <!-- Top Deep Plum Celestial Arch -->
-    <path d="M 1035 1045 L 1035 675 A 465 465 0 0 1 1965 675 L 1965 1045 Z" fill="${C.plum}"/>
+    <!-- Top Deep Plum Celestial Arch (Clean Cream Margin All Around!) -->
+    <path d="M 1075 1045 L 1075 745 A 425 425 0 0 1 1925 745 L 1925 1045 Z" fill="${C.plum}"/>
     <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
-    <circle cx="1500" cy="595" r="165" fill="${C.gold}"/>
-    <circle cx="1568" cy="542" r="145" fill="${C.plum}"/>
-    ${flatStar(1665, 525, 42, C.cream)}
-    ${flatStar(1245, 545, 36, C.blush)}
-    <circle cx="1295" cy="745" r="14" fill="${C.gold}"/>
-    <circle cx="1745" cy="725" r="14" fill="${C.gold}"/>
+    <circle cx="1500" cy="615" r="155" fill="${C.gold}"/>
+    <circle cx="1564" cy="565" r="136" fill="${C.plum}"/>
+    ${flatStar(1655, 555, 40, C.cream)}
+    ${flatStar(1265, 575, 34, C.blush)}
+    <circle cx="1315" cy="755" r="14" fill="${C.gold}"/>
+    <circle cx="1725" cy="735" r="14" fill="${C.gold}"/>
 
     <!-- Mid-Section Interlocking Coral/Blush Sunset Half-Disk -->
-    <path d="M 1035 1045 A 465 465 0 0 0 1965 1045 Z" fill="${C.blush}"/>
-    <path d="M 1185 1045 A 315 315 0 0 0 1815 1045 Z" fill="${C.coral}"/>
+    <path d="M 1075 1045 A 425 425 0 0 0 1925 1045 Z" fill="${C.blush}"/>
+    <path d="M 1215 1045 A 285 285 0 0 0 1785 1045 Z" fill="${C.coral}"/>
     <!-- Central Bauhaus Split Heart Anchoring Horizon -->
     <circle cx="1500" cy="1045" r="195" fill="${C.cream}"/>
     ${flatHeart(1500, 1055, 148, C.crimson, C.plum)}
@@ -192,8 +192,8 @@ function buildS172() {
       <path d="M -225 195 L -225 -25 A 225 225 0 0 1 225 -25 L 225 195 Z" fill="${C.coral}"/>
       <path d="M -155 195 L -155 15 A 155 155 0 0 1 155 15 L 155 195 Z" fill="${C.plum}"/>
       <path d="M -85 195 L -85 65 A 85 85 0 0 1 85 65 L 85 195 Z" fill="${C.cream}"/>
-      <circle cx="0" cy="-125" r="82" fill="${C.gold}"/>
-      <circle cx="32" cy="-148" r="70" fill="${C.cream}"/>
+      <circle cx="0" cy="-125" r="76" fill="${C.gold}"/>
+      <circle cx="30" cy="-148" r="64" fill="${C.coral}"/>
       ${flatHeart(0, 118, 48, C.crimson, C.coral)}
     </g>
 
