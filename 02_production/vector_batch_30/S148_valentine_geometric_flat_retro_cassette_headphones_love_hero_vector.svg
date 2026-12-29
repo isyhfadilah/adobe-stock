@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_retro_cassette_headphones_love_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="845" ry="52" fill="#EDE0CE"/>
+
+    <!-- Rhythmic Background Geometric Audio Equalizer Bars -->
+    <g id="audio_equalizer_bars" opacity="0.85">
+      <rect x="745" y="965" width="38" height="225" rx="19" fill="#F28CA2"/>
+      <rect x="815" y="845" width="38" height="345" rx="19" fill="#F4B942"/>
+      <rect x="885" y="915" width="38" height="275" rx="19" fill="#E56B4E"/>
+      <rect x="2077" y="915" width="38" height="275" rx="19" fill="#E56B4E"/>
+      <rect x="2147" y="845" width="38" height="345" rx="19" fill="#F4B942"/>
+      <rect x="2217" y="965" width="38" height="225" rx="19" fill="#F28CA2"/>
+    </g>
+
+    <!-- OVER-EAR WIRELESS HEADPHONES ARCHING OVER CASSETTE -->
+    <g id="geometric_headphones" transform="translate(1500, 1025)">
+      <!-- Outer Gold Headband Arch -->
+      <path d="M -545 145 L -545 -125 A 545 545 0 0 1 545 -125 L 545 145" fill="none" stroke="#F4B942" stroke-width="64" stroke-linecap="round"/>
+      <!-- Soft Plum Top Cushion -->
+      <path d="M -295 -595 A 545 545 0 0 1 295 -595" fill="none" stroke="#2B1429" stroke-width="86" stroke-linecap="round"/>
+
+      <!-- Left Earcup (Crimson / Coral + Plum Pad) -->
+      <rect x="-615" y="45" width="145" height="345" rx="72" fill="#D6334E"/>
+      <rect x="-505" y="65" width="88" height="305" rx="44" fill="#2B1429"/>
+      <circle cx="-555" cy="218" r="36" fill="#F4B942"/>
+
+      <!-- Right Earcup (Coral / Crimson + Plum Pad) -->
+      <rect x="470" y="45" width="145" height="345" rx="72" fill="#E56B4E"/>
+      <rect x="417" y="65" width="88" height="305" rx="44" fill="#2B1429"/>
+      <circle cx="555" cy="218" r="36" fill="#F4B942"/>
+    </g>
+
+    <!-- RETRO VALENTINE MIXTAPE CASSETTE (Centered Hero Foreground) -->
+    <g id="retro_love_cassette" transform="translate(1500, 1295)">
+      <!-- Outer Plum Cassette Shell -->
+      <rect x="-415" y="-265" width="830" height="530" rx="44" fill="#2B1429"/>
+      <!-- Corner Screw Dots -->
+      <circle cx="-365" cy="-215" r="14" fill="#F4B942"/>
+      <circle cx="365" cy="-215" r="14" fill="#F4B942"/>
+      <circle cx="-365" cy="215" r="14" fill="#F4B942"/>
+      <circle cx="365" cy="215" r="14" fill="#F4B942"/>
+
+      <!-- Warm Cream Sticker Label with Retro Stripes -->
+      <rect x="-345" y="-205" width="690" height="335" rx="22" fill="#FAF3E8"/>
+      <rect x="-345" y="-205" width="690" height="68" rx="16" fill="#D6334E"/>
+      <rect x="-345" y="-137" width="690" height="28" fill="#F28CA2"/>
+      <rect x="-345" y="-109" width="690" height="18" fill="#F4B942"/>
+
+      <!-- Center Tape Window & Twin Rotating Gold Reels -->
+      <rect x="-255" y="-58" width="510" height="152" rx="76" fill="#4A2146"/>
+      <!-- Left Reel -->
+      <circle cx="-145" cy="18" r="58" fill="#F4B942"/>
+      <circle cx="-145" cy="18" r="24" fill="#2B1429"/>
+      <!-- Right Reel -->
+      <circle cx="145" cy="18" r="58" fill="#F4B942"/>
+      <circle cx="145" cy="18" r="24" fill="#2B1429"/>
+      <!-- Center Heart Window Emblem -->
+      <g transform="translate(0.0,22.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+
+      <!-- Bottom Trapezoid Tape Housing -->
+      <polygon points="-255,265 -215,165 215,165 255,265" fill="#4A2146"/>
+      <circle cx="-135" cy="218" r="18" fill="#F4B942"/>
+      <circle cx="135" cy="218" r="18" fill="#F4B942"/>
+      <rect x="-55" y="205" width="110" height="26" rx="13" fill="#E56B4E"/>
+    </g>
+
+    <!-- Floating Musical Notes, Hearts & Sparkles -->
+    <g transform="translate(1500.0,745.0) rotate(0) scale(1.180)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <g transform="translate(1165,685) scale(1.150)">
+    <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#2B1429"/>
+    <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#2B1429"/>
+    <rect x="-6" y="-62" width="16" height="106" fill="#2B1429"/>
+    <rect x="64" y="-76" width="16" height="106" fill="#2B1429"/>
+    <polygon points="-6,-62 80,-78 80,-52 -6,-36" fill="#2B1429"/>
+  </g>
+    <g transform="translate(1835,685) scale(1.150)">
+    <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#2D7A62"/>
+    <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#2D7A62"/>
+    <rect x="-6" y="-62" width="16" height="106" fill="#2D7A62"/>
+    <rect x="64" y="-76" width="16" height="106" fill="#2D7A62"/>
+    <polygon points="-6,-62 80,-78 80,-52 -6,-36" fill="#2D7A62"/>
+  </g>
+    <path d="M 1500 191 Q 1500 231.5 1554 245 Q 1500 258.5 1500 299 Q 1500 258.5 1446 245 Q 1500 231.5 1500 191 Z" fill="#F4B942"/>
+    <path d="M 915 521 Q 915 554 959 565 Q 915 576 915 609 Q 915 576 871 565 Q 915 554 915 521 Z" fill="#F4B942"/>
+    <path d="M 2085 521 Q 2085 554 2129 565 Q 2085 576 2085 609 Q 2085 576 2041 565 Q 2085 554 2085 521 Z" fill="#F4B942"/>
+  </g>
+</svg>
