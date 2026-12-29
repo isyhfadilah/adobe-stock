@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_vanity_mirror_copy_space_frame_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1795" rx="765" ry="48" fill="#EDE0CE"/>
+
+    <!-- Standing Brass Pedestal Stand Base -->
+    <g id="mirror_pedestal_base">
+      <rect x="1455" y="1515" width="90" height="195" fill="#F4B942"/>
+      <path d="M 1165 1785 C 1205 1675, 1345 1645, 1500 1645 C 1655 1645, 1795 1675, 1835 1785 Z" fill="#2B1429"/>
+      <path d="M 1500 1645 C 1655 1645, 1795 1675, 1835 1785 L 1500 1785 Z" fill="#4A2146"/>
+      <rect x="1145" y="1765" width="710" height="26" rx="13" fill="#F4B942"/>
+    </g>
+
+    <!-- LARGE SCULPTURAL OVAL VANITY MIRROR FRAME (50%+ CLEAN COPY SPACE!) -->
+    <g id="oval_mirror_frame">
+      <!-- Outer Brass Gold Oval Frame -->
+      <ellipse cx="1500" cy="945" rx="595" ry="675" fill="#F4B942"/>
+      <!-- Deep Plum Inner Bezel -->
+      <ellipse cx="1500" cy="945" rx="545" ry="625" fill="#2B1429"/>
+      <!-- Wide Clean Warm Cream Copy-Space Mirror Surface -->
+      <ellipse cx="1500" cy="945" rx="505" ry="585" fill="#FAF3E8"/>
+      <!-- Delicate Subtle Blush Inner Oval Hairline -->
+      <ellipse cx="1500" cy="945" rx="465" ry="545" fill="none" stroke="#F28CA2" stroke-width="8"/>
+      <!-- Subtle Corner Glint Lines (Leaving Center 100% Clear for Buyer Text!) -->
+      <line x1="1215" y1="535" x2="1315" y2="435" stroke="#EDE0CE" stroke-width="16" stroke-linecap="round"/>
+      <line x1="1265" y1="565" x2="1335" y2="495" stroke="#EDE0CE" stroke-width="10" stroke-linecap="round"/>
+    </g>
+
+    <!-- Top Crown Split-Heart & Gold Finial -->
+    <g id="mirror_top_crown">
+      <g transform="translate(1365.0,295.0) rotate(-58)">
+    <path d="M 0 0 C -46.0 -55.5, -41.4 -144.3, 0 -185.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 46.0 -55.5, 41.4 -144.3, 0 -185.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1635.0,295.0) rotate(58)">
+    <path d="M 0 0 C -46.0 -55.5, -41.4 -144.3, 0 -185.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 46.0 -55.5, 41.4 -144.3, 0 -185.0 Z" fill="#5BA38A"/>
+  </g>
+      <circle cx="1500" cy="245" r="96" fill="#F4B942"/>
+      <circle cx="1500" cy="245" r="76" fill="#2B1429"/>
+      <g transform="translate(1500.0,252.0) rotate(0) scale(0.580)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    </g>
+
+    <!-- Lush Symmetrical Botanical Base Bouquet Framing Pedestal -->
+    <g id="mirror_base_botanicals">
+      <!-- Left Cluster -->
+      <g transform="translate(1035.0,1595.0) rotate(-42)">
+    <path d="M 0 0 C -68.0 -85.5, -61.2 -222.3, 0 -285.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 68.0 -85.5, 61.2 -222.3, 0 -285.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1145.0,1665.0) rotate(-14)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(965.0,1565.0) rotate(-32) scale(1.320)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1135.0,1675.0)">
+    <circle cx="0" cy="0" r="92" fill="#D6334E"/>
+    <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.0" r="51.5" fill="#D6334E"/>
+    <path d="M 0 -38.6 A 38.6 38.6 0 1 0 0 38.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="22.1" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1265.0,1725.0)">
+    <circle cx="0" cy="0" r="62" fill="#E56B4E"/>
+    <path d="M -52.7 0 A 52.7 52.7 0 0 1 52.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.4" r="34.7" fill="#E56B4E"/>
+    <path d="M 0 -26.0 A 26.0 26.0 0 1 0 0 26.0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="14.9" fill="#F4B942"/>
+  </g>
+      <!-- Right Cluster -->
+      <g transform="translate(1965.0,1595.0) rotate(42)">
+    <path d="M 0 0 C -68.0 -85.5, -61.2 -222.3, 0 -285.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 68.0 -85.5, 61.2 -222.3, 0 -285.0 Z" fill="#5BA38A"/>
+  </g>
+      <g transform="translate(1855.0,1665.0) rotate(14)">
+    <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+  </g>
+      <g transform="translate(2035.0,1565.0) rotate(32) scale(1.320)">
+    <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
+    <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
+    <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
+  </g>
+      <g transform="translate(1865.0,1675.0)">
+    <circle cx="0" cy="0" r="92" fill="#D6334E"/>
+    <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="11.0" r="51.5" fill="#D6334E"/>
+    <path d="M 0 -38.6 A 38.6 38.6 0 1 0 0 38.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="22.1" fill="#F4B942"/>
+  </g>
+      <g transform="translate(1735.0,1725.0)">
+    <circle cx="0" cy="0" r="62" fill="#E56B4E"/>
+    <path d="M -52.7 0 A 52.7 52.7 0 0 1 52.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.4" r="34.7" fill="#E56B4E"/>
+    <path d="M 0 -26.0 A 26.0 26.0 0 1 0 0 26.0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="14.9" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Outer Floating Sparkles -->
+    <path d="M 835 535 Q 835 572.5 885 585 Q 835 597.5 835 635 Q 835 597.5 785 585 Q 835 572.5 835 535 Z" fill="#F4B942"/>
+    <path d="M 2165 535 Q 2165 572.5 2215 585 Q 2165 597.5 2165 635 Q 2165 597.5 2115 585 Q 2165 572.5 2165 535 Z" fill="#F4B942"/>
+    <circle cx="795" cy="965" r="18" fill="#F28CA2"/>
+    <circle cx="2205" cy="965" r="18" fill="#D6334E"/>
+  </g>
+</svg>
