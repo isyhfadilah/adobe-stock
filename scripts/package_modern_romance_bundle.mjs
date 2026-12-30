@@ -658,13 +658,13 @@ async function renderShowcaseGraphics(browser) {
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas {
       width: 1280px; height: 720px; position: relative; overflow: hidden;
-      background: #F5EFE6; padding: 36px 44px;
+      background: #F5EFE6; padding: 34px 44px;
       display: grid;
       grid-template-columns: 390px 1fr 1fr;
-      grid-template-rows: 265px 1fr;
-      gap: 20px;
+      grid-template-rows: 248px minmax(0, 1fr);
+      gap: 18px;
     }
-    .bento { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .bento { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; min-height: 0; min-width: 0; }
 
     /* Top-left dark plum editorial title block */
     .b-title {
@@ -700,10 +700,10 @@ async function renderShowcaseGraphics(browser) {
 
     /* Bottom-right warm sand panel for Hand Gestures + Web Banner stacked */
     .b-right-stack {
-      display: grid; grid-template-rows: 1fr 165px; gap: 18px; background: transparent;
+      display: grid; grid-template-rows: minmax(0, 1fr) 152px; gap: 16px; background: transparent; min-height: 0; min-width: 0;
     }
-    .b-gestures { background: #EFE4DC; padding: 14px 18px 26px; position: relative; display: flex; align-items: center; justify-content: center; }
-    .b-banner { background: #2B1429; overflow: hidden; position: relative; }
+    .b-gestures { background: #EFE4DC; padding: 12px 16px 26px; position: relative; display: flex; align-items: center; justify-content: center; min-height: 0; overflow: hidden; }
+    .b-banner { background: #2B1429; overflow: hidden; position: relative; min-height: 0; }
   </style></head><body>
     <div class="canvas">
       <div class="bento b-title">
