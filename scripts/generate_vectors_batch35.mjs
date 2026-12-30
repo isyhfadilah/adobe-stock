@@ -4,7 +4,7 @@ import puppeteer from 'puppeteer-core';
 
 const W = 3000;
 const H = 2000;
-const OUT_DIR = path.resolve('02_production/vector_batch_35');
+const OUT_DIR = path.resolve('02_production/vectors/vector_batch_35');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const CHROME_PATH = [
