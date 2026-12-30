@@ -24,3 +24,24 @@ g('Hand',p('M708 573Q685 503 673 460Q664 426 715 401L757 385L751 352L783 362Q798
 g('Cuff',p('M685 583L773 525L805 578L699 629Z',t)+p('M689 581Q696 568 773 530L792 579L699 625Z',b)+dot(708,588,10,d)+dot(711,585,2,m))+
 g('Pen',l('M508 613L637 765',d,13)+p('M630 765L650 782L642 757Z',d))+
 g('Drawing-hand',p('M353 772Q389 696 476 723L536 669L592 675Q624 688 627 724L580 776L439 780Z',b)+p('M401 775Q426 710 466 724L432 778Z',d)+p('M419 777Q430 721 480 724L535 671Q546 664 605 677L624 694Q642 729 627 741L612 736L580 779Z',s)+l('M438 730L478 724L535 671Q541 665 599 676Q624 680 627 719Q636 747 618 737M541 720L588 743Q601 768 574 767M533 749L570 764Q583 779 558 779',d,2.6)+p('M546 689L592 703L646 778L612 753L601 721Z',d)));
+const bg=g('Paper',p('M0 0H1120V840H0Z',b))+
+g('Temple',p('M674 352L805 280L808 259L830 255L838 221L845 220L850 248L870 246L890 226L895 202L912 195L919 166L927 165L933 190L951 187L968 162L989 157L999 130L1015 124L1022 85L1035 83L1045 116L1077 123L1094 182L1120 173V325L730 406Z',m)+l('M774 313L1073 213M807 274L1092 186M885 219L1110 159M981 166L1082 142',b,4))+
+g('Palm',p('M0 223Q98 218 179 279L0 248ZM0 329Q97 239 184 288Q82 295 0 348M0 357Q227 216 408 349L292 322L347 417L218 330L74 367Q242 325 354 449L191 391L272 499L194 576L144 430L154 596L119 607L64 408L53 593L0 610Z'))+
+g('Hibiscus',p('M1048 443C876 419 827 271 906 244Q979 183 1041 365Q1008 199 1120 135V306L1057 440Q1084 337 1120 336V557L1053 487Q1081 674 1000 678Q919 650 965 494Q803 624 782 485Q759 327 1048 443',r)+l('M1025 435Q1011 373 972 354',b,7)+[ [950,349],[960,333],[984,349],[979,331],[964,362],[996,359] ].map(([x,y])=>dot(x,y,6,b)).join(''))+
+g('Sun',dot(264,211,160,r)+l('M75 124L463 124M61 134L475 134M49 148L481 148M42 166L489 166M39 188L488 188',b,3));
+const desk=g('Desk',p('M0 782L1120 772V840H0Z',r)+p('M0 814L948 773L758 831H0Z',d)+p('M0 735L305 729L318 774L0 795Z',m)+p('M254 740L312 736L316 770L246 778Z',b)+p('M144 796L423 771Q459 768 448 815L144 834Z',r)+p('M169 802L439 779L442 811L169 829Z',b)+l('M174 810L359 790M174 815L268 804',r,1.4))+
+g('Laptop',p('M489 815L494 782L839 769L948 465L1120 454V779L837 817Z',b)+p('M495 812Q490 792 506 790L832 796L831 811ZM836 809L954 477L1120 467V774Z')+l('M648 785L839 772M690 787L835 780M798 785L839 783',t,3))+
+g('Tools',p('M51 668L41 566L58 561L71 677M73 671L68 586L84 585L92 671M99 675L106 507L125 504L111 680Z',d)+p('M112 663L142 542L162 548L121 673Z',r)+p('M26 655L152 651L144 821L22 815Z',b)+l('M26 655L152 651L144 821L22 815Z',r,5)+l('M85 807Q125 754 58 685M90 776L49 744M94 759L131 698',r,4)+[ [60,689],[121,699],[59,752],[117,787] ].map(([x,y])=>'<g transform="translate('+x+' '+y+')">'+[0,72,144,216,288].map(a=>'<path transform="rotate('+a+')" fill="'+r+'" d="M0 0C-23 -28 21 -29 0 0"/>').join('')+dot(0,0,3,b)+'</g>').join(''));
+let seed=22;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+const noise=(v)=>g('Print-grain',[w,d].map((color,i)=>{
+let a='';for(let j=0;j<(i?12500:30000);j++){let x=Math.floor(rand()*1120),y=Math.floor(rand()*840);if(v&&(x<143||x>918||y<185||y>779))continue;a+='M'+x+' '+y+'l'+(rand()<.24?2:1)+' -1'}
+return '<path stroke="'+color+'" opacity="'+(i?.13:.38)+'" stroke-width="1.3" d="'+a+'"/>'}).join(''));
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+try{const page=await browser.newPage();for(const full of [true,false]){
+const name=full?'Retro-Studio':'Retro-Aisyah';
+const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(full?2240:1680)+'" height="'+(full?1680:1320)+'" viewBox="'+(full?'0 0 1120 840':'110 150 840 660')+'">'+(full?bg+person+desk+noise(false):person)+'</svg>';
+await writeFile(new URL(name+'.svg',dir),svg);
+await page.setViewport({width:full?1120:840,height:full?840:660});
+await page.setContent('<body style="margin:0"><style>svg{width:100%;height:auto}</style>'+svg+'</body>');
+await page.screenshot({path:new URL(name+'.png',dir).pathname.slice(1).replaceAll('%20',' '),omitBackground:true});
+}}finally{await browser.close()}
