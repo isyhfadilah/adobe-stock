@@ -19,15 +19,15 @@ const C = {
   gold: '#F4B942',
 };
 
+const VECTORS_DIR = path.join(ROOT, '02_production', 'vectors');
+
 function findSvg(id) {
-  const dirs = fs.readdirSync(STAGING_DIR).filter((d) => fs.statSync(path.join(STAGING_DIR, d)).isDirectory());
-  for (const d of dirs) {
-    const svgDir = path.join(STAGING_DIR, d, 'SVG');
-    if (!fs.existsSync(svgDir)) continue;
-    const files = fs.readdirSync(svgDir);
-    const match = files.find((f) => f.startsWith(`${id}_`) && f.endsWith('.svg'));
+  for (let b = 25; b <= 35; b++) {
+    const dir = path.join(VECTORS_DIR, `vector_batch_${b}`);
+    if (!fs.existsSync(dir)) continue;
+    const match = fs.readdirSync(dir).find((f) => f.startsWith(`${id}_`) && f.endsWith('.svg'));
     if (match) {
-      const raw = fs.readFileSync(path.join(svgDir, match), 'utf8');
+      const raw = fs.readFileSync(path.join(dir, match), 'utf8');
       return `data:image/svg+xml;base64,${Buffer.from(raw, 'utf8').toString('base64')}`;
     }
   }
