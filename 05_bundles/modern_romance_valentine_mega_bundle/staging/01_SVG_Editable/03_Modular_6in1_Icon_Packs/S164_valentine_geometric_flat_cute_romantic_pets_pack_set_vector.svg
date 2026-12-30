@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_cute_romantic_pets_pack_set">
+    <!-- ITEM 1 (Top-Left: 560, 540): Pair of Swans Forming a Heart -->
+    <g id="pet_01_swans_heart" transform="translate(560, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Water Ripple -->
+      <rect x="-185" y="135" width="370" height="32" rx="16" fill="#2D7A62"/>
+      <!-- Left Swan Neck & Body -->
+      <path d="M -165 135 C -165 35, -85 15, -35 55 L -35 135 Z" fill="#EDE0CE"/>
+      <path d="M -105 55 C -125 -85, -55 -165, -4 -85" fill="none" stroke="#EDE0CE" stroke-width="34" stroke-linecap="round"/>
+      <!-- Right Swan Neck & Body -->
+      <path d="M 165 135 C 165 35, 85 15, 35 55 L 35 135 Z" fill="#F28CA2"/>
+      <path d="M 105 55 C 125 -85, 55 -165, 4 -85" fill="none" stroke="#F28CA2" stroke-width="34" stroke-linecap="round"/>
+      <!-- Kissing Gold Beaks & Center Heart -->
+      <polygon points="-16,-85 0,-72 16,-85 0,-96" fill="#F4B942"/>
+      <g id="heart_01" transform="translate(0.0,12.0) rotate(0) scale(0.680)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- ITEM 2 (Top-Center: 1500, 540): Two Cuddling Bunnies -->
+    <g id="pet_02_cuddling_bunnies" transform="translate(1500, 560)">
+      <circle cx="0" cy="-20" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Left Bunny (Blush) -->
+      <ellipse cx="-102" cy="-108" rx="22" ry="78" transform="rotate(-12 -102 -108)" fill="#F28CA2"/>
+      <ellipse cx="-52" cy="-108" rx="22" ry="78" transform="rotate(8 -52 -108)" fill="#F28CA2"/>
+      <circle cx="-78" cy="18" r="76" fill="#F28CA2"/>
+      <path d="M -148 165 C -148 65, -8 65, -8 165 Z" fill="#F28CA2"/>
+      <circle cx="-58" cy="8" r="9" fill="#2B1429"/>
+      <!-- Right Bunny (CreamDark) -->
+      <ellipse cx="52" cy="-108" rx="22" ry="78" transform="rotate(-8 52 -108)" fill="#EDE0CE"/>
+      <ellipse cx="102" cy="-108" rx="22" ry="78" transform="rotate(12 102 -108)" fill="#EDE0CE"/>
+      <circle cx="78" cy="18" r="76" fill="#EDE0CE"/>
+      <path d="M 8 165 C 8 65, 148 65, 148 165 Z" fill="#EDE0CE"/>
+      <circle cx="58" cy="8" r="9" fill="#2B1429"/>
+      <g id="heart_02" transform="translate(0.0,-148.0) rotate(0) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- ITEM 3 (Top-Right: 2440, 540): Teddy Bear Hugging Heart -->
+    <g id="pet_03_teddy_bear_heart" transform="translate(2440, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Bear Ears -->
+      <circle cx="-92" cy="-138" r="46" fill="#E56B4E"/>
+      <circle cx="-92" cy="-138" r="24" fill="#F28CA2"/>
+      <circle cx="92" cy="-138" r="46" fill="#E56B4E"/>
+      <circle cx="92" cy="-138" r="24" fill="#F28CA2"/>
+      <!-- Bear Body & Head -->
+      <path d="M -128 185 C -128 15, 128 15, 128 185 Z" fill="#E56B4E"/>
+      <circle cx="0" cy="-68" r="98" fill="#E56B4E"/>
+      <ellipse cx="0" cy="-42" rx="46" ry="34" fill="#FAF3E8"/>
+      <ellipse cx="0" cy="-54" rx="18" ry="12" fill="#2B1429"/>
+      <circle cx="-42" cy="-84" r="10" fill="#2B1429"/>
+      <circle cx="42" cy="-84" r="10" fill="#2B1429"/>
+      <!-- Big Heart Hugged by Paws -->
+      <g id="heart_03" transform="translate(0.0,95.0) rotate(0) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <circle cx="-92" cy="95" r="32" fill="#F4B942"/>
+      <circle cx="92" cy="95" r="32" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 4 (Bottom-Left: 560, 1460): Cute Dachshund in Valentine Sweater -->
+    <g id="pet_04_dachshund_ribbon" transform="translate(560, 1475)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Legs -->
+      <rect x="-125" y="75" width="32" height="72" rx="16" fill="#2B1429"/>
+      <rect x="85" y="75" width="32" height="72" rx="16" fill="#2B1429"/>
+      <!-- Tail -->
+      <path d="M -155 15 C -205 -25, -215 -65, -185 -85" fill="none" stroke="#2B1429" stroke-width="22" stroke-linecap="round"/>
+      <!-- Long Body & Crimson Sweater -->
+      <rect x="-165" y="-12" width="295" height="106" rx="52" fill="#2B1429"/>
+      <rect x="-105" y="-12" width="165" height="106" rx="18" fill="#D6334E"/>
+      <g id="heart_04" transform="translate(-22.0,42.0) rotate(0) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
+  </g>
+      <!-- Head & Floppy Ear -->
+      <circle cx="122" cy="-42" r="68" fill="#2B1429"/>
+      <ellipse cx="172" cy="-28" rx="44" ry="30" fill="#2B1429"/>
+      <ellipse cx="98" cy="-8" rx="28" ry="56" fill="#4A2146"/>
+      <circle cx="145" cy="-54" r="9" fill="#FAF3E8"/>
+      <circle cx="208" cy="-34" r="14" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 5 (Bottom-Center: 1500, 1460): Kitten Peeking Out of Gift Box -->
+    <g id="pet_05_cat_in_gift_box" transform="translate(1500, 1475)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Peeking Coral Kitten Head & Ears -->
+      <polygon points="-92,-88 -78,-185 -14,-132" fill="#E56B4E"/>
+      <polygon points="92,-88 78,-185 14,-132" fill="#E56B4E"/>
+      <circle cx="0" cy="-68" r="98" fill="#E56B4E"/>
+      <circle cx="-38" cy="-78" r="10" fill="#2B1429"/>
+      <circle cx="38" cy="-78" r="10" fill="#2B1429"/>
+      <polygon points="-12,-58 12,-58 0,-46" fill="#2B1429"/>
+      <!-- Front Gift Box -->
+      <rect x="-148" y="-15" width="296" height="195" rx="20" fill="#2B1429"/>
+      <rect x="-26" y="-15" width="52" height="195" fill="#F4B942"/>
+      <rect x="-165" y="-32" width="330" height="44" rx="14" fill="#D6334E"/>
+      <rect x="-26" y="-32" width="52" height="44" fill="#F4B942"/>
+      <!-- Tiny Paws Resting on Box Rim -->
+      <ellipse cx="-68" cy="-28" rx="26" ry="18" fill="#FAF3E8"/>
+      <ellipse cx="68" cy="-28" rx="26" ry="18" fill="#FAF3E8"/>
+      <g id="heart_05" transform="translate(155.0,-135.0) rotate(14) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    </g>
+
+    <!-- ITEM 6 (Bottom-Right: 2440, 1460): Stylized Geometric Fox with Rose -->
+    <g id="pet_06_fox_holding_flower" transform="translate(2440, 1475)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Fluffy Curled Tail -->
+      <path d="M 55 155 C 185 155, 205 25, 135 -12 C 95 25, 85 95, 55 155 Z" fill="#E56B4E"/>
+      <path d="M 135 -12 C 165 8, 178 42, 165 72 L 118 45 Z" fill="#FAF3E8"/>
+      <!-- Seated Body -->
+      <path d="M -115 165 C -115 15, 95 15, 95 165 Z" fill="#E56B4E"/>
+      <path d="M -55 165 C -55 75, 35 75, 35 165 Z" fill="#FAF3E8"/>
+      <!-- Pointed Fox Ears & Triangular Face -->
+      <polygon points="-98,-85 -85,-185 -22,-115" fill="#2B1429"/>
+      <polygon points="78,-85 65,-185 2,-115" fill="#2B1429"/>
+      <polygon points="-108,-95 88,-95 -10,35" fill="#E56B4E"/>
+      <polygon points="-108,-95 -10,35 -68,-8" fill="#FAF3E8"/>
+      <polygon points="88,-95 -10,35 48,-8" fill="#FAF3E8"/>
+      <circle cx="-10" cy="28" r="16" fill="#2B1429"/>
+      <circle cx="-42" cy="-58" r="9" fill="#2B1429"/>
+      <circle cx="22" cy="-58" r="9" fill="#2B1429"/>
+      <!-- Mini Rose Tucked Left -->
+      <g id="rose_01" transform="translate(-135.0,85.0)">
+    <circle cx="0" cy="0" r="44" fill="#D6334E"/>
+    <path d="M -37.4 0 A 37.4 37.4 0 0 1 37.4 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="5.3" r="24.6" fill="#D6334E"/>
+    <path d="M 0 -18.5 A 18.5 18.5 0 1 0 0 18.5 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="10.6" fill="#F4B942"/>
+  </g>
+    </g>
+  </g>
+</svg>

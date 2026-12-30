@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_stacked_gift_boxes_voucher_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="885" ry="52" fill="#EDE0CE"/>
+
+    <!-- Flanking Botanical Leaves & Bauhaus Roses -->
+    <g id="leaf_01" transform="translate(865.0,1615.0) rotate(-48)">
+    <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="rose_01" transform="translate(2115.0,1615.0) rotate(48)">
+    <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="rose_02" transform="translate(845.0,1665.0)">
+    <circle cx="0" cy="0" r="88" fill="#D6334E"/>
+    <path d="M -74.8 0 A 74.8 74.8 0 0 1 74.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="10.6" r="49.3" fill="#D6334E"/>
+    <path d="M 0 -37.0 A 37.0 37.0 0 1 0 0 37.0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="21.1" fill="#F4B942"/>
+  </g>
+
+    <!-- STACKED GIFT BOX TOWER (Left-Center) -->
+    <g id="gift_box_tower" transform="translate(1315, 1265)">
+      <!-- Bottom Large Plum Box -->
+      <rect x="-395" y="135" width="790" height="345" rx="28" fill="#2B1429"/>
+      <path d="M 0 135 L 367 135 Q 395 135 395 163 L 395 452 Q 395 480 367 480 L 0 480 Z" fill="#4A2146"/>
+      <rect x="-48" y="135" width="96" height="345" fill="#F4B942"/>
+      <rect x="-415" y="85" width="830" height="68" rx="18" fill="#D6334E"/>
+      <rect x="-48" y="85" width="96" height="68" fill="#F4B942"/>
+
+      <!-- Middle Blush/Coral Box -->
+      <rect x="-295" y="-235" width="590" height="320" rx="26" fill="#F28CA2"/>
+      <path d="M 0 -235 L 269 -235 Q 295 -235 295 -209 L 295 59 Q 295 85 269 85 L 0 85 Z" fill="#E56B4E"/>
+      <rect x="-38" y="-235" width="76" height="320" fill="#FAF3E8"/>
+      <rect x="-315" y="-285" width="630" height="64" rx="16" fill="#2B1429"/>
+      <rect x="-38" y="-285" width="76" height="64" fill="#F4B942"/>
+
+      <!-- Top Tilted Crimson Cube Box & Sculpted Bow -->
+      <g id="element_group_01" transform="translate(-25, -455) rotate(-7)">
+        <rect x="-185" y="-125" width="370" height="295" rx="24" fill="#D6334E"/>
+        <rect x="-32" y="-125" width="64" height="295" fill="#F4B942"/>
+        <rect x="-202" y="-165" width="404" height="58" rx="16" fill="#E56B4E"/>
+        <rect x="-32" y="-165" width="64" height="58" fill="#F4B942"/>
+        <!-- Giant Geometric Satin Bow -->
+        <path d="M 0 -165 C -95 -315, -245 -275, -195 -165 Z" fill="#F4B942"/>
+        <path d="M 0 -165 C 95 -315, 245 -275, 195 -165 Z" fill="#F28CA2"/>
+        <circle cx="0" cy="-168" r="44" fill="#2B1429"/>
+        <circle cx="0" cy="-168" r="22" fill="#F4B942"/>
+      </g>
+    </g>
+
+    <!-- FOREGROUND LUXURY GOLDEN GIFT VOUCHER CARD (Right-Center) -->
+    <g id="luxury_gift_voucher" transform="translate(1885, 1485) rotate(8)">
+      <!-- Cream Envelope Shadow Backing -->
+      <rect x="-295" y="-185" width="590" height="370" rx="34" fill="#2B1429"/>
+      <!-- Main Gold Voucher Card -->
+      <rect x="-275" y="-165" width="550" height="330" rx="26" fill="#F4B942"/>
+      <rect x="-245" y="-135" width="490" height="270" rx="18" fill="#FAF3E8"/>
+      <!-- Ribbon Sash Across Voucher -->
+      <rect x="-275" y="-26" width="550" height="52" fill="#D6334E"/>
+      <!-- Center Heart Seal Medallion -->
+      <circle cx="0" cy="0" r="82" fill="#2B1429"/>
+      <circle cx="0" cy="0" r="66" fill="#F4B942"/>
+      <g id="heart_01" transform="translate(0.0,5.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    <g id="heart_02" transform="translate(1885.0,765.0) rotate(14) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M 1265 289 Q 1265 331 1321 345 Q 1265 359 1265 401 Q 1265 359 1209 345 Q 1265 331 1265 289 Z" fill="#F4B942"/>
+    <path d="M 835 721 Q 835 754 879 765 Q 835 776 835 809 Q 835 776 791 765 Q 835 754 835 721 Z" fill="#F4B942"/>
+    <path d="M 2245 939 Q 2245 973.5 2291 985 Q 2245 996.5 2245 1031 Q 2245 996.5 2199 985 Q 2245 973.5 2245 939 Z" fill="#F4B942"/>
+    <circle cx="1645" cy="545" r="18" fill="#F28CA2"/>
+    <circle cx="2225" cy="645" r="16" fill="#D6334E"/>
+  </g>
+</svg>

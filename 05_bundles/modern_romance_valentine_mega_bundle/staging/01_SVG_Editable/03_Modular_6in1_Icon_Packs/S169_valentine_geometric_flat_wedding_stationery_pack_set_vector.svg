@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_wedding_stationery_pack_set">
+    <!-- ITEM 1 (Top-Left: 560, 540): Interlocking Gold Wedding Rings -->
+    <g id="wed_01_interlocking_rings" transform="translate(560, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <circle cx="-62" cy="25" r="98" fill="none" stroke="#F4B942" stroke-width="28"/>
+      <circle cx="62" cy="25" r="98" fill="none" stroke="#E56B4E" stroke-width="28"/>
+      <!-- Solitaire Diamond on Left Ring -->
+      <polygon points="-62,-135 -18,-92 -62,-58 -106,-92" fill="#F28CA2"/>
+      <polygon points="-62,-135 -18,-92 -62,-58" fill="#EDE0CE"/>
+      <path d="M -62 -197 Q -62 -173 -30 -165 Q -62 -157 -62 -133 Q -62 -157 -94 -165 Q -62 -173 -62 -197 Z" fill="#F4B942"/>
+      <g id="heart_01" transform="translate(62.0,-115.0) rotate(14) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    </g>
+
+    <!-- ITEM 2 (Top-Center: 1500, 540): Hand-Tied Bridal Bouquet -->
+    <g id="wed_02_bridal_bouquet" transform="translate(1500, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Botanical Leaves -->
+      <g id="leaf_01" transform="translate(-72.0,-15.0) rotate(-48)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="leaf_02" transform="translate(72.0,-15.0) rotate(48)">
+    <path d="M 0 0 C -42.0 -49.5, -37.8 -128.7, 0 -165.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -49.5, 37.8 -128.7, 0 -165.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="leaf_03" transform="translate(0.0,-35.0) rotate(0)">
+    <path d="M 0 0 C -44.0 -52.5, -39.6 -136.5, 0 -175.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 44.0 -52.5, 39.6 -136.5, 0 -175.0 Z" fill="#2D7A62"/>
+  </g>
+      <!-- Stems & Satin Wrap -->
+      <polygon points="-48,25 48,25 28,185 -28,185" fill="#2D7A62"/>
+      <rect x="-42" y="65" width="84" height="44" rx="14" fill="#2B1429"/>
+      <circle cx="0" cy="87" r="16" fill="#F4B942"/>
+      <!-- Cluster of Roses -->
+      <g id="rose_01" transform="translate(-65.0,-45.0)">
+    <circle cx="0" cy="0" r="58" fill="#D6334E"/>
+    <path d="M -49.3 0 A 49.3 49.3 0 0 1 49.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.0" r="32.5" fill="#D6334E"/>
+    <path d="M 0 -24.4 A 24.4 24.4 0 1 0 0 24.4 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="13.9" fill="#F4B942"/>
+  </g>
+      <g id="rose_02" transform="translate(65.0,-45.0)">
+    <circle cx="0" cy="0" r="58" fill="#E56B4E"/>
+    <path d="M -49.3 0 A 49.3 49.3 0 0 1 49.3 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.0" r="32.5" fill="#E56B4E"/>
+    <path d="M 0 -24.4 A 24.4 24.4 0 1 0 0 24.4 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="13.9" fill="#F4B942"/>
+  </g>
+      <g id="rose_03" transform="translate(0.0,-105.0)">
+    <circle cx="0" cy="0" r="66" fill="#D6334E"/>
+    <path d="M -56.1 0 A 56.1 56.1 0 0 1 56.1 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.9" r="37.0" fill="#D6334E"/>
+    <path d="M 0 -27.7 A 27.7 27.7 0 1 0 0 27.7 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="15.8" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- ITEM 3 (Top-Right: 2440, 540): Save-the-Date Heart Calendar -->
+    <g id="wed_03_save_date_calendar" transform="translate(2440, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Calendar Binding Rings -->
+      <rect x="-92" y="-168" width="24" height="58" rx="12" fill="#F4B942"/>
+      <rect x="68" y="-168" width="24" height="58" rx="12" fill="#F4B942"/>
+      <!-- Calendar Card -->
+      <rect x="-158" y="-138" width="316" height="295" rx="28" fill="#EDE0CE"/>
+      <path d="M -158 -110 Q -158 -138 -130 -138 L 130 -138 Q 158 -138 158 -110 L 158 -48 L -158 -48 Z" fill="#2B1429"/>
+      <!-- Heart Marked Date -->
+      <g id="heart_02" transform="translate(0.0,55.0) rotate(0) scale(0.860)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- ITEM 4 (Bottom-Left: 560, 1460): Wax-Sealed Wedding Invitation -->
+    <g id="wed_04_wax_sealed_invite" transform="translate(560, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <rect x="-148" y="-165" width="296" height="330" rx="22" fill="#2B1429"/>
+      <rect x="-126" y="-142" width="252" height="284" rx="14" fill="#FAF3E8"/>
+      <rect x="-82" y="-92" width="164" height="18" rx="9" fill="#2B1429"/>
+      <rect x="-62" y="-54" width="124" height="14" rx="7" fill="#F28CA2"/>
+      <rect x="-82" y="-22" width="164" height="14" rx="7" fill="#EDE0CE"/>
+      <!-- Gold Wax Seal at Bottom -->
+      <circle cx="0" cy="72" r="46" fill="#F4B942"/>
+      <g id="heart_03" transform="translate(0.0,76.0) rotate(0) scale(0.300)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
+  </g>
+    </g>
+
+    <!-- ITEM 5 (Bottom-Center: 1500, 1460): Popping Champagne Bottle -->
+    <g id="wed_05_champagne_bottle" transform="translate(1500, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <g id="element_group_01" transform="translate(-15, 22) rotate(32)">
+        <path d="M -68 25 C -68 -45, -28 -68, -24 -125 L -24 -195 L 24 -195 L 24 -125 C 28 -68, 68 -45, 68 25 L 68 155 Q 68 175 48 175 L -48 175 Q -68 175 -68 155 Z" fill="#2B1429"/>
+        <rect x="-26" y="-202" width="52" height="62" rx="8" fill="#F4B942"/>
+        <rect x="-54" y="15" width="108" height="96" rx="12" fill="#FAF3E8"/>
+        <g id="heart_04" transform="translate(0.0,65.0) rotate(0) scale(0.360)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      </g>
+      <!-- Celebration Sparkles Bursting from Neck -->
+      <g id="heart_05" transform="translate(115.0,-135.0) rotate(14) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <path d="M 165 -103 Q 165 -82 193 -75 Q 165 -68 165 -47 Q 165 -68 137 -75 Q 165 -82 165 -103 Z" fill="#F4B942"/>
+      <path d="M 45 -189 Q 45 -171 69 -165 Q 45 -159 45 -141 Q 45 -159 21 -165 Q 45 -171 45 -189 Z" fill="#F28CA2"/>
+    </g>
+
+    <!-- ITEM 6 (Bottom-Right: 2440, 1460): Ringing Gold Wedding Bells -->
+    <g id="wed_06_wedding_bells" transform="translate(2440, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Left Tilted Bell -->
+      <g id="element_group_02" transform="translate(-58, 25) rotate(-22)">
+        <circle cx="0" cy="88" r="26" fill="#2B1429"/>
+        <path d="M -78 75 L 78 75 C 68 15, 58 -55, 0 -55 C -58 -55, -68 15, -78 75 Z" fill="#F4B942"/>
+        <rect x="-86" y="65" width="172" height="22" rx="11" fill="#E56B4E"/>
+      </g>
+      <!-- Right Tilted Bell -->
+      <g id="element_group_03" transform="translate(58, 25) rotate(22)">
+        <circle cx="0" cy="88" r="26" fill="#2B1429"/>
+        <path d="M -78 75 L 78 75 C 68 15, 58 -55, 0 -55 C -58 -55, -68 15, -78 75 Z" fill="#E56B4E"/>
+        <rect x="-86" y="65" width="172" height="22" rx="11" fill="#F4B942"/>
+      </g>
+      <!-- Crimson Bow Tying Bells at Top -->
+      <path d="M 0 -75 C -58 -145, -142 -115, -108 -55 C -78 -25, -28 -55, 0 -75 Z" fill="#D6334E"/>
+      <path d="M 0 -75 C 58 -145, 142 -115, 108 -55 C 78 -25, 28 -55, 0 -75 Z" fill="#F28CA2"/>
+      <circle cx="0" cy="-72" r="26" fill="#2B1429"/>
+    </g>
+  </g>
+</svg>

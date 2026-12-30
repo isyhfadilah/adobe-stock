@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_cozy_armchair_sleeping_cat_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="955" ry="52" fill="#EDE0CE"/>
+
+    <!-- LEFT POTTED MID-CENTURY FICUS PLANT -->
+    <g id="cozy_potted_plant" transform="translate(835, 1465)">
+      <rect x="-12" y="-345" width="24" height="365" fill="#2B1429"/>
+      <g id="leaf_01" transform="translate(-10.0,-245.0) rotate(-46)">
+    <path d="M 0 0 C -64.0 -67.5, -57.6 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 64.0 -67.5, 57.6 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="leaf_02" transform="translate(10.0,-275.0) rotate(46)">
+    <path d="M 0 0 C -64.0 -67.5, -57.6 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 64.0 -67.5, 57.6 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
+  </g>
+      <g id="leaf_03" transform="translate(0.0,-335.0) rotate(0)">
+    <path d="M 0 0 C -68.0 -73.5, -61.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 68.0 -73.5, 61.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="leaf_04" transform="translate(-10.0,-145.0) rotate(-68)">
+    <path d="M 0 0 C -50.0 -52.5, -45.0 -136.5, 0 -175.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 50.0 -52.5, 45.0 -136.5, 0 -175.0 Z" fill="#2D7A62"/>
+  </g>
+      <!-- Ceramic Planter Pot -->
+      <polygon points="-115,15 115,15 88,285 -88,285" fill="#F28CA2"/>
+      <rect x="-128" y="-5" width="256" height="38" rx="19" fill="#F4B942"/>
+      <g id="heart_01" transform="translate(0.0,148.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- RIGHT BRASS FLOOR READING LAMP -->
+    <g id="brass_floor_lamp" transform="translate(2145, 1145)">
+      <!-- Warm Lamp Glow Cone -->
+      <polygon points="-105,-345 105,-345 245,245 -245,245" fill="#F4B942" opacity="0.16"/>
+      <!-- Slender Brass Pole & Weighted Base -->
+      <rect x="-12" y="-345" width="24" height="945" fill="#F4B942"/>
+      <path d="M -135 615 C -125 565, 125 565, 135 615 Z" fill="#2B1429"/>
+      <!-- Geometric Lamp Shade (Plum + Gold Trim) -->
+      <polygon points="-105,-515 105,-515 165,-335 -165,-335" fill="#2B1429"/>
+      <rect x="-165" y="-355" width="330" height="22" rx="11" fill="#F4B942"/>
+    </g>
+
+    <!-- CENTER HERO: MID-CENTURY VELVET ARMCHAIR -->
+    <g id="mid_century_armchair" transform="translate(1500, 1295)">
+      <!-- Tapered Wooden Legs -->
+      <polygon points="-335,285 -275,285 -315,465 -365,465" fill="#2B1429"/>
+      <polygon points="335,285 275,285 315,465 365,465" fill="#2B1429"/>
+      <!-- Tall Curved Wingback Backrest (Split Crimson / Coral) -->
+      <path d="M -385 115 L -345 -415 C -345 -485, -245 -525, 0 -525 C 245 -525, 345 -485, 345 -415 L 385 115 Z" fill="#D6334E"/>
+      <path d="M 0 -525 C 245 -525, 345 -485, 345 -415 L 385 115 L 0 115 Z" fill="#E56B4E"/>
+      <!-- Tufted Gold Upholstery Buttons -->
+      <circle cx="-155" cy="-265" r="18" fill="#F4B942"/>
+      <circle cx="155" cy="-265" r="18" fill="#F4B942"/>
+      <circle cx="0" cy="-355" r="18" fill="#F4B942"/>
+
+      <!-- Cozy Cream Heart Throw Pillow Leaning Left -->
+      <g id="heart_02" transform="translate(-145, -25) rotate(-14)">
+        <g id="heart_03" transform="translate(0.0,0.0) rotate(0) scale(1.950)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#EDE0CE"/>
+  </g>
+        <g id="heart_04" transform="translate(0.0,4.0) rotate(0) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      </g>
+
+      <!-- Curled-Up Sleeping Plum Cat on Cushion (Right-Center) -->
+      <g id="sleeping_cat_on_chair" transform="translate(125, 78)">
+        <!-- Curled Sleeping Body -->
+        <ellipse cx="0" cy="0" rx="148" ry="86" fill="#2B1429"/>
+        <!-- Curled Tail -->
+        <path d="M 115 28 C 175 28, 185 -35, 135 -48" fill="none" stroke="#4A2146" stroke-width="26" stroke-linecap="round"/>
+        <!-- Sleeping Head Tucked Left -->
+        <circle cx="-82" cy="-28" r="64" fill="#2B1429"/>
+        <polygon points="-132,-68 -118,-122 -72,-82" fill="#2B1429"/>
+        <polygon points="-32,-68 -46,-122 -92,-82" fill="#2B1429"/>
+        <!-- Peaceful Closed Eye & Gold Collar -->
+        <path d="M -112 -22 Q -92 -6 -72 -22" fill="none" stroke="#FAF3E8" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="-118" cy="18" r="14" fill="#F4B942"/>
+      </g>
+
+      <!-- Plush Seat Cushion & Rolled Armrests -->
+      <rect x="-395" y="135" width="790" height="175" rx="44" fill="#F28CA2"/>
+      <rect x="-465" y="-55" width="135" height="365" rx="64" fill="#D6334E"/>
+      <rect x="330" y="-55" width="135" height="365" rx="64" fill="#E56B4E"/>
+      <!-- Gold Base Trim -->
+      <rect x="-395" y="285" width="790" height="32" rx="16" fill="#F4B942"/>
+    </g>
+
+    <!-- Floating Cozy Hearts & Sparkles -->
+    <g id="heart_05" transform="translate(1500.0,465.0) rotate(0) scale(0.960)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M 1145 499 Q 1145 533.5 1191 545 Q 1145 556.5 1145 591 Q 1145 556.5 1099 545 Q 1145 533.5 1145 499 Z" fill="#F4B942"/>
+    <path d="M 1855 499 Q 1855 533.5 1901 545 Q 1855 556.5 1855 591 Q 1855 556.5 1809 545 Q 1855 533.5 1855 499 Z" fill="#F4B942"/>
+  </g>
+</svg>

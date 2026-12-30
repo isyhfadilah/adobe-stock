@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_couple_tandem_bicycle_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="980" ry="48" fill="#EDE0CE"/>
+
+    <!-- Trailing Heart Balloons Tied to Rear Rack -->
+    <g id="tandem_balloons">
+      <path d="M 745 1175 C 665 985, 625 815, 625 655" fill="none" stroke="#4A2146" stroke-width="8"/>
+      <path d="M 745 1175 C 715 995, 765 825, 785 685" fill="none" stroke="#4A2146" stroke-width="8"/>
+      <g id="heart_01" transform="translate(625.0,595.0) rotate(-12) scale(1.180)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="heart_02" transform="translate(795.0,635.0) rotate(10) scale(0.960)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Front & Rear Tandem Bicycle Wheels -->
+    
+    <g id="wheel_01" transform="translate(925,1515)">
+      <circle cx="0" cy="0" r="225" fill="none" stroke="#2B1429" stroke-width="34"/>
+      <circle cx="0" cy="0" r="197" fill="none" stroke="#F4B942" stroke-width="10"/>
+      <line x1="-197" y1="0" x2="197" y2="0" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="0" y1="-197" x2="0" y2="197" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="-137.89999999999998" y1="-137.89999999999998" x2="137.89999999999998" y2="137.89999999999998" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="-137.89999999999998" y1="137.89999999999998" x2="137.89999999999998" y2="-137.89999999999998" stroke="#EDE0CE" stroke-width="10"/>
+      <circle cx="0" cy="0" r="32" fill="#F4B942"/>
+      <circle cx="0" cy="0" r="14" fill="#2B1429"/>
+    </g>
+    
+    <g id="wheel_02" transform="translate(2075,1515)">
+      <circle cx="0" cy="0" r="225" fill="none" stroke="#2B1429" stroke-width="34"/>
+      <circle cx="0" cy="0" r="197" fill="none" stroke="#F4B942" stroke-width="10"/>
+      <line x1="-197" y1="0" x2="197" y2="0" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="0" y1="-197" x2="0" y2="197" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="-137.89999999999998" y1="-137.89999999999998" x2="137.89999999999998" y2="137.89999999999998" stroke="#EDE0CE" stroke-width="10"/>
+      <line x1="-137.89999999999998" y1="137.89999999999998" x2="137.89999999999998" y2="-137.89999999999998" stroke="#EDE0CE" stroke-width="10"/>
+      <circle cx="0" cy="0" r="32" fill="#F4B942"/>
+      <circle cx="0" cy="0" r="14" fill="#2B1429"/>
+    </g>
+
+    <!-- FRONT RIDER (Steering, in Plum Sweater & Gold Scarf) -->
+    <g id="tandem_rider_front" transform="translate(1745, 995)">
+      <!-- Pedaling Leg -->
+      <path d="M -25 185 L 72 315 L 28 455" fill="none" stroke="#4A2146" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Torso -->
+      <path d="M -65 -85 C -65 -145, 78 -145, 88 -75 L 68 195 L -78 195 Z" fill="#2B1429"/>
+      <!-- Flowing Gold Scarf -->
+      <path d="M -25 -105 C -115 -95, -185 -135, -245 -95" fill="none" stroke="#F4B942" stroke-width="34" stroke-linecap="round"/>
+      <!-- Arm Steering Handlebar -->
+      <path d="M 55 -55 L 185 25" fill="none" stroke="#2B1429" stroke-width="42" stroke-linecap="round"/>
+      <circle cx="192" cy="28" r="22" fill="#D69676"/>
+      <!-- Head & Hair -->
+      <circle cx="24" cy="-215" r="72" fill="#D69676"/>
+      <path d="M -48 -218 C -52 -298, 52 -308, 86 -248 C 52 -238, -4 -242, -24 -205 C -34 -188, -44 -195, -48 -218 Z" fill="#2B1429"/>
+      <circle cx="56" cy="-218" r="7" fill="#2B1429"/>
+    </g>
+
+    <!-- REAR RIDER (Joyful, in Blush/Coral Top, One Hand Raised) -->
+    <g id="tandem_rider_rear" transform="translate(1225, 1015)">
+      <!-- Pedaling Leg -->
+      <path d="M -25 175 L 72 305 L 32 445" fill="none" stroke="#2B1429" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Torso -->
+      <path d="M -65 -85 C -65 -145, 78 -145, 88 -75 L 68 185 L -78 185 Z" fill="#E56B4E"/>
+      <!-- Arm Holding Rear Tandem Handlebar -->
+      <path d="M 48 -45 L 245 25" fill="none" stroke="#F28CA2" stroke-width="40" stroke-linecap="round"/>
+      <circle cx="252" cy="28" r="22" fill="#F3C7AE"/>
+      <!-- Hair Ponytail Flowing Back -->
+      <path d="M -45 -225 C -125 -245, -165 -185, -125 -145 C -88 -145, -55 -175, -45 -225 Z" fill="#2B1429"/>
+      <!-- Head -->
+      <circle cx="22" cy="-215" r="70" fill="#F3C7AE"/>
+      <path d="M -48 -232 C -36 -298, 62 -298, 88 -232 C 52 -248, 4 -252, -48 -232 Z" fill="#2B1429"/>
+      <circle cx="54" cy="-218" r="7" fill="#2B1429"/>
+      <circle cx="56" cy="-196" r="13" fill="#F28CA2" opacity="0.72"/>
+    </g>
+
+    <!-- TANDEM BICYCLE CRIMSON FRAME & SEATS -->
+    <g id="tandem_frame">
+      <!-- Main Frame Tubes -->
+      <line x1="925" y1="1515" x2="1245" y2="1215" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <line x1="925" y1="1515" x2="1775" y2="1515" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <line x1="1245" y1="1215" x2="1955" y2="1155" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <line x1="1245" y1="1215" x2="1285" y2="1515" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <line x1="1725" y1="1185" x2="1775" y2="1515" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <line x1="1925" y1="1015" x2="2075" y2="1515" stroke="#D6334E" stroke-width="26" stroke-linecap="round"/>
+      <!-- Rear Rack -->
+      <line x1="725" y1="1195" x2="1045" y2="1195" stroke="#2B1429" stroke-width="20" stroke-linecap="round"/>
+      <!-- Saddles -->
+      <rect x="1155" y="1178" width="145" height="34" rx="17" fill="#2B1429"/>
+      <rect x="1655" y="1158" width="145" height="34" rx="17" fill="#2B1429"/>
+      <!-- Front & Rear Tandem Handlebars -->
+      <path d="M 1885 1015 L 1985 1015 C 2015 1015, 2025 1045, 2005 1065" fill="none" stroke="#F4B942" stroke-width="24" stroke-linecap="round"/>
+      <path d="M 1685 1175 L 1545 1045 L 1465 1045" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Pedal Hubs -->
+      <circle cx="1285" cy="1515" r="36" fill="#F4B942"/>
+      <circle cx="1775" cy="1515" r="36" fill="#F4B942"/>
+    </g>
+
+    <!-- Front Wicker Basket Overflowing with Roses & Leaves -->
+    <g id="tandem_flower_basket" transform="translate(2125, 1135)">
+      <g id="leaf_01" transform="translate(-35.0,-75.0) rotate(-32)">
+    <path d="M 0 0 C -36.0 -43.5, -32.4 -113.1, 0 -145.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 36.0 -43.5, 32.4 -113.1, 0 -145.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="rose_01" transform="translate(35.0,-75.0) rotate(32)">
+    <path d="M 0 0 C -36.0 -43.5, -32.4 -113.1, 0 -145.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 36.0 -43.5, 32.4 -113.1, 0 -145.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="rose_02" transform="translate(-42.0,-98.0)">
+    <circle cx="0" cy="0" r="56" fill="#D6334E"/>
+    <path d="M -47.6 0 A 47.6 47.6 0 0 1 47.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="6.7" r="31.4" fill="#D6334E"/>
+    <path d="M 0 -23.5 A 23.5 23.5 0 1 0 0 23.5 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="13.4" fill="#F4B942"/>
+  </g>
+      <g id="rose_03" transform="translate(38.0,-88.0)">
+    <circle cx="0" cy="0" r="52" fill="#E56B4E"/>
+    <path d="M -44.2 0 A 44.2 44.2 0 0 1 44.2 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="6.2" r="29.1" fill="#E56B4E"/>
+    <path d="M 0 -21.8 A 21.8 21.8 0 1 0 0 21.8 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="12.5" fill="#F4B942"/>
+  </g>
+      <polygon points="-98,-72 98,-72 74,78 -74,78" fill="#F4B942"/>
+      <rect x="-106" y="-82" width="212" height="24" rx="12" fill="#E56B4E"/>
+    </g>
+
+    <!-- Floating Sparkles & Hearts -->
+    <g id="heart_03" transform="translate(1515.0,595.0) rotate(0) scale(0.760)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <path d="M 1055 481 Q 1055 514 1099 525 Q 1055 536 1055 569 Q 1055 536 1011 525 Q 1055 514 1055 481 Z" fill="#F4B942"/>
+    <path d="M 2185 637 Q 2185 673 2233 685 Q 2185 697 2185 733 Q 2185 697 2137 685 Q 2185 673 2185 637 Z" fill="#F4B942"/>
+    <circle cx="1365" cy="465" r="16" fill="#F28CA2"/>
+    <circle cx="1955" cy="545" r="16" fill="#D6334E"/>
+  </g>
+</svg>

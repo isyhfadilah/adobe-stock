@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_retail_gifting_promo_pack_set">
+    <!-- ITEM 1 (Top-Left: 560, 540): Boutique Price / Gift Hang-Tag -->
+    <g id="shop_01_price_gift_tag" transform="translate(560, 550)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <g id="element_group_01" transform="rotate(-14)">
+        <path d="M -115 -165 L 0 -225 L 115 -165 L 115 175 Q 115 198 92 198 L -92 198 Q -115 198 -115 175 Z" fill="#D6334E"/>
+        <path d="M 0 -225 L 115 -165 L 115 175 Q 115 198 92 198 L 0 198 Z" fill="#E56B4E"/>
+        <circle cx="0" cy="-148" r="26" fill="#F4B942"/>
+        <circle cx="0" cy="-148" r="13" fill="#FAF3E8"/>
+        <g id="heart_01" transform="translate(0.0,22.0) rotate(0) scale(0.760)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+        <rect x="-65" y="132" width="130" height="16" rx="8" fill="#F28CA2"/>
+      </g>
+      <path d="M 165 -163 Q 165 -142 193 -135 Q 165 -128 165 -107 Q 165 -128 137 -135 Q 165 -142 165 -163 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 2 (Top-Center: 1500, 540): Shipping Parcel Box with Heart Tape -->
+    <g id="shop_02_delivery_parcel_box" transform="translate(1500, 555)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Parcel Box Cube (Gold / Coral Split) -->
+      <rect x="-175" y="-95" width="350" height="275" rx="22" fill="#F4B942"/>
+      <path d="M 0 -95 L 153 -95 Q 175 -95 175 -73 L 175 158 Q 175 180 153 180 L 0 180 Z" fill="#E56B4E"/>
+      <!-- Top Open Flaps -->
+      <polygon points="-175,-95 -95,-165 0,-95" fill="#EDE0CE"/>
+      <polygon points="175,-95 95,-165 0,-95" fill="#F28CA2"/>
+      <!-- Center Packing Tape & Heart Label -->
+      <rect x="-32" y="-95" width="64" height="135" fill="#2B1429"/>
+      <circle cx="0" cy="48" r="56" fill="#FAF3E8"/>
+      <g id="heart_02" transform="translate(0.0,52.0) rotate(0) scale(0.380)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="heart_03" transform="translate(0.0,-175.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    </g>
+
+    <!-- ITEM 3 (Top-Right: 2440, 540): Scalloped Discount % Medallion (Pure Shapes!) -->
+    <g id="shop_03_percentage_heart_badge" transform="translate(2440, 550)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <polygon points="0.0,-215.0 44.5,-176.1 102.5,-187.5 121.6,-131.6 177.5,-112.5 166.1,-54.5 205.0,-10.0 166.1,34.5 177.5,92.5 121.6,111.6 102.5,167.5 44.5,156.1 0.0,195.0 -44.5,156.1 -102.5,167.5 -121.6,111.6 -177.5,92.5 -166.1,34.5 -205.0,-10.0 -166.1,-54.5 -177.5,-112.5 -121.6,-131.6 -102.5,-187.5 -44.5,-176.1" fill="#2B1429"/>
+      <circle cx="0" cy="-10" r="152" fill="#F4B942"/>
+      <circle cx="0" cy="-10" r="132" fill="#D6334E"/>
+      <!-- Pure Geometric Percentage Sign (0 text tags!) -->
+      <line x1="-68" y1="68" x2="68" y2="-88" stroke="#FAF3E8" stroke-width="26" stroke-linecap="round"/>
+      <circle cx="-54" cy="-64" r="32" fill="none" stroke="#FAF3E8" stroke-width="22"/>
+      <circle cx="54" cy="44" r="32" fill="none" stroke="#FAF3E8" stroke-width="22"/>
+      <g id="heart_04" transform="translate(0.0,-185.0) rotate(0) scale(0.440)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- ITEM 4 (Bottom-Left: 560, 1460): Luxury Ribboned Gift Card -->
+    <g id="shop_04_gift_credit_card" transform="translate(560, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <g id="element_group_02" transform="rotate(-6)">
+        <rect x="-195" y="-125" width="390" height="250" rx="28" fill="#2B1429"/>
+        <path d="M 0 -125 L 167 -125 Q 195 -125 195 -97 L 195 97 Q 195 125 167 125 L 0 125 Z" fill="#4A2146"/>
+        <!-- Gold Ribbon Cross -->
+        <rect x="-195" y="-22" width="390" height="44" fill="#F4B942"/>
+        <rect x="-85" y="-125" width="44" height="250" fill="#F4B942"/>
+        <!-- Heart Emblem Chip -->
+        <circle cx="-63" cy="0" r="52" fill="#D6334E"/>
+        <g id="heart_05" transform="translate(-63.0,4.0) rotate(0) scale(0.340)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+        <rect x="35" y="55" width="115" height="18" rx="9" fill="#F28CA2"/>
+      </g>
+      <path d="M 175 -173 Q 175 -152 203 -145 Q 175 -138 175 -117 Q 175 -138 147 -145 Q 175 -152 175 -173 Z" fill="#F4B942"/>
+    </g>
+
+    <!-- ITEM 5 (Bottom-Center: 1500, 1460): Boutique Shopping Basket with Hearts -->
+    <g id="shop_05_shopping_basket_hearts" transform="translate(1500, 1475)">
+      <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <!-- Peeking Hearts & Rose Inside Basket -->
+      <g id="heart_06" transform="translate(-68.0,-75.0) rotate(-14) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <g id="heart_07" transform="translate(68.0,-75.0) rotate(14) scale(0.580)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="rose_01" transform="translate(0.0,-95.0)">
+    <circle cx="0" cy="0" r="56" fill="#D6334E"/>
+    <path d="M -47.6 0 A 47.6 47.6 0 0 1 47.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="6.7" r="31.4" fill="#D6334E"/>
+    <path d="M 0 -23.5 A 23.5 23.5 0 1 0 0 23.5 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="13.4" fill="#F4B942"/>
+  </g>
+      <!-- Basket Handles -->
+      <path d="M -125 -35 L -65 -145" stroke="#2B1429" stroke-width="20" stroke-linecap="round"/>
+      <path d="M 125 -35 L 65 -145" stroke="#2B1429" stroke-width="20" stroke-linecap="round"/>
+      <!-- Basket Body -->
+      <polygon points="-185,-35 185,-35 148,165 -148,165" fill="#2B1429"/>
+      <rect x="-198" y="-48" width="396" height="36" rx="18" fill="#F4B942"/>
+      <!-- Vertical Cutout Slots -->
+      <rect x="-95" y="25" width="24" height="98" rx="12" fill="#FAF3E8"/>
+      <rect x="-12" y="25" width="24" height="98" rx="12" fill="#FAF3E8"/>
+      <rect x="71" y="25" width="24" height="98" rx="12" fill="#FAF3E8"/>
+    </g>
+
+    <!-- ITEM 6 (Bottom-Right: 2440, 1460): Promo Megaphone Broadcasting Hearts -->
+    <g id="shop_06_megaphone_promo_hearts" transform="translate(2440, 1470)">
+      <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
+      <g id="element_group_03" transform="translate(-35, 10) rotate(-14)">
+        <!-- Handle -->
+        <rect x="-105" y="32" width="44" height="125" rx="18" fill="#2B1429"/>
+        <!-- Cone Horn -->
+        <polygon points="-135,-48 95,-125 95,125 -135,48" fill="#D6334E"/>
+        <polygon points="-135,0 95,0 95,125 -135,48" fill="#E56B4E"/>
+        <rect x="-165" y="-54" width="52" height="108" rx="22" fill="#2B1429"/>
+        <rect x="85" y="-135" width="32" height="270" rx="16" fill="#F4B942"/>
+      </g>
+      <!-- Broadcasted Hearts & Sparkles -->
+      <g id="heart_08" transform="translate(138.0,-78.0) rotate(14) scale(0.560)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      <g id="heart_09" transform="translate(168.0,35.0) rotate(20) scale(0.420)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <path d="M 125 -186 Q 125 -165 153 -158 Q 125 -151 125 -130 Q 125 -151 97 -158 Q 125 -165 125 -186 Z" fill="#F4B942"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_boutique_shopping_bags_roses_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="860" ry="52" fill="#EDE0CE"/>
+
+    <!-- BACK TALL PLUM BOUTIQUE BAG (Center-Left) -->
+    <g id="bag_back_plum" transform="translate(1245, 1175)">
+      <!-- Gold Arch Handles -->
+      <path d="M -135 -445 L -135 -585 A 135 135 0 0 1 135 -585 L 135 -445" fill="none" stroke="#F4B942" stroke-width="28" stroke-linecap="round"/>
+      <!-- Peeking Tissue Paper & Botanical Roses -->
+      <polygon points="-245,-445 -115,-645 45,-445" fill="#F28CA2"/>
+      <polygon points="-45,-445 145,-615 245,-445" fill="#FAF3E8"/>
+      <g id="rose_01" transform="translate(-165.0,-455.0) rotate(-32)">
+    <path d="M 0 0 C -52.0 -64.5, -46.8 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 52.0 -64.5, 46.8 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="rose_02" transform="translate(-65.0,-525.0)">
+    <circle cx="0" cy="0" r="76" fill="#D6334E"/>
+    <path d="M -64.6 0 A 64.6 64.6 0 0 1 64.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.1" r="42.6" fill="#D6334E"/>
+    <path d="M 0 -31.9 A 31.9 31.9 0 1 0 0 31.9 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="18.2" fill="#F4B942"/>
+  </g>
+      <!-- Main Bag Body -->
+      <rect x="-325" y="-445" width="650" height="985" rx="28" fill="#2B1429"/>
+      <rect x="0" y="-445" width="325" height="985" rx="28" fill="#4A2146"/>
+      <!-- Gold Top Cuff & Eyelets -->
+      <rect x="-325" y="-445" width="650" height="44" rx="14" fill="#F4B942"/>
+      <circle cx="-135" cy="-375" r="18" fill="#F4B942"/>
+      <circle cx="135" cy="-375" r="18" fill="#F4B942"/>
+      <!-- Editorial Cream Emblem -->
+      <circle cx="0" cy="-35" r="155" fill="#FAF3E8"/>
+      <g id="heart_01" transform="translate(0.0,-25.0) rotate(0) scale(0.960)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    </g>
+
+    <!-- RIGHT WIDE CRIMSON/CORAL SHOPPING BAG -->
+    <g id="bag_right_crimson" transform="translate(1785, 1345)">
+      <!-- Cream Tissue & Roses Overflowing -->
+      <polygon points="-265,-345 -95,-545 85,-345" fill="#FAF3E8"/>
+      <polygon points="-45,-345 145,-525 275,-345" fill="#F4B942"/>
+      <g id="leaf_01" transform="translate(165.0,-355.0) rotate(36)">
+    <path d="M 0 0 C -56.0 -67.5, -50.4 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 56.0 -67.5, 50.4 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="leaf_02" transform="translate(45.0,-365.0) rotate(12)">
+    <path d="M 0 0 C -48.0 -58.5, -43.2 -152.1, 0 -195.0 Z" fill="#5BA38A"/>
+    <path d="M 0 0 C 48.0 -58.5, 43.2 -152.1, 0 -195.0 Z" fill="#2D7A62"/>
+  </g>
+      <g id="rose_03" transform="translate(115.0,-425.0)">
+    <circle cx="0" cy="0" r="84" fill="#E56B4E"/>
+    <path d="M -71.4 0 A 71.4 71.4 0 0 1 71.4 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="10.1" r="47.0" fill="#E56B4E"/>
+    <path d="M 0 -35.3 A 35.3 35.3 0 1 0 0 35.3 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="20.2" fill="#F4B942"/>
+  </g>
+      <g id="rose_04" transform="translate(-45.0,-395.0)">
+    <circle cx="0" cy="0" r="68" fill="#D6334E"/>
+    <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="8.2" r="38.1" fill="#D6334E"/>
+    <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
+  </g>
+      <!-- Arch Handles -->
+      <path d="M -125 -345 L -125 -475 A 125 125 0 0 1 125 -475 L 125 -345" fill="none" stroke="#2B1429" stroke-width="26" stroke-linecap="round"/>
+      <!-- Bag Body (Split Crimson / Coral) -->
+      <rect x="-345" y="-345" width="690" height="725" rx="28" fill="#D6334E"/>
+      <path d="M 0 -345 L 317 -345 Q 345 -345 345 -317 L 345 352 Q 345 380 317 380 L 0 380 Z" fill="#E56B4E"/>
+      <!-- Vertical Gold Ribbon & Geometric Bow -->
+      <rect x="-36" y="-345" width="72" height="725" fill="#F4B942"/>
+      <path d="M 0 -125 C -88 -215, -185 -145, -145 -78 C -108 -32, -38 -78, 0 -115 Z" fill="#FAF3E8"/>
+      <path d="M 0 -125 C 88 -215, 185 -145, 145 -78 C 108 -32, 38 -78, 0 -115 Z" fill="#F28CA2"/>
+      <circle cx="0" cy="-118" r="34" fill="#2B1429"/>
+    </g>
+
+    <!-- FRONT-LEFT SMALL BLUSH GIFT BAG -->
+    <g id="bag_front_blush" transform="translate(1035, 1515)">
+      <path d="M -82 -215 L -82 -305 A 82 82 0 0 1 82 -305 L 82 -215" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round"/>
+      <rect x="-215" y="-215" width="430" height="445" rx="24" fill="#F28CA2"/>
+      <rect x="-215" y="-215" width="430" height="32" rx="12" fill="#FAF3E8"/>
+      <g id="heart_02" transform="translate(0.0,18.0) rotate(0) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- Floating Hearts & Sparkles -->
+    <g id="heart_03" transform="translate(1535.0,425.0) rotate(-10) scale(0.860)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <g id="heart_04" transform="translate(2165.0,685.0) rotate(14) scale(0.660)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    <path d="M 915 533 Q 915 572 967 585 Q 915 598 915 637 Q 915 598 863 585 Q 915 572 915 533 Z" fill="#F4B942"/>
+    <path d="M 2085 417 Q 2085 453 2133 465 Q 2085 477 2085 513 Q 2085 477 2037 465 Q 2085 453 2085 417 Z" fill="#F4B942"/>
+    <path d="M 745 1105 Q 745 1135 785 1145 Q 745 1155 745 1185 Q 745 1155 705 1145 Q 745 1135 745 1105 Z" fill="#F4B942"/>
+    <circle cx="1745" cy="345" r="18" fill="#F28CA2"/>
+    <circle cx="2245" cy="1125" r="16" fill="#D6334E"/>
+  </g>
+</svg>

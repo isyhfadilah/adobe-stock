@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_latte_art_cup_croissant_hero">
+    <!-- Subtle Geometric Ground Shadow -->
+    <ellipse cx="1500" cy="1715" rx="870" ry="62" fill="#EDE0CE"/>
+
+    <!-- Sculpted Rising Geometric Steam Ribbons & Floating Hearts -->
+    <g id="latte_steam_ribbons">
+      <path d="M 1505 875 C 1435 745, 1595 655, 1525 515 C 1495 455, 1545 385, 1585 335" fill="none" stroke="#F28CA2" stroke-width="26" stroke-linecap="round"/>
+      <path d="M 1675 845 C 1625 725, 1765 655, 1715 535" fill="none" stroke="#F4B942" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 1345 845 C 1295 735, 1415 645, 1365 535" fill="none" stroke="#EDE0CE" stroke-width="22" stroke-linecap="round"/>
+      <g id="heart_01" transform="translate(1595.0,295.0) rotate(12) scale(0.740)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="heart_02" transform="translate(1335.0,445.0) rotate(-16) scale(0.540)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <g id="heart_03" transform="translate(1795.0,455.0) rotate(18) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <path d="M 1215 569 Q 1215 603.5 1261 615 Q 1215 626.5 1215 661 Q 1215 626.5 1169 615 Q 1215 603.5 1215 569 Z" fill="#F4B942"/>
+      <path d="M 1925 575 Q 1925 612.5 1975 625 Q 1925 637.5 1925 675 Q 1925 637.5 1875 625 Q 1925 612.5 1925 575 Z" fill="#F4B942"/>
+      <circle cx="1445" cy="365" r="16" fill="#F28CA2"/>
+      <circle cx="1765" cy="335" r="14" fill="#D6334E"/>
+    </g>
+
+    <!-- Ceramic Coffee Saucer & Gold Spoon (Right-Center) -->
+    <g id="latte_saucer_and_cup" transform="translate(1585, 1265)">
+      <!-- Wide Geometric Saucer -->
+      <path d="M -540 315 L 540 315 C 485 395, 345 435, 0 435 C -345 435, -485 395, -540 315 Z" fill="#2B1429"/>
+      <rect x="-565" y="275" width="1130" height="48" rx="24" fill="#EDE0CE"/>
+      <rect x="-565" y="302" width="1130" height="16" rx="8" fill="#F4B942"/>
+
+      <!-- Gold Espresso Spoon Resting on Right Saucer Edge -->
+      <g id="element_group_01" transform="translate(385, 245) rotate(-14)">
+        <rect x="-145" y="-12" width="245" height="24" rx="12" fill="#F4B942"/>
+        <ellipse cx="125" cy="0" rx="68" ry="30" fill="#F4B942"/>
+        <ellipse cx="125" cy="0" rx="46" ry="16" fill="#FAF3E8"/>
+      </g>
+
+      <!-- Ceramic Cup Handle (Right Semicircle Ring) -->
+      <path d="M 355 -145 C 535 -145, 535 125, 325 145" fill="none" stroke="#F4B942" stroke-width="56" stroke-linecap="round"/>
+
+      <!-- Ceramic Cup Body (Split-Tone Crimson Left / Coral Right) -->
+      <path d="M -395 -245 L 0 -245 L 0 295 C -235 295, -395 145, -395 -245 Z" fill="#D6334E"/>
+      <path d="M 0 -245 L 395 -245 C 395 145, 235 295, 0 295 Z" fill="#E56B4E"/>
+      <!-- Bauhaus Geometric Band Decoration on Cup (Flush with Tapered Contour) -->
+      <path d="M -376 -45 L 376 -45 L 340 45 L -340 45 Z" fill="#F28CA2"/>
+      <g id="heart_04" transform="translate(0.0,4.0) rotate(0) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
+  </g>
+
+      <!-- Cup Top Rim & Espresso Crema with Heart Latte Art -->
+      <ellipse cx="0" cy="-245" rx="395" ry="105" fill="#FAF3E8"/>
+      <ellipse cx="0" cy="-245" rx="355" ry="82" fill="#2B1429"/>
+      <!-- Espresso Crema Ring -->
+      <ellipse cx="0" cy="-245" rx="325" ry="68" fill="#4A2146"/>
+      <!-- Crisp Flat Heart Latte Art (Squashed perspective to sit flat on coffee surface!) -->
+      <g id="heart_05" transform="translate(0, -245) scale(1.75, 0.56)">
+        <g id="heart_06" transform="translate(0.0,6.0) rotate(0) scale(0.950)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#EDE0CE"/>
+  </g>
+        <g id="heart_07" transform="translate(0.0,6.0) rotate(0) scale(0.480)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+      </g>
+    </g>
+
+    <!-- Artisanal Geometric Flat French Croissant (Front-Left Foreground) -->
+    <g id="geometric_flat_croissant" transform="translate(975, 1515) rotate(-8)">
+      <!-- Croissant Left Horn -->
+      <path d="M -295 85 C -335 -35, -245 -135, -135 -115 C -145 -15, -185 65, -295 85 Z" fill="#E56B4E"/>
+      <!-- Croissant Right Horn -->
+      <path d="M 295 85 C 335 -35, 245 -135, 135 -115 C 145 -15, 185 65, 295 85 Z" fill="#E56B4E"/>
+      <!-- Mid-Left Flaky Layer -->
+      <path d="M -215 95 C -235 -65, -155 -175, -55 -165 C -75 -35, -105 75, -215 95 Z" fill="#F4B942"/>
+      <!-- Mid-Right Flaky Layer -->
+      <path d="M 215 95 C 235 -65, 155 -175, 55 -165 C 75 -35, 105 75, 215 95 Z" fill="#F4B942"/>
+      <!-- Center Hero Flaky Crown -->
+      <path d="M -115 105 C -125 -95, -55 -205, 0 -205 C 55 -205, 125 -95, 115 105 C 45 125, -45 125, -115 105 Z" fill="#EDE0CE"/>
+      <path d="M 0 -205 C 55 -205, 125 -95, 115 105 C 45 125, 0 120, 0 120 Z" fill="#F4B942"/>
+      <!-- Geometric Split Highlight Arc -->
+      <path d="M -45 -125 C -25 -165, 25 -165, 45 -125" fill="none" stroke="#FAF3E8" stroke-width="14" stroke-linecap="round"/>
+    </g>
+
+    <!-- Flanking Mini Macaron & Botanical Leaves -->
+    <g id="macaron_01" transform="translate(625.0,1655.0) rotate(-55)">
+    <path d="M 0 0 C -54.0 -64.5, -48.6 -167.7, 0 -215.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 54.0 -64.5, 48.6 -167.7, 0 -215.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="macaron_02" transform="translate(2235.0,1615.0) rotate(6)">
+    <!-- Bottom Shell -->
+    <path d="M -117.5 27.1 L 117.5 27.1 C 117.5 71.3, -117.5 71.3, -117.5 27.1 Z" fill="#D6334E"/>
+    <!-- Bottom Foot Collar -->
+    <rect x="-112.8" y="13.0" width="225.6" height="14.2" rx="7.1" fill="#D6334E" opacity="0.82"/>
+    <!-- Center Ganache Filling -->
+    <rect x="-108.1" y="-13.0" width="216.2" height="26.0" rx="13.0" fill="#FAF3E8"/>
+    <!-- Top Foot Collar -->
+    <rect x="-112.8" y="-27.1" width="225.6" height="14.2" rx="7.1" fill="#F28CA2" opacity="0.82"/>
+    <!-- Top Dome Shell -->
+    <path d="M -117.5 -27.1 C -117.5 -77.3, 117.5 -77.3, 117.5 -27.1 Z" fill="#F28CA2"/>
+    <!-- Crisp Geometric Flat Highlight Arc on Left Dome -->
+    <path d="M -76.4 -39.2 A 64.6 28.9 0 0 1 -14.1 -58.4" fill="none" stroke="#FAF3E8" stroke-width="7.7" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  </g>
+</svg>

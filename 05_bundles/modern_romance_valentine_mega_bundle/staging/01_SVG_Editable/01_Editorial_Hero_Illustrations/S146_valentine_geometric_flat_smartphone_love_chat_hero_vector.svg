@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_smartphone_love_chat_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1775" rx="760" ry="50" fill="#EDE0CE"/>
+
+    <!-- Flanking Botanical Leaves -->
+    <g id="leaf_01" transform="translate(1035.0,1625.0) rotate(-46)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="rose_01" transform="translate(1965.0,1625.0) rotate(46)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="rose_02" transform="translate(1015.0,1665.0)">
+    <circle cx="0" cy="0" r="82" fill="#D6334E"/>
+    <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="9.8" r="45.9" fill="#D6334E"/>
+    <path d="M 0 -34.4 A 34.4 34.4 0 1 0 0 34.4 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="19.7" fill="#F4B942"/>
+  </g>
+
+    <!-- Generic Sleek Smartphone Chassis (Center) -->
+    <g id="smartphone_body" transform="translate(1500, 1025)">
+      <!-- Outer Plum Frame -->
+      <rect x="-355" y="-695" width="710" height="1390" rx="82" fill="#2B1429"/>
+      <!-- Subtle Gold Inner Bezel -->
+      <rect x="-332" y="-672" width="664" height="1344" rx="68" fill="#4A2146"/>
+      <!-- Warm Cream Screen -->
+      <rect x="-305" y="-642" width="610" height="1284" rx="52" fill="#FAF3E8"/>
+      <!-- Top Header Bar (Blush) -->
+      <path d="M -305 -590 Q -305 -642 -253 -642 L 253 -642 Q 305 -642 305 -590 L 305 -485 L -305 -485 Z" fill="#F28CA2"/>
+      <circle cx="-195" cy="-560" r="44" fill="#2B1429"/>
+      <g id="heart_01" transform="translate(-195.0,-557.0) rotate(0) scale(0.280)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <rect x="-125" y="-582" width="225" height="22" rx="11" fill="#FAF3E8"/>
+      <rect x="-125" y="-545" width="145" height="16" rx="8" fill="#4A2146"/>
+
+      <!-- In-Screen Chat Bubbles -->
+      <!-- Incoming Left Bubble -->
+      <rect x="-255" y="-425" width="385" height="135" rx="34" fill="#EDE0CE"/>
+      <rect x="-215" y="-382" width="275" height="20" rx="10" fill="#4A2146"/>
+      <rect x="-215" y="-342" width="185" height="20" rx="10" fill="#F28CA2"/>
+
+      <!-- Outgoing Right Crimson Heart Bubble -->
+      <rect x="-115" y="-235" width="370" height="185" rx="38" fill="#D6334E"/>
+      <g id="heart_02" transform="translate(70.0,-138.0) rotate(0) scale(0.720)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+
+      <!-- Incoming Left Bubble 2 -->
+      <rect x="-255" y="10" width="365" height="135" rx="34" fill="#F28CA2"/>
+      <rect x="-215" y="52" width="255" height="20" rx="10" fill="#FAF3E8"/>
+      <rect x="-215" y="92" width="165" height="20" rx="10" fill="#FAF3E8"/>
+
+      <!-- Outgoing Right Gold Voice/Media Bubble -->
+      <rect x="-135" y="205" width="390" height="135" rx="34" fill="#F4B942"/>
+      <circle cx="-75" cy="272" r="34" fill="#2B1429"/>
+      <polygon points="-85,256 -55,272 -85,288" fill="#FAF3E8"/>
+      <rect x="-18" y="254" width="18" height="36" rx="9" fill="#2B1429"/>
+      <rect x="16" y="240" width="18" height="64" rx="9" fill="#2B1429"/>
+      <rect x="50" y="250" width="18" height="44" rx="9" fill="#2B1429"/>
+      <rect x="84" y="236" width="18" height="72" rx="9" fill="#2B1429"/>
+      <rect x="118" y="252" width="18" height="40" rx="9" fill="#2B1429"/>
+      <rect x="152" y="260" width="18" height="24" rx="9" fill="#2B1429"/>
+
+      <!-- Bottom Input Bar & Heart Send Button -->
+      <rect x="-255" y="455" width="395" height="96" rx="48" fill="#EDE0CE"/>
+      <rect x="-215" y="492" width="215" height="22" rx="11" fill="#4A2146" opacity="0.45"/>
+      <circle cx="205" cy="503" r="52" fill="#D6334E"/>
+      <g id="heart_03" transform="translate(205.0,506.0) rotate(0) scale(0.360)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Popping Floating 3D-Layered Chat Bubbles Outside Phone -->
+    <g id="popping_bubble_left" transform="translate(885, 745) rotate(-8)">
+      <rect x="-185" y="-115" width="370" height="215" rx="44" fill="#E56B4E"/>
+      <polygon points="105,95 165,148 165,65" fill="#E56B4E"/>
+      <g id="heart_04" transform="translate(0.0,-6.0) rotate(0) scale(0.860)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <g id="popping_bubble_right" transform="translate(2125, 1025) rotate(8)">
+      <rect x="-185" y="-105" width="370" height="205" rx="44" fill="#2B1429"/>
+      <polygon points="-105,95 -165,145 -165,65" fill="#2B1429"/>
+      <g id="heart_05" transform="translate(-68.0,-2.0) rotate(0) scale(0.540)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <rect x="12" y="-26" width="122" height="20" rx="10" fill="#F4B942"/>
+      <rect x="12" y="14" width="88" height="20" rx="10" fill="#FAF3E8"/>
+    </g>
+
+    <!-- Floating Hearts & Sparkles -->
+    <g id="heart_06" transform="translate(2085.0,565.0) rotate(14) scale(0.920)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
+  </g>
+    <g id="heart_07" transform="translate(965.0,425.0) rotate(-14) scale(0.640)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+    <path d="M 1500 163 Q 1500 202 1552 215 Q 1500 228 1500 267 Q 1500 228 1448 215 Q 1500 202 1500 163 Z" fill="#F4B942"/>
+    <path d="M 745 1041 Q 745 1074 789 1085 Q 745 1096 745 1129 Q 745 1096 701 1085 Q 745 1074 745 1041 Z" fill="#F4B942"/>
+    <path d="M 2285 1301 Q 2285 1334 2329 1345 Q 2285 1356 2285 1389 Q 2285 1356 2241 1345 Q 2285 1334 2285 1301 Z" fill="#F4B942"/>
+    <circle cx="1925" cy="365" r="18" fill="#F28CA2"/>
+    <circle cx="1115" cy="315" r="16" fill="#D6334E"/>
+  </g>
+</svg>

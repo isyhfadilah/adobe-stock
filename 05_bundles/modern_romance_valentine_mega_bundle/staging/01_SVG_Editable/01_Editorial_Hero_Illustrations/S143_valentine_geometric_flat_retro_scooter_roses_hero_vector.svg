@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_retro_scooter_roses_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="920" ry="48" fill="#EDE0CE"/>
+
+    <!-- Trailing Heart Balloons Tied to Rear Rack -->
+    <g id="scooter_balloons">
+      <path d="M 885 1145 C 765 965, 725 785, 735 615" fill="none" stroke="#4A2146" stroke-width="8"/>
+      <path d="M 885 1145 C 835 955, 895 795, 925 655" fill="none" stroke="#4A2146" stroke-width="8"/>
+      <path d="M 885 1145 C 715 995, 625 895, 595 765" fill="none" stroke="#4A2146" stroke-width="8"/>
+      <g id="heart_01" transform="translate(735.0,545.0) rotate(-12) scale(1.180)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="heart_02" transform="translate(935.0,605.0) rotate(10) scale(0.940)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+      <g id="heart_03" transform="translate(595.0,705.0) rotate(-18) scale(0.880)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+    </g>
+
+    <!-- Front & Rear Whitewall Tires -->
+    
+    <g id="element_group_01" transform="translate(1055,1555)">
+      <circle cx="0" cy="0" r="185" fill="#2B1429"/>
+      <circle cx="0" cy="0" r="122.1" fill="#FAF3E8"/>
+      <circle cx="0" cy="0" r="77.7" fill="#F4B942"/>
+      <circle cx="0" cy="0" r="29.6" fill="#2B1429"/>
+    </g>
+    
+    <g id="element_group_02" transform="translate(2015,1555)">
+      <circle cx="0" cy="0" r="185" fill="#2B1429"/>
+      <circle cx="0" cy="0" r="122.1" fill="#FAF3E8"/>
+      <circle cx="0" cy="0" r="77.7" fill="#F4B942"/>
+      <circle cx="0" cy="0" r="29.6" fill="#2B1429"/>
+    </g>
+
+    <!-- Rear Luggage Rack with Gift Box & Rose Bouquet -->
+    <g id="scooter_rear_cargo" transform="translate(885, 1075)">
+      <!-- Botanical Roses Peeking Behind Gift -->
+      <g id="leaf_01" transform="translate(-45.0,-75.0) rotate(-38)">
+    <path d="M 0 0 C -42.0 -46.5, -37.8 -120.9, 0 -155.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -46.5, 37.8 -120.9, 0 -155.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="rose_01" transform="translate(45.0,-75.0) rotate(38)">
+    <path d="M 0 0 C -42.0 -46.5, -37.8 -120.9, 0 -155.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 42.0 -46.5, 37.8 -120.9, 0 -155.0 Z" fill="#5BA38A"/>
+  </g>
+      <g id="rose_02" transform="translate(-48.0,-108.0)">
+    <circle cx="0" cy="0" r="62" fill="#D6334E"/>
+    <path d="M -52.7 0 A 52.7 52.7 0 0 1 52.7 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="7.4" r="34.7" fill="#D6334E"/>
+    <path d="M 0 -26.0 A 26.0 26.0 0 1 0 0 26.0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="14.9" fill="#F4B942"/>
+  </g>
+      <g id="rose_03" transform="translate(42.0,-98.0)">
+    <circle cx="0" cy="0" r="56" fill="#E56B4E"/>
+    <path d="M -47.6 0 A 47.6 47.6 0 0 1 47.6 0 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="6.7" r="31.4" fill="#E56B4E"/>
+    <path d="M 0 -23.5 A 23.5 23.5 0 1 0 0 23.5 Z" fill="#F28CA2"/>
+    <circle cx="0" cy="0" r="13.4" fill="#F4B942"/>
+  </g>
+      <!-- Ribboned Gift Box -->
+      <rect x="-92" y="-65" width="184" height="145" rx="16" fill="#F28CA2"/>
+      <rect x="-22" y="-65" width="44" height="145" fill="#F4B942"/>
+      <rect x="-102" y="-82" width="204" height="32" rx="10" fill="#2B1429"/>
+      <rect x="-22" y="-82" width="44" height="32" fill="#F4B942"/>
+      <!-- Metal Rear Rack Frame & Physical Mounting Struts to Fender -->
+      <line x1="-45" y1="88" x2="48" y2="195" stroke="#2B1429" stroke-width="18" stroke-linecap="round"/>
+      <line x1="65" y1="88" x2="145" y2="145" stroke="#2B1429" stroke-width="18" stroke-linecap="round"/>
+      <rect x="-115" y="75" width="230" height="22" rx="11" fill="#2B1429"/>
+    </g>
+
+    <!-- SCULPTED VINTAGE RETRO SCOOTER BODY -->
+    <g id="retro_scooter_body">
+      <!-- Rear Curved Fender & Engine Cowling (Split Crimson / Coral) -->
+      <path d="M 855 1555 C 855 1295, 1015 1175, 1295 1175 L 1465 1175 L 1465 1555 Z" fill="#D6334E"/>
+      <path d="M 1055 1215 C 1225 1215, 1345 1295, 1365 1445 L 915 1445 C 935 1295, 985 1215, 1055 1215 Z" fill="#E56B4E"/>
+      <!-- Horizontal Gold Vent Stripes on Rear Cowling -->
+      <rect x="985" y="1315" width="165" height="16" rx="8" fill="#F4B942"/>
+      <rect x="965" y="1355" width="185" height="16" rx="8" fill="#F4B942"/>
+
+      <!-- Floorboard Step-Through Deck -->
+      <rect x="1325" y="1475" width="495" height="72" rx="24" fill="#2B1429"/>
+      <rect x="1365" y="1465" width="415" height="22" rx="11" fill="#F4B942"/>
+
+      <!-- Front Leg Shield & Steering Column (Crimson / Coral) -->
+      <path d="M 1735 1515 L 1825 935 L 1955 935 L 1915 1515 Z" fill="#D6334E"/>
+      <path d="M 1825 935 L 1955 935 L 1935 1285 L 1785 1285 Z" fill="#E56B4E"/>
+      <!-- Front Mudguard Over Front Tire -->
+      <path d="M 1815 1535 C 1815 1325, 2175 1325, 2215 1505 L 1995 1505 Z" fill="#D6334E"/>
+      <rect x="1965" y="1365" width="85" height="18" rx="9" fill="#F4B942"/>
+
+      <!-- Leather Saddle Seat -->
+      <path d="M 1045 1175 C 1045 1095, 1145 1075, 1295 1075 L 1465 1095 C 1515 1105, 1515 1175, 1465 1175 Z" fill="#2B1429"/>
+      <rect x="1115" y="1145" width="325" height="16" rx="8" fill="#4A2146"/>
+
+      <!-- Handlebar, Retro Round Headlight & Rearview Mirror -->
+      <line x1="1845" y1="935" x2="1775" y2="795" stroke="#2B1429" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="1765" cy="785" r="36" fill="#F4B942"/>
+      <circle cx="1765" cy="785" r="22" fill="#FAF3E8"/>
+      <rect x="1795" y="885" width="165" height="72" rx="36" fill="#2B1429"/>
+      <!-- Glowing Round Headlight -->
+      <path d="M 1955 875 C 2025 875, 2025 985, 1955 985 Z" fill="#F4B942"/>
+      <path d="M 1975 892 C 2015 892, 2015 968, 1975 968 Z" fill="#FAF3E8"/>
+      <!-- Side Heart Emblem on Front Shield -->
+      <g id="heart_04" transform="translate(1865.0,1145.0) rotate(0) scale(0.580)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
+  </g>
+    </g>
+
+    <!-- Floating Sparkles -->
+    <path d="M 1455 717 Q 1455 753 1503 765 Q 1455 777 1455 813 Q 1455 777 1407 765 Q 1455 753 1455 717 Z" fill="#F4B942"/>
+    <path d="M 2235 881 Q 2235 914 2279 925 Q 2235 936 2235 969 Q 2235 936 2191 925 Q 2235 914 2235 881 Z" fill="#F4B942"/>
+    <circle cx="1615" cy="645" r="16" fill="#F28CA2"/>
+    <circle cx="2185" cy="1165" r="18" fill="#D6334E"/>
+  </g>
+</svg>

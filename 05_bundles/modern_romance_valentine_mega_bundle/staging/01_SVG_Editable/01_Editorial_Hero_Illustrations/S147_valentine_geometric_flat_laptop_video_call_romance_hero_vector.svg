@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2000" width="3000" height="2000">
+  <defs>
+
+  </defs>
+
+  <g id="valentine_geometric_flat_laptop_video_call_romance_hero">
+    <!-- Ground Shadow -->
+    <ellipse cx="1500" cy="1765" rx="955" ry="52" fill="#EDE0CE"/>
+
+    <!-- Flanking Botanicals -->
+    <g id="leaf_01" transform="translate(665.0,1615.0) rotate(-46)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+    <g id="leaf_02" transform="translate(2335.0,1615.0) rotate(46)">
+    <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
+    <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
+  </g>
+
+    <!-- OPEN LAPTOP CHASSIS -->
+    <g id="laptop_video_call" transform="translate(1500, 1145)">
+      <!-- Screen Lid Frame -->
+      <rect x="-665" y="-545" width="1330" height="895" rx="48" fill="#2B1429"/>
+      <!-- Webcam Dot -->
+      <circle cx="0" cy="-512" r="12" fill="#F4B942"/>
+      <!-- Warm Cream Video Call Screen -->
+      <rect x="-615" y="-482" width="1230" height="782" rx="24" fill="#FAF3E8"/>
+
+      <!-- Soft Arch Backdrop Inside Video Call -->
+      <path d="M -325 300 L -325 -145 A 325 325 0 0 1 325 -145 L 325 300 Z" fill="#F28CA2" opacity="0.38"/>
+
+      <!-- Main Video-Call Partner Portrait (Editorial Flat Character) -->
+      <g id="video_call_partner" transform="translate(-45, 55)">
+        <!-- Shoulders Sweater (Coral / Crimson) -->
+        <path d="M -235 245 C -235 75, -145 15, 0 15 C 145 15, 235 75, 235 245 Z" fill="#E56B4E"/>
+        <path d="M 0 15 C 145 15, 235 75, 235 245 L 0 245 Z" fill="#D6334E"/>
+        <!-- Waving Hand Greeting on Screen -->
+        <path d="M 165 135 C 235 65, 265 15, 255 -35" fill="none" stroke="#D6334E" stroke-width="54" stroke-linecap="round"/>
+        <circle cx="255" cy="-45" r="36" fill="#F3C7AE"/>
+        <!-- Hair Back & Neck -->
+        <path d="M -135 -185 C -165 -35, -115 25, 0 25 C 115 25, 165 -35, 135 -185 Z" fill="#2B1429"/>
+        <rect x="-34" y="-85" width="68" height="105" rx="28" fill="#F3C7AE"/>
+        <!-- Head & Bangs -->
+        <circle cx="0" cy="-185" r="118" fill="#F3C7AE"/>
+        <path d="M -118 -205 C -98 -315, 98 -315, 118 -205 C 62 -232, -18 -238, -118 -205 Z" fill="#2B1429"/>
+        <!-- Happy Eyes, Blush & Smile -->
+        <circle cx="-42" cy="-182" r="11" fill="#2B1429"/>
+        <circle cx="42" cy="-182" r="11" fill="#2B1429"/>
+        <circle cx="-68" cy="-152" r="22" fill="#F28CA2" opacity="0.72"/>
+        <circle cx="68" cy="-152" r="22" fill="#F28CA2" opacity="0.72"/>
+        <path d="M -28 -142 Q 0 -116 28 -142" fill="none" stroke="#2B1429" stroke-width="10" stroke-linecap="round"/>
+      </g>
+
+      <!-- Picture-in-Picture Self-View Card (Top-Right of Screen) -->
+      <g id="pip_self_view" transform="translate(415, -315)">
+        <rect x="-155" y="-125" width="310" height="250" rx="24" fill="#2B1429"/>
+        <rect x="-142" y="-112" width="284" height="224" rx="18" fill="#EDE0CE"/>
+        <path d="M -85 112 C -85 35, 85 35, 85 112 Z" fill="#2D7A62"/>
+        <circle cx="0" cy="-18" r="52" fill="#D69676"/>
+        <path d="M -52 -24 C -48 -82, 42 -84, 54 -28 C 22 -38, -22 -42, -52 -24 Z" fill="#2B1429"/>
+        <g id="heart_01" transform="translate(92.0,-68.0) rotate(0) scale(0.280)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      </g>
+
+      <!-- Bottom Call Control Dock -->
+      <rect x="-245" y="185" width="490" height="92" rx="46" fill="#2B1429"/>
+      <circle cx="-135" cy="231" r="30" fill="#F4B942"/>
+      <circle cx="0" cy="231" r="34" fill="#D6334E"/>
+      <g id="heart_02" transform="translate(0.0,234.0) rotate(0) scale(0.240)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
+  </g>
+      <circle cx="135" cy="231" r="30" fill="#5BA38A"/>
+
+      <!-- Laptop Keyboard Deck Base -->
+      <path d="M -825 350 L 825 350 L 765 445 C 745 475, 705 485, 655 485 L -655 485 C -705 485, -745 475, -765 445 Z" fill="#4A2146"/>
+      <rect x="-825" y="350" width="1650" height="36" rx="18" fill="#F4B942"/>
+      <rect x="-145" y="350" width="290" height="24" rx="12" fill="#2B1429"/>
+    </g>
+
+    <!-- Floating Long-Distance Heart Connection Arc Above Laptop -->
+    <g id="ldr_heart_connection">
+      <path d="M 965 565 Q 1500 265 2035 565" fill="none" stroke="#F4B942" stroke-width="14" stroke-dasharray="22 22" stroke-linecap="round"/>
+      <g id="heart_03" transform="translate(1500.0,385.0) rotate(0) scale(1.080)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <g id="heart_04" transform="translate(1025.0,485.0) rotate(-16) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
+  </g>
+      <g id="heart_05" transform="translate(1975.0,485.0) rotate(16) scale(0.620)">
+    <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
+    <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
+  </g>
+      <path d="M 1245 271 Q 1245 304 1289 315 Q 1245 326 1245 359 Q 1245 326 1201 315 Q 1245 304 1245 271 Z" fill="#F4B942"/>
+      <path d="M 1755 271 Q 1755 304 1799 315 Q 1755 326 1755 359 Q 1755 326 1711 315 Q 1755 304 1755 271 Z" fill="#F4B942"/>
+    </g>
+  </g>
+</svg>
