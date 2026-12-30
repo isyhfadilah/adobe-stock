@@ -343,49 +343,45 @@ async function renderShowcaseGraphics(browser) {
     .sh-soft { filter: drop-shadow(0 12px 18px rgba(43, 20, 41, 0.15)); }
     .sh-deep { filter: drop-shadow(0 16px 24px rgba(20, 8, 19, 0.34)); }
 
-    .plum-band {
-      position: absolute; left: 0; right: 0; bottom: 0; height: 315px;
-      background: #2B1429; z-index: 1;
+    /* Warm rose-sand lower horizon stage (natural ground-shadow integration!) + thin plum footer bar */
+    .rose-band {
+      position: absolute; left: 0; right: 0; bottom: 44px; height: 278px;
+      background: #ECD7D3; z-index: 1;
+    }
+    .plum-foot {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 44px;
+      background: #2B1429; z-index: 18;
+      display: flex; justify-content: space-between; align-items: center; padding: 0 38px;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(250, 243, 232, 0.88);
     }
     .hdr {
-      position: absolute; top: 34px; left: 40px; right: 40px; z-index: 15;
-      display: flex; justify-content: space-between; align-items: flex-start;
+      position: absolute; top: 34px; left: 38px; z-index: 15;
     }
     .t1 { font-size: 64px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #2B1429; }
     .t2 { font-size: 64px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; }
     .sub { font-size: 13px; font-weight: 700; color: #6B5B68; margin-top: 10px; letter-spacing: 0.04em; }
 
-    /* Lush, bigger, tighter hero cluster straddling the ivory/plum horizon */
-    .el-bouquet { position: absolute; right: 155px; top: 18px; width: 165px; height: 210px; z-index: 8; transform: rotate(-8deg); }
-    .el-macaron { position: absolute; right: 12px; top: 44px; width: 185px; height: 210px; z-index: 10; }
-    .el-couple { position: absolute; left: 145px; top: 195px; width: 310px; height: 295px; z-index: 14; }
-    .el-scooter { position: absolute; left: 14px; bottom: 52px; width: 225px; height: 170px; z-index: 16; }
-    .el-cake { position: absolute; right: 16px; bottom: 48px; width: 215px; height: 225px; z-index: 16; }
-    .el-choco { position: absolute; left: 26px; top: 192px; width: 135px; height: 125px; z-index: 12; transform: rotate(-10deg); }
-
-    .bot {
-      position: absolute; bottom: 16px; left: 40px; right: 40px; z-index: 20;
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(250, 243, 232, 0.78);
-    }
+    /* Clean, balanced 5-hero cluster straddling ivory & rose-sand — zero awkward ground ovals */
+    .el-bouquet { position: absolute; right: 162px; top: 20px; width: 155px; height: 195px; z-index: 8; transform: rotate(-6deg); }
+    .el-macaron { position: absolute; right: 16px; top: 44px; width: 175px; height: 195px; z-index: 10; }
+    .el-couple { position: absolute; left: 155px; top: 215px; width: 290px; height: 275px; z-index: 14; }
+    .el-scooter { position: absolute; left: 16px; bottom: 66px; width: 210px; height: 160px; z-index: 16; }
+    .el-cake { position: absolute; right: 18px; bottom: 64px; width: 200px; height: 210px; z-index: 16; }
   </style></head><body>
-    <div class="plum-band"></div>
+    <div class="rose-band"></div>
     <div class="hdr">
-      <div>
-        <div class="t1 serif">Modern</div>
-        <div class="t2 serif">Romance</div>
-        <div class="sub">55 artboards · 120+ vector elements</div>
-      </div>
+      <div class="t1 serif">Modern</div>
+      <div class="t2 serif">Romance</div>
+      <div class="sub">55 artboards · 120+ vector elements</div>
     </div>
 
     <div class="el-bouquet sh-soft">${slot('S123')}</div>
     <div class="el-macaron sh-soft">${slot('S127')}</div>
-    <div class="el-choco sh-soft">${slot('S126')}</div>
-    <div class="el-couple sh-deep">${slot('S136')}</div>
-    <div class="el-scooter sh-deep">${slot('S143')}</div>
-    <div class="el-cake sh-deep">${slot('S166')}</div>
+    <div class="el-couple sh-soft">${slot('S136')}</div>
+    <div class="el-scooter sh-soft">${slot('S143')}</div>
+    <div class="el-cake sh-soft">${slot('S166')}</div>
 
-    <div class="bot">
+    <div class="plum-foot">
       <span>Valentine &amp; Wedding</span>
       <span>SVG · EPS · PNG</span>
     </div>
@@ -401,43 +397,44 @@ async function renderShowcaseGraphics(browser) {
   // =========================================================================
   await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 2 });
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F3ECE1; }
-    /* Full-height rich velvet plum stage on right 60% with soft blush accent stripe */
-    .plum-stage {
-      position: absolute; left: 505px; right: 0; top: 0; bottom: 0;
-      background: #2B1429; z-index: 1;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F5EFE6; }
+    /* Light warm rose-sand right stage so all cream ground shadows blend 100% naturally — zero white pancakes, zero dead voids */
+    .rose-stage {
+      position: absolute; left: 468px; right: 0; top: 0; bottom: 0;
+      background: #EEDAD6; z-index: 1;
     }
-    .blush-edge {
-      position: absolute; left: 493px; top: 0; width: 12px; height: 720px;
-      background: #E896A6; z-index: 2;
+    .plum-edge {
+      position: absolute; left: 462px; top: 0; width: 6px; height: 720px;
+      background: #2B1429; z-index: 2;
     }
 
     .title-col {
-      position: absolute; left: 60px; top: 58px; bottom: 54px; width: 395px;
+      position: absolute; left: 54px; top: 58px; bottom: 54px; width: 375px;
       display: flex; flex-direction: column; justify-content: space-between; z-index: 15;
     }
     .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #C4314B; margin-bottom: 14px; }
-    .h1 { font-size: 102px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
-    .h2 { font-size: 102px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; margin-top: 2px; }
-    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 24px; max-width: 350px; }
+    .h1 { font-size: 98px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
+    .h2 { font-size: 98px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; margin-top: 2px; }
+    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 24px; max-width: 345px; }
 
     .specs {
-      display: flex; gap: 28px; padding-top: 22px; border-top: 1.5px solid rgba(43, 20, 41, 0.18);
+      display: flex; gap: 26px; padding-top: 22px; border-top: 1.5px solid rgba(43, 20, 41, 0.18);
     }
     .sp-n { font-size: 32px; font-weight: 700; color: #2B1429; line-height: 1; }
     .sp-l { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7C6C78; margin-top: 5px; }
 
-    /* High-impact, lush, overlapping hero showcase across the deep plum stage */
-    .el-bouquet { position: absolute; left: 425px; top: 38px; width: 235px; height: 285px; z-index: 16; transform: rotate(-10deg); }
-    .el-couple { position: absolute; left: 670px; top: 105px; width: 375px; height: 355px; z-index: 12; }
-    .el-macaron { position: absolute; right: 20px; top: 22px; width: 270px; height: 295px; z-index: 14; }
-    .el-scooter { position: absolute; left: 475px; bottom: 26px; width: 320px; height: 245px; z-index: 16; }
-    .el-choco { position: absolute; left: 790px; bottom: 48px; width: 215px; height: 195px; z-index: 15; transform: rotate(-6deg); }
-    .el-cake { position: absolute; right: 22px; bottom: 22px; width: 265px; height: 285px; z-index: 17; }
+    /* Balanced, lush 3-over-3 editorial showcase on warm rose-sand — zero voids */
+    .el-letter { position: absolute; left: 495px; top: 48px; width: 225px; height: 260px; z-index: 10; }
+    .el-bouquet { position: absolute; left: 745px; top: 38px; width: 235px; height: 280px; z-index: 11; transform: rotate(-4deg); }
+    .el-macaron { position: absolute; right: 34px; top: 44px; width: 265px; height: 275px; z-index: 12; }
+
+    .el-scooter { position: absolute; left: 488px; bottom: 42px; width: 275px; height: 225px; z-index: 14; }
+    .el-couple { position: absolute; left: 745px; bottom: 38px; width: 275px; height: 275px; z-index: 15; }
+    .el-cake { position: absolute; right: 36px; bottom: 42px; width: 245px; height: 265px; z-index: 14; }
   </style></head><body>
     <div class="canvas">
-      <div class="plum-stage"></div>
-      <div class="blush-edge"></div>
+      <div class="rose-stage"></div>
+      <div class="plum-edge"></div>
 
       <div class="title-col">
         <div>
@@ -453,12 +450,12 @@ async function renderShowcaseGraphics(browser) {
         </div>
       </div>
 
-      <div class="el-couple shadow-deep">${slot('S136')}</div>
+      <div class="el-letter shadow-soft">${slot('S121')}</div>
       <div class="el-bouquet shadow-soft">${slot('S123')}</div>
-      <div class="el-macaron shadow-deep">${slot('S127')}</div>
-      <div class="el-scooter shadow-deep">${slot('S143')}</div>
-      <div class="el-choco shadow-deep">${slot('S126')}</div>
-      <div class="el-cake shadow-deep">${slot('S166')}</div>
+      <div class="el-macaron shadow-soft">${slot('S127')}</div>
+      <div class="el-scooter shadow-soft">${slot('S143')}</div>
+      <div class="el-couple shadow-soft">${slot('S136')}</div>
+      <div class="el-cake shadow-soft">${slot('S166')}</div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
@@ -536,39 +533,44 @@ async function renderShowcaseGraphics(browser) {
     .left-note p { font-size: 16px; line-height: 1.55; color: #5A4D57; margin-top: 18px; }
     .left-foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7E6F7A; }
 
-    /* 1. Framed Bauhaus Wall Art Print */
+    /* 1. Framed Bauhaus Wall Art Print — clean separation, zero overlap */
     .wall-frame {
-      position: absolute; left: 375px; top: 68px; width: 295px; height: 390px;
-      background: #2B1429; padding: 14px; z-index: 10;
-      box-shadow: 0 28px 52px rgba(43, 20, 41, 0.22);
+      position: absolute; left: 348px; top: 64px; width: 260px; height: 346px;
+      background: #2B1429; padding: 13px; z-index: 10;
+      box-shadow: 0 24px 48px rgba(43, 20, 41, 0.2);
     }
     .wall-mat {
-      width: 100%; height: 100%; background: #FAF5EC; padding: 22px;
+      width: 100%; height: 100%; background: #FAF5EC; padding: 18px;
       display: flex; align-items: center; justify-content: center;
     }
 
-    /* 2. Folded Café / Valentine Menu Card */
+    /* 2. Square Café Menu Card — cleanly separated from wall frame */
     .menu-card {
-      position: absolute; left: 585px; bottom: 52px; width: 355px; height: 355px;
-      background: #FCF8F0; z-index: 14; padding: 28px;
-      box-shadow: 0 26px 52px rgba(43, 20, 41, 0.2);
+      position: absolute; left: 626px; bottom: 54px; width: 298px; height: 298px;
+      background: #FCF8F0; z-index: 14; padding: 24px;
+      box-shadow: 0 24px 48px rgba(43, 20, 41, 0.18);
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
       border: 1px solid rgba(43, 20, 41, 0.08);
     }
-    .menu-art { width: 235px; height: 215px; }
+    .menu-art { width: 195px; height: 180px; }
 
-    /* 3. Minimal Smartphone Story Frame */
+    /* 3. Realistic Minimal Smartphone Story Frame with subtle notch & status bar */
     .phone {
-      position: absolute; right: 62px; top: 64px; width: 270px; height: 550px;
-      background: #2B1429; border-radius: 34px; padding: 14px; z-index: 12;
+      position: absolute; right: 56px; top: 64px; width: 268px; height: 560px;
+      background: #2B1429; border-radius: 36px; padding: 12px; z-index: 12;
       box-shadow: 0 30px 58px rgba(25, 10, 24, 0.28);
     }
     .phone-screen {
-      width: 100%; height: 100%; background: #FAF3E8; border-radius: 22px; overflow: hidden;
+      width: 100%; height: 100%; background: #FAF3E8; border-radius: 26px; overflow: hidden;
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-      padding: 36px 22px 32px;
+      padding: 14px 20px 28px; position: relative;
     }
-    .phone-art { width: 205px; height: 260px; }
+    .status-bar {
+      width: 100%; display: flex; justify-content: space-between; align-items: center;
+      font-size: 10px; font-weight: 700; color: #2B1429; padding: 0 4px;
+    }
+    .notch { width: 64px; height: 14px; background: #2B1429; border-radius: 99px; }
+    .phone-art { width: 198px; height: 248px; }
   </style></head><body>
     <div class="canvas">
       <div class="sun"></div>
@@ -586,17 +588,22 @@ async function renderShowcaseGraphics(browser) {
       </div>
 
       <div class="menu-card">
-        <div style="font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:#B8324A;">Patisserie Menu</div>
+        <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#C4314B;">Patisserie Menu</div>
         <div class="menu-art">${slot('S128')}</div>
-        <div class="serif" style="font-size:26px; color:#2B1429; letter-spacing:-0.01em;">Morning Espresso</div>
+        <div class="serif" style="font-size:24px; font-weight:700; color:#2B1429; letter-spacing:-0.01em;">Morning Espresso</div>
       </div>
 
       <div class="phone">
         <div class="phone-screen">
-          <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="notch"></span>
+            <span>5G</span>
+          </div>
+          <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68; margin-top:6px;">February 14</div>
           <div class="phone-art">${slot('S121')}</div>
           <div style="text-align:center;">
-            <div class="serif" style="font-size:27px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B; font-weight:700;">with love</span></div>
+            <div class="serif" style="font-size:26px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B; font-weight:700;">with love</span></div>
           </div>
         </div>
       </div>
@@ -624,11 +631,12 @@ async function renderShowcaseGraphics(browser) {
       display: flex; align-items: center; justify-content: center;
       box-shadow: 0 20px 40px rgba(0,0,0,0.34);
     }
-    .sheet.bleed { padding: 0; overflow: hidden; }
+    .sheet.bleed { padding: 0; overflow: hidden; border: 1.5px solid rgba(250, 243, 232, 0.24); }
     .cap {
       position: absolute; bottom: 8px; left: 16px;
       font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C6A75;
     }
+    .cap.light { color: rgba(250, 243, 232, 0.72); z-index: 5; }
   </style></head><body>
     <div class="canvas">
       <div class="hdr">
@@ -641,7 +649,7 @@ async function renderShowcaseGraphics(browser) {
         <div class="sheet">${slot('S164')}<span class="cap">Pets · 6 icons</span></div>
         <div class="sheet">${slot('S170')}<span class="cap">9:16 Story frames</span></div>
         <div class="sheet">${slot('S175')}<span class="cap">1:1 Social carousels</span></div>
-        <div class="sheet bleed">${slot('S135')}</div>
+        <div class="sheet bleed">${slot('S135')}<span class="cap light">16:9 Web banner</span></div>
       </div>
     </div>
     ${grainSvg(1280, 720)}
