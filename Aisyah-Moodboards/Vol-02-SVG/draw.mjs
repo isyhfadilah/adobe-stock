@@ -70,7 +70,7 @@ const laugh=g('Aisyah-Joy',
 g('Blouse',o('M699 1101Q721 990 820 976L988 1042Q1104 1052 1096 1152Q1031 1228 855 1214Q721 1202 699 1101Z',white)+
 l('M716 1063L711 1123M743 1023L729 1147M772 1006Q743 1106 752 1164M805 995Q773 1074 776 1179M829 1004Q804 1093 806 1190M850 1014Q836 1105 838 1198M873 1038L868 1206M896 1066L901 1207M917 1092L936 1207M945 1126L966 1204M978 1127L996 1197M1003 1054L1025 1186M1034 1063L1052 1174M1065 1083L1079 1161',12,blue)+p('M811 998Q895 1008 902 1213L924 1210L909 1097L973 1168L994 1091Z',ink,'none',0,.2)+l('M824 993Q884 1018 899 1211M874 1012Q928 1133 960 1212',2.5))+
 g('Hijab',o('M718 876Q652 792 779 687Q914 571 1004 825Q1032 877 982 960L801 971Q660 980 718 876Z',cream)+
-p('M741 744Q692 844 837 911Q767 884 728 843L753 899Q711 864 692 814M766 725Q762 816 831 886Q754 820 766 725M699 908Q741 948 820 918L716 883Z',fold)+p('M805 758Q838 586 939 698L963 768Z',dark)+l('M714 868Q750 923 857 912M750 747Q739 871 855 911M989 870L957 953',2.6,brown)+stitch('M720 796Q716 856 801 890M707 921Q732 951 788 934M764 735Q805 674 864 661'))+
+p('M741 744Q692 844 837 911Q767 884 728 843L753 899Q711 864 696 813M766 725Q762 816 831 886Q754 820 766 725M705 906Q741 948 820 918L716 883Z',fold)+p('M805 758Q838 586 939 698L963 768Z',dark)+l('M714 868Q750 923 857 912M750 747Q739 871 855 911M989 870L957 953',2.6,brown)+stitch('M720 796Q716 856 801 890M707 921Q732 951 788 934M764 735Q805 674 864 661'))+
 g('Face',o('M803 764C809 648 921 641 966 733Q1042 830 985 896Q974 922 862 916Q801 894 803 764Z',skin,3.3)+
 p('M811 747Q802 850 853 898Q887 921 957 907Q913 920 861 915Q796 887 811 747M907 806Q923 818 948 797Q936 823 907 806',shade)+
 p('M809 813Q844 774 903 797L896 824Q851 829 820 855M951 761Q989 748 996 788L975 805Z',blush)+
@@ -92,9 +92,36 @@ const make=(body)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+[x,y,w,h]
 await page.setContent('<body style="margin:0">'+make(art)+'</body>');
 const svg=await page.evaluate(()=>{
 const root=document.querySelector('svg');
+const NS='http://www.w3.org/2000/svg';
+for (const group of root.querySelectorAll('g')) {
+ const stripe=group.querySelector(':scope > path[stroke="#6781a2"]');
+ if (!stripe) continue;
+ const edge=group.firstElementChild;
+ const rim=edge.cloneNode();
+ rim.setAttribute('fill','none');
+ const clip=document.createElementNS(NS,'clipPath');
+ const cid='cut-'+root.firstElementChild.id+'-'+group.id;
+ clip.id=cid;
+ const base=edge.cloneNode();
+ base.setAttribute('stroke','none');
+ clip.append(base);
+ const defs=document.createElementNS(NS,'defs');defs.append(clip);group.prepend(defs);
+ stripe.setAttribute('clip-path','url(#'+cid+')');
+ const advance=group.id==='Blouse'?20:group.id==='Upper-sleeve'?9:5;
+ const seg=document.createElementNS(NS,'path');
+ let runs='';
+ for(const part of stripe.getAttribute('d').split('M').slice(1)){
+   seg.setAttribute('d','M'+part);const len=seg.getTotalLength();
+   const first=seg.getPointAtLength(0),next=seg.getPointAtLength(3),end=seg.getPointAtLength(len),prev=seg.getPointAtLength(len-3);
+   const ext=(a,b)=>Math.round(a+advance*(a-b)/3);
+   runs+='M'+ext(first.x,next.x)+' '+ext(first.y,next.y)+'L'+part+'L'+ext(end.x,prev.x)+' '+ext(end.y,prev.y);
+ }
+ stripe.setAttribute('d',runs);
+ group.append(rim);
+}
 let seed=49;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
 const hatch=[[],[]],outlines=[];
-for(const path of [...root.querySelectorAll('path')]){
+for(const path of [...root.querySelectorAll('g > path')]){
  const {x,y,width:w,height:h}=path.getBBox();
  const draw=(x,y,u,v)=>'M'+Math.round(x)+' '+Math.round(y)+'l'+Math.round(u)+' '+Math.round(v);
  if(path.getAttribute('fill')!=='none'&&w*h>3800){
@@ -109,7 +136,7 @@ for(const path of [...root.querySelectorAll('path')]){
  outlines.push(draw(a.x+rand()*7-3.5,a.y+rand()*7-3.5,b.x-a.x,b.y-a.y));
  }}
 }
-root.insertAdjacentHTML('beforeend','<g id="Pencil-grain" fill="none"><path stroke="#6e3727" opacity=".075" stroke-width="1.3" d="'+hatch[0].join('')+'"/><path stroke="#fff8e1" opacity=".21" stroke-width="1.6" d="'+hatch[1].join('')+'"/><path stroke="#542b20" opacity=".44" stroke-width="1.45" d="'+outlines.join('')+'"/></g>');
+root.insertAdjacentHTML('beforeend','<g id="Pencil-grain" fill="none"><path stroke="#6e3727" opacity=".075" stroke-width="1.3" d="'+hatch[0].join('')+'"/><path stroke="#fff8e1" opacity=".17" stroke-width="1.6" d="'+hatch[1].join('')+'"/><path stroke="#542b20" opacity=".44" stroke-width="1.45" d="'+outlines.join('')+'"/></g>');
 return root.outerHTML;
 });
 await writeFile(dir+name+'.svg','<?xml version="1.0" encoding="UTF-8"?>\n'+svg);
@@ -117,7 +144,13 @@ const W=Math.round(w*900/h);
 await page.setViewport({width:W,height:900});
 await page.setContent('<body style="margin:0;background:#fff"><div style="width:'+W+'px;height:900px">'+svg.replace('<svg ','<svg style="width:100%;height:100%" ')+'</div></body>');
 await page.screenshot({path:dir+name+'.png'});
+if(!globalThis.views)globalThis.views=[];
+globalThis.views.push(svg.replace('<svg ','<svg style="width:100%;height:100%" '));
 console.log(name,svg.length);
 }
+await page.setViewport({width:1280,height:1080});
+await page.setContent('<body style="background:#fff7e8;display:grid;grid-template-columns:620px 580px;grid-template-rows:520px 508px;gap:4px;margin:20px 38px">'+globalThis.views.map((s,i)=>'<div style="min-height:0;grid-row:'+(i===0?'span 2':'auto')+'">'+s+'</div>').join('')+'</body>');
+await page.screenshot({path:dir+'Preview.png'});
 }finally{await browser.close()}
+
 
