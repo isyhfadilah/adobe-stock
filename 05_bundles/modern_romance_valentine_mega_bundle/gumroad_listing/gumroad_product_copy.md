@@ -4,8 +4,8 @@
 - **Product Name**: Modern Romance — Geometric Flat Vector Mega Bundle (55 Files / 120+ Elements)
 - **Suggested Pricing**: **$19** *(Launch Promo: **$15** with code `ROMANCE20`)*
 - **Short Summary / Tagline**:
-  55 cohesive Bauhaus & Mid-Century Geometric Flat vector illustrations (120+ individual elements) in SVG, EPS & 3000px Transparent PNG. 100% Non-AI, Figma/Illustrator named layers, evergreen Valentine + Wedding + Self-Care themes.
-- **Gumroad Tags**: `valentine vectors`, `wedding clipart`, `geometric flat`, `bauhaus illustration`, `svg bundle`, `figma assets`, `romance icons`, `canva graphics`, `commercial license`, `non ai vector`
+  55 cohesive Bauhaus & Mid-Century Geometric Flat vector illustrations (120+ individual elements) in SVG, EPS & 3000px Transparent PNG. Organized named layers for Figma & Illustrator, evergreen Valentine + Wedding + Self-Care themes.
+- **Gumroad Tags**: `valentine vectors`, `wedding clipart`, `geometric flat`, `bauhaus illustration`, `svg bundle`, `figma assets`, `romance icons`, `canva graphics`, `commercial license`, `vector pack`
 
 ---
 
@@ -13,7 +13,7 @@
 
 ### Stop piecing together mismatched clipart. Build an entire Valentine's, Wedding, or Brand campaign in minutes.
 
-**Modern Romance** is a studio-grade **Geometric Flat Vector Mega Bundle** built around **one locked 10-color Bauhaus & Mid-Century Editorial Style Bible**. Every single illustration, icon, couple, pet, and social template shares the exact same flat geometric craft — zero clashing styles, zero messy outlines, and **100% original Non-AI vector geometry**.
+**Modern Romance** is a studio-grade **Geometric Flat Vector Mega Bundle** built around **one locked 10-color Bauhaus & Mid-Century Editorial palette**. Every single illustration, icon, couple, pet, and social template shares the exact same flat geometric craft — zero clashing styles, zero messy outlines, and **clean, fully editable vector geometry**.
 
 ---
 
