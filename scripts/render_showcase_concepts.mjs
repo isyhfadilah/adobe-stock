@@ -65,9 +65,9 @@ async function main() {
     .masthead { text-align: center; padding: 26px 0 8px 0; }
     .masthead h1 { font-family: 'Century Gothic', sans-serif; font-size: 98px; font-weight: 700; letter-spacing: 0.08em; line-height: 0.96; color: ${C.plum}; text-transform: uppercase; }
     .masthead p { font-size: 16px; letter-spacing: 0.16em; text-transform: uppercase; color: ${C.crimson}; margin-top: 12px; font-weight: 700; }
-    .shelf { flex: 1; display: flex; align-items: flex-end; justify-content: space-between; padding: 0 18px 18px 18px; border-bottom: 2px solid ${C.plum}; gap: 20px; }
-    .shelf img { height: 290px; width: auto; object-fit: contain; display: block; }
-    .shelf img.hero { height: 340px; }
+    .shelf { flex: 1; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end; justify-items: center; padding: 0 8px 18px 8px; border-bottom: 2px solid ${C.plum}; gap: 12px; }
+    .shelf img { width: 100%; height: 245px; object-fit: contain; display: block; }
+    .shelf img.hero { height: 280px; }
     .foot { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: ${C.plum}; font-weight: 700; }
   </style></head><body>
     <div class="top">
