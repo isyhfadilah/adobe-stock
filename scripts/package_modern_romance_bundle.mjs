@@ -343,40 +343,44 @@ async function renderShowcaseGraphics(browser) {
     .sh-soft { filter: drop-shadow(0 12px 18px rgba(43, 20, 41, 0.15)); }
     .sh-deep { filter: drop-shadow(0 16px 24px rgba(20, 8, 19, 0.34)); }
 
-    /* Bottom velvet plum horizon stage */
     .plum-band {
-      position: absolute; left: 0; right: 0; bottom: 0; height: 268px;
+      position: absolute; left: 0; right: 0; bottom: 0; height: 315px;
       background: #2B1429; z-index: 1;
     }
     .hdr {
-      position: absolute; top: 38px; left: 42px; z-index: 15;
+      position: absolute; top: 34px; left: 40px; right: 40px; z-index: 15;
+      display: flex; justify-content: space-between; align-items: flex-start;
     }
-    .t1 { font-size: 62px; line-height: 0.92; letter-spacing: -0.025em; color: #2B1429; }
-    .t2 { font-size: 62px; line-height: 0.92; letter-spacing: -0.025em; color: #B8324A; font-weight: 400; }
-    .sub { font-size: 14px; color: #6B5B68; margin-top: 10px; letter-spacing: 0.04em; }
+    .t1 { font-size: 64px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #2B1429; }
+    .t2 { font-size: 64px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; }
+    .sub { font-size: 13px; font-weight: 700; color: #6B5B68; margin-top: 10px; letter-spacing: 0.04em; }
 
-    /* Free-floating vectors straddling the ivory/plum split — ZERO boxes */
-    .el-bouquet { position: absolute; right: 162px; top: 28px; width: 135px; height: 175px; z-index: 8; transform: rotate(-7deg); }
-    .el-macaron { position: absolute; right: 24px; top: 52px; width: 155px; height: 180px; z-index: 10; }
-    .el-couple { position: absolute; left: 178px; top: 215px; width: 244px; height: 235px; z-index: 14; }
-    .el-scooter { position: absolute; left: 26px; bottom: 52px; width: 190px; height: 145px; z-index: 16; }
-    .el-cake { position: absolute; right: 28px; bottom: 48px; width: 175px; height: 185px; z-index: 16; }
+    /* Lush, bigger, tighter hero cluster straddling the ivory/plum horizon */
+    .el-bouquet { position: absolute; right: 155px; top: 18px; width: 165px; height: 210px; z-index: 8; transform: rotate(-8deg); }
+    .el-macaron { position: absolute; right: 12px; top: 44px; width: 185px; height: 210px; z-index: 10; }
+    .el-couple { position: absolute; left: 145px; top: 195px; width: 310px; height: 295px; z-index: 14; }
+    .el-scooter { position: absolute; left: 14px; bottom: 52px; width: 225px; height: 170px; z-index: 16; }
+    .el-cake { position: absolute; right: 16px; bottom: 48px; width: 215px; height: 225px; z-index: 16; }
+    .el-choco { position: absolute; left: 26px; top: 192px; width: 135px; height: 125px; z-index: 12; transform: rotate(-10deg); }
 
     .bot {
-      position: absolute; bottom: 18px; left: 42px; right: 42px; z-index: 20;
+      position: absolute; bottom: 16px; left: 40px; right: 40px; z-index: 20;
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(250, 243, 232, 0.72);
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(250, 243, 232, 0.78);
     }
   </style></head><body>
     <div class="plum-band"></div>
     <div class="hdr">
-      <div class="t1 serif">Modern</div>
-      <div class="t2 serif">Romance</div>
-      <div class="sub">55 vector artboards · 120+ elements</div>
+      <div>
+        <div class="t1 serif">Modern</div>
+        <div class="t2 serif">Romance</div>
+        <div class="sub">55 artboards · 120+ vector elements</div>
+      </div>
     </div>
 
     <div class="el-bouquet sh-soft">${slot('S123')}</div>
     <div class="el-macaron sh-soft">${slot('S127')}</div>
+    <div class="el-choco sh-soft">${slot('S126')}</div>
     <div class="el-couple sh-deep">${slot('S136')}</div>
     <div class="el-scooter sh-deep">${slot('S143')}</div>
     <div class="el-cake sh-deep">${slot('S166')}</div>
@@ -398,38 +402,38 @@ async function renderShowcaseGraphics(browser) {
   await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 2 });
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F3ECE1; }
-    /* Architectural deep plum lower-right stage + soft blush vertical book-spine on right edge */
+    /* Full-height rich velvet plum stage on right 60% with soft blush accent stripe */
     .plum-stage {
-      position: absolute; left: 480px; right: 0; bottom: 0; height: 350px;
+      position: absolute; left: 505px; right: 0; top: 0; bottom: 0;
       background: #2B1429; z-index: 1;
     }
     .blush-edge {
-      position: absolute; right: 0; top: 0; width: 42px; height: 370px;
-      background: #F4DCE1; z-index: 1;
+      position: absolute; left: 493px; top: 0; width: 12px; height: 720px;
+      background: #E896A6; z-index: 2;
     }
 
     .title-col {
-      position: absolute; left: 68px; top: 64px; bottom: 56px; width: 380px;
+      position: absolute; left: 60px; top: 58px; bottom: 54px; width: 395px;
       display: flex; flex-direction: column; justify-content: space-between; z-index: 15;
     }
-    .kicker { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A68; margin-bottom: 18px; }
-    .h1 { font-size: 96px; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
-    .h2 { font-size: 96px; line-height: 0.92; letter-spacing: -0.03em; color: #B8324A; font-weight: 400; margin-top: 2px; }
-    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 26px; max-width: 345px; }
+    .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #C4314B; margin-bottom: 14px; }
+    .h1 { font-size: 102px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
+    .h2 { font-size: 102px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; margin-top: 2px; }
+    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 24px; max-width: 350px; }
 
     .specs {
-      display: flex; gap: 28px; padding-top: 22px; border-top: 1px solid rgba(43, 20, 41, 0.18);
+      display: flex; gap: 28px; padding-top: 22px; border-top: 1.5px solid rgba(43, 20, 41, 0.18);
     }
-    .sp-n { font-size: 30px; color: #2B1429; line-height: 1; }
-    .sp-l { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C6C78; margin-top: 5px; }
+    .sp-n { font-size: 32px; font-weight: 700; color: #2B1429; line-height: 1; }
+    .sp-l { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7C6C78; margin-top: 5px; }
 
-    /* Free-floating upright & gently layered vectors straddling ivory & plum */
-    .el-letter { position: absolute; left: 485px; top: 44px; width: 195px; height: 225px; z-index: 8; }
-    .el-bouquet { position: absolute; left: 695px; top: 32px; width: 190px; height: 235px; z-index: 9; transform: rotate(-6deg); }
-    .el-macaron { position: absolute; right: 78px; top: 48px; width: 250px; height: 270px; z-index: 10; }
-    .el-couple { position: absolute; left: 735px; top: 245px; width: 310px; height: 295px; z-index: 14; }
-    .el-scooter { position: absolute; left: 495px; bottom: 36px; width: 275px; height: 210px; z-index: 16; }
-    .el-cake { position: absolute; right: 56px; bottom: 36px; width: 235px; height: 255px; z-index: 16; }
+    /* High-impact, lush, overlapping hero showcase across the deep plum stage */
+    .el-bouquet { position: absolute; left: 425px; top: 38px; width: 235px; height: 285px; z-index: 16; transform: rotate(-10deg); }
+    .el-couple { position: absolute; left: 670px; top: 105px; width: 375px; height: 355px; z-index: 12; }
+    .el-macaron { position: absolute; right: 20px; top: 22px; width: 270px; height: 295px; z-index: 14; }
+    .el-scooter { position: absolute; left: 475px; bottom: 26px; width: 320px; height: 245px; z-index: 16; }
+    .el-choco { position: absolute; left: 790px; bottom: 48px; width: 215px; height: 195px; z-index: 15; transform: rotate(-6deg); }
+    .el-cake { position: absolute; right: 22px; bottom: 22px; width: 265px; height: 285px; z-index: 17; }
   </style></head><body>
     <div class="canvas">
       <div class="plum-stage"></div>
@@ -437,7 +441,7 @@ async function renderShowcaseGraphics(browser) {
 
       <div class="title-col">
         <div>
-          <div class="kicker">Valentine &amp; Wedding Set</div>
+          <div class="kicker">Valentine &amp; Wedding Vector Set</div>
           <div class="h1 serif">Modern</div>
           <div class="h2 serif">Romance</div>
           <p class="lead">Flat vector scenes, icon packs, and social frames for greeting cards, cafés, invitations, and packaging.</p>
@@ -449,11 +453,11 @@ async function renderShowcaseGraphics(browser) {
         </div>
       </div>
 
-      <div class="el-letter shadow-soft">${slot('S121')}</div>
-      <div class="el-bouquet shadow-soft">${slot('S123')}</div>
-      <div class="el-macaron shadow-soft">${slot('S127')}</div>
       <div class="el-couple shadow-deep">${slot('S136')}</div>
+      <div class="el-bouquet shadow-soft">${slot('S123')}</div>
+      <div class="el-macaron shadow-deep">${slot('S127')}</div>
       <div class="el-scooter shadow-deep">${slot('S143')}</div>
+      <div class="el-choco shadow-deep">${slot('S126')}</div>
       <div class="el-cake shadow-deep">${slot('S166')}</div>
     </div>
     ${grainSvg(1280, 720)}
@@ -476,8 +480,8 @@ async function renderShowcaseGraphics(browser) {
       position: absolute; top: 40px; left: 60px; right: 60px; z-index: 15;
       display: flex; justify-content: space-between; align-items: flex-end;
     }
-    .hdr h2 { font-size: 54px; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
-    .hdr h2 em { font-style: normal; font-weight: 400; color: #B8324A; }
+    .hdr h2 { font-size: 54px; font-weight: 700; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
+    .hdr h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
     .hdr p { font-size: 16px; line-height: 1.5; color: #5E4A52; max-width: 390px; text-align: right; }
 
     /* 7 free-floating tight-cropped scenes crossing the blush/ivory horizon */
@@ -527,8 +531,8 @@ async function renderShowcaseGraphics(browser) {
       position: absolute; left: 58px; top: 56px; bottom: 56px; width: 290px;
       display: flex; flex-direction: column; justify-content: space-between; z-index: 20;
     }
-    .left-note h2 { font-size: 54px; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
-    .left-note h2 em { font-style: normal; font-weight: 400; color: #B8324A; }
+    .left-note h2 { font-size: 54px; font-weight: 700; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
+    .left-note h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
     .left-note p { font-size: 16px; line-height: 1.55; color: #5A4D57; margin-top: 18px; }
     .left-foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7E6F7A; }
 
@@ -592,7 +596,7 @@ async function renderShowcaseGraphics(browser) {
           <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
           <div class="phone-art">${slot('S121')}</div>
           <div style="text-align:center;">
-            <div class="serif" style="font-size:27px; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#B8324A; font-weight:400;">with love</span></div>
+            <div class="serif" style="font-size:27px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B; font-weight:700;">with love</span></div>
           </div>
         </div>
       </div>
@@ -610,8 +614,8 @@ async function renderShowcaseGraphics(browser) {
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #241122; color: #FAF3E8; padding: 42px 54px 44px; display: flex; flex-direction: column; }
     .hdr { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
-    .hdr h2 { font-size: 46px; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
-    .hdr h2 em { font-style: normal; font-weight: 400; color: #F28CA2; }
+    .hdr h2 { font-size: 46px; font-weight: 700; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
+    .hdr h2 em { font-style: normal; font-weight: 700; color: #F28CA2; }
     .hdr p { font-size: 15px; color: rgba(250, 243, 232, 0.72); }
 
     .rows { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 22px; min-height: 0; }
@@ -666,8 +670,8 @@ async function renderShowcaseGraphics(browser) {
       padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(43, 20, 41, 0.2);
       display: flex; justify-content: space-between; align-items: baseline;
     }
-    .top-title { font-size: 28px; color: #2B1429; letter-spacing: -0.02em; }
-    .top-title em { font-style: normal; font-weight: 400; color: #B8324A; }
+    .top-title { font-size: 28px; font-weight: 700; color: #2B1429; letter-spacing: -0.02em; }
+    .top-title em { font-style: normal; font-weight: 700; color: #C4314B; }
     .top-meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E6A; }
     .grid {
       flex: 1; min-height: 0;
