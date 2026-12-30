@@ -8,3 +8,4 @@ fs.writeFileSync('Contact-Sheet.html',html);
 const b=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});try{const p=await b.newPage();await p.setViewport({width:1440,height:1120});await p.setContent(html);await p.screenshot({path:'Contact-Sheet.png',fullPage:true})}finally{await b.close()}
 
 
+
