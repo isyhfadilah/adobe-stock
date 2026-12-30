@@ -294,8 +294,10 @@ async function renderShowcaseGraphics(browser) {
       <circle cx="1060" cy="460" r="220" fill="#FCE2E8"/>
       <!-- Bold oversized editorial arch rising from bottom -->
       <path d="M90,1200 L90,740 A510,510 0 0,1 1110,740 L1110,1200 Z" fill="${C.plum}"/>
-      <!-- Soft cream inner circle behind center couple for crisp contrast -->
-      <circle cx="600" cy="760" r="250" fill="${C.cream}"/>
+      <!-- Soft cream inner circle behind center couple + warm circles behind cats & cake for 100% contrast -->
+      <circle cx="600" cy="760" r="245" fill="${C.cream}"/>
+      <circle cx="215" cy="895" r="158" fill="#FCE2E8"/>
+      <circle cx="985" cy="885" r="155" fill="#F4E5D2"/>
       <!-- Subtle flat geometric accents -->
       <circle cx="195" cy="185" r="22" fill="${C.gold}"/>
       <rect x="980" y="160" width="38" height="38" fill="${C.sage}"/>
@@ -329,22 +331,22 @@ async function renderShowcaseGraphics(browser) {
     .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: ${C.crimson}; margin-bottom: 18px; }
     .h1 { font-size: 86px; font-weight: 700; line-height: 0.94; color: ${C.plum}; letter-spacing: -0.02em; }
     .h2 { font-size: 88px; font-weight: 700; line-height: 0.96; color: ${C.crimson}; margin-top: 2px; }
-    .lead { font-size: 19px; line-height: 1.5; color: ${C.plumMid}; margin-top: 24px; max-width: 390px; }
-    .meta-row { display: flex; align-items: center; gap: 22px; }
-    .meta-txt { font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: ${C.plum}; }
+    .lead { font-size: 18px; line-height: 1.5; color: ${C.plumMid}; margin-top: 22px; max-width: 340px; }
+    .meta-row { display: flex; align-items: center; gap: 16px; }
+    .meta-txt { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: ${C.plum}; white-space: nowrap; }
     .swatches { display: flex; gap: 6px; }
-    .sw { width: 14px; height: 14px; }
+    .sw { width: 13px; height: 13px; }
   </style></head><body>
     <svg class="bg-svg" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
       <!-- Sweeping geometric flat color blocks on right half -->
-      <path d="M560,0 L1280,0 L1280,720 L480,720 A460,460 0 0,1 560,0 Z" fill="${C.plum}"/>
+      <path d="M620,0 L1280,0 L1280,720 L540,720 A460,460 0 0,1 620,0 Z" fill="${C.plum}"/>
       <!-- Large warm cream & blush organic circles so dark illustrations pop with zero boxes -->
-      <circle cx="885" cy="370" r="245" fill="${C.cream}"/>
+      <circle cx="900" cy="365" r="240" fill="${C.cream}"/>
       <circle cx="1175" cy="155" r="165" fill="#FCE2E8"/>
       <circle cx="1165" cy="600" r="175" fill="#F4E5D2"/>
-      <circle cx="615" cy="595" r="145" fill="#F4E5D2"/>
+      <circle cx="650" cy="595" r="145" fill="#F4E5D2"/>
       <!-- Flat Bauhaus accents -->
-      <circle cx="610" cy="120" r="26" fill="${C.gold}"/>
+      <circle cx="640" cy="120" r="24" fill="${C.gold}"/>
       <rect x="64" y="34" width="44" height="5" fill="${C.crimson}"/>
     </svg>
 
@@ -364,12 +366,12 @@ async function renderShowcaseGraphics(browser) {
     </div>
 
     <!-- Full-bleed overlapping magazine collage (zero rectangular boxes!) -->
-    <img class="art" src="${getSvgDataUri('S136')}" style="width:490px; left:640px; top:120px; z-index:6;"/>
-    <img class="art" src="${getSvgDataUri('S127')}" style="width:330px; right:10px; top:10px; transform:rotate(6deg); z-index:5;"/>
-    <img class="art" src="${getSvgDataUri('S123')}" style="width:320px; left:520px; top:38px; transform:rotate(-10deg); z-index:4;"/>
-    <img class="art" src="${getSvgDataUri('S161')}" style="width:330px; left:465px; bottom:-10px; transform:rotate(-4deg); z-index:7;"/>
+    <img class="art" src="${getSvgDataUri('S136')}" style="width:480px; left:660px; top:120px; z-index:6;"/>
+    <img class="art" src="${getSvgDataUri('S127')}" style="width:325px; right:10px; top:12px; transform:rotate(6deg); z-index:5;"/>
+    <img class="art" src="${getSvgDataUri('S123')}" style="width:310px; left:545px; top:38px; transform:rotate(-10deg); z-index:4;"/>
+    <img class="art" src="${getSvgDataUri('S161')}" style="width:325px; left:500px; bottom:-10px; transform:rotate(-4deg); z-index:7;"/>
     <img class="art" src="${getSvgDataUri('S166')}" style="width:335px; right:15px; bottom:-12px; transform:rotate(4deg); z-index:7;"/>
-    <img class="art" src="${getSvgDataUri('S126')}" style="width:240px; left:790px; bottom:5px; transform:rotate(-7deg); z-index:8;"/>
+    <img class="art" src="${getSvgDataUri('S126')}" style="width:235px; left:810px; bottom:5px; transform:rotate(-7deg); z-index:8;"/>
   </body></html>`);
 
   // 02: Editorial Heroes Collage 1280x720 — Warm Cream & Blush Color-Block Spread
@@ -441,28 +443,28 @@ async function renderShowcaseGraphics(browser) {
   await snap('04_preview_packs_templates_banners_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
     body { width: 1280px; height: 720px; background: #F2E4D1; }
     .bg-svg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-    .hdr { position: relative; z-index: 10; padding: 38px 54px 0 54px; display: flex; justify-content: space-between; align-items: baseline; }
-    .title { font-size: 46px; font-weight: 700; color: ${C.plum}; letter-spacing: -0.01em; }
+    .hdr { position: relative; z-index: 10; padding: 38px 54px 0 54px; display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+    .title { font-size: 42px; font-weight: 700; color: ${C.plum}; letter-spacing: -0.01em; white-space: nowrap; }
     .title span { color: ${C.sage}; }
-    .sub { font-size: 14px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: ${C.plumMid}; }
+    .sub { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: ${C.plumMid}; white-space: nowrap; }
   </style></head><body>
     <svg class="bg-svg" viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg">
       <rect x="0" y="0" width="22" height="720" fill="${C.coral}"/>
-      <circle cx="960" cy="430" r="290" fill="${C.cream}"/>
-      <circle cx="290" cy="450" r="230" fill="#FCE2E8"/>
+      <circle cx="980" cy="430" r="290" fill="${C.cream}"/>
+      <circle cx="280" cy="450" r="230" fill="#FCE2E8"/>
     </svg>
 
     <div class="hdr">
       <div class="title">Icon Packs &amp; <span class="serif">Templates</span></div>
-      <div class="sub">12 MODULAR 6-IN-1 PACKS (72 ICONS) · STORIES · CAROUSELS · BANNERS</div>
+      <div class="sub">12 MODULAR PACKS (72 ICONS) · STORIES · CAROUSELS · BANNERS</div>
     </div>
 
     <!-- Dynamic magazine spread: stories, banner, carousels, icon packs (zero white boxes!) -->
-    <img class="art" src="${getSvgDataUri('S170')}" style="width:450px; left:46px; top:140px; transform:rotate(-3deg); z-index:5;"/>
-    <img class="art" src="${getSvgDataUri('S135')}" style="width:420px; left:455px; top:135px; transform:rotate(2deg); z-index:4;"/>
-    <img class="art" src="${getSvgDataUri('S175')}" style="width:445px; left:430px; bottom:24px; transform:rotate(-2deg); z-index:6;"/>
-    <img class="art" src="${getSvgDataUri('S129')}" style="width:390px; right:26px; top:118px; transform:rotate(3deg); z-index:5;"/>
-    <img class="art" src="${getSvgDataUri('S164')}" style="width:390px; right:30px; bottom:18px; transform:rotate(-3deg); z-index:6;"/>
+    <img class="art" src="${getSvgDataUri('S170')}" style="width:415px; left:46px; top:142px; transform:rotate(-3deg); z-index:5;"/>
+    <img class="art" src="${getSvgDataUri('S135')}" style="width:400px; left:470px; top:135px; transform:rotate(2deg); z-index:4;"/>
+    <img class="art" src="${getSvgDataUri('S175')}" style="width:435px; left:445px; bottom:24px; transform:rotate(-2deg); z-index:6;"/>
+    <img class="art" src="${getSvgDataUri('S129')}" style="width:375px; right:26px; top:118px; transform:rotate(3deg); z-index:5;"/>
+    <img class="art" src="${getSvgDataUri('S164')}" style="width:375px; right:30px; bottom:18px; transform:rotate(-3deg); z-index:6;"/>
   </body></html>`);
 
   // 05: Full 55-Asset Borderless Sticker-Sheet Contact Sheet (1920x1280)
