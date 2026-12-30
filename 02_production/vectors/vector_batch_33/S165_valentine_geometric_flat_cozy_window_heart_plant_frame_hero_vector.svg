@@ -35,15 +35,15 @@
       <rect x="-6" y="-145" width="12" height="145" fill="#2D7A62"/>
       <line x1="0" y1="-45" x2="-65" y2="-115" stroke="#2D7A62" stroke-width="10"/>
       <line x1="0" y1="-65" x2="65" y2="-125" stroke="#2D7A62" stroke-width="10"/>
-      <g transform="translate(0.0,-165.0) rotate(0) scale(0.680)">
+      <g id="heart_01" transform="translate(0.0,-165.0) rotate(0) scale(0.680)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2D7A62"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-78.0,-125.0) rotate(-22) scale(0.520)">
+      <g id="heart_02" transform="translate(-78.0,-125.0) rotate(-22) scale(0.520)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#5BA38A"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(78.0,-135.0) rotate(22) scale(0.520)">
+      <g id="heart_03" transform="translate(78.0,-135.0) rotate(22) scale(0.520)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2D7A62"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#5BA38A"/>
   </g>
@@ -55,7 +55,7 @@
     <g id="sill_cozy_mug" transform="translate(1925, 1525)">
       <path d="M 58 -45 C 105 -45, 105 35, 58 35" fill="none" stroke="#F4B942" stroke-width="20" stroke-linecap="round"/>
       <rect x="-65" y="-65" width="130" height="145" rx="22" fill="#D6334E"/>
-      <g transform="translate(0.0,12.0) rotate(0) scale(0.460)">
+      <g id="heart_04" transform="translate(0.0,12.0) rotate(0) scale(0.460)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -64,7 +64,7 @@
     <!-- Top Crown Split Heart & Floating Sparkles -->
     <circle cx="1500" cy="235" r="82" fill="#F4B942"/>
     <circle cx="1500" cy="235" r="64" fill="#2B1429"/>
-    <g transform="translate(1500.0,240.0) rotate(0) scale(0.480)">
+    <g id="heart_05" transform="translate(1500.0,240.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

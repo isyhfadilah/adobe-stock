@@ -36,7 +36,7 @@
       <!-- Top-Mid Cream Arch Tile with Split Heart -->
       <rect x="1760" y="0" width="620" height="660" fill="#4A2146"/>
       <path d="M 1835 660 L 1835 345 A 235 235 0 0 1 2305 345 L 2305 660 Z" fill="#FAF3E8"/>
-      <g transform="translate(2070.0,395.0) rotate(0) scale(1.380)">
+      <g id="heart_01" transform="translate(2070.0,395.0) rotate(0) scale(1.380)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -44,15 +44,15 @@
 
       <!-- Mid-Right Crimson Hero Tile with Bauhaus Rose & Leaves -->
       <rect x="1760" y="660" width="620" height="680" fill="#D6334E"/>
-      <g transform="translate(1965.0,1145.0) rotate(-45)">
+      <g id="leaf_01" transform="translate(1965.0,1145.0) rotate(-45)">
     <path d="M 0 0 C -62.0 -73.5, -55.8 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 62.0 -73.5, 55.8 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2175.0,1145.0) rotate(45)">
+      <g id="leaf_02" transform="translate(2175.0,1145.0) rotate(45)">
     <path d="M 0 0 C -62.0 -73.5, -55.8 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 62.0 -73.5, 55.8 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2070.0,965.0)">
+      <g id="rose_01" transform="translate(2070.0,965.0)">
     <circle cx="0" cy="0" r="148" fill="#2B1429"/>
     <path d="M -125.8 0 A 125.8 125.8 0 0 1 125.8 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="17.8" r="82.9" fill="#2B1429"/>
@@ -64,7 +64,7 @@
       <rect x="2380" y="660" width="620" height="680" fill="#F28CA2"/>
       <circle cx="2690" cy="1000" r="215" fill="#FAF3E8"/>
       <!-- Stylized Geometric Flat Candle Flame & Heart -->
-      <g transform="translate(2690.0,995.0) rotate(0) scale(1.320)">
+      <g id="heart_02" transform="translate(2690.0,995.0) rotate(0) scale(1.320)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
@@ -74,15 +74,15 @@
       <!-- Bottom-Mid Gold Tile with Botanical Tulips -->
       <rect x="1760" y="1340" width="620" height="660" fill="#F4B942"/>
       <path d="M 1760 2000 A 310 310 0 0 1 2380 2000 Z" fill="#4A2146"/>
-      <g transform="translate(1985.0,1825.0) rotate(-35)">
+      <g id="leaf_03" transform="translate(1985.0,1825.0) rotate(-35)">
     <path d="M 0 0 C -60.0 -73.5, -54.0 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 60.0 -73.5, 54.0 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2155.0,1825.0) rotate(35)">
+      <g id="tulip_01" transform="translate(2155.0,1825.0) rotate(35)">
     <path d="M 0 0 C -60.0 -73.5, -54.0 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 60.0 -73.5, 54.0 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2070.0,1735.0) rotate(0) scale(1.750)">
+      <g id="tulip_02" transform="translate(2070.0,1735.0) rotate(0) scale(1.750)">
     <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#FAF3E8"/>
     <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
     <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
@@ -91,7 +91,7 @@
       <!-- Bottom-Right CreamDark Tile with Geometric Split Heart -->
       <rect x="2380" y="1340" width="620" height="660" fill="#EDE0CE"/>
       <path d="M 2380 1340 A 620 620 0 0 1 3000 1960 L 3000 1340 Z" fill="#D6334E"/>
-      <g transform="translate(2655.0,1715.0) rotate(0) scale(1.450)">
+      <g id="heart_03" transform="translate(2655.0,1715.0) rotate(0) scale(1.450)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
   </g>

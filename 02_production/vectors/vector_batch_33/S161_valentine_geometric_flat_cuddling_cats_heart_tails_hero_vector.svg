@@ -75,7 +75,7 @@
     </g>
 
     <!-- Glowing Floating Split Heart & Sparkles Above Cats -->
-    <g transform="translate(1500.0,915.0) rotate(0) scale(1.380)">
+    <g id="heart_01" transform="translate(1500.0,915.0) rotate(0) scale(1.380)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

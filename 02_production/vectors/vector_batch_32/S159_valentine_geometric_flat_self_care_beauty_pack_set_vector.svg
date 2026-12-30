@@ -8,7 +8,7 @@
     <!-- ITEM 1 (Top-Left: 560, 540): Luxury Crimson Lipstick -->
     <g id="spa_01_luxury_lipstick" transform="translate(560, 550)">
       <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
-      <g transform="rotate(14)">
+      <g id="element_group_01" transform="rotate(14)">
         <!-- Sculpted Crimson Bullet Tip -->
         <path d="M -42 -115 L -42 -195 C -42 -225, 42 -185, 42 -135 L 42 -115 Z" fill="#D6334E"/>
         <!-- Gold Middle Tube -->
@@ -16,7 +16,7 @@
         <!-- Plum Base Case -->
         <rect x="-66" y="10" width="132" height="185" rx="20" fill="#2B1429"/>
         <rect x="-66" y="10" width="132" height="24" fill="#E56B4E"/>
-        <g transform="translate(0.0,108.0) rotate(0) scale(0.380)">
+        <g id="heart_01" transform="translate(0.0,108.0) rotate(0) scale(0.380)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
@@ -36,7 +36,7 @@
       <!-- Peaceful Closed Eyelash Arcs -->
       <path d="M -135 -12 Q -95 28 -55 -12" fill="none" stroke="#2B1429" stroke-width="14" stroke-linecap="round"/>
       <path d="M 55 -12 Q 95 28 135 -12" fill="none" stroke="#2B1429" stroke-width="14" stroke-linecap="round"/>
-      <g transform="translate(0.0,-145.0) rotate(0) scale(0.480)">
+      <g id="heart_02" transform="translate(0.0,-145.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -55,11 +55,11 @@
       <path d="M -135 55 C -135 -35, -65 -45, 0 -45 C 65 -45, 135 -35, 135 55 L 135 155 Q 135 185 105 185 L -105 185 Q -135 185 -135 155 Z" fill="#D6334E"/>
       <path d="M 0 -45 C 65 -45, 135 -35, 135 55 L 135 155 Q 135 185 105 185 L 0 185 Z" fill="#E56B4E"/>
       <rect x="-82" y="15" width="164" height="115" rx="16" fill="#FAF3E8"/>
-      <g transform="translate(0.0,74.0) rotate(0) scale(0.460)">
+      <g id="heart_03" transform="translate(0.0,74.0) rotate(0) scale(0.460)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-      <g transform="translate(145.0,165.0) rotate(34)">
+      <g id="leaf_01" transform="translate(145.0,165.0) rotate(34)">
     <path d="M 0 0 C -28.0 -32.4, -25.2 -84.2, 0 -108.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 28.0 -32.4, 25.2 -84.2, 0 -108.0 Z" fill="#5BA38A"/>
   </g>
@@ -77,7 +77,7 @@
       <path d="M -148 25 A 148 148 0 0 0 148 25 Z" fill="#E56B4E"/>
       <!-- Gold Center Fizz Band -->
       <rect x="-152" y="6" width="304" height="38" rx="19" fill="#F4B942"/>
-      <g transform="translate(0.0,-68.0) rotate(0) scale(0.520)">
+      <g id="heart_04" transform="translate(0.0,-68.0) rotate(0) scale(0.520)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
@@ -96,7 +96,7 @@
       <circle cx="0" cy="22" r="142" fill="#D6334E"/>
       <path d="M 0 -120 A 142 142 0 0 1 0 164 Z" fill="#E56B4E"/>
       <circle cx="0" cy="22" r="68" fill="#FAF3E8"/>
-      <g transform="translate(0.0,54.0) rotate(0)">
+      <g id="leaf_02" transform="translate(0.0,54.0) rotate(0)">
     <path d="M 0 0 C -22.0 -21.6, -19.8 -56.2, 0 -72.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 22.0 -21.6, 19.8 -56.2, 0 -72.0 Z" fill="#5BA38A"/>
   </g>
@@ -105,7 +105,7 @@
     <!-- ITEM 6 (Bottom-Right: 2440, 1460): Vintage Gold Hand Mirror -->
     <g id="spa_06_vintage_hand_mirror" transform="translate(2440, 1470)">
       <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
-      <g transform="rotate(24)">
+      <g id="element_group_02" transform="rotate(24)">
         <!-- Handle -->
         <rect x="-22" y="65" width="44" height="155" rx="22" fill="#F4B942"/>
         <circle cx="0" cy="215" r="30" fill="#2B1429"/>
@@ -113,7 +113,7 @@
         <ellipse cx="0" cy="-48" rx="122" ry="148" fill="#F4B942"/>
         <ellipse cx="0" cy="-48" rx="98" ry="124" fill="#2B1429"/>
         <ellipse cx="0" cy="-48" rx="84" ry="108" fill="#FAF3E8"/>
-        <g transform="translate(0.0,-44.0) rotate(0) scale(0.580)">
+        <g id="heart_05" transform="translate(0.0,-44.0) rotate(0) scale(0.580)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

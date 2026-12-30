@@ -9,7 +9,7 @@
     <ellipse cx="1500" cy="1795" rx="720" ry="52" fill="#EDE0CE"/>
 
     <!-- Sculpted Pedestal Cake Stand -->
-    <g id="cake_stand_s130">
+    <g id="cake_stand">
       <path d="M 1185 1785 C 1215 1665, 1345 1625, 1500 1625 C 1655 1625, 1785 1665, 1815 1785 Z" fill="#2B1429"/>
       <path d="M 1500 1625 C 1655 1625, 1785 1665, 1815 1785 L 1500 1785 Z" fill="#4A2146"/>
       <rect x="1445" y="1465" width="110" height="175" fill="#2B1429"/>
@@ -19,11 +19,11 @@
     </g>
 
     <!-- Background Botanical Leaves Framing Cake -->
-    <g transform="translate(975.0,1385.0) rotate(-48)">
+    <g id="leaf_01" transform="translate(975.0,1385.0) rotate(-48)">
     <path d="M 0 0 C -68.0 -85.5, -61.2 -222.3, 0 -285.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 68.0 -85.5, 61.2 -222.3, 0 -285.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(2025.0,1385.0) rotate(48)">
+    <g id="leaf_02" transform="translate(2025.0,1385.0) rotate(48)">
     <path d="M 0 0 C -68.0 -85.5, -61.2 -222.3, 0 -285.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 68.0 -85.5, 61.2 -222.3, 0 -285.0 Z" fill="#5BA38A"/>
   </g>
@@ -38,15 +38,15 @@
       <!-- Glossy Plum Chocolate Ganache Drips on Bottom Tier -->
       <path d="M 1015 1065 L 1985 1065 L 1985 1135 C 1935 1135, 1915 1185, 1875 1185 C 1835 1185, 1815 1115, 1765 1115 C 1715 1115, 1695 1205, 1645 1205 C 1595 1205, 1575 1125, 1500 1125 C 1425 1125, 1405 1195, 1355 1195 C 1305 1195, 1285 1115, 1235 1115 C 1185 1115, 1165 1185, 1125 1185 C 1085 1185, 1065 1135, 1015 1135 Z" fill="#2B1429"/>
       <!-- Mini Hearts Along Bottom Tier Front -->
-      <g transform="translate(1215.0,1335.0) rotate(0) scale(0.420)">
+      <g id="heart_01" transform="translate(1215.0,1335.0) rotate(0) scale(0.420)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
   </g>
-      <g transform="translate(1500.0,1335.0) rotate(0) scale(0.480)">
+      <g id="heart_02" transform="translate(1500.0,1335.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
-      <g transform="translate(1785.0,1335.0) rotate(0) scale(0.420)">
+      <g id="heart_03" transform="translate(1785.0,1335.0) rotate(0) scale(0.420)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
   </g>
@@ -68,13 +68,13 @@
       <rect x="1490" y="455" width="20" height="305" rx="10" fill="#F4B942"/>
       <circle cx="1500" cy="445" r="118" fill="#F4B942"/>
       <circle cx="1500" cy="445" r="96" fill="#2B1429"/>
-      <g transform="translate(1500.0,452.0) rotate(0) scale(0.760)">
+      <g id="heart_04" transform="translate(1500.0,452.0) rotate(0) scale(0.760)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
 
       <!-- Flanking Chocolate-Dipped Strawberries on Top Tier -->
-      <g transform="translate(1315.0,675.0) rotate(-18) scale(1.080)">
+      <g id="strawberry_01" transform="translate(1315.0,675.0) rotate(-18) scale(1.080)">
     <!-- Stem -->
     <rect x="-5" y="-122" width="10" height="32" rx="5" fill="#2D7A62"/>
     <!-- Berry Body (Split-Tone Left Crimson / Right Coral) -->
@@ -96,7 +96,7 @@
     <path d="M 0 -86 C -24 -76, -34 -52, -24 -36 C -10 -48, -4 -66, 0 -86 Z" fill="#5BA38A"/>
     <path d="M 0 -86 C 24 -76, 34 -52, 24 -36 C 10 -48, 4 -66, 0 -86 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(1685.0,675.0) rotate(18) scale(1.080)">
+      <g id="strawberry_02" transform="translate(1685.0,675.0) rotate(18) scale(1.080)">
     <!-- Stem -->
     <rect x="-5" y="-122" width="10" height="32" rx="5" fill="#2D7A62"/>
     <!-- Berry Body (Split-Tone Left Crimson / Right Coral) -->
@@ -120,7 +120,7 @@
   </g>
 
       <!-- Mini Macarons Resting on Lower Tier Ledge -->
-      <g transform="translate(1105.0,1018.0) rotate(-6)">
+      <g id="macaron_01" transform="translate(1105.0,1018.0) rotate(-6)">
     <!-- Bottom Shell -->
     <path d="M -82.5 19.3 L 82.5 19.3 C 82.5 50.7, -82.5 50.7, -82.5 19.3 Z" fill="#E56B4E"/>
     <!-- Bottom Foot Collar -->
@@ -134,7 +134,7 @@
     <!-- Crisp Geometric Flat Highlight Arc on Left Dome -->
     <path d="M -53.6 -27.9 A 45.4 20.6 0 0 1 -9.9 -41.6" fill="none" stroke="#FAF3E8" stroke-width="5.5" stroke-linecap="round" opacity="0.65"/>
   </g>
-      <g transform="translate(1895.0,1018.0) rotate(6)">
+      <g id="macaron_02" transform="translate(1895.0,1018.0) rotate(6)">
     <!-- Bottom Shell -->
     <path d="M -82.5 19.3 L 82.5 19.3 C 82.5 50.7, -82.5 50.7, -82.5 19.3 Z" fill="#D6334E"/>
     <!-- Bottom Foot Collar -->
@@ -154,11 +154,11 @@
     <path d="M 1500 169 Q 1500 211 1556 225 Q 1500 239 1500 281 Q 1500 239 1444 225 Q 1500 211 1500 169 Z" fill="#F4B942"/>
     <path d="M 1055 497 Q 1055 533 1103 545 Q 1055 557 1055 593 Q 1055 557 1007 545 Q 1055 533 1055 497 Z" fill="#F4B942"/>
     <path d="M 1945 497 Q 1945 533 1993 545 Q 1945 557 1945 593 Q 1945 557 1897 545 Q 1945 533 1945 497 Z" fill="#F4B942"/>
-    <g transform="translate(935.0,845.0) rotate(-14) scale(0.620)">
+    <g id="heart_05" transform="translate(935.0,845.0) rotate(-14) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
-    <g transform="translate(2065.0,845.0) rotate(14) scale(0.620)">
+    <g id="heart_06" transform="translate(2065.0,845.0) rotate(14) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>

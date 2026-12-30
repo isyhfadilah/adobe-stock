@@ -26,7 +26,7 @@
       <rect x="-126" y="-25" width="252" height="310" rx="16" fill="#FAF3E8"/>
       <rect x="-126" y="-25" width="252" height="42" rx="10" fill="#D6334E"/>
       <rect x="-102" y="235" width="204" height="14" rx="7" fill="#F4B942"/>
-      <g transform="translate(0.0,125.0) rotate(0) scale(0.760)">
+      <g id="heart_01" transform="translate(0.0,125.0) rotate(0) scale(0.760)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -60,7 +60,7 @@
 
     <!-- Two Crystal Wine Glasses (Right-Center Pair) -->
     
-    <g transform="translate(1825,1400)">
+    <g id="element_group_01" transform="translate(1825,1400)">
       <!-- Glass Bowl -->
       <path d="M -98 -185 L 98 -185 L 92 -82 C 88 22, 46 68, 0 68 C -46 68, -88 22, -92 -82 Z" fill="#FAF3E8"/>
       <!-- Wine Liquid Fill -->
@@ -74,7 +74,7 @@
       <path d="M -82 285 C -82 262, 82 262, 82 285 Z" fill="#2B1429"/>
     </g>
     
-    <g transform="translate(2065,1400)">
+    <g id="element_group_02" transform="translate(2065,1400)">
       <!-- Glass Bowl -->
       <path d="M -98 -185 L 98 -185 L 92 -82 C 88 22, 46 68, 0 68 C -46 68, -88 22, -92 -82 Z" fill="#FAF3E8"/>
       <!-- Wine Liquid Fill -->
@@ -92,15 +92,15 @@
     <g id="single_rose_bud_vase" transform="translate(795, 1465)">
       <!-- Botanical Stem & Leaves -->
       <rect x="-8" y="-365" width="16" height="245" fill="#2D7A62"/>
-      <g transform="translate(-4.0,-225.0) rotate(-48)">
+      <g id="leaf_01" transform="translate(-4.0,-225.0) rotate(-48)">
     <path d="M 0 0 C -42.0 -46.5, -37.8 -120.9, 0 -155.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 42.0 -46.5, 37.8 -120.9, 0 -155.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(4.0,-265.0) rotate(46)">
+      <g id="rose_01" transform="translate(4.0,-265.0) rotate(46)">
     <path d="M 0 0 C -36.0 -40.5, -32.4 -105.3, 0 -135.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 36.0 -40.5, 32.4 -105.3, 0 -135.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(0.0,-375.0)">
+      <g id="rose_02" transform="translate(0.0,-375.0)">
     <circle cx="0" cy="0" r="86" fill="#D6334E"/>
     <path d="M -73.1 0 A 73.1 73.1 0 0 1 73.1 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="10.3" r="48.2" fill="#D6334E"/>
@@ -115,11 +115,11 @@
 
     <!-- Floating Romantic Hearts & Sparkles -->
     <g id="dinner_sparkles">
-      <g transform="translate(1945.0,965.0) rotate(10) scale(0.740)">
+      <g id="heart_02" transform="translate(1945.0,965.0) rotate(10) scale(0.740)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(1215.0,465.0) rotate(-14) scale(0.580)">
+      <g id="heart_03" transform="translate(1215.0,465.0) rotate(-14) scale(0.580)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>

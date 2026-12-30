@@ -10,30 +10,30 @@
 
     <!-- Flanking Botanical Leaves & Bauhaus Roses -->
     <g id="player_botanicals">
-      <g transform="translate(945.0,1465.0) rotate(-48)">
+      <g id="leaf_01" transform="translate(945.0,1465.0) rotate(-48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2055.0,1465.0) rotate(48)">
+      <g id="leaf_02" transform="translate(2055.0,1465.0) rotate(48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(995.0,785.0) rotate(-38)">
+      <g id="leaf_03" transform="translate(995.0,785.0) rotate(-38)">
     <path d="M 0 0 C -60.0 -73.5, -54.0 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 60.0 -73.5, 54.0 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(2005.0,785.0) rotate(38)">
+      <g id="leaf_04" transform="translate(2005.0,785.0) rotate(38)">
     <path d="M 0 0 C -60.0 -73.5, -54.0 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 60.0 -73.5, 54.0 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(895.0,1525.0)">
+      <g id="rose_01" transform="translate(895.0,1525.0)">
     <circle cx="0" cy="0" r="92" fill="#D6334E"/>
     <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="11.0" r="51.5" fill="#D6334E"/>
     <path d="M 0 -38.6 A 38.6 38.6 0 1 0 0 38.6 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="22.1" fill="#F4B942"/>
   </g>
-      <g transform="translate(2105.0,1525.0)">
+      <g id="rose_02" transform="translate(2105.0,1525.0)">
     <circle cx="0" cy="0" r="92" fill="#E56B4E"/>
     <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="11.0" r="51.5" fill="#E56B4E"/>
@@ -55,15 +55,15 @@
         <!-- Sunset Arch & Golden Sun Inside Album Art -->
         <path d="M -365 365 L -365 65 A 365 365 0 0 1 365 65 L 365 365 Z" fill="#2B1429"/>
         <circle cx="0" cy="-65" r="205" fill="#F4B942"/>
-        <g transform="translate(0.0,-55.0) rotate(0) scale(1.380)">
+        <g id="heart_01" transform="translate(0.0,-55.0) rotate(0) scale(1.380)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-        <g transform="translate(-165.0,315.0) rotate(-32)">
+        <g id="leaf_05" transform="translate(-165.0,315.0) rotate(-32)">
     <path d="M 0 0 C -48.0 -55.5, -43.2 -144.3, 0 -185.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 48.0 -55.5, 43.2 -144.3, 0 -185.0 Z" fill="#5BA38A"/>
   </g>
-        <g transform="translate(165.0,315.0) rotate(32)">
+        <g id="leaf_06" transform="translate(165.0,315.0) rotate(32)">
     <path d="M 0 0 C -48.0 -55.5, -43.2 -144.3, 0 -185.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 48.0 -55.5, 43.2 -144.3, 0 -185.0 Z" fill="#5BA38A"/>
   </g>
@@ -74,7 +74,7 @@
       <!-- Track Title Bars & Heart Like Button (Pure Geometric, 0 Text Tags) -->
       <rect x="-355" y="215" width="445" height="32" rx="16" fill="#2B1429"/>
       <rect x="-355" y="268" width="285" height="22" rx="11" fill="#E56B4E"/>
-      <g transform="translate(315.0,255.0) rotate(0) scale(0.580)">
+      <g id="heart_02" transform="translate(315.0,255.0) rotate(0) scale(0.580)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
@@ -87,7 +87,7 @@
 
       <!-- Playback Controls (Prev / Hero Play Circle / Next) -->
       <!-- Previous -->
-      <g transform="translate(-215, 515)">
+      <g id="element_group_01" transform="translate(-215, 515)">
         <rect x="-38" y="-36" width="16" height="72" rx="8" fill="#2B1429"/>
         <polygon points="34,-36 -22,0 34,36" fill="#2B1429"/>
       </g>
@@ -96,21 +96,21 @@
       <circle cx="0" cy="515" r="72" fill="#F4B942"/>
       <polygon points="-22,475 42,515 -22,555" fill="#2B1429"/>
       <!-- Next -->
-      <g transform="translate(215, 515)">
+      <g id="music_note_01" transform="translate(215, 515)">
         <polygon points="-34,-36 22,0 -34,36" fill="#2B1429"/>
         <rect x="22" y="-36" width="16" height="72" rx="8" fill="#2B1429"/>
       </g>
     </g>
 
     <!-- Floating Musical Notes & Sparkles -->
-    <g transform="translate(865,545) scale(1.150)">
+    <g id="music_note_02" transform="translate(865,545) scale(1.150)">
     <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#D6334E"/>
     <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#D6334E"/>
     <rect x="-6" y="-62" width="16" height="106" fill="#D6334E"/>
     <rect x="64" y="-76" width="16" height="106" fill="#D6334E"/>
     <polygon points="-6,-62 80,-78 80,-52 -6,-36" fill="#D6334E"/>
   </g>
-    <g transform="translate(2135,545) scale(1.150)">
+    <g id="music_note_03" transform="translate(2135,545) scale(1.150)">
     <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#2B1429"/>
     <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#2B1429"/>
     <rect x="-6" y="-62" width="16" height="106" fill="#2B1429"/>

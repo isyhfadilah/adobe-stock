@@ -27,7 +27,7 @@
       <path d="M 0 -165 C -96 -165, -124 -85, -102 -20 C -84 35, -48 56, -34 72 L 34 72 C 48 56, 84 35, 102 -20 C 124 -85, 96 -165, 0 -165 Z" fill="#D6334E"/>
       <path d="M 0 -165 C -46 -165, -62 -85, -52 -20 C -42 35, -24 56, -16 72 L 16 72 C 24 56, 42 35, 52 -20 C 62 -85, 46 -165, 0 -165 Z" fill="#FAF3E8"/>
       <circle cx="0" cy="-52" r="34" fill="#F4B942"/>
-      <g transform="translate(0.0,-49.0) rotate(0) scale(0.240)">
+      <g id="heart_01" transform="translate(0.0,-49.0) rotate(0) scale(0.240)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -71,11 +71,11 @@
     </g>
 
     <!-- Floating Romantic Hearts & Sparkles -->
-    <g transform="translate(1125.0,925.0) rotate(-14) scale(0.720)">
+    <g id="heart_02" transform="translate(1125.0,925.0) rotate(-14) scale(0.720)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-    <g transform="translate(1500.0,365.0) rotate(0) scale(0.640)">
+    <g id="heart_03" transform="translate(1500.0,365.0) rotate(0) scale(0.640)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

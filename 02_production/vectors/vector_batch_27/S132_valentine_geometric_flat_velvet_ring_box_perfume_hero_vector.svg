@@ -10,26 +10,26 @@
 
     <!-- Background Botanical Leaves Framing Keepsakes -->
     <g id="keepsakes_botanicals">
-      <g transform="translate(775.0,1525.0) rotate(-46)">
+      <g id="leaf_01" transform="translate(775.0,1525.0) rotate(-46)">
     <path d="M 0 0 C -82.0 -100.5, -73.8 -261.3, 0 -335.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 82.0 -100.5, 73.8 -261.3, 0 -335.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(2215.0,1515.0) rotate(48)">
+      <g id="leaf_02" transform="translate(2215.0,1515.0) rotate(48)">
     <path d="M 0 0 C -84.0 -103.5, -75.6 -269.1, 0 -345.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 84.0 -103.5, 75.6 -269.1, 0 -345.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(1455.0,1145.0) rotate(-14)">
+      <g id="leaf_03" transform="translate(1455.0,1145.0) rotate(-14)">
     <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(2195.0,1565.0)">
+      <g id="rose_01" transform="translate(2195.0,1565.0)">
     <circle cx="0" cy="0" r="96" fill="#D6334E"/>
     <path d="M -81.6 0 A 81.6 81.6 0 0 1 81.6 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="11.5" r="53.8" fill="#D6334E"/>
     <path d="M 0 -40.3 A 40.3 40.3 0 1 0 0 40.3 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="23.0" fill="#F4B942"/>
   </g>
-      <g transform="translate(825.0,1595.0)">
+      <g id="rose_02" transform="translate(825.0,1595.0)">
     <circle cx="0" cy="0" r="82" fill="#E56B4E"/>
     <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="9.8" r="45.9" fill="#E56B4E"/>
@@ -55,7 +55,7 @@
       <!-- Editorial Cream Square Perfume Label -->
       <rect x="-185" y="-115" width="370" height="390" rx="24" fill="#FAF3E8"/>
       <rect x="-158" y="-88" width="316" height="336" rx="14" fill="none" stroke="#F4B942" stroke-width="10"/>
-      <g transform="translate(0.0,68.0) rotate(0) scale(0.920)">
+      <g id="heart_01" transform="translate(0.0,68.0) rotate(0) scale(0.920)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -104,11 +104,11 @@
       <path d="M 915 825 Q 915 855 955 865 Q 915 875 915 905 Q 915 875 875 865 Q 915 855 915 825 Z" fill="#F4B942"/>
       <path d="M 1395 825 Q 1395 855 1435 865 Q 1395 875 1395 905 Q 1395 875 1355 865 Q 1395 855 1395 825 Z" fill="#F4B942"/>
       <path d="M 2285 633 Q 2285 672 2337 685 Q 2285 698 2285 737 Q 2285 698 2233 685 Q 2285 672 2285 633 Z" fill="#F4B942"/>
-      <g transform="translate(1535.0,545.0) rotate(-10) scale(0.720)">
+      <g id="heart_02" transform="translate(1535.0,545.0) rotate(-10) scale(0.720)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
-      <g transform="translate(725.0,1115.0) rotate(-18) scale(0.560)">
+      <g id="heart_03" transform="translate(725.0,1115.0) rotate(-18) scale(0.560)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>

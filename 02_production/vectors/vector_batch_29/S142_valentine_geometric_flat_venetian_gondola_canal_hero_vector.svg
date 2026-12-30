@@ -31,7 +31,7 @@
       <!-- Plush Crimson Velvet Passenger Seat & Blush Cushion -->
       <path d="M -225 0 L -225 -165 C -225 -215, -165 -235, -115 -235 L 115 -235 C 165 -235, 225 -215, 225 -165 L 225 0 Z" fill="#D6334E"/>
       <rect x="-155" y="-135" width="310" height="135" rx="34" fill="#F28CA2"/>
-      <g transform="translate(0.0,-68.0) rotate(0) scale(0.560)">
+      <g id="heart_01" transform="translate(0.0,-68.0) rotate(0) scale(0.560)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -62,7 +62,7 @@
     </g>
 
     <!-- Floating Romantic Hearts & Night Stars -->
-    <g transform="translate(1500.0,795.0) rotate(0) scale(1.120)">
+    <g id="heart_02" transform="translate(1500.0,795.0) rotate(0) scale(1.120)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>

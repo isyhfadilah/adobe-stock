@@ -10,23 +10,23 @@
 
     <!-- Lush Botanical Leaves & Bauhaus Roses Framing Padlock -->
     <g id="padlock_botanicals">
-      <g transform="translate(965.0,1465.0) rotate(-48)">
+      <g id="leaf_01" transform="translate(965.0,1465.0) rotate(-48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(1795.0,1465.0) rotate(48)">
+      <g id="leaf_02" transform="translate(1795.0,1465.0) rotate(48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(1035.0,1025.0) rotate(-36)">
+      <g id="leaf_03" transform="translate(1035.0,1025.0) rotate(-36)">
     <path d="M 0 0 C -62.0 -76.5, -55.8 -198.9, 0 -255.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 62.0 -76.5, 55.8 -198.9, 0 -255.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(1725.0,1025.0) rotate(36)">
+      <g id="tulip_01" transform="translate(1725.0,1025.0) rotate(36)">
     <path d="M 0 0 C -62.0 -76.5, -55.8 -198.9, 0 -255.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 62.0 -76.5, 55.8 -198.9, 0 -255.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(915.0,1215.0) rotate(-32) scale(1.380)">
+      <g id="tulip_02" transform="translate(915.0,1215.0) rotate(-32) scale(1.380)">
     <!-- Center petal -->
     <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
     <!-- Left quarter-circle petal -->
@@ -34,14 +34,14 @@
     <!-- Right quarter-circle petal -->
     <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(965.0,1545.0)">
+      <g id="rose_01" transform="translate(965.0,1545.0)">
     <circle cx="0" cy="0" r="98" fill="#D6334E"/>
     <path d="M -83.3 0 A 83.3 83.3 0 0 1 83.3 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="11.8" r="54.9" fill="#D6334E"/>
     <path d="M 0 -41.2 A 41.2 41.2 0 1 0 0 41.2 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="23.5" fill="#F4B942"/>
   </g>
-      <g transform="translate(1795.0,1555.0)">
+      <g id="rose_02" transform="translate(1795.0,1555.0)">
     <circle cx="0" cy="0" r="92" fill="#E56B4E"/>
     <path d="M -78.2 0 A 78.2 78.2 0 0 1 78.2 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="11.0" r="51.5" fill="#E56B4E"/>
@@ -60,22 +60,22 @@
       <rect x="163" y="-175" width="102" height="44" rx="22" fill="#E56B4E"/>
 
       <!-- Sculpted Heart Padlock Body (Deep Plum Outer Rim + Crimson/Coral Split Face) -->
-      <g transform="translate(0, 38)">
-        <g transform="translate(0.0,0.0) rotate(0) scale(6.250)">
+      <g id="heart_01" transform="translate(0, 38)">
+        <g id="heart_02" transform="translate(0.0,0.0) rotate(0) scale(6.250)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
   </g>
       </g>
-      <g transform="translate(0.0,0.0) rotate(0) scale(6.250)">
+      <g id="heart_03" transform="translate(0.0,0.0) rotate(0) scale(6.250)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
       <!-- Inner Gold Architectural Trim Heart -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(5.250)">
+      <g id="heart_04" transform="translate(0.0,0.0) rotate(0) scale(5.250)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
-      <g transform="translate(0.0,0.0) rotate(0) scale(4.920)">
+      <g id="heart_05" transform="translate(0.0,0.0) rotate(0) scale(4.920)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -92,7 +92,7 @@
       <!-- Ornate Heart-Shaped Key Bow (Handle) -->
       <circle cx="0" cy="-335" r="145" fill="#F4B942"/>
       <circle cx="0" cy="-335" r="96" fill="#FAF3E8"/>
-      <g transform="translate(0.0,-330.0) rotate(0) scale(0.740)">
+      <g id="heart_06" transform="translate(0.0,-330.0) rotate(0) scale(0.740)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -114,11 +114,11 @@
     <path d="M 1365 259 Q 1365 301 1421 315 Q 1365 329 1365 371 Q 1365 329 1309 315 Q 1365 301 1365 259 Z" fill="#F4B942"/>
     <path d="M 835 639 Q 835 673.5 881 685 Q 835 696.5 835 731 Q 835 696.5 789 685 Q 835 673.5 835 639 Z" fill="#F4B942"/>
     <path d="M 2285 597 Q 2285 633 2333 645 Q 2285 657 2285 693 Q 2285 657 2237 645 Q 2285 633 2285 597 Z" fill="#F4B942"/>
-    <g transform="translate(815.0,925.0) rotate(-16) scale(0.660)">
+    <g id="heart_07" transform="translate(815.0,925.0) rotate(-16) scale(0.660)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-    <g transform="translate(1845.0,545.0) rotate(14) scale(0.620)">
+    <g id="heart_08" transform="translate(1845.0,545.0) rotate(14) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>

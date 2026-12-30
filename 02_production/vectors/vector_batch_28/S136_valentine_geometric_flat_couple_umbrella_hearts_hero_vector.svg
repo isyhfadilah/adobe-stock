@@ -57,13 +57,13 @@
       <path d="M -76 -145 C -125 -125, -155 -135, -172 -175" fill="none" stroke="#E56B4E" stroke-width="42" stroke-linecap="round"/>
       <circle cx="-172" cy="-175" r="22" fill="#F3C7AE"/>
       <!-- Right Hand Holding Rose Sprig -->
-      <g transform="translate(125, -45) rotate(18)">
+      <g id="element_group_01" transform="translate(125, -45) rotate(18)">
         <rect x="-5" y="-145" width="10" height="155" fill="#2D7A62"/>
-        <g transform="translate(0.0,-68.0) rotate(-42)">
+        <g id="rose_01" transform="translate(0.0,-68.0) rotate(-42)">
     <path d="M 0 0 C -20.0 -21.6, -18.0 -56.2, 0 -72.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 20.0 -21.6, 18.0 -56.2, 0 -72.0 Z" fill="#5BA38A"/>
   </g>
-        <g transform="translate(0.0,-148.0)">
+        <g id="rose_02" transform="translate(0.0,-148.0)">
     <circle cx="0" cy="0" r="42" fill="#D6334E"/>
     <path d="M -35.7 0 A 35.7 35.7 0 0 1 35.7 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="5.0" r="23.5" fill="#D6334E"/>
@@ -101,27 +101,27 @@
 
     <!-- Falling Geometric Hearts & Rain Sparkles Around Umbrella -->
     <g id="falling_hearts_rain">
-      <g transform="translate(1500.0,215.0) rotate(0) scale(0.760)">
+      <g id="heart_01" transform="translate(1500.0,215.0) rotate(0) scale(0.760)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(935.0,425.0) rotate(-16) scale(0.680)">
+      <g id="heart_02" transform="translate(935.0,425.0) rotate(-16) scale(0.680)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-      <g transform="translate(2065.0,425.0) rotate(16) scale(0.680)">
+      <g id="heart_03" transform="translate(2065.0,425.0) rotate(16) scale(0.680)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#E56B4E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-      <g transform="translate(785.0,815.0) rotate(-12) scale(0.560)">
+      <g id="heart_04" transform="translate(785.0,815.0) rotate(-12) scale(0.560)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
-      <g transform="translate(2215.0,815.0) rotate(14) scale(0.560)">
+      <g id="heart_05" transform="translate(2215.0,815.0) rotate(14) scale(0.560)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(1495.0,925.0) rotate(0) scale(0.540)">
+      <g id="heart_06" transform="translate(1495.0,925.0) rotate(0) scale(0.540)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

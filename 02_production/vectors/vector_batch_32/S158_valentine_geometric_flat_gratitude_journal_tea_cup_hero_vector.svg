@@ -9,15 +9,15 @@
     <ellipse cx="1500" cy="1765" rx="945" ry="52" fill="#EDE0CE"/>
 
     <!-- Flanking Botanical Sprigs -->
-    <g transform="translate(685.0,1465.0) rotate(-48)">
+    <g id="leaf_01" transform="translate(685.0,1465.0) rotate(-48)">
     <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(2295.0,1425.0) rotate(48)">
+    <g id="rose_01" transform="translate(2295.0,1425.0) rotate(48)">
     <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(715.0,1525.0)">
+    <g id="rose_02" transform="translate(715.0,1525.0)">
     <circle cx="0" cy="0" r="84" fill="#D6334E"/>
     <path d="M -71.4 0 A 71.4 71.4 0 0 1 71.4 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="10.1" r="47.0" fill="#D6334E"/>
@@ -40,7 +40,7 @@
 
       <!-- Left Page Layout: Heart Header Emblem & Geometric Journal Lines -->
       <circle cx="-278" cy="-165" r="108" fill="#F28CA2" opacity="0.45"/>
-      <g transform="translate(-278.0,-158.0) rotate(0) scale(0.780)">
+      <g id="heart_01" transform="translate(-278.0,-158.0) rotate(0) scale(0.780)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -81,7 +81,7 @@
       <!-- Rising Geometric Steam & Heart -->
       <path d="M -25 -215 C -65 -295, 25 -345, -15 -425" fill="none" stroke="#F28CA2" stroke-width="20" stroke-linecap="round"/>
       <path d="M 45 -225 C 15 -285, 85 -335, 45 -395" fill="none" stroke="#F4B942" stroke-width="18" stroke-linecap="round"/>
-      <g transform="translate(15.0,-475.0) rotate(0) scale(0.580)">
+      <g id="heart_02" transform="translate(15.0,-475.0) rotate(0) scale(0.580)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
@@ -95,7 +95,7 @@
       <path d="M 0 -155 L 155 -155 C 155 65, 95 148, 0 148 Z" fill="#D6334E"/>
       <!-- Dangling Tea Bag String & Heart Tag -->
       <line x1="-65" y1="-155" x2="-65" y2="-25" stroke="#FAF3E8" stroke-width="8"/>
-      <g transform="translate(-65.0,-12.0) rotate(0) scale(0.460)">
+      <g id="heart_03" transform="translate(-65.0,-12.0) rotate(0) scale(0.460)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -104,7 +104,7 @@
     <!-- Floating Sparkles -->
     <path d="M 1325 533 Q 1325 572 1377 585 Q 1325 598 1325 637 Q 1325 598 1273 585 Q 1325 572 1325 533 Z" fill="#F4B942"/>
     <path d="M 835 723 Q 835 754.5 877 765 Q 835 775.5 835 807 Q 835 775.5 793 765 Q 835 754.5 835 723 Z" fill="#F4B942"/>
-    <g transform="translate(1825.0,685.0) rotate(14) scale(0.660)">
+    <g id="heart_04" transform="translate(1825.0,685.0) rotate(14) scale(0.660)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>

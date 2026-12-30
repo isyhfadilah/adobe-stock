@@ -6,67 +6,79 @@
 
   <g id="valentine_geometric_flat_bauhaus_sun_moon_heart_wall_art_hero">
     <!-- Subtle Gallery Shadow -->
-    <ellipse cx="1500" cy="1825" rx="645" ry="42" fill="#EDE0CE"/>
+    <g id="ground_shadow">
+      <ellipse cx="1500" cy="1825" rx="645" ry="42" fill="#EDE0CE"/>
+    </g>
 
     <!-- Vertical Gallery Art Print Frame (1140x1580 Centered) -->
-    <rect x="930" y="210" width="1140" height="1580" rx="34" fill="#2B1429"/>
-    <rect x="975" y="255" width="1050" height="1490" rx="20" fill="#FAF3E8"/>
+    <g id="poster_frame">
+      <rect x="930" y="210" width="1140" height="1580" rx="34" fill="#2B1429"/>
+      <rect x="975" y="255" width="1050" height="1490" rx="20" fill="#FAF3E8"/>
+    </g>
 
     <!-- Top Deep Plum Celestial Arch (Clean Cream Margin All Around!) -->
-    <path d="M 1075 1045 L 1075 745 A 425 425 0 0 1 1925 745 L 1925 1045 Z" fill="#2B1429"/>
-    <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
-    <circle cx="1500" cy="615" r="155" fill="#F4B942"/>
-    <circle cx="1564" cy="565" r="136" fill="#2B1429"/>
-    <path d="M 1655 515 Q 1655 545 1695 555 Q 1655 565 1655 595 Q 1655 565 1615 555 Q 1655 545 1655 515 Z" fill="#FAF3E8"/>
-    <path d="M 1265 541 Q 1265 566.5 1299 575 Q 1265 583.5 1265 609 Q 1265 583.5 1231 575 Q 1265 566.5 1265 541 Z" fill="#F28CA2"/>
-    <circle cx="1315" cy="755" r="14" fill="#F4B942"/>
-    <circle cx="1725" cy="735" r="14" fill="#F4B942"/>
+    <g id="celestial_moon_arch">
+      <path d="M 1075 1045 L 1075 745 A 425 425 0 0 1 1925 745 L 1925 1045 Z" fill="#2B1429"/>
+      <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
+      <circle cx="1500" cy="615" r="155" fill="#F4B942"/>
+      <circle cx="1564" cy="565" r="136" fill="#2B1429"/>
+      <path d="M 1655 515 Q 1655 545 1695 555 Q 1655 565 1655 595 Q 1655 565 1615 555 Q 1655 545 1655 515 Z" fill="#FAF3E8"/>
+      <path d="M 1265 541 Q 1265 566.5 1299 575 Q 1265 583.5 1265 609 Q 1265 583.5 1231 575 Q 1265 566.5 1265 541 Z" fill="#F28CA2"/>
+      <circle cx="1315" cy="755" r="14" fill="#F4B942"/>
+      <circle cx="1725" cy="735" r="14" fill="#F4B942"/>
+    </g>
 
     <!-- Mid-Section Interlocking Coral/Blush Sunset Half-Disk -->
-    <path d="M 1075 1045 A 425 425 0 0 0 1925 1045 Z" fill="#F28CA2"/>
-    <path d="M 1215 1045 A 285 285 0 0 0 1785 1045 Z" fill="#E56B4E"/>
-    <!-- Central Bauhaus Split Heart Anchoring Horizon -->
-    <circle cx="1500" cy="1045" r="195" fill="#FAF3E8"/>
-    <g transform="translate(1500.0,1055.0) rotate(0) scale(1.480)">
+    <g id="sunset_split_heart">
+      <path d="M 1075 1045 A 425 425 0 0 0 1925 1045 Z" fill="#F28CA2"/>
+      <path d="M 1215 1045 A 285 285 0 0 0 1785 1045 Z" fill="#E56B4E"/>
+      <!-- Central Bauhaus Split Heart Anchoring Horizon -->
+      <circle cx="1500" cy="1045" r="195" fill="#FAF3E8"/>
+      <g id="heart_01" transform="translate(1500.0,1055.0) rotate(0) scale(1.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
   </g>
+    </g>
 
     <!-- Botanical Symmetrical Leaves Framing Lower Half -->
-    <g transform="translate(1215.0,1495.0) rotate(-42)">
+    <g id="botanical_roses">
+      <g id="leaf_01" transform="translate(1215.0,1495.0) rotate(-42)">
     <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(1785.0,1495.0) rotate(42)">
+      <g id="leaf_02" transform="translate(1785.0,1495.0) rotate(42)">
     <path d="M 0 0 C -58.0 -73.5, -52.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 58.0 -73.5, 52.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(1175.0,1465.0)">
+      <g id="rose_01" transform="translate(1175.0,1465.0)">
     <circle cx="0" cy="0" r="68" fill="#D6334E"/>
     <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="8.2" r="38.1" fill="#D6334E"/>
     <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
   </g>
-    <g transform="translate(1825.0,1465.0)">
+      <g id="rose_02" transform="translate(1825.0,1465.0)">
     <circle cx="0" cy="0" r="68" fill="#E56B4E"/>
     <path d="M -57.8 0 A 57.8 57.8 0 0 1 57.8 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="8.2" r="38.1" fill="#E56B4E"/>
     <path d="M 0 -28.6 A 28.6 28.6 0 1 0 0 28.6 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="16.3" fill="#F4B942"/>
   </g>
+    </g>
 
     <!-- Bottom Swiss Bauhaus Color-Block Footer Bar -->
-    <rect x="1035" y="1565" width="232" height="120" fill="#2B1429"/>
-    <rect x="1267" y="1565" width="233" height="120" fill="#D6334E"/>
-    <rect x="1500" y="1565" width="233" height="120" fill="#F4B942"/>
-    <rect x="1733" y="1565" width="232" height="120" fill="#2D7A62"/>
-    <path d="M 1151 1597 Q 1151 1618 1179 1625 Q 1151 1632 1151 1653 Q 1151 1632 1123 1625 Q 1151 1618 1151 1597 Z" fill="#F4B942"/>
-    <g transform="translate(1383.0,1628.0) rotate(0) scale(0.340)">
+    <g id="bauhaus_footer_bar">
+      <rect x="1035" y="1565" width="232" height="120" fill="#2B1429"/>
+      <rect x="1267" y="1565" width="233" height="120" fill="#D6334E"/>
+      <rect x="1500" y="1565" width="233" height="120" fill="#F4B942"/>
+      <rect x="1733" y="1565" width="232" height="120" fill="#2D7A62"/>
+      <path d="M 1151 1597 Q 1151 1618 1179 1625 Q 1151 1632 1151 1653 Q 1151 1632 1123 1625 Q 1151 1618 1151 1597 Z" fill="#F4B942"/>
+      <g id="heart_02" transform="translate(1383.0,1628.0) rotate(0) scale(0.340)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
-    <circle cx="1616" cy="1625" r="28" fill="#2B1429"/>
-    <path d="M 1849 1597 Q 1849 1618 1877 1625 Q 1849 1632 1849 1653 Q 1849 1632 1821 1625 Q 1849 1618 1849 1597 Z" fill="#FAF3E8"/>
+      <circle cx="1616" cy="1625" r="28" fill="#2B1429"/>
+      <path d="M 1849 1597 Q 1849 1618 1877 1625 Q 1849 1632 1849 1653 Q 1849 1632 1821 1625 Q 1849 1618 1849 1597 Z" fill="#FAF3E8"/>
+    </g>
   </g>
 </svg>

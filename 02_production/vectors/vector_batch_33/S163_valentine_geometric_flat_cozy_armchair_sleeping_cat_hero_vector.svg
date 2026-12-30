@@ -11,26 +11,26 @@
     <!-- LEFT POTTED MID-CENTURY FICUS PLANT -->
     <g id="cozy_potted_plant" transform="translate(835, 1465)">
       <rect x="-12" y="-345" width="24" height="365" fill="#2B1429"/>
-      <g transform="translate(-10.0,-245.0) rotate(-46)">
+      <g id="leaf_01" transform="translate(-10.0,-245.0) rotate(-46)">
     <path d="M 0 0 C -64.0 -67.5, -57.6 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 64.0 -67.5, 57.6 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(10.0,-275.0) rotate(46)">
+      <g id="leaf_02" transform="translate(10.0,-275.0) rotate(46)">
     <path d="M 0 0 C -64.0 -67.5, -57.6 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 64.0 -67.5, 57.6 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(0.0,-335.0) rotate(0)">
+      <g id="leaf_03" transform="translate(0.0,-335.0) rotate(0)">
     <path d="M 0 0 C -68.0 -73.5, -61.2 -191.1, 0 -245.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 68.0 -73.5, 61.2 -191.1, 0 -245.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-10.0,-145.0) rotate(-68)">
+      <g id="leaf_04" transform="translate(-10.0,-145.0) rotate(-68)">
     <path d="M 0 0 C -50.0 -52.5, -45.0 -136.5, 0 -175.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 50.0 -52.5, 45.0 -136.5, 0 -175.0 Z" fill="#2D7A62"/>
   </g>
       <!-- Ceramic Planter Pot -->
       <polygon points="-115,15 115,15 88,285 -88,285" fill="#F28CA2"/>
       <rect x="-128" y="-5" width="256" height="38" rx="19" fill="#F4B942"/>
-      <g transform="translate(0.0,148.0) rotate(0) scale(0.480)">
+      <g id="heart_01" transform="translate(0.0,148.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
@@ -62,12 +62,12 @@
       <circle cx="0" cy="-355" r="18" fill="#F4B942"/>
 
       <!-- Cozy Cream Heart Throw Pillow Leaning Left -->
-      <g transform="translate(-145, -25) rotate(-14)">
-        <g transform="translate(0.0,0.0) rotate(0) scale(1.950)">
+      <g id="heart_02" transform="translate(-145, -25) rotate(-14)">
+        <g id="heart_03" transform="translate(0.0,0.0) rotate(0) scale(1.950)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#FAF3E8"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#EDE0CE"/>
   </g>
-        <g transform="translate(0.0,4.0) rotate(0) scale(0.920)">
+        <g id="heart_04" transform="translate(0.0,4.0) rotate(0) scale(0.920)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
@@ -97,7 +97,7 @@
     </g>
 
     <!-- Floating Cozy Hearts & Sparkles -->
-    <g transform="translate(1500.0,465.0) rotate(0) scale(0.960)">
+    <g id="heart_05" transform="translate(1500.0,465.0) rotate(0) scale(0.960)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

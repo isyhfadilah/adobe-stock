@@ -12,26 +12,26 @@
     <g id="luggage_balloons">
       <path d="M 1925 1135 C 2045 925, 2095 745, 2085 575" fill="none" stroke="#4A2146" stroke-width="8"/>
       <path d="M 1925 1135 C 2115 955, 2225 835, 2265 695" fill="none" stroke="#4A2146" stroke-width="8"/>
-      <g transform="translate(2085.0,515.0) rotate(10) scale(1.180)">
+      <g id="heart_01" transform="translate(2085.0,515.0) rotate(10) scale(1.180)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(2275.0,645.0) rotate(18) scale(0.920)">
+      <g id="heart_02" transform="translate(2275.0,645.0) rotate(18) scale(0.920)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
     </g>
 
     <!-- Background Botanical Leaves & Rose -->
-    <g transform="translate(865.0,1595.0) rotate(-48)">
+    <g id="leaf_01" transform="translate(865.0,1595.0) rotate(-48)">
     <path d="M 0 0 C -72.0 -88.5, -64.8 -230.1, 0 -295.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 72.0 -88.5, 64.8 -230.1, 0 -295.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(2085.0,1595.0) rotate(48)">
+    <g id="rose_01" transform="translate(2085.0,1595.0) rotate(48)">
     <path d="M 0 0 C -68.0 -85.5, -61.2 -222.3, 0 -285.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 68.0 -85.5, 61.2 -222.3, 0 -285.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(885.0,1645.0)">
+    <g id="rose_02" transform="translate(885.0,1645.0)">
     <circle cx="0" cy="0" r="86" fill="#D6334E"/>
     <path d="M -73.1 0 A 73.1 73.1 0 0 1 73.1 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="10.3" r="48.2" fill="#D6334E"/>
@@ -53,7 +53,7 @@
       <rect x="457" y="107" width="68" height="68" rx="18" fill="#E56B4E"/>
       <!-- Vintage Travel Sticker & Heart Tag -->
       <circle cx="-115" cy="0" r="78" fill="#FAF3E8"/>
-      <g transform="translate(-115.0,6.0) rotate(0) scale(0.540)">
+      <g id="heart_03" transform="translate(-115.0,6.0) rotate(0) scale(0.540)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -74,7 +74,7 @@
       <rect x="201" y="-32" width="74" height="64" rx="14" fill="#F4B942"/>
       <!-- Center Diamond Emblem -->
       <polygon points="0,-78 78,0 0,78 -78,0" fill="#2B1429"/>
-      <g transform="translate(0.0,4.0) rotate(0) scale(0.420)">
+      <g id="heart_04" transform="translate(0.0,4.0) rotate(0) scale(0.420)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
@@ -97,7 +97,7 @@
       <circle cx="0" cy="-14" r="172" fill="#2B1429"/>
       <path d="M -122 -85 C -82 -122, -16 -115, 16 -65 C 34 -32, -22 16, -68 24 C -114 32, -152 -34, -122 -85 Z" fill="#2D7A62"/>
       <path d="M 34 22 C 85 -16, 148 10, 134 72 C 122 122, 54 134, 22 96 C 2 72, 10 42, 34 22 Z" fill="#5BA38A"/>
-      <g transform="translate(-22.0,-42.0) rotate(0) scale(0.580)">
+      <g id="heart_05" transform="translate(-22.0,-42.0) rotate(0) scale(0.580)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -106,7 +106,7 @@
     <!-- Floating Sparkles & Hearts -->
     <path d="M 1245 493 Q 1245 532 1297 545 Q 1245 558 1245 597 Q 1245 558 1193 545 Q 1245 532 1245 493 Z" fill="#F4B942"/>
     <path d="M 845 821 Q 845 854 889 865 Q 845 876 845 909 Q 845 876 801 865 Q 845 854 845 821 Z" fill="#F4B942"/>
-    <g transform="translate(995.0,685.0) rotate(-14) scale(0.640)">
+    <g id="heart_06" transform="translate(995.0,685.0) rotate(-14) scale(0.640)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

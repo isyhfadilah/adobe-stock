@@ -11,24 +11,24 @@
       <rect x="120" y="-8" width="225" height="16" rx="8" fill="#2B1429"/>
       <circle cx="-345" cy="0" r="18" fill="#F4B942"/>
       <circle cx="345" cy="0" r="18" fill="#F4B942"/>
-      <g transform="translate(-95.0,0.0) rotate(-68)">
+      <g id="leaf_01" transform="translate(-95.0,0.0) rotate(-68)">
     <path d="M 0 0 C -34.0 -36.6, -30.6 -95.2, 0 -122.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 34.0 -36.6, 30.6 -95.2, 0 -122.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-95.0,0.0) rotate(-112)">
+      <g id="leaf_02" transform="translate(-95.0,0.0) rotate(-112)">
     <path d="M 0 0 C -34.0 -36.6, -30.6 -95.2, 0 -122.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 34.0 -36.6, 30.6 -95.2, 0 -122.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(95.0,0.0) rotate(68)">
+      <g id="leaf_03" transform="translate(95.0,0.0) rotate(68)">
     <path d="M 0 0 C -34.0 -36.6, -30.6 -95.2, 0 -122.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 34.0 -36.6, 30.6 -95.2, 0 -122.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(95.0,0.0) rotate(112)">
+      <g id="heart_01" transform="translate(95.0,0.0) rotate(112)">
     <path d="M 0 0 C -34.0 -36.6, -30.6 -95.2, 0 -122.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 34.0 -36.6, 30.6 -95.2, 0 -122.0 Z" fill="#2D7A62"/>
   </g>
       <circle cx="0" cy="0" r="78" fill="#F4B942"/>
-      <g transform="translate(0.0,4.0) rotate(0) scale(0.520)">
+      <g id="heart_02" transform="translate(0.0,4.0) rotate(0) scale(0.520)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
   </g>
@@ -37,29 +37,29 @@
     <!-- ITEM 2 (Top-Center: 1500, 540): Triple Bauhaus Rose Garland Divider -->
     <g id="orn_02_triple_rose_divider" transform="translate(1500, 540)">
       <rect x="-325" y="-6" width="650" height="12" rx="6" fill="#F4B942"/>
-      <g transform="translate(-185.0,0.0) rotate(-75)">
+      <g id="leaf_04" transform="translate(-185.0,0.0) rotate(-75)">
     <path d="M 0 0 C -30.0 -34.5, -27.0 -89.7, 0 -115.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 30.0 -34.5, 27.0 -89.7, 0 -115.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(185.0,0.0) rotate(75)">
+      <g id="rose_01" transform="translate(185.0,0.0) rotate(75)">
     <path d="M 0 0 C -30.0 -34.5, -27.0 -89.7, 0 -115.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 30.0 -34.5, 27.0 -89.7, 0 -115.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-135.0,0.0)">
+      <g id="rose_02" transform="translate(-135.0,0.0)">
     <circle cx="0" cy="0" r="58" fill="#E56B4E"/>
     <path d="M -49.3 0 A 49.3 49.3 0 0 1 49.3 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="7.0" r="32.5" fill="#E56B4E"/>
     <path d="M 0 -24.4 A 24.4 24.4 0 1 0 0 24.4 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="13.9" fill="#F4B942"/>
   </g>
-      <g transform="translate(135.0,0.0)">
+      <g id="rose_03" transform="translate(135.0,0.0)">
     <circle cx="0" cy="0" r="58" fill="#E56B4E"/>
     <path d="M -49.3 0 A 49.3 49.3 0 0 1 49.3 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="7.0" r="32.5" fill="#E56B4E"/>
     <path d="M 0 -24.4 A 24.4 24.4 0 1 0 0 24.4 Z" fill="#F28CA2"/>
     <circle cx="0" cy="0" r="13.9" fill="#F4B942"/>
   </g>
-      <g transform="translate(0.0,0.0)">
+      <g id="rose_04" transform="translate(0.0,0.0)">
     <circle cx="0" cy="0" r="82" fill="#D6334E"/>
     <path d="M -69.7 0 A 69.7 69.7 0 0 1 69.7 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="9.8" r="45.9" fill="#D6334E"/>
@@ -86,11 +86,11 @@
       <!-- Top-Left L-Bracket -->
       <path d="M -295 -165 L -55 -165 L -55 -135 L -265 -135 L -265 135 L -295 135 Z" fill="#2B1429"/>
       <path d="M -250 -120 L -95 -120 L -95 -104 L -234 -104 L -234 95 L -250 95 Z" fill="#F4B942"/>
-      <g transform="translate(-275.0,-145.0) rotate(-25)">
+      <g id="rose_05" transform="translate(-275.0,-145.0) rotate(-25)">
     <path d="M 0 0 C -32.0 -35.4, -28.8 -92.0, 0 -118.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 32.0 -35.4, 28.8 -92.0, 0 -118.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-275.0,-145.0)">
+      <g id="rose_06" transform="translate(-275.0,-145.0)">
     <circle cx="0" cy="0" r="56" fill="#D6334E"/>
     <path d="M -47.6 0 A 47.6 47.6 0 0 1 47.6 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="6.7" r="31.4" fill="#D6334E"/>
@@ -100,11 +100,11 @@
       <!-- Bottom-Right Mirrored L-Bracket -->
       <path d="M 295 165 L 55 165 L 55 135 L 265 135 L 265 -135 L 295 -135 Z" fill="#2B1429"/>
       <path d="M 250 120 L 95 120 L 95 104 L 234 104 L 234 -95 L 250 -95 Z" fill="#F4B942"/>
-      <g transform="translate(275.0,145.0) rotate(155)">
+      <g id="rose_07" transform="translate(275.0,145.0) rotate(155)">
     <path d="M 0 0 C -32.0 -35.4, -28.8 -92.0, 0 -118.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 32.0 -35.4, 28.8 -92.0, 0 -118.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(275.0,145.0)">
+      <g id="rose_08" transform="translate(275.0,145.0)">
     <circle cx="0" cy="0" r="56" fill="#E56B4E"/>
     <path d="M -47.6 0 A 47.6 47.6 0 0 1 47.6 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="6.7" r="31.4" fill="#E56B4E"/>
@@ -115,27 +115,27 @@
 
     <!-- ITEM 5 (Bottom-Center: 1500, 1460): Symmetrical Botanical Header Crest -->
     <g id="orn_05_heart_wreath_crest" transform="translate(1500, 1470)">
-      <g transform="translate(-95.0,35.0) rotate(-58)">
+      <g id="leaf_05" transform="translate(-95.0,35.0) rotate(-58)">
     <path d="M 0 0 C -48.0 -58.5, -43.2 -152.1, 0 -195.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 48.0 -58.5, 43.2 -152.1, 0 -195.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(95.0,35.0) rotate(58)">
+      <g id="tulip_01" transform="translate(95.0,35.0) rotate(58)">
     <path d="M 0 0 C -48.0 -58.5, -43.2 -152.1, 0 -195.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 48.0 -58.5, 43.2 -152.1, 0 -195.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(-135.0,25.0) rotate(-42) scale(1.050)">
+      <g id="tulip_02" transform="translate(-135.0,25.0) rotate(-42) scale(1.050)">
     <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
     <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
     <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
   </g>
-      <g transform="translate(135.0,25.0) rotate(42) scale(1.050)">
+      <g id="tulip_03" transform="translate(135.0,25.0) rotate(42) scale(1.050)">
     <path d="M 0 0 C -38 -25, -42 -95, 0 -132 C 42 -95, 38 -25, 0 0 Z" fill="#F28CA2"/>
     <path d="M 0 0 C -58 0, -76 -48, -62 -112 C -26 -96, -8 -58, 0 0 Z" fill="#D6334E"/>
     <path d="M 0 0 C 58 0, 76 -48, 62 -112 C 26 -96, 8 -58, 0 0 Z" fill="#E56B4E"/>
   </g>
       <circle cx="0" cy="-15" r="102" fill="#2B1429"/>
       <circle cx="0" cy="-15" r="82" fill="#FAF3E8"/>
-      <g transform="translate(0.0,-10.0) rotate(0) scale(0.620)">
+      <g id="heart_03" transform="translate(0.0,-10.0) rotate(0) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -148,7 +148,7 @@
       <circle cx="0" cy="0" r="165" fill="#2B1429"/>
       <circle cx="0" cy="0" r="142" fill="#FAF3E8"/>
       <circle cx="0" cy="0" r="122" fill="none" stroke="#F28CA2" stroke-width="6"/>
-      <g transform="translate(0.0,-142.0) rotate(0) scale(0.340)">
+      <g id="heart_04" transform="translate(0.0,-142.0) rotate(0) scale(0.340)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>

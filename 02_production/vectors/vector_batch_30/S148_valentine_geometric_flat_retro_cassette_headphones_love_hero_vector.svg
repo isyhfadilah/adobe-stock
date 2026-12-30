@@ -61,7 +61,7 @@
       <circle cx="145" cy="18" r="58" fill="#F4B942"/>
       <circle cx="145" cy="18" r="24" fill="#2B1429"/>
       <!-- Center Heart Window Emblem -->
-      <g transform="translate(0.0,22.0) rotate(0) scale(0.480)">
+      <g id="heart_01" transform="translate(0.0,22.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
@@ -74,18 +74,18 @@
     </g>
 
     <!-- Floating Musical Notes, Hearts & Sparkles -->
-    <g transform="translate(1500.0,745.0) rotate(0) scale(1.180)">
+    <g id="heart_02" transform="translate(1500.0,745.0) rotate(0) scale(1.180)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
-    <g transform="translate(1165,685) scale(1.150)">
+    <g id="music_note_01" transform="translate(1165,685) scale(1.150)">
     <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#2B1429"/>
     <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#2B1429"/>
     <rect x="-6" y="-62" width="16" height="106" fill="#2B1429"/>
     <rect x="64" y="-76" width="16" height="106" fill="#2B1429"/>
     <polygon points="-6,-62 80,-78 80,-52 -6,-36" fill="#2B1429"/>
   </g>
-    <g transform="translate(1835,685) scale(1.150)">
+    <g id="music_note_02" transform="translate(1835,685) scale(1.150)">
     <ellipse cx="-26" cy="48" rx="34" ry="24" transform="rotate(-18 -26 48)" fill="#2D7A62"/>
     <ellipse cx="44" cy="34" rx="34" ry="24" transform="rotate(-18 44 34)" fill="#2D7A62"/>
     <rect x="-6" y="-62" width="16" height="106" fill="#2D7A62"/>

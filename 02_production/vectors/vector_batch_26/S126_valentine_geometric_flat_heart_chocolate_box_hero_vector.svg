@@ -11,23 +11,23 @@
     <!-- Back Tilted Heart Lid (Top-Left Behind Open Box) -->
     <g id="tilted_heart_box_lid" transform="translate(1070, 765) rotate(-24)">
       <!-- Lid Rim Depth -->
-      <g transform="translate(-26, 22)">
-        <g transform="translate(0.0,0.0) rotate(0) scale(5.600)">
+      <g id="heart_01" transform="translate(-26, 22)">
+        <g id="heart_02" transform="translate(0.0,0.0) rotate(0) scale(5.600)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
   </g>
       </g>
       <!-- Lid Top Face (Split Crimson & Coral) -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(5.600)">
+      <g id="heart_03" transform="translate(0.0,0.0) rotate(0) scale(5.600)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
       <!-- Inner Gold Geometric Heart Border -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(4.700)">
+      <g id="heart_04" transform="translate(0.0,0.0) rotate(0) scale(4.700)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
-      <g transform="translate(0.0,0.0) rotate(0) scale(4.460)">
+      <g id="heart_05" transform="translate(0.0,0.0) rotate(0) scale(4.460)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -35,7 +35,7 @@
       <rect x="-320" y="-42" width="640" height="84" fill="#F28CA2"/>
       <rect x="-320" y="-12" width="640" height="24" fill="#F4B942"/>
       <!-- Sculpted Bauhaus Satin Bow on Lid -->
-      <g transform="translate(0, -10)">
+      <g id="element_group_01" transform="translate(0, -10)">
         <path d="M 0 0 C -90 -115, -245 -95, -210 10 C -185 88, -65 55, 0 0 Z" fill="#F4B942"/>
         <path d="M 0 0 C 90 -115, 245 -95, 210 10 C 185 88, 65 55, 0 0 Z" fill="#FAF3E8"/>
         <polygon points="-25,18 -130,175 -55,195 10,35" fill="#F4B942"/>
@@ -48,24 +48,24 @@
     <!-- Main Open Heart-Shaped Chocolate Box Base (Centered Right-Center) -->
     <g id="open_heart_chocolate_box" transform="translate(1660, 1085)">
       <!-- Deep Box Extrusion Wall (3D Geometric Flat Depth) -->
-      <g transform="translate(0, 72)">
-        <g transform="translate(0.0,0.0) rotate(0) scale(7.600)">
+      <g id="heart_06" transform="translate(0, 72)">
+        <g id="heart_07" transform="translate(0.0,0.0) rotate(0) scale(7.600)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#4A2146"/>
   </g>
       </g>
       <!-- Outer Crimson/Coral Rim -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(7.600)">
+      <g id="heart_08" transform="translate(0.0,0.0) rotate(0) scale(7.600)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
       <!-- Gold Inner Trim Frame -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(6.950)">
+      <g id="heart_09" transform="translate(0.0,0.0) rotate(0) scale(6.950)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
       <!-- Deep Plum Velvet Interior Cavity -->
-      <g transform="translate(0.0,0.0) rotate(0) scale(6.620)">
+      <g id="heart_10" transform="translate(0.0,0.0) rotate(0) scale(6.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
   </g>
@@ -76,7 +76,7 @@
       <!-- 7 Artisanal Geometric Flat Praline Chocolates -->
       <!-- Top-Left Lobe -->
       
-    <g transform="translate(-225,-185)">
+    <g id="element_group_02" transform="translate(-225,-185)">
       <circle cx="0" cy="0" r="98" fill="#EDE0CE"/>
       <circle cx="0" cy="0" r="86" fill="#E56B4E"/>
       <path d="M -67.08 -30.099999999999998 L 67.08 -30.099999999999998" stroke="#FAF3E8" stroke-width="9" stroke-linecap="round"/>
@@ -85,32 +85,32 @@
     </g>
       <!-- Top-Right Lobe -->
       
-    <g transform="translate(225,-185)">
+    <g id="heart_11" transform="translate(225,-185)">
       <circle cx="0" cy="4" r="93.84" fill="#EDE0CE"/>
-      <g transform="translate(0.0,6.0) rotate(0) scale(0.796)">
+      <g id="heart_12" transform="translate(0.0,6.0) rotate(0) scale(0.796)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
     </g>
       <!-- Middle-Left -->
       
-    <g transform="translate(-270,65)">
+    <g id="element_group_03" transform="translate(-270,65)">
       <rect x="-81" y="-81" width="162" height="162" rx="20" fill="#FAF3E8"/>
       <rect x="-71" y="-71" width="142" height="142" rx="16" fill="#4A2146"/>
       <polygon points="0,-45.44 45.44,0 0,45.44 -45.44,0" fill="#F4B942"/>
     </g>
       <!-- Center Hero Bonbon -->
       
-    <g transform="translate(0,25)">
+    <g id="heart_13" transform="translate(0,25)">
       <circle cx="0" cy="4" r="97.52000000000001" fill="#EDE0CE"/>
-      <g transform="translate(0.0,6.0) rotate(0) scale(0.827)">
+      <g id="heart_14" transform="translate(0.0,6.0) rotate(0) scale(0.827)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#FAF3E8"/>
   </g>
     </g>
       <!-- Middle-Right -->
       
-    <g transform="translate(270,65)">
+    <g id="element_group_04" transform="translate(270,65)">
       <circle cx="0" cy="0" r="98" fill="#EDE0CE"/>
       <circle cx="0" cy="0" r="86" fill="#D6334E"/>
       <path d="M -67.08 -30.099999999999998 L 67.08 -30.099999999999998" stroke="#F4B942" stroke-width="9" stroke-linecap="round"/>
@@ -119,7 +119,7 @@
     </g>
       <!-- Lower-Left -->
       
-    <g transform="translate(-125,295)">
+    <g id="element_group_05" transform="translate(-125,295)">
       <circle cx="0" cy="0" r="90" fill="#EDE0CE"/>
       <circle cx="0" cy="0" r="78" fill="#F28CA2"/>
       <path d="M -60.84 -27.299999999999997 L 60.84 -27.299999999999997" stroke="#2B1429" stroke-width="9" stroke-linecap="round"/>
@@ -128,7 +128,7 @@
     </g>
       <!-- Lower-Right -->
       
-    <g transform="translate(125,295)">
+    <g id="element_group_06" transform="translate(125,295)">
       <rect x="-75" y="-75" width="150" height="150" rx="20" fill="#FAF3E8"/>
       <rect x="-65" y="-65" width="130" height="130" rx="16" fill="#E56B4E"/>
       <polygon points="0,-41.6 41.6,0 0,41.6 -41.6,0" fill="#FAF3E8"/>
@@ -136,20 +136,20 @@
     </g>
 
     <!-- Botanical Accents & Floating Geometric Sparkles -->
-    <g id="floating_accents_s126">
-      <g transform="translate(675.0,1510.0) rotate(-58)">
+    <g id="floating_accents">
+      <g id="leaf_01" transform="translate(675.0,1510.0) rotate(-58)">
     <path d="M 0 0 C -58.0 -67.5, -52.2 -175.5, 0 -225.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 58.0 -67.5, 52.2 -175.5, 0 -225.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(755.0,1625.0) rotate(-82)">
+      <g id="heart_15" transform="translate(755.0,1625.0) rotate(-82)">
     <path d="M 0 0 C -46.0 -52.5, -41.4 -136.5, 0 -175.0 Z" fill="#5BA38A"/>
     <path d="M 0 0 C 46.0 -52.5, 41.4 -136.5, 0 -175.0 Z" fill="#2D7A62"/>
   </g>
-      <g transform="translate(720.0,1185.0) rotate(-18) scale(0.620)">
+      <g id="heart_16" transform="translate(720.0,1185.0) rotate(-18) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-      <g transform="translate(2385.0,615.0) rotate(16) scale(0.760)">
+      <g id="heart_17" transform="translate(2385.0,615.0) rotate(16) scale(0.760)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>

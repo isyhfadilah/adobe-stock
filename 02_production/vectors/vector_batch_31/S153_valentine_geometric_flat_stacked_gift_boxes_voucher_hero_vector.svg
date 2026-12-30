@@ -9,15 +9,15 @@
     <ellipse cx="1500" cy="1775" rx="885" ry="52" fill="#EDE0CE"/>
 
     <!-- Flanking Botanical Leaves & Bauhaus Roses -->
-    <g transform="translate(865.0,1615.0) rotate(-48)">
+    <g id="leaf_01" transform="translate(865.0,1615.0) rotate(-48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(2115.0,1615.0) rotate(48)">
+    <g id="rose_01" transform="translate(2115.0,1615.0) rotate(48)">
     <path d="M 0 0 C -76.0 -94.5, -68.4 -245.7, 0 -315.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 76.0 -94.5, 68.4 -245.7, 0 -315.0 Z" fill="#5BA38A"/>
   </g>
-    <g transform="translate(845.0,1665.0)">
+    <g id="rose_02" transform="translate(845.0,1665.0)">
     <circle cx="0" cy="0" r="88" fill="#D6334E"/>
     <path d="M -74.8 0 A 74.8 74.8 0 0 1 74.8 0 Z" fill="#F28CA2"/>
     <circle cx="0" cy="10.6" r="49.3" fill="#D6334E"/>
@@ -42,7 +42,7 @@
       <rect x="-38" y="-285" width="76" height="64" fill="#F4B942"/>
 
       <!-- Top Tilted Crimson Cube Box & Sculpted Bow -->
-      <g transform="translate(-25, -455) rotate(-7)">
+      <g id="element_group_01" transform="translate(-25, -455) rotate(-7)">
         <rect x="-185" y="-125" width="370" height="295" rx="24" fill="#D6334E"/>
         <rect x="-32" y="-125" width="64" height="295" fill="#F4B942"/>
         <rect x="-202" y="-165" width="404" height="58" rx="16" fill="#E56B4E"/>
@@ -67,14 +67,14 @@
       <!-- Center Heart Seal Medallion -->
       <circle cx="0" cy="0" r="82" fill="#2B1429"/>
       <circle cx="0" cy="0" r="66" fill="#F4B942"/>
-      <g transform="translate(0.0,5.0) rotate(0) scale(0.480)">
+      <g id="heart_01" transform="translate(0.0,5.0) rotate(0) scale(0.480)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
     </g>
 
     <!-- Floating Sparkles & Hearts -->
-    <g transform="translate(1885.0,765.0) rotate(14) scale(0.920)">
+    <g id="heart_02" transform="translate(1885.0,765.0) rotate(14) scale(0.920)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>

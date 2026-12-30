@@ -18,7 +18,7 @@
       <circle cx="0" cy="25" r="106" fill="#F4B942"/>
       <circle cx="0" cy="25" r="82" fill="#FAF3E8"/>
       <circle cx="0" cy="25" r="62" fill="#4A2146"/>
-      <g transform="translate(0.0,28.0) rotate(0) scale(0.420)">
+      <g id="heart_01" transform="translate(0.0,28.0) rotate(0) scale(0.420)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -40,7 +40,7 @@
       <rect x="-215" y="-168" width="295" height="336" rx="18" fill="#D6334E"/>
       <path d="M -68 -168 L 62 -168 Q 80 -168 80 -150 L 80 150 Q 80 168 62 168 L -68 168 Z" fill="#E56B4E"/>
       <circle cx="-68" cy="0" r="92" fill="#FAF3E8"/>
-      <g transform="translate(-68.0,4.0) rotate(0) scale(0.620)">
+      <g id="heart_02" transform="translate(-68.0,4.0) rotate(0) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F28CA2"/>
   </g>
@@ -52,16 +52,16 @@
       <circle cx="0" cy="-15" r="245" fill="#FAF3E8" opacity="0.85"/>
       <!-- Botanical Perch Branch -->
       <rect x="-215" y="138" width="430" height="22" rx="11" fill="#2B1429"/>
-      <g transform="translate(-165.0,148.0) rotate(-125)">
+      <g id="leaf_01" transform="translate(-165.0,148.0) rotate(-125)">
     <path d="M 0 0 C -24.0 -25.8, -21.6 -67.1, 0 -86.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 24.0 -25.8, 21.6 -67.1, 0 -86.0 Z" fill="#5BA38A"/>
   </g>
-      <g transform="translate(165.0,148.0) rotate(125)">
+      <g id="leaf_02" transform="translate(165.0,148.0) rotate(125)">
     <path d="M 0 0 C -24.0 -25.8, -21.6 -67.1, 0 -86.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 24.0 -25.8, 21.6 -67.1, 0 -86.0 Z" fill="#5BA38A"/>
   </g>
       <!-- Left Lovebird (Crimson/Blush facing right, beaks kissing cleanly) -->
-      <g transform="translate(-96, 48)">
+      <g id="element_group_01" transform="translate(-96, 48)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="#4A2146"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="#D6334E"/>
         <circle cx="38" cy="-42" r="54" fill="#D6334E"/>
@@ -70,7 +70,7 @@
         <circle cx="52" cy="-48" r="9" fill="#2B1429"/>
       </g>
       <!-- Right Lovebird (Blush/Coral facing left) -->
-      <g transform="translate(96, 48) scale(-1, 1)">
+      <g id="element_group_02" transform="translate(96, 48) scale(-1, 1)">
         <path d="M -112 72 L -36 10 L -16 78 Z" fill="#4A2146"/>
         <path d="M -46 88 C -46 -48, 82 -48, 82 28 C 82 72, 42 88, -46 88 Z" fill="#E56B4E"/>
         <circle cx="38" cy="-42" r="54" fill="#E56B4E"/>
@@ -79,7 +79,7 @@
         <circle cx="52" cy="-48" r="9" fill="#2B1429"/>
       </g>
       <!-- Floating Love Heart Above Beaks -->
-      <g transform="translate(0.0,-148.0) rotate(0) scale(0.620)">
+      <g id="heart_03" transform="translate(0.0,-148.0) rotate(0) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#F4B942"/>
   </g>
@@ -102,11 +102,11 @@
       <rect x="-162" y="-102" width="324" height="32" rx="16" fill="#F4B942"/>
       <!-- Cream Label & Heart -->
       <rect x="-98" y="-16" width="196" height="148" rx="16" fill="#FAF3E8"/>
-      <g transform="translate(0.0,56.0) rotate(0) scale(0.560)">
+      <g id="heart_04" transform="translate(0.0,56.0) rotate(0) scale(0.560)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#2B1429"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-      <g transform="translate(162.0,185.0) rotate(34)">
+      <g id="leaf_03" transform="translate(162.0,185.0) rotate(34)">
     <path d="M 0 0 C -32.0 -35.4, -28.8 -92.0, 0 -118.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 32.0 -35.4, 28.8 -92.0, 0 -118.0 Z" fill="#5BA38A"/>
   </g>
@@ -128,7 +128,7 @@
       <path d="M 0 -225 C 24 -225, 36 -118, 28 -28 C 22 48, 12 78, 8 96 L -8 96 C -12 78, -22 48, -28 -28 C -36 -118, -24 -225, 0 -225 Z" fill="#F4B942"/>
       <!-- Center Split Heart Medallion on Balloon -->
       <circle cx="0" cy="-72" r="54" fill="#FAF3E8"/>
-      <g transform="translate(0.0,-68.0) rotate(0) scale(0.380)">
+      <g id="heart_05" transform="translate(0.0,-68.0) rotate(0) scale(0.380)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -140,20 +140,20 @@
     <g id="item_06_cinema_tickets_pair" transform="translate(2440, 1470)">
       <circle cx="0" cy="-10" r="245" fill="#FAF3E8" opacity="0.85"/>
       <!-- Back Tilted Plum Ticket -->
-      <g transform="translate(-18, -22) rotate(-14)">
+      <g id="element_group_03" transform="translate(-18, -22) rotate(-14)">
         <rect x="-175" y="-88" width="350" height="176" rx="18" fill="#2B1429"/>
         <circle cx="-175" cy="0" r="28" fill="#FAF3E8"/>
         <circle cx="175" cy="0" r="28" fill="#FAF3E8"/>
         <rect x="-142" y="-62" width="284" height="124" rx="10" fill="none" stroke="#F4B942" stroke-width="8"/>
       </g>
       <!-- Front Tilted Gold & Crimson Ticket -->
-      <g transform="translate(22, 24) rotate(8)">
+      <g id="ticket_01" transform="translate(22, 24) rotate(8)">
         <rect x="-175" y="-88" width="350" height="176" rx="18" fill="#F4B942"/>
         <path d="M 65 -88 L 157 -88 Q 175 -88 175 -70 L 175 70 Q 175 88 157 88 L 65 88 Z" fill="#E56B4E"/>
         <circle cx="-175" cy="0" r="28" fill="#FAF3E8"/>
         <circle cx="175" cy="0" r="28" fill="#FAF3E8"/>
         <line x1="65" y1="-72" x2="65" y2="72" stroke="#FAF3E8" stroke-width="8" stroke-dasharray="14 14"/>
-        <g transform="translate(-55.0,4.0) rotate(0) scale(0.540)">
+        <g id="heart_06" transform="translate(-55.0,4.0) rotate(0) scale(0.540)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#2B1429"/>
   </g>

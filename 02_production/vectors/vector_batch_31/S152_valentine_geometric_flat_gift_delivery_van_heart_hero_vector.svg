@@ -17,12 +17,12 @@
       <rect x="-325" y="-225" width="145" height="112" rx="14" fill="#2B1429"/>
       <rect x="-268" y="-225" width="30" height="112" fill="#F4B942"/>
       <!-- Giant Sculpted Valentine Heart Strapped to Roof -->
-      <g transform="translate(85.0,-155.0) rotate(8) scale(2.950)">
+      <g id="heart_01" transform="translate(85.0,-155.0) rotate(8) scale(2.950)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
       <!-- Botanical Sprig Tucked Behind Heart -->
-      <g transform="translate(265.0,-25.0) rotate(42)">
+      <g id="leaf_01" transform="translate(265.0,-25.0) rotate(42)">
     <path d="M 0 0 C -48.0 -58.5, -43.2 -152.1, 0 -195.0 Z" fill="#2D7A62"/>
     <path d="M 0 0 C 48.0 -58.5, 43.2 -152.1, 0 -195.0 Z" fill="#5BA38A"/>
   </g>
@@ -50,7 +50,7 @@
       <!-- Side Panel Emblem Circle (Cleanly Centered on Upper Cream Cargo Wall!) -->
       <circle cx="1185" cy="1105" r="112" fill="#F28CA2"/>
       <circle cx="1185" cy="1105" r="92" fill="#FAF3E8"/>
-      <g transform="translate(1185.0,1110.0) rotate(0) scale(0.620)">
+      <g id="heart_02" transform="translate(1185.0,1110.0) rotate(0) scale(0.620)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
@@ -65,14 +65,14 @@
       <circle cx="1095" cy="1595" r="185" fill="#FAF3E8"/>
       <circle cx="1955" cy="1595" r="185" fill="#FAF3E8"/>
       
-    <g transform="translate(1095,1595)">
+    <g id="element_group_01" transform="translate(1095,1595)">
       <circle cx="0" cy="0" r="155" fill="#2B1429"/>
       <circle cx="0" cy="0" r="99.2" fill="#FAF3E8"/>
       <circle cx="0" cy="0" r="58.9" fill="#F4B942"/>
       <circle cx="0" cy="0" r="24.8" fill="#2B1429"/>
     </g>
       
-    <g transform="translate(1955,1595)">
+    <g id="heart_03" transform="translate(1955,1595)">
       <circle cx="0" cy="0" r="155" fill="#2B1429"/>
       <circle cx="0" cy="0" r="99.2" fill="#FAF3E8"/>
       <circle cx="0" cy="0" r="58.9" fill="#F4B942"/>
@@ -81,11 +81,11 @@
     </g>
 
     <!-- Trailing Floating Hearts & Motion Sparkles -->
-    <g transform="translate(615.0,1085.0) rotate(-16) scale(0.760)">
+    <g id="heart_04" transform="translate(615.0,1085.0) rotate(-16) scale(0.760)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F28CA2"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#D6334E"/>
   </g>
-    <g transform="translate(495.0,1265.0) rotate(-22) scale(0.540)">
+    <g id="heart_05" transform="translate(495.0,1265.0) rotate(-22) scale(0.540)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#F4B942"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
   </g>
