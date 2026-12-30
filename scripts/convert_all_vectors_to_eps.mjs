@@ -7,9 +7,9 @@ const endBatch = process.argv[3] ? Number(process.argv[3]) : startBatch;
 const rangeTag = startBatch !== null ? `_b${String(startBatch).padStart(2, '0')}_${String(endBatch).padStart(2, '0')}` : '';
 
 const INKSCAPE = 'C:\\Program Files\\Inkscape\\bin\\inkscape.com';
-const PROD_DIR = path.resolve('02_production');
-const TMP_SVG_DIR = path.resolve(`02_production/shutterstock_export/tmp_flat_svg${rangeTag}`);
-const OUT_EPS_DIR = path.resolve(`02_production/shutterstock_export/vectors_eps${rangeTag}`);
+const PROD_DIR = path.resolve('02_production/vectors');
+const TMP_SVG_DIR = path.resolve(`02_production/exports/eps_shutterstock_vecteezy/tmp_flat_svg${rangeTag}`);
+const OUT_EPS_DIR = path.resolve(`02_production/exports/eps_shutterstock_vecteezy/vectors_eps${rangeTag}`);
 
 fs.mkdirSync(TMP_SVG_DIR, { recursive: true });
 fs.mkdirSync(OUT_EPS_DIR, { recursive: true });

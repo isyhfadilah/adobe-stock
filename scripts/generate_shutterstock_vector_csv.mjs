@@ -5,8 +5,8 @@ const startBatch = process.argv[2] ? Number(process.argv[2]) : null;
 const endBatch = process.argv[3] ? Number(process.argv[3]) : startBatch;
 const rangeTag = startBatch !== null ? `_b${String(startBatch).padStart(2, '0')}_${String(endBatch).padStart(2, '0')}` : '_all';
 
-const CSV_DIR = path.resolve('03_metadata_csv');
-const OUT_CSV = path.join(CSV_DIR, `shutterstock_vectors${rangeTag}.csv`);
+const CSV_DIR = path.resolve('03_metadata_csv/adobe_stock/vectors');
+const OUT_CSV = path.resolve('03_metadata_csv/shutterstock', `shutterstock_vectors${rangeTag}.csv`);
 
 // Official Adobe Stock Category ID -> Official Shutterstock Photo/Vector Categories (max 2, exact case)
 const CATEGORY_MAP = {

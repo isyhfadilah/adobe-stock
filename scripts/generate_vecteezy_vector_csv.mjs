@@ -1,8 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const CSV_DIR = path.resolve('03_metadata_csv');
-const OUT_CSV = path.join(CSV_DIR, 'vecteezy_vectors_all.csv');
+const startBatch = process.argv[2] ? Number(process.argv[2]) : null;
+const endBatch = process.argv[3] ? Number(process.argv[3]) : startBatch;
+const rangeTag = startBatch !== null ? `_b${String(startBatch).padStart(2, '0')}_${String(endBatch).padStart(2, '0')}` : '_all';
+
+const CSV_DIR = path.resolve('03_metadata_csv/adobe_stock/vectors');
+const OUT_CSV = path.resolve('03_metadata_csv/vecteezy', `vecteezy_vectors${rangeTag}.csv`);
 
 function parseCsvLine(line) {
   const fields = [];
@@ -44,7 +48,13 @@ function csvEscape(val) {
 
 const batchFiles = fs
   .readdirSync(CSV_DIR)
-  .filter((f) => /^vector_batch_\d+\.csv$/i.test(f))
+  .filter((f) => {
+    const m = f.match(/^vector_batch_(\d+)\.csv$/i);
+    if (!m) return false;
+    if (startBatch === null) return true;
+    const n = Number(m[1]);
+    return n >= startBatch && n <= endBatch;
+  })
   .sort();
 
 // Official Vecteezy CSV columns: Filename (without extension), Title, Description, Keywords
