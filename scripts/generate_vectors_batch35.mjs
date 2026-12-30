@@ -96,44 +96,56 @@ function buildS171() {
   const body = `
   <g id="valentine_geometric_flat_bauhaus_sun_moon_heart_wall_art_hero">
     <!-- Subtle Gallery Shadow -->
-    <ellipse cx="1500" cy="1825" rx="645" ry="42" fill="${C.creamDark}"/>
+    <g id="ground_shadow">
+      <ellipse cx="1500" cy="1825" rx="645" ry="42" fill="${C.creamDark}"/>
+    </g>
 
     <!-- Vertical Gallery Art Print Frame (1140x1580 Centered) -->
-    <rect x="930" y="210" width="1140" height="1580" rx="34" fill="${C.plum}"/>
-    <rect x="975" y="255" width="1050" height="1490" rx="20" fill="${C.cream}"/>
+    <g id="poster_frame">
+      <rect x="930" y="210" width="1140" height="1580" rx="34" fill="${C.plum}"/>
+      <rect x="975" y="255" width="1050" height="1490" rx="20" fill="${C.cream}"/>
+    </g>
 
     <!-- Top Deep Plum Celestial Arch (Clean Cream Margin All Around!) -->
-    <path d="M 1075 1045 L 1075 745 A 425 425 0 0 1 1925 745 L 1925 1045 Z" fill="${C.plum}"/>
-    <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
-    <circle cx="1500" cy="615" r="155" fill="${C.gold}"/>
-    <circle cx="1564" cy="565" r="136" fill="${C.plum}"/>
-    ${flatStar(1655, 555, 40, C.cream)}
-    ${flatStar(1265, 575, 34, C.blush)}
-    <circle cx="1315" cy="755" r="14" fill="${C.gold}"/>
-    <circle cx="1725" cy="735" r="14" fill="${C.gold}"/>
+    <g id="celestial_moon_arch">
+      <path d="M 1075 1045 L 1075 745 A 425 425 0 0 1 1925 745 L 1925 1045 Z" fill="${C.plum}"/>
+      <!-- Glowing Golden Crescent Moon & Stars Inside Arch -->
+      <circle cx="1500" cy="615" r="155" fill="${C.gold}"/>
+      <circle cx="1564" cy="565" r="136" fill="${C.plum}"/>
+      ${flatStar(1655, 555, 40, C.cream)}
+      ${flatStar(1265, 575, 34, C.blush)}
+      <circle cx="1315" cy="755" r="14" fill="${C.gold}"/>
+      <circle cx="1725" cy="735" r="14" fill="${C.gold}"/>
+    </g>
 
     <!-- Mid-Section Interlocking Coral/Blush Sunset Half-Disk -->
-    <path d="M 1075 1045 A 425 425 0 0 0 1925 1045 Z" fill="${C.blush}"/>
-    <path d="M 1215 1045 A 285 285 0 0 0 1785 1045 Z" fill="${C.coral}"/>
-    <!-- Central Bauhaus Split Heart Anchoring Horizon -->
-    <circle cx="1500" cy="1045" r="195" fill="${C.cream}"/>
-    ${flatHeart(1500, 1055, 148, C.crimson, C.plum)}
+    <g id="sunset_split_heart">
+      <path d="M 1075 1045 A 425 425 0 0 0 1925 1045 Z" fill="${C.blush}"/>
+      <path d="M 1215 1045 A 285 285 0 0 0 1785 1045 Z" fill="${C.coral}"/>
+      <!-- Central Bauhaus Split Heart Anchoring Horizon -->
+      <circle cx="1500" cy="1045" r="195" fill="${C.cream}"/>
+      ${flatHeart(1500, 1055, 148, C.crimson, C.plum)}
+    </g>
 
     <!-- Botanical Symmetrical Leaves Framing Lower Half -->
-    ${flatLeaf(1215, 1495, 245, 58, -42, C.sage, C.sageLight)}
-    ${flatLeaf(1785, 1495, 245, 58, 42, C.sage, C.sageLight)}
-    ${flatRose(1175, 1465, 68, C.crimson, C.blush, C.gold)}
-    ${flatRose(1825, 1465, 68, C.coral, C.blush, C.gold)}
+    <g id="botanical_roses">
+      ${flatLeaf(1215, 1495, 245, 58, -42, C.sage, C.sageLight)}
+      ${flatLeaf(1785, 1495, 245, 58, 42, C.sage, C.sageLight)}
+      ${flatRose(1175, 1465, 68, C.crimson, C.blush, C.gold)}
+      ${flatRose(1825, 1465, 68, C.coral, C.blush, C.gold)}
+    </g>
 
     <!-- Bottom Swiss Bauhaus Color-Block Footer Bar -->
-    <rect x="1035" y="1565" width="232" height="120" fill="${C.plum}"/>
-    <rect x="1267" y="1565" width="233" height="120" fill="${C.crimson}"/>
-    <rect x="1500" y="1565" width="233" height="120" fill="${C.gold}"/>
-    <rect x="1733" y="1565" width="232" height="120" fill="${C.sage}"/>
-    ${flatStar(1151, 1625, 28, C.gold)}
-    ${flatHeart(1383, 1628, 34, C.cream, C.blush)}
-    <circle cx="1616" cy="1625" r="28" fill="${C.plum}"/>
-    ${flatStar(1849, 1625, 28, C.cream)}
+    <g id="bauhaus_footer_bar">
+      <rect x="1035" y="1565" width="232" height="120" fill="${C.plum}"/>
+      <rect x="1267" y="1565" width="233" height="120" fill="${C.crimson}"/>
+      <rect x="1500" y="1565" width="233" height="120" fill="${C.gold}"/>
+      <rect x="1733" y="1565" width="232" height="120" fill="${C.sage}"/>
+      ${flatStar(1151, 1625, 28, C.gold)}
+      ${flatHeart(1383, 1628, 34, C.cream, C.blush)}
+      <circle cx="1616" cy="1625" r="28" fill="${C.plum}"/>
+      ${flatStar(1849, 1625, 28, C.cream)}
+    </g>
   </g>`;
 
   return wrapSvg('', body);
@@ -222,16 +234,17 @@ function buildS173() {
     <rect x="0" y="0" width="${W}" height="${H}" fill="${C.blush}"/>
 
     <!-- Left Clean Warm Cream Copy-Space Panel (55%+ Open Copy Space!) -->
-    <path d="M 0 0 L 1785 0 C 1665 365, 1665 1635, 1785 2000 L 0 2000 Z" fill="${C.cream}"/>
-
-    <!-- Subtle Architectural Corner Accents on Copy-Space Side -->
-    <rect x="115" y="115" width="165" height="14" fill="${C.coral}"/>
-    <rect x="115" y="115" width="14" height="165" fill="${C.coral}"/>
-    <rect x="115" y="1871" width="165" height="14" fill="${C.coral}"/>
-    <rect x="115" y="1720" width="14" height="165" fill="${C.coral}"/>
-    ${flatStar(1495, 245, 42, C.gold)}
-    ${flatStar(1495, 1755, 42, C.crimson)}
-    <circle cx="285" cy="1765" r="16" fill="${C.gold}"/>
+    <g id="left_copy_space_panel">
+      <path d="M 0 0 L 1785 0 C 1665 365, 1665 1635, 1785 2000 L 0 2000 Z" fill="${C.cream}"/>
+      <!-- Subtle Architectural Corner Accents on Copy-Space Side -->
+      <rect x="115" y="115" width="165" height="14" fill="${C.coral}"/>
+      <rect x="115" y="115" width="14" height="165" fill="${C.coral}"/>
+      <rect x="115" y="1871" width="165" height="14" fill="${C.coral}"/>
+      <rect x="115" y="1720" width="14" height="165" fill="${C.coral}"/>
+      ${flatStar(1495, 245, 42, C.gold)}
+      ${flatStar(1495, 1755, 42, C.crimson)}
+      <circle cx="285" cy="1765" r="16" fill="${C.gold}"/>
+    </g>
 
     <!-- Right Editorial Bauhaus Coral & Botanical Composition (x: 1750..3000) -->
     <g id="right_coral_editorial_art">
