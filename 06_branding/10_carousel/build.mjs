@@ -8,8 +8,8 @@ const T='#103c3c',R='#cf3b1c',B='#f9e8cb',O='#c87c27',S='#efad7b';
 const path=(d,c)=>'<path fill="'+c+'" d="'+d+'"/>',rect=(c,x,y,w,h)=>path('M'+x+' '+y+'h'+w+'v'+h+'h-'+w+'Z',c);
 const svg=s=>'<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">'+s+'</svg>';
 const text='../05_identity/Fonts/bodoni-moda-900-italic.ttf';
-const tools='../04_source/brand-tools/node_modules/';const {default:ot}=await import(new URL(tools+'opentype.js/dist/opentype.module.js',import.meta.url));const {default:wo}=await import(new URL(tools+'wawoff2/index.js',import.meta.url));const bin=await wo.decompress(fs.readFileSync(text));const font=ot.parse(Uint8Array.from(bin).buffer);
-const labelBin=await wo.decompress(fs.readFileSync('../05_identity/Fonts/dm-sans-700-normal.ttf'));const labelFont=ot.parse(Uint8Array.from(labelBin).buffer);
+const tools='../04_source/brand-tools/node_modules/';const {default:ot}=await import(new URL(tools+'opentype.js/dist/opentype.module.js',import.meta.url));const {default:wo}=await import(new URL(tools+'wawoff2/index.js',import.meta.url));const font=ot.parse(fs.readFileSync(text).buffer);
+const labelFont=ot.parse(fs.readFileSync('../05_identity/Fonts/dm-sans-700-normal.ttf').buffer);
 function txt(f,str,x,y,w,h,c){let p=f.getPath(str,0,0,120),b=p.getBoundingBox(),k=Math.min(w/(b.x2-b.x1),h/(b.y2-b.y1));return '<path fill="'+c+'" transform="translate('+x+' '+(y+(h-(b.y2-b.y1)*k)/2)+') scale('+k+') translate('+(-b.x1)+' '+(-b.y1)+')" d="'+p.toPathData(2)+'"/>'}
 const label=(s,x,y,w,h,c=T)=>txt(labelFont,s,x,y,w,h,c);
 const title=(s,x,y,w,h,c=T)=>txt(font,s,x,y,w,h,c);
@@ -27,5 +27,6 @@ const pg=await(await puppeteer.launch({executablePath:'C:/Program Files/Google/C
 const browser=pg.browser();
 for(let i=0;i<slides.length;i++){const s=svg(slides[i]);fs.writeFileSync(String(i+1).padStart(2,'0')+'.svg',s);await pg.setViewport({width:720,height:900,deviceScaleFactor:1});await pg.setContent('<body style="margin:0">'+s+'</body>');await pg.screenshot({path:String(i+1).padStart(2,'0')+'.png'})}
 await browser.close();
+
 
 
