@@ -47,3 +47,40 @@ g('Forearm',o('M42 1129Q114 1063 247 1029Q294 1013 296 1078Q353 1026 391 1056L46
 p('M54 1217Q106 1288 147 1241L294 1079Q311 1052 340 1051L151 1277Q101 1312 54 1217M225 1344L406 1242Q426 1214 418 1164L443 1206Q451 1261 388 1278',shadow)+
 l('M55 1128Q24 1163 80 1209L146 1247M94 1099Q60 1148 109 1187L166 1218M136 1080Q103 1128 136 1155L190 1190M173 1065L153 1119L208 1163M212 1050L187 1097L230 1141M248 1039L225 1078L255 1114M277 1040L265 1074L283 1088M81 1267Q131 1319 188 1255T389 1068M130 1321Q169 1344 244 1276Q337 1191 410 1131M185 1341Q251 1329 337 1251L428 1179M315 1301Q378 1251 427 1231M313 1079Q353 1052 387 1071M240 1142Q274 1141 328 1104M171 1214Q200 1202 253 1180M408 1059Q444 1092 458 1190M439 1045Q481 1091 491 1177',15,blue)+
 l('M111 1167Q178 1102 250 1083Q290 1069 281 1094M122 1274L296 1078M391 1056Q427 1116 440 1205',3)+stitch('M404 1053Q438 1125 445 1197M464 1035Q498 1092 504 1174M160 1300Q314 1231 414 1124')+o('M455 1162a11 11 0 1 0 22 0a11 11 0 1 0 -22 0',cream,2.6)+dot(463,1163,2,ink)+dot(469,1161,2,ink)));
+const files=[['01-Sketchbook',main,[-76,67,800,1360]]];
+const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--disable-gpu','--no-first-run']});
+try{
+const page=await browser.newPage();
+for(const [name,art,[x,y,w,h]] of files){
+const make=(body)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="'+[x,y,w,h].join(' ')+'" width="'+w*2+'" height="'+h*2+'" stroke-linecap="round" stroke-linejoin="round">'+body+'</svg>';
+await page.setContent('<body style="margin:0">'+make(art)+'</body>');
+const svg=await page.evaluate(()=>{
+const root=document.querySelector('svg');
+let seed=49;const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+const hatch=[[],[]],outlines=[];
+for(const path of [...root.querySelectorAll('path')]){
+ const {x,y,width:w,height:h}=path.getBBox();
+ const draw=(x,y,u,v)=>'M'+Math.round(x)+' '+Math.round(y)+'l'+Math.round(u)+' '+Math.round(v);
+ if(path.getAttribute('fill')!=='none'&&w*h>3800){
+ for(let i=0;i<w*h/37;i++){
+ const X=x+rand()*w,Y=y+rand()*h,dx=2+rand()*10,dy=-dx*(.6+rand()*.7);
+ if(path.isPointInFill(new DOMPoint(X,Y))&&path.isPointInFill(new DOMPoint(X+dx,Y+dy)))hatch[i%2].push(draw(X,Y,dx,dy));
+ }}
+ if(+path.getAttribute('stroke-width')>=3&&path.getAttribute('stroke')==='#482d29'){
+ const len=path.getTotalLength();
+ for(let t=0;t<len;t+=7+rand()*15){
+ const a=path.getPointAtLength(t),b=path.getPointAtLength(t+5+rand()*20);
+ outlines.push(draw(a.x+rand()*7-3.5,a.y+rand()*7-3.5,b.x-a.x,b.y-a.y));
+ }}
+}
+root.insertAdjacentHTML('beforeend','<g id="Pencil-grain" fill="none"><path stroke="#6e3727" opacity=".125" stroke-width="1.3" d="'+hatch[0].join('')+'"/><path stroke="#fff8e1" opacity=".28" stroke-width="1.6" d="'+hatch[1].join('')+'"/><path stroke="#542b20" opacity=".44" stroke-width="1.45" d="'+outlines.join('')+'"/></g>');
+return root.outerHTML;
+});
+await writeFile(dir+name+'.svg','<?xml version="1.0" encoding="UTF-8"?>\n'+svg);
+const W=Math.round(w*900/h);
+await page.setViewport({width:W,height:900});
+await page.setContent('<body style="margin:0;background:#fff"><div style="width:'+W+'px;height:900px">'+svg.replace('<svg ','<svg style="width:100%;height:100%" ')+'</div></body>');
+await page.screenshot({path:dir+name+'.png'});
+console.log(name,svg.length);
+}
+}finally{await browser.close()}
