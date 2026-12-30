@@ -315,7 +315,7 @@ async function renderShowcaseGraphics(browser) {
       position: fixed; inset: 0; width: 1280px; height: 720px;
       pointer-events: none; z-index: 999; mix-blend-mode: multiply;
     }
-    .serif { font-family: 'Bell MT', 'Perpetua', 'Garamond', Georgia, serif; font-weight: 400; }
+    .serif { font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif; font-weight: 700; }
     .sans { font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif; }
     .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
     .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
@@ -337,7 +337,7 @@ async function renderShowcaseGraphics(browser) {
       position: relative;
     }
     .grain-svg { position: fixed; inset: 0; width: 600px; height: 600px; pointer-events: none; z-index: 999; mix-blend-mode: multiply; }
-    .serif { font-family: 'Bell MT', 'Perpetua', 'Garamond', Georgia, serif; font-weight: 400; }
+    .serif { font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif; font-weight: 700; }
     .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
     .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
     .sh-soft { filter: drop-shadow(0 12px 18px rgba(43, 20, 41, 0.15)); }
@@ -351,8 +351,8 @@ async function renderShowcaseGraphics(browser) {
     .hdr {
       position: absolute; top: 38px; left: 42px; z-index: 15;
     }
-    .t1 { font-size: 62px; line-height: 0.92; letter-spacing: -0.02em; color: #2B1429; }
-    .t2 { font-size: 64px; line-height: 0.92; letter-spacing: -0.02em; color: #B8324A; font-style: italic; }
+    .t1 { font-size: 62px; line-height: 0.92; letter-spacing: -0.025em; color: #2B1429; }
+    .t2 { font-size: 62px; line-height: 0.92; letter-spacing: -0.025em; color: #B8324A; font-weight: 400; }
     .sub { font-size: 14px; color: #6B5B68; margin-top: 10px; letter-spacing: 0.04em; }
 
     /* Free-floating vectors straddling the ivory/plum split — ZERO boxes */
@@ -413,8 +413,8 @@ async function renderShowcaseGraphics(browser) {
       display: flex; flex-direction: column; justify-content: space-between; z-index: 15;
     }
     .kicker { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A68; margin-bottom: 18px; }
-    .h1 { font-size: 102px; line-height: 0.88; letter-spacing: -0.025em; color: #2B1429; }
-    .h2 { font-size: 104px; line-height: 0.9; letter-spacing: -0.025em; color: #B8324A; font-style: italic; margin-top: 2px; }
+    .h1 { font-size: 96px; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
+    .h2 { font-size: 96px; line-height: 0.92; letter-spacing: -0.03em; color: #B8324A; font-weight: 400; margin-top: 2px; }
     .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 26px; max-width: 345px; }
 
     .specs {
@@ -476,8 +476,8 @@ async function renderShowcaseGraphics(browser) {
       position: absolute; top: 40px; left: 60px; right: 60px; z-index: 15;
       display: flex; justify-content: space-between; align-items: flex-end;
     }
-    .hdr h2 { font-size: 56px; line-height: 0.94; color: #2B1429; letter-spacing: -0.02em; }
-    .hdr h2 em { font-style: italic; color: #B8324A; }
+    .hdr h2 { font-size: 54px; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
+    .hdr h2 em { font-style: normal; font-weight: 400; color: #B8324A; }
     .hdr p { font-size: 16px; line-height: 1.5; color: #5E4A52; max-width: 390px; text-align: right; }
 
     /* 7 free-floating tight-cropped scenes crossing the blush/ivory horizon */
@@ -527,8 +527,8 @@ async function renderShowcaseGraphics(browser) {
       position: absolute; left: 58px; top: 56px; bottom: 56px; width: 290px;
       display: flex; flex-direction: column; justify-content: space-between; z-index: 20;
     }
-    .left-note h2 { font-size: 56px; line-height: 0.94; color: #2B1429; }
-    .left-note h2 em { font-style: italic; color: #B8324A; }
+    .left-note h2 { font-size: 54px; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
+    .left-note h2 em { font-style: normal; font-weight: 400; color: #B8324A; }
     .left-note p { font-size: 16px; line-height: 1.55; color: #5A4D57; margin-top: 18px; }
     .left-foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7E6F7A; }
 
@@ -584,7 +584,7 @@ async function renderShowcaseGraphics(browser) {
       <div class="menu-card">
         <div style="font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:#B8324A;">Patisserie Menu</div>
         <div class="menu-art">${slot('S128')}</div>
-        <div class="serif" style="font-size:28px; color:#2B1429; font-style:italic;">Morning Espresso</div>
+        <div class="serif" style="font-size:26px; color:#2B1429; letter-spacing:-0.01em;">Morning Espresso</div>
       </div>
 
       <div class="phone">
@@ -592,7 +592,7 @@ async function renderShowcaseGraphics(browser) {
           <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
           <div class="phone-art">${slot('S121')}</div>
           <div style="text-align:center;">
-            <div class="serif" style="font-size:28px; color:#2B1429; line-height:1.05;">Send a note<br/><em style="color:#B8324A;">with love</em></div>
+            <div class="serif" style="font-size:27px; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#B8324A; font-weight:400;">with love</span></div>
           </div>
         </div>
       </div>
@@ -610,8 +610,8 @@ async function renderShowcaseGraphics(browser) {
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #241122; color: #FAF3E8; padding: 42px 54px 44px; display: flex; flex-direction: column; }
     .hdr { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
-    .hdr h2 { font-size: 48px; line-height: 1; color: #FAF3E8; letter-spacing: -0.02em; }
-    .hdr h2 em { font-style: italic; color: #F28CA2; }
+    .hdr h2 { font-size: 46px; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
+    .hdr h2 em { font-style: normal; font-weight: 400; color: #F28CA2; }
     .hdr p { font-size: 15px; color: rgba(250, 243, 232, 0.72); }
 
     .rows { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 22px; min-height: 0; }
@@ -666,8 +666,8 @@ async function renderShowcaseGraphics(browser) {
       padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(43, 20, 41, 0.2);
       display: flex; justify-content: space-between; align-items: baseline;
     }
-    .top-title { font-size: 28px; color: #2B1429; }
-    .top-title em { font-style: italic; color: #B8324A; }
+    .top-title { font-size: 28px; color: #2B1429; letter-spacing: -0.02em; }
+    .top-title em { font-style: normal; font-weight: 400; color: #B8324A; }
     .top-meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E6A; }
     .grid {
       flex: 1; min-height: 0;
