@@ -1,6 +1,7 @@
-﻿import puppeteer from 'puppeteer-core';
+import puppeteer from 'puppeteer-core';
 import {writeFile} from 'node:fs/promises';
-const dir=new URL('./',import.meta.url);
+import {fileURLToPath} from 'node:url';
+const dir=new URL('../',import.meta.url);
 const t='#103c3c',d='#202e2c',r='#ce3616',b='#ffe5c6',h='#ffc49c',s='#fa8e4c',m='#ce7612',w='#fff0d6';
 const p=(a,c=t)=>'<path fill="'+c+'" d="'+a+'"/>';
 const l=(a,c=t,z=2)=>'<path fill="none" stroke="'+c+'" stroke-width="'+z+'" stroke-linecap="round" d="'+a+'"/>';
@@ -40,8 +41,8 @@ const browser=await puppeteer.launch({executablePath:'C:/Program Files/Google/Ch
 try{const page=await browser.newPage();for(const full of [true,false]){
 const name=full?'Retro-Studio':'Retro-Aisyah';
 const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+(full?2240:1680)+'" height="'+(full?1680:1320)+'" viewBox="'+(full?'0 0 1120 840':'110 150 840 660')+'">'+(full?bg+person+desk+noise(false):person)+'</svg>';
-await writeFile(new URL(name+'.svg',dir),svg);
+await writeFile(new URL('02_svg/'+name+'.svg',dir),svg);
 await page.setViewport({width:full?1120:840,height:full?840:660});
 await page.setContent('<body style="margin:0"><style>svg{width:100%;height:auto}</style>'+svg+'</body>');
-await page.screenshot({path:new URL(name+'.png',dir).pathname.slice(1).replaceAll('%20',' '),omitBackground:true});
+await page.screenshot({path:fileURLToPath(new URL('03_png/'+name+'.png',dir)),omitBackground:true});
 }}finally{await browser.close()}
