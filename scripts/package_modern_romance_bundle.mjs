@@ -250,7 +250,6 @@ function getSvgDataUri(id) {
 async function renderShowcaseGraphics(browser) {
   const page = await browser.newPage();
 
-  // Helper to render HTML template at exact dimensions
   async function snap(filename, width, height, html) {
     await page.setViewport({ width, height, deviceScaleFactor: 1 });
     await page.setContent(html, { waitUntil: 'load' });
@@ -259,151 +258,389 @@ async function renderShowcaseGraphics(browser) {
     console.log(`[SHOWCASE] Rendered ${filename} (${width}x${height})`);
   }
 
+  // Pure Modern Geometric Flat / Bauhaus Swiss Editorial CSS:
+  // ZERO drop shadows, ZERO gradients, ZERO rounded SaaS pills, crisp 2px architectural rules & geometric color blocks.
   const baseCss = `
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; overflow: hidden; }
-    .pill { display: inline-block; padding: 8px 18px; border-radius: 999px; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; flex-shrink: 0; }
-    .card { background: #ffffff; border-radius: 20px; display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 12px 30px rgba(43,20,41,0.12); border: 2px solid #EDE0CE; }
-    .card img { width: 92%; height: 92%; object-fit: contain; }
-    .card.bleed img { width: 100%; height: 100%; object-fit: cover; }
+    body {
+      font-family: 'Century Gothic', 'Bahnschrift', Arial, sans-serif;
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: 'Consolas', 'Courier New', monospace; }
+    .sans { font-family: 'Bahnschrift', 'Century Gothic', Arial, sans-serif; }
+    .tag-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px;
+      font-family: 'Consolas', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .num-sq {
+      width: 48px;
+      height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Century Gothic', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .cell {
+      background: #ffffff;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .cell.cream { background: ${C.cream}; }
+    .cell img { width: 88%; height: 88%; object-fit: contain; }
+    .cell.bleed img { width: 100%; height: 100%; object-fit: cover; }
+    .fig {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      font-family: 'Consolas', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: ${C.plum};
+      opacity: 0.58;
+      text-transform: uppercase;
+    }
+    .dot {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 9px;
+      height: 9px;
+    }
+    .dot.circle { border-radius: 50%; }
   `;
 
-  // 00: Square Thumbnail 1200x1200
-  const thumbIds = ['S121', 'S127', 'S136', 'S161', 'S166', 'S171'];
+  // Pure SVG Bauhaus Geometric Tile (flat shapes only, zero gradients/shadows)
+  const bauhausTileSvg = `
+    <svg viewBox="0 0 180 180" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+      <rect x="0" y="0" width="90" height="90" fill="${C.crimson}"/>
+      <path d="M0,90 A90,90 0 0,1 90,0 L90,90 Z" fill="${C.gold}"/>
+      <rect x="90" y="0" width="90" height="90" fill="${C.sage}"/>
+      <circle cx="135" cy="45" r="28" fill="${C.cream}"/>
+      <rect x="0" y="90" width="90" height="90" fill="${C.blush}"/>
+      <rect x="26" y="116" width="38" height="38" fill="${C.plum}"/>
+      <rect x="90" y="90" width="90" height="90" fill="${C.coral}"/>
+      <path d="M90,90 L180,90 A90,90 0 0,1 90,180 Z" fill="${C.plum}"/>
+    </svg>`;
+
+  const bauhausStripSvg = `
+    <svg viewBox="0 0 160 44" width="160" height="44" xmlns="http://www.w3.org/2000/svg" style="display:block;flex-shrink:0;">
+      <rect x="0" y="0" width="40" height="44" fill="${C.crimson}"/>
+      <circle cx="20" cy="22" r="11" fill="${C.cream}"/>
+      <rect x="40" y="0" width="40" height="44" fill="${C.gold}"/>
+      <polygon points="40,44 80,44 80,0" fill="${C.plum}"/>
+      <rect x="80" y="0" width="40" height="44" fill="${C.sage}"/>
+      <rect x="92" y="12" width="16" height="20" fill="${C.cream}"/>
+      <rect x="120" y="0" width="40" height="44" fill="${C.coral}"/>
+      <path d="M120,44 A40,40 0 0,1 160,4 L160,44 Z" fill="${C.blush}"/>
+    </svg>`;
+
+  // 00: Square Thumbnail 1200x1200 — Swiss Bauhaus Poster Grid
+  const thumbItems = [
+    { id: 'S121', label: '01 · EDITORIAL', dot: C.crimson, shape: 'circle' },
+    { id: 'S127', label: '02 · PATISSERIE', dot: C.gold, shape: '' },
+    { id: 'S136', label: '03 · COUPLES', dot: C.sage, shape: 'circle' },
+    { id: 'S161', label: '04 · CUTE PETS', dot: C.coral, shape: '' },
+    { id: 'S166', label: '05 · WEDDING', dot: C.blush, shape: 'circle' },
+    { id: 'S171', label: '06 · WALL ART', dot: C.plum, shape: '' },
+  ];
   await snap('00_thumbnail_square_1200x1200.png', 1200, 1200, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1200px; height: 1200px; background: ${C.plum}; color: ${C.cream}; padding: 54px; display: flex; flex-direction: column; justify-content: space-between; }
-    .top { text-align: center; }
-    .title { font-size: 64px; font-weight: 900; letter-spacing: -0.02em; margin-top: 14px; line-height: 1.05; }
+    body { width: 1200px; height: 1200px; background: ${C.cream}; padding: 28px; display: flex; flex-direction: column; }
+    .frame { flex: 1; border: 3px solid ${C.plum}; display: flex; flex-direction: column; background: ${C.plum}; }
+    .hero { display: flex; height: 240px; border-bottom: 3px solid ${C.plum}; }
+    .hero-left { flex: 1; background: ${C.plum}; color: ${C.cream}; padding: 28px 34px; display: flex; flex-direction: column; justify-content: space-between; }
+    .kicker { font-size: 13px; letter-spacing: 0.16em; color: ${C.blush}; text-transform: uppercase; font-weight: 700; }
+    .title { font-size: 74px; font-weight: 700; letter-spacing: 0.02em; line-height: 0.96; color: ${C.cream}; }
     .title span { color: ${C.gold}; }
-    .sub { font-size: 23px; color: ${C.blush}; margin-top: 10px; font-weight: 600; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; flex: 1; }
-    .badges { display: flex; justify-content: center; gap: 14px; margin-top: 24px; }
+    .sub { font-size: 16px; letter-spacing: 0.08em; color: ${C.creamDark}; text-transform: uppercase; }
+    .hero-art { width: 240px; height: 240px; border-left: 3px solid ${C.plum}; flex-shrink: 0; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 3px; background: ${C.plum}; }
+    .foot { height: 78px; display: grid; grid-template-columns: 1fr 1fr 1.2fr 1fr; gap: 3px; background: ${C.plum}; border-top: 3px solid ${C.plum}; }
+    .fbox { background: ${C.cream}; display: flex; flex-direction: column; justify-content: center; padding: 0 22px; }
+    .fbox.gold { background: ${C.gold}; }
+    .fbox.crimson { background: ${C.crimson}; color: ${C.cream}; }
+    .fbox b { font-size: 22px; font-weight: 700; letter-spacing: 0.03em; color: ${C.plum}; line-height: 1.1; }
+    .fbox span { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: ${C.plumMid}; margin-top: 2px; }
+    .fbox.crimson b, .fbox.crimson span { color: ${C.cream}; }
   </style></head><body>
-    <div class="top">
-      <div class="pill" style="background:${C.crimson};color:${C.cream};">Bauhaus • Mid-Century Editorial Flat</div>
-      <div class="title">MODERN <span>ROMANCE</span></div>
-      <div class="sub">55 Master Vector Files • 120+ Editable Elements</div>
-    </div>
-    <div class="grid">
-      ${thumbIds.map((id) => `<div class="card"><img src="${getSvgDataUri(id)}"/></div>`).join('')}
-    </div>
-    <div class="badges">
-      <span class="pill" style="background:${C.gold};color:${C.plum};">55 SVG Editable</span>
-      <span class="pill" style="background:${C.cream};color:${C.plum};">55 EPS Vector</span>
-      <span class="pill" style="background:${C.blush};color:${C.plum};">55 PNG 3000px</span>
-      <span class="pill" style="background:${C.sage};color:${C.cream};">100% Non-AI</span>
+    <div class="frame">
+      <div class="hero">
+        <div class="hero-left">
+          <div class="kicker mono">BAUHAUS · MID-CENTURY GEOMETRIC FLAT</div>
+          <div class="title">MODERN <span>ROMANCE</span></div>
+          <div class="sub mono">VALENTINE &amp; WEDDING VECTOR MEGA BUNDLE · VOL. 01</div>
+        </div>
+        <div class="hero-art">${bauhausTileSvg}</div>
+      </div>
+      <div class="grid">
+        ${thumbItems.map((it, idx) => `
+          <div class="cell ${idx % 2 === 1 ? 'cream' : ''}">
+            <span class="fig">${it.label}</span>
+            <span class="dot ${it.shape}" style="background:${it.dot};"></span>
+            <img src="${getSvgDataUri(it.id)}"/>
+          </div>`).join('')}
+      </div>
+      <div class="foot">
+        <div class="fbox"><b>55 FILES</b><span class="mono">120+ ELEMENTS</span></div>
+        <div class="fbox"><b>SVG · EPS · PNG</b><span class="mono">3000×2000 PX</span></div>
+        <div class="fbox gold"><b>NAMED LAYERS</b><span class="mono">FIGMA · ILLUSTRATOR</span></div>
+        <div class="fbox crimson"><b>100% NON-AI</b><span class="mono">COMMERCIAL USE</span></div>
+      </div>
     </div>
   </body></html>`);
 
-  // 01: Main Gumroad Cover Hero 1280x720
-  const coverIds = ['S126', 'S127', 'S136', 'S156', 'S161', 'S166'];
+  // 01: Main Gumroad Cover Hero 1280x720 — Asymmetric Swiss Editorial Split
+  const coverItems = [
+    { id: 'S126', tag: '01 · S126', dot: C.crimson, shape: 'circle' },
+    { id: 'S127', tag: '02 · S127', dot: C.gold, shape: '' },
+    { id: 'S136', tag: '03 · S136', dot: C.sage, shape: 'circle' },
+    { id: 'S156', tag: '04 · S156', dot: C.coral, shape: '' },
+    { id: 'S161', tag: '05 · S161', dot: C.blush, shape: 'circle' },
+    { id: 'S166', tag: '06 · S166', dot: C.plum, shape: '' },
+  ];
   await snap('01_cover_hero_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1280px; height: 720px; background: ${C.cream}; display: flex; }
-    .left { width: 510px; background: ${C.plum}; color: ${C.cream}; padding: 54px 44px; display: flex; flex-direction: column; justify-content: space-between; border-right: 10px solid ${C.gold}; }
-    .h1 { font-size: 56px; font-weight: 900; line-height: 1.04; margin-top: 18px; }
+    body { width: 1280px; height: 720px; background: ${C.cream}; padding: 22px; display: flex; }
+    .frame { flex: 1; border: 3px solid ${C.plum}; display: flex; background: ${C.plum}; gap: 3px; }
+    .left { width: 454px; background: ${C.plum}; color: ${C.cream}; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+    .top-bar { display: grid; grid-template-columns: repeat(5, 1fr); height: 18px; }
+    .left-body { padding: 30px 34px 20px 34px; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .eyebrow { font-size: 12px; letter-spacing: 0.16em; color: ${C.blush}; text-transform: uppercase; font-weight: 700; margin-bottom: 14px; }
+    .h1 { font-size: 58px; font-weight: 700; line-height: 0.98; letter-spacing: 0.01em; color: ${C.cream}; }
     .h1 span { color: ${C.gold}; }
-    .desc { font-size: 19px; line-height: 1.5; color: ${C.creamDark}; margin-top: 18px; }
-    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
-    .stat { background: ${C.plumMid}; padding: 14px 16px; border-radius: 14px; border-left: 5px solid ${C.gold}; }
-    .stat b { font-size: 26px; color: ${C.gold}; display: block; }
-    .stat span { font-size: 13px; color: ${C.cream}; text-transform: uppercase; letter-spacing: 0.05em; }
-    .right { flex: 1; padding: 34px; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 20px; }
-    .swatches { display: flex; gap: 8px; margin-top: 18px; }
-    .sw { width: 26px; height: 26px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.25); }
+    .rule { width: 72px; height: 5px; background: ${C.crimson}; margin: 20px 0 18px 0; }
+    .desc { font-size: 16px; line-height: 1.5; color: ${C.creamDark}; max-width: 370px; }
+    .specs { display: grid; grid-template-columns: 1fr 1fr; border-top: 2px solid ${C.plumMid}; }
+    .sp { padding: 18px 24px; border-right: 2px solid ${C.plumMid}; border-bottom: 2px solid ${C.plumMid}; }
+    .sp:nth-child(2n) { border-right: none; }
+    .sp:nth-child(n+3) { border-bottom: none; }
+    .sp b { display: block; font-size: 24px; font-weight: 700; color: ${C.gold}; line-height: 1.1; }
+    .sp span { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: ${C.cream}; opacity: 0.85; }
+    .sp.accent { background: ${C.crimson}; }
+    .sp.accent b, .sp.accent span { color: ${C.cream}; opacity: 1; }
+    .right { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 3px; background: ${C.plum}; }
   </style></head><body>
-    <div class="left">
-      <div>
-        <span class="pill" style="background:${C.crimson};color:${C.cream};">Valentine &amp; Wedding Mega Bundle</span>
-        <div class="h1">MODERN<br/><span>ROMANCE</span><br/>VECTOR KIT</div>
-        <div class="desc">One cohesive Bauhaus &amp; Mid-Century Geometric Flat Style Bible. Ready for Figma, Illustrator, Canva &amp; Print.</div>
-        <div class="swatches">
-          ${[C.plum, C.crimson, C.blush, C.coral, C.gold, C.sage, C.cream].map((hex) => `<span class="sw" style="background:${hex};"></span>`).join('')}
+    <div class="frame">
+      <div class="left">
+        <div class="top-bar">
+          <div style="background:${C.crimson};"></div>
+          <div style="background:${C.blush};"></div>
+          <div style="background:${C.coral};"></div>
+          <div style="background:${C.gold};"></div>
+          <div style="background:${C.sage};"></div>
+        </div>
+        <div class="left-body">
+          <div class="eyebrow mono">VALENTINE &amp; WEDDING MEGA BUNDLE</div>
+          <div class="h1">MODERN<br/><span>ROMANCE</span><br/>VECTOR KIT</div>
+          <div class="rule"></div>
+          <div class="desc sans">One locked 10-color Bauhaus &amp; Mid-Century Geometric Flat Style Bible. Ready for Figma, Illustrator, Canva &amp; Print.</div>
+        </div>
+        <div class="specs">
+          <div class="sp"><b>55 FILES</b><span class="mono">120+ ELEMENTS</span></div>
+          <div class="sp"><b>3 FORMATS</b><span class="mono">SVG · EPS · PNG</span></div>
+          <div class="sp"><b>NAMED</b><span class="mono">CLEAN LAYERS</span></div>
+          <div class="sp accent"><b>NON-AI</b><span class="mono">COMMERCIAL USE</span></div>
         </div>
       </div>
-      <div class="stats">
-        <div class="stat"><b>55 Files</b><span>120+ Elements</span></div>
-        <div class="stat"><b>3 Formats</b><span>SVG • EPS • PNG</span></div>
-        <div class="stat"><b>Named Layers</b><span>Figma Ready</span></div>
-        <div class="stat"><b>Commercial</b><span>100% Non-AI</span></div>
+      <div class="right">
+        ${coverItems.map((it, idx) => `
+          <div class="cell ${idx === 1 || idx === 3 || idx === 5 ? 'cream' : ''}">
+            <span class="fig">${it.tag}</span>
+            <span class="dot ${it.shape}" style="background:${it.dot};"></span>
+            <img src="${getSvgDataUri(it.id)}"/>
+          </div>`).join('')}
       </div>
     </div>
-    <div class="right">
-      ${coverIds.map((id) => `<div class="card"><img src="${getSvgDataUri(id)}"/></div>`).join('')}
-    </div>
   </body></html>`);
 
-  // 02: Editorial Heroes Showcase 1280x720
-  const p2Ids = ['S121', 'S123', 'S128', 'S131', 'S132', 'S141', 'S143', 'S156'];
+  // 02: Editorial Heroes Showcase 1280x720 — Gallery Cream Swiss Grid
+  const p2Items = [
+    { id: 'S121', label: 'S121 · LOVE LETTER' },
+    { id: 'S123', label: 'S123 · BOUQUET' },
+    { id: 'S128', label: 'S128 · CAFE LATTE' },
+    { id: 'S131', label: 'S131 · DATE NIGHT' },
+    { id: 'S132', label: 'S132 · RING & PERFUME' },
+    { id: 'S141', label: 'S141 · PARIS TOWER' },
+    { id: 'S143', label: 'S143 · RETRO SCOOTER' },
+    { id: 'S156', label: 'S156 · ROSE BATH' },
+  ];
   await snap('02_preview_editorial_heroes_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1280px; height: 720px; background: ${C.cream}; padding: 36px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 22px; }
-    .hdr h2 { font-size: 29px; font-weight: 900; color: ${C.plum}; white-space: nowrap; }
+    body { width: 1280px; height: 720px; background: ${C.cream}; padding: 22px; display: flex; }
+    .frame { flex: 1; border: 3px solid ${C.plum}; display: flex; flex-direction: column; background: ${C.plum}; }
+    .hdr { background: ${C.cream}; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 3px solid ${C.plum}; }
+    .hdr-l { display: flex; align-items: center; gap: 16px; }
+    .hdr h2 { font-size: 26px; font-weight: 700; color: ${C.plum}; letter-spacing: 0.02em; line-height: 1.1; }
     .hdr h2 span { color: ${C.crimson}; }
-    .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 20px; }
+    .hdr p { font-size: 12px; letter-spacing: 0.12em; color: ${C.plumMid}; margin-top: 4px; text-transform: uppercase; }
+    .hdr-r { display: flex; align-items: center; gap: 12px; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 3px; background: ${C.plum}; }
   </style></head><body>
-    <div class="hdr">
-      <h2>26 Editorial <span>Hero Illustrations</span> — Romance, Patisserie, Travel &amp; Spa</h2>
-      <span class="pill" style="background:${C.plum};color:${C.gold};">3000×2000 Transparent</span>
-    </div>
-    <div class="grid">
-      ${p2Ids.map((id) => `<div class="card"><img src="${getSvgDataUri(id)}"/></div>`).join('')}
+    <div class="frame">
+      <div class="hdr">
+        <div class="hdr-l">
+          <div class="num-sq" style="background:${C.crimson};color:${C.cream};">01</div>
+          <div>
+            <h2>26 EDITORIAL <span>HERO ILLUSTRATIONS</span></h2>
+            <p class="mono">ROMANCE · PATISSERIE · PARIS TRAVEL · SELF-CARE SPA</p>
+          </div>
+        </div>
+        <div class="hdr-r">
+          ${bauhausStripSvg}
+          <span class="tag-box" style="background:${C.plum};color:${C.gold};height:44px;">3000×2000 · TRANSPARENT</span>
+        </div>
+      </div>
+      <div class="grid">
+        ${p2Items.map((it, idx) => `
+          <div class="cell">
+            <span class="fig">${it.label}</span>
+            <span class="dot ${idx % 2 === 0 ? 'circle' : ''}" style="background:${[C.crimson, C.gold, C.sage, C.coral][idx % 4]};"></span>
+            <img src="${getSvgDataUri(it.id)}"/>
+          </div>`).join('')}
+      </div>
     </div>
   </body></html>`);
 
-  // 03: Couples, Pets, Digital & Wedding Showcase 1280x720
-  const p3Ids = ['S136', 'S138', 'S146', 'S152', 'S161', 'S162', 'S166', 'S168'];
+  // 03: Couples, Pets, Digital & Wedding Showcase 1280x720 — Deep Plum Architectural Grid
+  const p3Items = [
+    { id: 'S136', label: 'S136 · UMBRELLA WALK' },
+    { id: 'S138', label: 'S138 · TANDEM BIKE' },
+    { id: 'S146', label: 'S146 · LOVE CHAT UI' },
+    { id: 'S152', label: 'S152 · GIFT VAN' },
+    { id: 'S161', label: 'S161 · CUDDLING CATS' },
+    { id: 'S162', label: 'S162 · PUPPY LETTER' },
+    { id: 'S166', label: 'S166 · WEDDING CAKE' },
+    { id: 'S168', label: 'S168 · WEDDING CAR' },
+  ];
   await snap('03_preview_couples_pets_wedding_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1280px; height: 720px; background: ${C.plum}; padding: 36px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
-    .hdr h2 { font-size: 34px; font-weight: 900; color: ${C.cream}; }
+    body { width: 1280px; height: 720px; background: ${C.plum}; padding: 22px; display: flex; }
+    .frame { flex: 1; border: 3px solid ${C.gold}; display: flex; flex-direction: column; background: ${C.plum}; }
+    .hdr { background: ${C.plum}; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 3px solid ${C.gold}; }
+    .hdr-l { display: flex; align-items: center; gap: 16px; }
+    .hdr h2 { font-size: 26px; font-weight: 700; color: ${C.cream}; letter-spacing: 0.02em; line-height: 1.1; }
     .hdr h2 span { color: ${C.gold}; }
-    .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 20px; }
+    .hdr p { font-size: 12px; letter-spacing: 0.12em; color: ${C.blush}; margin-top: 4px; text-transform: uppercase; }
+    .hdr-r { display: flex; align-items: center; gap: 12px; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 3px; background: ${C.plumMid}; }
   </style></head><body>
-    <div class="hdr">
-      <h2>Couples, <span>Cute Pets</span>, Digital Love &amp; Evergreen Wedding</h2>
-      <span class="pill" style="background:${C.gold};color:${C.plum};">Evergreen 12-Month Use</span>
-    </div>
-    <div class="grid">
-      ${p3Ids.map((id) => `<div class="card"><img src="${getSvgDataUri(id)}"/></div>`).join('')}
+    <div class="frame">
+      <div class="hdr">
+        <div class="hdr-l">
+          <div class="num-sq" style="background:${C.gold};color:${C.plum};">02</div>
+          <div>
+            <h2>COUPLES, <span>CUTE PETS</span>, DIGITAL &amp; WEDDING</h2>
+            <p class="mono">EVERGREEN 12-MONTH COMMERCIAL ILLUSTRATIONS · ZERO OUTLINES</p>
+          </div>
+        </div>
+        <div class="hdr-r">
+          ${bauhausStripSvg}
+          <span class="tag-box" style="background:${C.gold};color:${C.plum};height:44px;">EVERGREEN 12-MONTH USE</span>
+        </div>
+      </div>
+      <div class="grid">
+        ${p3Items.map((it, idx) => `
+          <div class="cell ${idx % 2 === 1 ? 'cream' : ''}">
+            <span class="fig">${it.label}</span>
+            <span class="dot ${idx % 2 === 0 ? '' : 'circle'}" style="background:${[C.gold, C.crimson, C.sage, C.coral][idx % 4]};"></span>
+            <img src="${getSvgDataUri(it.id)}"/>
+          </div>`).join('')}
+      </div>
     </div>
   </body></html>`);
 
   // 04: Modular 6-in-1 Packs + Templates & Banners 1280x720
-  const p4Ids = ['S129', 'S139', 'S164', 'S170', 'S175', 'S135'];
+  const p4Items = [
+    { id: 'S129', label: 'S129 · 6-IN-1 PATISSERIE PACK' },
+    { id: 'S139', label: 'S139 · 6-IN-1 HAND GESTURES' },
+    { id: 'S164', label: 'S164 · 6-IN-1 CUTE PETS PACK' },
+    { id: 'S170', label: 'S170 · 9:16 STORY CARDS TRIO' },
+    { id: 'S175', label: 'S175 · 1:1 SOCIAL CAROUSEL TRIO' },
+    { id: 'S135', label: 'S135 · 16:9 WEB HERO BANNER', bleed: true },
+  ];
   await snap('04_preview_packs_templates_banners_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1280px; height: 720px; background: ${C.cream}; padding: 36px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 22px; }
-    .hdr h2 { font-size: 27px; font-weight: 900; color: ${C.plum}; white-space: nowrap; }
-    .hdr h2 span { color: ${C.coral}; }
-    .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 22px; }
+    body { width: 1280px; height: 720px; background: ${C.cream}; padding: 22px; display: flex; }
+    .frame { flex: 1; border: 3px solid ${C.plum}; display: flex; flex-direction: column; background: ${C.plum}; }
+    .hdr { background: ${C.cream}; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 3px solid ${C.plum}; }
+    .hdr-l { display: flex; align-items: center; gap: 16px; }
+    .hdr h2 { font-size: 25px; font-weight: 700; color: ${C.plum}; letter-spacing: 0.02em; line-height: 1.1; }
+    .hdr h2 span { color: ${C.sage}; }
+    .hdr p { font-size: 12px; letter-spacing: 0.11em; color: ${C.plumMid}; margin-top: 4px; text-transform: uppercase; }
+    .hdr-r { display: flex; align-items: center; gap: 12px; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 3px; background: ${C.plum}; }
   </style></head><body>
-    <div class="hdr">
-      <h2>12 Modular <span>6-in-1 Packs (72 Icons)</span> + Story, Square &amp; Web Templates</h2>
-      <span class="pill" style="background:${C.crimson};color:${C.cream};">Ready Copy-Space</span>
-    </div>
-    <div class="grid">
-      ${p4Ids.map((id) => `<div class="card ${id === 'S135' ? 'bleed' : ''}"><img src="${getSvgDataUri(id)}"/></div>`).join('')}
+    <div class="frame">
+      <div class="hdr">
+        <div class="hdr-l">
+          <div class="num-sq" style="background:${C.sage};color:${C.cream};">03</div>
+          <div>
+            <h2>12 MODULAR <span>6-IN-1 PACKS (72 ICONS)</span> + TEMPLATES</h2>
+            <p class="mono">MODULAR ICON SETS · 9:16 STORIES · 1:1 CAROUSELS · 16:9 WEB BANNERS</p>
+          </div>
+        </div>
+        <div class="hdr-r">
+          <span class="tag-box" style="background:${C.crimson};color:${C.cream};height:44px;">READY COPY-SPACE</span>
+        </div>
+      </div>
+      <div class="grid">
+        ${p4Items.map((it) => `
+          <div class="cell ${it.bleed ? 'bleed' : ''}">
+            ${it.bleed ? `<span class="fig" style="color:${C.cream};background:${C.plum};padding:3px 7px;opacity:0.95;">${it.label}</span>` : `<span class="fig">${it.label}</span>`}
+            <img src="${getSvgDataUri(it.id)}"/>
+          </div>`).join('')}
+      </div>
     </div>
   </body></html>`);
 
-  // 05: Full 55-Asset Contact Sheet Catalog (1920x1280, 11 cols x 5 rows!)
+  // 05: Full 55-Asset Swiss Print Specimen Contact Sheet (1920x1280, 11 cols x 5 rows)
   await snap('05_preview_full_catalog_55_assets.png', 1920, 1280, `<!DOCTYPE html><html><head><style>${baseCss}
-    body { width: 1920px; height: 1280px; background: ${C.cream}; padding: 32px 38px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
-    .hdr h2 { font-size: 34px; font-weight: 900; color: ${C.plum}; }
+    body { width: 1920px; height: 1280px; background: ${C.cream}; padding: 24px; display: flex; }
+    .frame { flex: 1; border: 3px solid ${C.plum}; display: flex; flex-direction: column; background: ${C.plum}; }
+    .hdr { background: ${C.cream}; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; border-bottom: 3px solid ${C.plum}; }
+    .hdr-l { display: flex; align-items: center; gap: 16px; }
+    .hdr h2 { font-size: 28px; font-weight: 700; color: ${C.plum}; letter-spacing: 0.03em; }
     .hdr h2 span { color: ${C.crimson}; }
-    .grid { flex: 1; display: grid; grid-template-columns: repeat(11, 1fr); grid-template-rows: repeat(5, 1fr); gap: 12px; }
-    .cell { background: #ffffff; border-radius: 12px; border: 1.5px solid ${C.creamDark}; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .cell img { width: 92%; height: 92%; object-fit: contain; }
-    .cell.bleed img { width: 100%; height: 100%; object-fit: cover; }
-    .tag { position: absolute; bottom: 4px; right: 6px; font-size: 10px; font-weight: 800; color: ${C.plum}; background: rgba(250,243,232,0.88); padding: 1px 5px; border-radius: 4px; }
+    .hdr p { font-size: 13px; letter-spacing: 0.12em; color: ${C.plumMid}; margin-top: 3px; text-transform: uppercase; }
+    .legend { display: flex; gap: 3px; background: ${C.plum}; border: 2px solid ${C.plum}; }
+    .legend span { padding: 10px 16px; font-family: 'Consolas', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; }
+    .grid { flex: 1; display: grid; grid-template-columns: repeat(11, 1fr); grid-template-rows: repeat(5, 1fr); gap: 2px; background: ${C.plum}; }
+    .scell { background: #ffffff; position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .scell img { width: 90%; height: 90%; object-fit: contain; }
+    .scell.bleed img { width: 100%; height: 100%; object-fit: cover; }
+    .sid { position: absolute; top: 4px; left: 6px; font-family: 'Consolas', monospace; font-size: 10px; font-weight: 700; color: ${C.plum}; background: rgba(250,243,232,0.92); padding: 1px 4px; }
   </style></head><body>
-    <div class="hdr">
-      <h2>FULL CATALOG — ALL <span>55 MASTER VECTOR FILES</span> (120+ ELEMENTS INCLUDED)</h2>
-      <span class="pill" style="background:${C.plum};color:${C.gold};">SVG • EPS • PNG 3000px • Commercial License</span>
-    </div>
-    <div class="grid">
-      ${ASSETS.map((a) => `<div class="cell ${a.isFullBleed ? 'bleed' : ''}"><img src="${getSvgDataUri(a.id)}"/><span class="tag">${a.id}</span></div>`).join('')}
+    <div class="frame">
+      <div class="hdr">
+        <div class="hdr-l">
+          <div class="num-sq" style="background:${C.plum};color:${C.gold};width:68px;">55</div>
+          <div>
+            <h2>COMPLETE VECTOR SPECIMEN — <span>ALL 55 MASTER FILES</span> (120+ ELEMENTS)</h2>
+            <p class="mono">INDEX S121–S175 · ONE LOCKED 10-COLOR BAUHAUS GEOMETRIC FLAT STYLE BIBLE · 100% NON-AI</p>
+          </div>
+        </div>
+        <div class="legend">
+          <span style="background:${C.plum};color:${C.gold};">55 SVG EDITABLE</span>
+          <span style="background:${C.crimson};color:${C.cream};">55 EPS 8.64MP</span>
+          <span style="background:${C.sage};color:${C.cream};">55 PNG 3000PX</span>
+          <span style="background:${C.gold};color:${C.plum};">COMMERCIAL LICENSE</span>
+        </div>
+      </div>
+      <div class="grid">
+        ${ASSETS.map((a) => `<div class="scell ${a.isFullBleed ? 'bleed' : ''}"><img src="${getSvgDataUri(a.id)}"/><span class="sid">${a.id}</span></div>`).join('')}
+      </div>
     </div>
   </body></html>`);
 
