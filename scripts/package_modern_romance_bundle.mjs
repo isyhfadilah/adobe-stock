@@ -447,7 +447,7 @@ async function renderShowcaseGraphics(browser) {
         <div class="el-macaron shadow-soft">${slot('S127')}</div>
         <div class="el-cake shadow-soft">${slot('S166')}</div>
         <div class="foot-bar">
-          <span>Editable Named Layers</span>
+          <span>Organized Vector Layers · Commercial License</span>
           <span>Figma · Illustrator · Canva · 300 DPI Print</span>
         </div>
       </div>
@@ -487,7 +487,7 @@ async function renderShowcaseGraphics(browser) {
         <div class="spot-art shadow-soft">${slot('S156')}</div>
         <div>
           <h2 class="spot-h2 serif">Scenes <em>&amp;</em> Objects</h2>
-          <p class="spot-p">Parisian cafés, candlelight dinners, bouquets, spa evenings, cute pets, and wedding scenes — zero background boxes.</p>
+          <p class="spot-p">Parisian cafés, candlelight dinners, bouquets, spa evenings, cute pets, and weddings — isolated on transparent backgrounds.</p>
         </div>
       </div>
       <div class="right-cast">
@@ -708,10 +708,10 @@ async function renderShowcaseGraphics(browser) {
     <div class="canvas">
       <div class="bento b-title">
         <div>
-          <div class="b-k">Modular Kits &amp; Social</div>
+          <div class="b-k">Icons &amp; Social Templates</div>
           <h2 class="serif">Icons <em>&amp;</em><br/>Frames</h2>
         </div>
-        <p>12 modular 6-in-1 icon sets (72 elements), 9:16 story frames, 1:1 carousels &amp; 16:9 banners.</p>
+        <p>12 icon sets (72 elements), 9:16 story frames, 1:1 carousels, and 16:9 web banners.</p>
       </div>
 
       <div class="bento b-icons-wide">
@@ -814,7 +814,7 @@ async function renderShowcaseGraphics(browser) {
         </div>
         <div class="side-foot">
           55 SVG Editable<br/>
-          55 EPS 8.64MP<br/>
+          55 EPS Vector<br/>
           55 PNG 3000px<br/>
           <span style="color:#F4B942;">165 Files Total</span>
         </div>

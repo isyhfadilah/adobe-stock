@@ -1,49 +1,52 @@
-# Modern Romance — 55 Geometric Flat Valentine & Wedding Vector Mega Bundle (120+ Elements)
+# Modern Romance — 55 Geometric Flat Vector Illustrations
 
 ## Gumroad Listing Metadata
-- **Product Name**: Modern Romance — Geometric Flat Vector Mega Bundle (55 Files / 120+ Elements)
-- **Suggested Pricing**: **$19** *(Launch Promo: **$15** with code `ROMANCE20`)*
-- **Short Summary / Tagline**:
-  55 cohesive Bauhaus & Mid-Century Geometric Flat vector illustrations (120+ individual elements) in SVG, EPS & 3000px Transparent PNG. Organized named layers for Figma & Illustrator, evergreen Valentine + Wedding + Self-Care themes.
-- **Gumroad Tags**: `valentine vectors`, `wedding clipart`, `geometric flat`, `bauhaus illustration`, `svg bundle`, `figma assets`, `romance icons`, `canva graphics`, `commercial license`, `vector pack`
+- **Product Name**: Modern Romance — 55 Geometric Flat Vectors (120+ Elements)
+- **Suggested Price**: **$19** *(Launch discount: **$15** with code `ROMANCE20`)*
+- **Short Summary**:
+  55 flat geometric illustrations, icon sets, and social frames for Valentine's Day, weddings, cafés, and print. Delivered in editable SVG, EPS, and 3000px transparent PNG with a commercial license.
+- **Tags**: `valentine vectors`, `wedding illustrations`, `geometric flat`, `svg pack`, `vector bundle`, `figma assets`, `canva graphics`, `romance icons`, `stationery design`, `commercial license`
 
 ---
 
 ## Sales Page Description (Copy-Paste Ready for Gumroad)
 
-### Stop piecing together mismatched clipart. Build an entire Valentine's, Wedding, or Brand campaign in minutes.
+**Modern Romance** is a collection of 55 geometric flat illustrations built around one consistent warm palette (deep plum, crimson, blush, terracotta, sage, and cream). Every scene, icon set, and frame works together right out of the folder, whether you're designing greeting cards, café menus, wedding stationery, or social posts.
 
-**Modern Romance** is a studio-grade **Geometric Flat Vector Mega Bundle** built around **one locked 10-color Bauhaus & Mid-Century Editorial palette**. Every single illustration, icon, couple, pet, and social template shares the exact same flat geometric craft — zero clashing styles, zero messy outlines, and **clean, fully editable vector geometry**.
-
----
-
-### What's Inside (165 Total Files — 55 Master Designs × 3 Formats)
-
-- **26 Editorial Hero Illustrations**: Botanical rose & tulip bouquets, love letters, heart chocolate box, French macaron tower, latte art & croissant, candlelight wine dinner, velvet diamond ring box & perfume, Parisian iron tower, Venetian gondola, vintage retro scooter, smartphone love chat, laptop LDR video call, mixtape cassette, boutique shopping bags, vintage delivery van, clawfoot rose bubble bath, skincare & jade roller, gratitude journal, 3-tier wedding cake, vintage wedding car, and more.
-- **7 Modern Couple & Cute Pet Scenes**: Couple under striped umbrella, Parisian cafe date, tandem bicycle ride, stargazing picnic, cuddling cats with heart tails, cute puppy with love letter, and cozy armchair sleeping cat.
-- **12 Modular 6-in-1 Icon Packs (72 Individual Elements!)**: Romance icons, patisserie sweet treats, date-night keepsakes, romantic hand gestures, honeymoon travel, digital love UI, retail & sale badges, self-care & beauty, cute romantic pets, wedding stationery, Bauhaus abstract building blocks, and editorial page dividers/corners.
-- **10 Copy-Space Frames, Banners & Social Templates**:
-  - **3 Contrasting 16:9 Web Hero Banners** (Gallery Cream, Deep Plum Evening, Terracotta Coral)
-  - **4 Copy-Space Editorial Frames & Arches** (Botanical Heart Wreath, Oval Vanity Mirror, Cozy Cottage Window, Floral Wedding Ceremony Arch)
-  - **1 Bauhaus Sun & Moon Wall Art Print**
-  - **Trio of Vertical 9:16 Story / Digital Invite Cards** + **Trio of Square 1:1 Social Carousel Cards**
+All vector paths are clean, unflattened, and grouped into clearly labeled layers, so recoloring or resizing in Figma, Illustrator, Affinity, or Canva takes seconds.
 
 ---
 
-### 3 Production-Ready Formats Included
-1. **55 Pure Editable `.SVG` Files (`3000×2000px`)** — 100% semantic named `<g id="...">` layers (**0 unnamed groups**, **0 raster images**, **0 font locks**). Drag straight into **Figma, Adobe Illustrator, Affinity Designer, or Canva** and recolor in seconds.
-2. **55 Pure PostScript `.EPS` Files (`8.64 MP`)** — 100% pure Bézier curves, **0 embedded bitmaps**, ready for **CorelDRAW, Illustrator CS6+, and 300 DPI print**.
-3. **55 Transparent `.PNG` Files (`3000×2000px`)** — Crisp transparent backgrounds for instant drag-and-drop in **Canva, PowerPoint, Keynote, and social media**.
+### What's Included (165 Files Total — 55 Artboards × 3 Formats)
+
+- **26 Standalone Scenes**
+  Rose and tulip bouquets, arch love letters, heart chocolate box, French macaron tower, espresso & croissant, candlelight wine dinner, ring box & perfume, Paris tower, Venetian gondola, vintage scooter, love chat phone, video call laptop, cassette mixtape, boutique gift bags, delivery van, rose bubble bath, skincare set, journal, wedding cake, and vintage wedding car.
+- **7 Couple & Pet Illustrations**
+  Couple under a striped umbrella, café date, tandem bike ride, stargazing picnic, two cuddling cats, puppy with a love letter, and a sleeping cat on an armchair.
+- **12 Icon Sets (72 Individual Icons)**
+  Six matching icons per sheet covering romance, patisserie treats, date-night keepsakes, hand gestures, travel, messaging UI, retail & gift tags, self-care, cute pets, wedding stationery, abstract geometric shapes, and editorial dividers.
+- **10 Ready Frames, Banners & Social Templates**
+  - 3 wide 16:9 web banners (cream, deep plum, terracotta)
+  - 4 copy-space frames & arches (heart wreath, oval mirror, cottage window, floral wedding arch)
+  - 1 framed sun & moon wall art print
+  - 3 vertical 9:16 story / invite frames + 3 square 1:1 carousel frames
 
 ---
 
-### Perfect For
-- **Small Businesses & Local Brands** (Bakeries, Florists, Cafés, Skincare/Spa, Pet Shops, Boutiques)
-- **Wedding Planners & Stationery Designers** (Evergreen 12-month use: Invitations, Save-the-Date, Menus, Bridal Showers)
-- **Graphic Designers & Social Media Managers** (Cohesive Instagram Feeds, Stories, Email Headers, Web Banners)
-- **Print-on-Demand Sellers** (Greeting cards, mugs, tote bags, stickers, wall art prints)
+### File Formats
+- **55 `.SVG` files** — Editable vectors with organized layers for Figma, Illustrator, Affinity Designer, and Canva.
+- **55 `.EPS` files** — Pure vector curves ready for CorelDRAW, Illustrator, and 300 DPI print.
+- **55 `.PNG` files (`3000×2000px`)** — High-resolution transparent backgrounds for quick drag-and-drop into Canva, slides, or social media.
 
 ---
 
-### License Included
-Includes a full **Commercial License** (`COMMERCIAL_LICENSE.txt`) for unlimited personal, client, social media, web, packaging, and physical printed end-products. *(Reselling raw vector files as stock/clipart bundles is not permitted.)*
+### Great For
+- Greeting cards, wedding invitations, save-the-dates, and menus
+- Bakeries, cafés, florists, skincare brands, and gift packaging
+- Instagram stories, carousels, email headers, and web banners
+- Print-on-demand products (posters, stickers, tote bags, mugs)
+
+---
+
+### License
+Includes a **Commercial License** (`COMMERCIAL_LICENSE.txt`) covering personal, client, web, social media, packaging, and physical printed products for sale. You may not resell or redistribute the raw vector/PNG files as stock or clipart.
