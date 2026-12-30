@@ -305,9 +305,9 @@ async function renderShowcaseGraphics(browser) {
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       width: 1280px; height: 720px; overflow: hidden;
-      background: #EDE6D8;
+      background: #F3ECE1;
       color: #2B1429;
-      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
+      font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif;
       -webkit-font-smoothing: antialiased;
       position: relative;
     }
@@ -315,79 +315,76 @@ async function renderShowcaseGraphics(browser) {
       position: fixed; inset: 0; width: 1280px; height: 720px;
       pointer-events: none; z-index: 999; mix-blend-mode: multiply;
     }
-    .serif { font-family: 'Bodoni MT', 'Baskerville Old Face', 'Garamond', Georgia, serif; font-weight: 400; }
-    .cond { font-family: 'Bahnschrift Condensed', 'Bahnschrift', sans-serif; text-transform: uppercase; letter-spacing: 0.16em; }
+    .serif { font-family: 'Bell MT', 'Perpetua', 'Garamond', Georgia, serif; font-weight: 400; }
+    .sans { font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif; }
     .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
     .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
-    .shadow-soft { filter: drop-shadow(0 18px 26px rgba(43, 20, 41, 0.16)); }
-    .shadow-deep { filter: drop-shadow(0 24px 36px rgba(25, 10, 24, 0.34)); }
+    .shadow-soft { filter: drop-shadow(0 16px 24px rgba(43, 20, 41, 0.14)); }
+    .shadow-deep { filter: drop-shadow(0 22px 32px rgba(20, 8, 19, 0.32)); }
   `;
 
   // =========================================================================
-  // SLIDE 00: Square Thumbnail (600x600 @2x = 1200x1200) — Editorial Poster
+  // SLIDE 00: Square Thumbnail (600x600 @2x = 1200x1200) — Horizontal Split Poster
   // =========================================================================
   await page.setViewport({ width: 600, height: 600, deviceScaleFactor: 2 });
   const thumbHtml = `<!DOCTYPE html><html><head><style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       width: 600px; height: 600px; overflow: hidden;
-      background: #EDE6D8; color: #2B1429;
-      font-family: 'Bahnschrift', 'Gill Sans MT', sans-serif;
+      background: #F3ECE1; color: #2B1429;
+      font-family: 'Tw Cen MT', 'Gill Sans MT', sans-serif;
       -webkit-font-smoothing: antialiased;
       position: relative;
     }
     .grain-svg { position: fixed; inset: 0; width: 600px; height: 600px; pointer-events: none; z-index: 999; mix-blend-mode: multiply; }
-    .serif { font-family: 'Bodoni MT', 'Baskerville Old Face', 'Garamond', Georgia, serif; font-weight: 400; }
-    .cond { font-family: 'Bahnschrift Condensed', 'Bahnschrift', sans-serif; text-transform: uppercase; letter-spacing: 0.18em; }
+    .serif { font-family: 'Bell MT', 'Perpetua', 'Garamond', Georgia, serif; font-weight: 400; }
     .vec-slot { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; overflow: visible; }
     .vec-slot svg { width: 100%; height: 100%; display: block; overflow: visible; }
-    .sh-deep { filter: drop-shadow(0 16px 24px rgba(25, 10, 24, 0.36)); }
-    .sh-soft { filter: drop-shadow(0 12px 18px rgba(43, 20, 41, 0.18)); }
+    .sh-soft { filter: drop-shadow(0 12px 18px rgba(43, 20, 41, 0.15)); }
+    .sh-deep { filter: drop-shadow(0 16px 24px rgba(20, 8, 19, 0.34)); }
 
-    .arch {
-      position: absolute; left: 32px; right: 32px; bottom: -20px; height: 395px;
-      background: #2B1429; border-radius: 270px 270px 0 0; z-index: 1;
+    /* Bottom velvet plum horizon stage */
+    .plum-band {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 268px;
+      background: #2B1429; z-index: 1;
     }
-    .top-meta {
-      position: absolute; top: 24px; left: 36px; right: 36px; z-index: 20;
+    .hdr {
+      position: absolute; top: 38px; left: 42px; z-index: 15;
+    }
+    .t1 { font-size: 62px; line-height: 0.92; letter-spacing: -0.02em; color: #2B1429; }
+    .t2 { font-size: 64px; line-height: 0.92; letter-spacing: -0.02em; color: #B8324A; font-style: italic; }
+    .sub { font-size: 14px; color: #6B5B68; margin-top: 10px; letter-spacing: 0.04em; }
+
+    /* Free-floating vectors straddling the ivory/plum split — ZERO boxes */
+    .el-bouquet { position: absolute; right: 162px; top: 28px; width: 135px; height: 175px; z-index: 8; transform: rotate(-7deg); }
+    .el-macaron { position: absolute; right: 24px; top: 52px; width: 155px; height: 180px; z-index: 10; }
+    .el-couple { position: absolute; left: 178px; top: 215px; width: 244px; height: 235px; z-index: 14; }
+    .el-scooter { position: absolute; left: 26px; bottom: 52px; width: 190px; height: 145px; z-index: 16; }
+    .el-cake { position: absolute; right: 28px; bottom: 48px; width: 175px; height: 185px; z-index: 16; }
+
+    .bot {
+      position: absolute; bottom: 18px; left: 42px; right: 42px; z-index: 20;
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 10px; color: #6B5D68;
-    }
-    .title-wrap {
-      position: absolute; top: 50px; left: 0; right: 0; text-align: center; z-index: 15;
-    }
-    .t1 { font-size: 64px; line-height: 0.9; letter-spacing: -0.025em; color: #2B1429; }
-    .t2 { font-size: 58px; line-height: 0.94; letter-spacing: -0.02em; color: #B8324A; font-style: italic; }
-
-    /* Free-floating tight-cropped vectors over arch — ZERO boxes */
-    .el-couple { position: absolute; left: 170px; top: 205px; width: 260px; height: 245px; z-index: 10; }
-    .el-bouquet { position: absolute; left: 38px; top: 155px; width: 145px; height: 185px; z-index: 15; transform: rotate(-10deg); }
-    .el-macaron { position: absolute; right: 38px; top: 162px; width: 168px; height: 195px; z-index: 15; transform: rotate(4deg); }
-    .el-scooter { position: absolute; left: 48px; bottom: 52px; width: 215px; height: 165px; z-index: 17; transform: rotate(-3deg); }
-    .el-cake { position: absolute; right: 56px; bottom: 52px; width: 185px; height: 195px; z-index: 17; transform: rotate(3deg); }
-
-    .bot-meta {
-      position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; z-index: 20;
-      font-size: 9.5px; letter-spacing: 0.22em; color: rgba(250, 243, 232, 0.82);
+      font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(250, 243, 232, 0.72);
     }
   </style></head><body>
-    <div class="arch"></div>
-    <div class="top-meta cond">
-      <span>Editable Vector Kit</span>
-      <span>55 Artboards · 120+ Elements</span>
-    </div>
-    <div class="title-wrap">
+    <div class="plum-band"></div>
+    <div class="hdr">
       <div class="t1 serif">Modern</div>
       <div class="t2 serif">Romance</div>
+      <div class="sub">55 vector artboards · 120+ elements</div>
     </div>
 
-    <div class="el-couple sh-deep">${slot('S136')}</div>
     <div class="el-bouquet sh-soft">${slot('S123')}</div>
-    <div class="el-macaron sh-deep">${slot('S127')}</div>
+    <div class="el-macaron sh-soft">${slot('S127')}</div>
+    <div class="el-couple sh-deep">${slot('S136')}</div>
     <div class="el-scooter sh-deep">${slot('S143')}</div>
     <div class="el-cake sh-deep">${slot('S166')}</div>
 
-    <div class="bot-meta cond">SVG · EPS · 3000px Transparent PNG</div>
+    <div class="bot">
+      <span>Valentine &amp; Wedding</span>
+      <span>SVG · EPS · PNG</span>
+    </div>
     ${grainSvg(600, 600)}
     ${TIGHT_CROP_SCRIPT}
   </body></html>`;
@@ -396,98 +393,66 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 00_thumbnail_square_1200x1200.png (1200x1200)');
 
   // =========================================================================
-  // SLIDE 01: Editorial Poster / Bold Collage Cover (1280x720 @2x)
+  // SLIDE 01: Main Cover (1280x720 @2x) — Asymmetric Editorial Stage Poster
   // =========================================================================
   await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 2 });
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EDE6D8; }
-    .arch-bg {
-      position: absolute; right: -40px; top: 44px;
-      width: 635px; height: 740px;
-      background: #2B1429;
-      border-radius: 320px 320px 0 0;
-      z-index: 1;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F3ECE1; }
+    /* Architectural deep plum lower-right stage + soft blush vertical book-spine on right edge */
+    .plum-stage {
+      position: absolute; left: 480px; right: 0; bottom: 0; height: 350px;
+      background: #2B1429; z-index: 1;
     }
-    .pattern-strip {
-      position: absolute; left: 0; top: 0; width: 64px; height: 720px;
-      opacity: 0.22; z-index: 1; overflow: hidden;
+    .blush-edge {
+      position: absolute; right: 0; top: 0; width: 42px; height: 370px;
+      background: #F4DCE1; z-index: 1;
     }
-    .top-bar {
-      position: absolute; top: 34px; left: 96px;
-      display: flex; align-items: center; gap: 28px;
-      z-index: 20;
-    }
-    .top-bar span { font-size: 11px; letter-spacing: 0.22em; color: #5C525A; }
-    .top-bar .dot { width: 4px; height: 4px; border-radius: 50%; background: #B8324A; }
 
-    .title-block { position: absolute; top: 96px; left: 92px; z-index: 10; }
-    .t-line1 { font-size: 116px; line-height: 0.86; letter-spacing: -0.03em; color: #2B1429; }
-    .t-line2 { font-size: 114px; line-height: 0.88; letter-spacing: -0.025em; color: #B8324A; font-style: italic; margin-left: 18px; }
-    .t-line3 { font-size: 104px; line-height: 0.88; letter-spacing: -0.03em; color: #2B1429; margin-top: 2px; }
-
-    .sub-copy {
-      position: absolute; left: 96px; top: 438px; width: 410px; z-index: 10;
-      font-size: 15px; line-height: 1.6; color: #4A3E48; font-weight: 300;
+    .title-col {
+      position: absolute; left: 68px; top: 64px; bottom: 56px; width: 380px;
+      display: flex; flex-direction: column; justify-content: space-between; z-index: 15;
     }
-    .colophon {
-      position: absolute; left: 96px; bottom: 42px; z-index: 10;
-      display: flex; align-items: baseline; gap: 36px;
-    }
-    .c-num { font-size: 32px; color: #2B1429; line-height: 1; }
-    .c-lbl { font-size: 10px; letter-spacing: 0.2em; color: #786C75; margin-top: 4px; text-transform: uppercase; }
+    .kicker { font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A68; margin-bottom: 18px; }
+    .h1 { font-size: 102px; line-height: 0.88; letter-spacing: -0.025em; color: #2B1429; }
+    .h2 { font-size: 104px; line-height: 0.9; letter-spacing: -0.025em; color: #B8324A; font-style: italic; margin-top: 2px; }
+    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 26px; max-width: 345px; }
 
-    .stamp {
-      position: absolute; left: 455px; bottom: 38px; z-index: 18;
-      width: 96px; height: 96px; border-radius: 50%;
-      border: 1.5px solid #B8324A;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      transform: rotate(-12deg);
-      color: #B8324A; background: rgba(237, 230, 216, 0.88);
+    .specs {
+      display: flex; gap: 28px; padding-top: 22px; border-top: 1px solid rgba(43, 20, 41, 0.18);
     }
-    .stamp-big { font-size: 18px; line-height: 1; font-weight: 700; letter-spacing: 0.06em; }
-    .stamp-sm { font-size: 8.5px; letter-spacing: 0.16em; margin-top: 3px; text-transform: uppercase; }
+    .sp-n { font-size: 30px; color: #2B1429; line-height: 1; }
+    .sp-l { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #7C6C78; margin-top: 5px; }
 
-    /* Free-floating overlapping collage — ZERO boxes */
-    .el-couple { position: absolute; right: 175px; top: 145px; width: 340px; height: 320px; z-index: 10; }
-    .el-macaron { position: absolute; top: 18px; right: 24px; width: 225px; height: 260px; z-index: 15; transform: rotate(4deg); }
-    .el-bouquet { position: absolute; left: 500px; top: 185px; width: 175px; height: 225px; z-index: 14; transform: rotate(-10deg); }
-    .el-scooter { position: absolute; right: 325px; bottom: 18px; width: 280px; height: 215px; z-index: 16; transform: rotate(-3.5deg); }
-    .el-cake { position: absolute; right: 34px; bottom: 26px; width: 245px; height: 265px; z-index: 17; transform: rotate(3.5deg); }
+    /* Free-floating upright & gently layered vectors straddling ivory & plum */
+    .el-letter { position: absolute; left: 485px; top: 44px; width: 195px; height: 225px; z-index: 8; }
+    .el-bouquet { position: absolute; left: 695px; top: 32px; width: 190px; height: 235px; z-index: 9; transform: rotate(-6deg); }
+    .el-macaron { position: absolute; right: 78px; top: 48px; width: 250px; height: 270px; z-index: 10; }
+    .el-couple { position: absolute; left: 735px; top: 245px; width: 310px; height: 295px; z-index: 14; }
+    .el-scooter { position: absolute; left: 495px; bottom: 36px; width: 275px; height: 210px; z-index: 16; }
+    .el-cake { position: absolute; right: 56px; bottom: 36px; width: 235px; height: 255px; z-index: 16; }
   </style></head><body>
     <div class="canvas">
-      <div class="pattern-strip">${slot('S122')}</div>
-      <div class="arch-bg"></div>
+      <div class="plum-stage"></div>
+      <div class="blush-edge"></div>
 
-      <div class="top-bar">
-        <span class="cond">Vol. 01 — Editable Vector Kit</span>
-        <span class="dot"></span>
-        <span class="cond">Commercial License</span>
+      <div class="title-col">
+        <div>
+          <div class="kicker">Valentine &amp; Wedding Set</div>
+          <div class="h1 serif">Modern</div>
+          <div class="h2 serif">Romance</div>
+          <p class="lead">Flat vector scenes, icon packs, and social frames for greeting cards, cafés, invitations, and packaging.</p>
+        </div>
+        <div class="specs">
+          <div><div class="sp-n serif">55</div><div class="sp-l">Artboards</div></div>
+          <div><div class="sp-n serif">120+</div><div class="sp-l">Elements</div></div>
+          <div><div class="sp-n serif">SVG·EPS</div><div class="sp-l">+ 3000px PNG</div></div>
+        </div>
       </div>
 
-      <div class="title-block">
-        <div class="t-line1 serif">Modern</div>
-        <div class="t-line2 serif">Romance</div>
-        <div class="t-line3 serif">Vectors</div>
-      </div>
-
-      <p class="sub-copy">
-        Geometric flat illustrations, modular icon packs, and social templates built for greeting cards, wedding stationery, packaging, and seasonal campaigns.
-      </p>
-
-      <div class="colophon">
-        <div><div class="c-num serif">55</div><div class="c-lbl">Artboards</div></div>
-        <div><div class="c-num serif">120+</div><div class="c-lbl">Elements</div></div>
-        <div><div class="c-num serif">3000px</div><div class="c-lbl">300 DPI Print</div></div>
-      </div>
-
-      <div class="stamp">
-        <div class="stamp-big cond">SVG·EPS</div>
-        <div class="stamp-sm cond">+ PNG</div>
-      </div>
-
-      <div class="el-couple shadow-deep">${slot('S136')}</div>
-      <div class="el-macaron shadow-deep">${slot('S127')}</div>
+      <div class="el-letter shadow-soft">${slot('S121')}</div>
       <div class="el-bouquet shadow-soft">${slot('S123')}</div>
+      <div class="el-macaron shadow-soft">${slot('S127')}</div>
+      <div class="el-couple shadow-deep">${slot('S136')}</div>
       <div class="el-scooter shadow-deep">${slot('S143')}</div>
       <div class="el-cake shadow-deep">${slot('S166')}</div>
     </div>
@@ -499,62 +464,48 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 01_cover_hero_1280x720.png');
 
   // =========================================================================
-  // SLIDE 02: Crimson & Cream Editorial Spread — Freeform Hero Collage
+  // SLIDE 02: Open Storybook Spread — Soft Blush Horizon + Free-Floating Scenes
   // =========================================================================
   const heroesHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F2EBE0; }
-    .left-band {
-      position: absolute; left: 0; top: 0; width: 445px; height: 720px;
-      background: #B4344A; z-index: 1;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F5EFE6; }
+    .top-band {
+      position: absolute; left: 0; right: 0; top: 0; height: 245px;
+      background: #EEDAD6; z-index: 1;
     }
-    .watermark {
-      position: absolute; left: 370px; top: -25px; z-index: 2;
-      font-size: 225px; line-height: 0.85; letter-spacing: -0.04em;
-      color: rgba(43, 20, 41, 0.055); pointer-events: none; white-space: nowrap;
+    .hdr {
+      position: absolute; top: 40px; left: 60px; right: 60px; z-index: 15;
+      display: flex; justify-content: space-between; align-items: flex-end;
     }
-    .v-label {
-      position: absolute; right: 24px; top: 40px; bottom: 40px; z-index: 20;
-      writing-mode: vertical-rl; transform: rotate(180deg);
-      display: flex; justify-content: space-between;
-      font-size: 10.5px; letter-spacing: 0.24em; color: #756B6E;
-    }
-    .copy-block {
-      position: absolute; left: 52px; top: 52px; width: 345px; z-index: 15; color: #FAF3E8;
-    }
-    .copy-kicker { font-size: 10.5px; letter-spacing: 0.24em; opacity: 0.82; margin-bottom: 14px; }
-    .copy-title { font-size: 58px; line-height: 0.94; letter-spacing: -0.02em; margin-bottom: 18px; }
-    .copy-title em { font-style: italic; color: #F4D58D; }
-    .copy-p { font-size: 14px; line-height: 1.6; opacity: 0.9; font-weight: 300; }
+    .hdr h2 { font-size: 56px; line-height: 0.94; color: #2B1429; letter-spacing: -0.02em; }
+    .hdr h2 em { font-style: italic; color: #B8324A; }
+    .hdr p { font-size: 16px; line-height: 1.5; color: #5E4A52; max-width: 390px; text-align: right; }
 
-    /* Freeform collage — ZERO grid boxes! */
-    .el-letter { position: absolute; left: 48px; bottom: 32px; width: 270px; height: 290px; z-index: 10; transform: rotate(-4deg); }
-    .el-latte { position: absolute; left: 380px; top: 58px; width: 310px; height: 265px; z-index: 12; transform: rotate(-2deg); }
-    .el-paris { position: absolute; right: 115px; top: 38px; width: 290px; height: 295px; z-index: 11; transform: rotate(3deg); }
-    .el-bath { position: absolute; left: 390px; bottom: 36px; width: 350px; height: 275px; z-index: 14; transform: rotate(2deg); }
-    .el-cats { position: absolute; right: 95px; bottom: 34px; width: 300px; height: 265px; z-index: 13; transform: rotate(-3deg); }
-    .el-choco { position: absolute; left: 725px; top: 250px; width: 195px; height: 175px; z-index: 16; transform: rotate(-7deg); }
+    /* 7 free-floating tight-cropped scenes crossing the blush/ivory horizon */
+    .el-latte { position: absolute; left: 56px; top: 158px; width: 270px; height: 235px; z-index: 10; }
+    .el-dinner { position: absolute; left: 365px; top: 145px; width: 270px; height: 255px; z-index: 11; }
+    .el-paris { position: absolute; left: 675px; top: 138px; width: 255px; height: 265px; z-index: 10; }
+    .el-perfume { position: absolute; right: 54px; top: 162px; width: 265px; height: 230px; z-index: 11; }
+
+    .el-bath { position: absolute; left: 82px; bottom: 32px; width: 325px; height: 255px; z-index: 12; }
+    .el-cats { position: absolute; left: 485px; bottom: 32px; width: 285px; height: 250px; z-index: 13; }
+    .el-car { position: absolute; right: 72px; bottom: 34px; width: 335px; height: 245px; z-index: 12; }
   </style></head><body>
     <div class="canvas">
-      <div class="left-band"></div>
-      <div class="watermark serif">ROMANCE</div>
+      <div class="top-band"></div>
 
-      <div class="copy-block">
-        <div class="copy-kicker cond">02 / Editorial Hero Scenes</div>
-        <h2 class="copy-title serif">Beyond<br/><em>Generic</em><br/>Clipart.</h2>
-        <p class="copy-p">26 cohesive geometric flat scenes spanning artisanal patisserie, Paris getaways, candlelight dinners, cozy self-care spas, cute pets, and evergreen weddings.</p>
+      <div class="hdr">
+        <h2 class="serif">Scenes <em>&amp;</em> Objects</h2>
+        <p>26 standalone illustrations — Parisian cafés, bouquets, candlelight dinners, spa evenings, pets &amp; weddings.</p>
       </div>
 
-      <div class="v-label cond">
-        <span>Hero Illustrations · Clean Vector Paths</span>
-        <span>Modern Romance Kit</span>
-      </div>
-
-      <div class="el-letter shadow-deep">${slot('S121')}</div>
       <div class="el-latte shadow-soft">${slot('S128')}</div>
+      <div class="el-dinner shadow-soft">${slot('S131')}</div>
       <div class="el-paris shadow-soft">${slot('S141')}</div>
+      <div class="el-perfume shadow-soft">${slot('S132')}</div>
+
       <div class="el-bath shadow-soft">${slot('S156')}</div>
       <div class="el-cats shadow-soft">${slot('S161')}</div>
-      <div class="el-choco shadow-soft">${slot('S126')}</div>
+      <div class="el-car shadow-soft">${slot('S168')}</div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
@@ -564,103 +515,85 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 02_preview_editorial_heroes_1280x720.png');
 
   // =========================================================================
-  // SLIDE 03: Tactile Print & Packaging Spread (Overlapping Real Cards/Tags)
+  // SLIDE 03: In Use — Framed Wall Print + Folded Café Card + Phone Story
   // =========================================================================
   const printSpreadHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #E7DFD0; }
-    .sun-beam {
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EAE1D4; }
+    .sun {
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
-      background: linear-gradient(125deg, rgba(255,252,244,0.45) 0%, rgba(255,252,244,0) 48%, rgba(43,20,41,0.08) 100%);
+      background: linear-gradient(115deg, rgba(255,253,248,0.48) 0%, rgba(255,253,248,0) 52%, rgba(43,20,41,0.07) 100%);
     }
-    .top-note { position: absolute; top: 38px; left: 52px; z-index: 20; }
-    .top-note h2 { font-size: 46px; line-height: 0.96; color: #2B1429; }
-    .top-note h2 em { font-style: italic; color: #B8324A; }
-    .top-note .k { font-size: 10.5px; letter-spacing: 0.22em; color: #6E646C; margin-bottom: 10px; }
+    .left-note {
+      position: absolute; left: 58px; top: 56px; bottom: 56px; width: 290px;
+      display: flex; flex-direction: column; justify-content: space-between; z-index: 20;
+    }
+    .left-note h2 { font-size: 56px; line-height: 0.94; color: #2B1429; }
+    .left-note h2 em { font-style: italic; color: #B8324A; }
+    .left-note p { font-size: 16px; line-height: 1.55; color: #5A4D57; margin-top: 18px; }
+    .left-foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7E6F7A; }
 
-    .right-caption { position: absolute; right: 52px; top: 44px; width: 315px; text-align: right; z-index: 20; }
-    .right-caption p { font-size: 13.5px; line-height: 1.55; color: #534951; font-weight: 300; }
+    /* 1. Framed Bauhaus Wall Art Print */
+    .wall-frame {
+      position: absolute; left: 375px; top: 68px; width: 295px; height: 390px;
+      background: #2B1429; padding: 14px; z-index: 10;
+      box-shadow: 0 28px 52px rgba(43, 20, 41, 0.22);
+    }
+    .wall-mat {
+      width: 100%; height: 100%; background: #FAF5EC; padding: 22px;
+      display: flex; align-items: center; justify-content: center;
+    }
 
-    .swatch-sheet {
-      position: absolute; left: 44px; bottom: -36px; width: 350px; height: 270px;
-      transform: rotate(-7deg); z-index: 4;
-      box-shadow: 0 24px 48px rgba(43, 20, 41, 0.18);
-      border: 10px solid #FAF6EE; overflow: hidden;
-    }
-    .card-val {
-      position: absolute; left: 325px; top: 155px; width: 340px; height: 475px;
-      background: #FCF9F2; transform: rotate(-3.5deg); z-index: 10;
-      box-shadow: 0 28px 54px rgba(43, 20, 41, 0.22), 0 4px 12px rgba(43,20,41,0.08);
-      padding: 28px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-    }
-    .card-val::after {
-      content: ''; position: absolute; inset: 14px; border: 1px solid rgba(184, 50, 74, 0.28);
-    }
-    .card-art { width: 225px; height: 245px; margin-top: 8px; }
-
-    .hang-tag {
-      position: absolute; left: 625px; top: 82px; width: 242px; height: 465px;
-      background: #2B1429; transform: rotate(5.5deg); z-index: 14;
-      box-shadow: 0 32px 60px rgba(25, 10, 24, 0.34);
-      padding: 24px 24px 32px;
-      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-    }
-    .hole {
-      width: 16px; height: 16px; border-radius: 50%;
-      background: #E7DFD0; border: 2px solid #F4B942;
-    }
-    .tag-art { width: 175px; height: 235px; }
-
+    /* 2. Folded Café / Valentine Menu Card */
     .menu-card {
-      position: absolute; right: 42px; bottom: 52px; width: 375px; height: 375px;
-      background: #FAF6EE; transform: rotate(-2.5deg); z-index: 12;
+      position: absolute; left: 585px; bottom: 52px; width: 355px; height: 355px;
+      background: #FCF8F0; z-index: 14; padding: 28px;
       box-shadow: 0 26px 52px rgba(43, 20, 41, 0.2);
-      overflow: hidden; display: flex; align-items: center; justify-content: center;
-      padding: 24px;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      border: 1px solid rgba(43, 20, 41, 0.08);
     }
-    .menu-inner {
-      position: relative; z-index: 2; width: 100%; height: 100%;
-      background: #FCF9F2; border: 1px solid #D8C7B4;
-      padding: 22px; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    .menu-art { width: 235px; height: 215px; }
+
+    /* 3. Minimal Smartphone Story Frame */
+    .phone {
+      position: absolute; right: 62px; top: 64px; width: 270px; height: 550px;
+      background: #2B1429; border-radius: 34px; padding: 14px; z-index: 12;
+      box-shadow: 0 30px 58px rgba(25, 10, 24, 0.28);
     }
-    .menu-art { width: 195px; height: 195px; }
+    .phone-screen {
+      width: 100%; height: 100%; background: #FAF3E8; border-radius: 22px; overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      padding: 36px 22px 32px;
+    }
+    .phone-art { width: 205px; height: 260px; }
   </style></head><body>
     <div class="canvas">
-      <div class="sun-beam"></div>
+      <div class="sun"></div>
 
-      <div class="top-note">
-        <div class="k cond">03 / Print &amp; Packaging In Use</div>
-        <h2 class="serif">Ready for <em>Real</em><br/>Client Work</h2>
-      </div>
-
-      <div class="right-caption">
-        <p>Drop directly into greeting cards, boutique gift tags, wedding invitations, and social campaigns—every vector scales cleanly for print.</p>
-      </div>
-
-      <div class="swatch-sheet">${slot('S135')}</div>
-
-      <div class="card-val">
-        <div class="cond" style="font-size:9px; color:#B8324A;">February 14 · With Love</div>
-        <div class="card-art">${slot('S121')}</div>
-        <div style="text-align:center;">
-          <div class="serif" style="font-size:33px; color:#2B1429;">Be My Valentine</div>
-          <div class="cond" style="font-size:9px; color:#7E6A78; margin-top:4px;">Wishing You Warmth &amp; Joy</div>
+      <div class="left-note">
+        <div>
+          <h2 class="serif">In <em>print</em><br/>&amp; digital</h2>
+          <p>Wall art prints, café menus, greeting cards, and vertical stories — clean paths ready for print or screen.</p>
         </div>
+        <div class="left-foot">300 DPI print · Scalable SVG &amp; EPS</div>
       </div>
 
-      <div class="hang-tag">
-        <div class="hole"></div>
-        <div class="tag-art">${slot('S123')}</div>
-        <div style="text-align:center;">
-          <div class="serif" style="font-size:24px; color:#FAF3E8; line-height:1.1;">Artisanal<br/>Gift Box</div>
-          <div class="cond" style="font-size:8.5px; color:#F4B942; margin-top:6px;">Hand-Packed With Care</div>
-        </div>
+      <div class="wall-frame">
+        <div class="wall-mat">${slot('S171')}</div>
       </div>
 
       <div class="menu-card">
-        <div class="menu-inner">
-          <div class="cond" style="font-size:9px; color:#B8324A;">June 24 · Paris</div>
-          <div class="menu-art">${slot('S166')}</div>
-          <div class="serif" style="font-size:26px; color:#2B1429;">Save the Date</div>
+        <div style="font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:#B8324A;">Patisserie Menu</div>
+        <div class="menu-art">${slot('S128')}</div>
+        <div class="serif" style="font-size:28px; color:#2B1429; font-style:italic;">Morning Espresso</div>
+      </div>
+
+      <div class="phone">
+        <div class="phone-screen">
+          <div style="font-size:10px; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
+          <div class="phone-art">${slot('S121')}</div>
+          <div style="text-align:center;">
+            <div class="serif" style="font-size:28px; color:#2B1429; line-height:1.05;">Send a note<br/><em style="color:#B8324A;">with love</em></div>
+          </div>
         </div>
       </div>
     </div>
@@ -672,79 +605,39 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 03_preview_couples_pets_wedding_1280x720.png');
 
   // =========================================================================
-  // SLIDE 04: Deep Plum Poster — Modular Packs & Ready Templates Specimen Cards
+  // SLIDE 04: Icons & Templates — Clean Two-Row Editorial Showcase on Plum
   // =========================================================================
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #241122; color: #FAF3E8; }
-    .big-num {
-      position: absolute; left: 44px; top: 22px; z-index: 3;
-      font-size: 185px; line-height: 0.85; letter-spacing: -0.04em;
-      color: rgba(250, 243, 232, 0.08);
-    }
-    .hdr-block { position: absolute; left: 56px; top: 56px; z-index: 15; width: 410px; }
-    .hdr-k { font-size: 10.5px; letter-spacing: 0.24em; color: #F4B942; margin-bottom: 12px; }
-    .hdr-t { font-size: 56px; line-height: 0.94; color: #FAF3E8; margin-bottom: 14px; }
-    .hdr-t em { font-style: italic; color: #F28CA2; }
-    .hdr-p { font-size: 14px; line-height: 1.6; color: rgba(250, 243, 232, 0.78); font-weight: 300; }
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #241122; color: #FAF3E8; padding: 42px 54px 44px; display: flex; flex-direction: column; }
+    .hdr { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
+    .hdr h2 { font-size: 48px; line-height: 1; color: #FAF3E8; letter-spacing: -0.02em; }
+    .hdr h2 em { font-style: italic; color: #F28CA2; }
+    .hdr p { font-size: 15px; color: rgba(250, 243, 232, 0.72); }
 
-    .paper-a {
-      position: absolute; left: 56px; bottom: 42px; width: 385px; height: 270px;
-      background: #FAF3E8; padding: 20px; transform: rotate(-2.5deg); z-index: 10;
-      box-shadow: 0 24px 48px rgba(0,0,0,0.42);
+    .rows { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 22px; min-height: 0; }
+    .sheet {
+      background: #F6EFE4; padding: 18px 18px 28px; position: relative;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.34);
     }
-    .paper-b {
-      position: absolute; left: 465px; top: 44px; width: 390px; height: 280px;
-      background: #FAF3E8; padding: 20px; transform: rotate(2deg); z-index: 11;
-      box-shadow: 0 24px 48px rgba(0,0,0,0.42);
-    }
-    .paper-c {
-      position: absolute; right: 44px; top: 68px; width: 355px; height: 255px;
-      background: #EFE7D6; padding: 18px; transform: rotate(-3deg); z-index: 9;
-      box-shadow: 0 24px 48px rgba(0,0,0,0.42);
-    }
-    .paper-d {
-      position: absolute; left: 472px; bottom: 38px; width: 385px; height: 275px;
-      background: #EFE7D6; padding: 18px; transform: rotate(-1.5deg); z-index: 12;
-      box-shadow: 0 24px 48px rgba(0,0,0,0.42);
-    }
-    .paper-e {
-      position: absolute; right: 42px; bottom: 42px; width: 355px; height: 265px;
-      background: #FAF3E8; padding: 18px; transform: rotate(2.8deg); z-index: 13;
-      box-shadow: 0 24px 48px rgba(0,0,0,0.42);
-    }
-    .mini-cap {
-      position: absolute; bottom: 8px; right: 12px;
-      font-size: 9px; letter-spacing: 0.16em; color: #7C6E76;
+    .sheet.bleed { padding: 0; overflow: hidden; }
+    .cap {
+      position: absolute; bottom: 8px; left: 16px;
+      font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C6A75;
     }
   </style></head><body>
     <div class="canvas">
-      <div class="big-num serif">120+</div>
-
-      <div class="hdr-block">
-        <div class="hdr-k cond">04 / Modular Packs &amp; Templates</div>
-        <h2 class="hdr-t serif">Mix, Match <em>&amp;</em><br/>Build Fast</h2>
-        <p class="hdr-p">12 modular 6-in-1 icon sheets (72 elements), plus ready copy-space 9:16 stories, 1:1 social carousels, frames, and 16:9 web hero banners.</p>
+      <div class="hdr">
+        <h2 class="serif">Icons <em>&amp;</em> Frames</h2>
+        <p>12 modular sets of 6 icons (72 elements) · 9:16 stories · 1:1 carousels · 16:9 banners</p>
       </div>
-
-      <div class="paper-a">
-        ${slot('S170')}
-        <div class="mini-cap cond">9:16 Story Cards</div>
-      </div>
-      <div class="paper-b">
-        ${slot('S129')}
-        <div class="mini-cap cond">6 Patisserie Icons</div>
-      </div>
-      <div class="paper-c">
-        ${slot('S139')}
-        <div class="mini-cap cond">6 Hand Gestures</div>
-      </div>
-      <div class="paper-d">
-        ${slot('S175')}
-        <div class="mini-cap cond">1:1 Social Carousels</div>
-      </div>
-      <div class="paper-e">
-        ${slot('S164')}
-        <div class="mini-cap cond">6 Cute Pet Icons</div>
+      <div class="rows">
+        <div class="sheet">${slot('S129')}<span class="cap">Patisserie · 6 icons</span></div>
+        <div class="sheet">${slot('S139')}<span class="cap">Gestures · 6 icons</span></div>
+        <div class="sheet">${slot('S164')}<span class="cap">Pets · 6 icons</span></div>
+        <div class="sheet">${slot('S170')}<span class="cap">9:16 Story frames</span></div>
+        <div class="sheet">${slot('S175')}<span class="cap">1:1 Social carousels</span></div>
+        <div class="sheet bleed">${slot('S135')}</div>
       </div>
     </div>
     ${grainSvg(1280, 720)}
@@ -755,20 +648,27 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 04_preview_packs_templates_banners_1280x720.png');
 
   // =========================================================================
-  // SLIDE 05: Borderless Print Archive Index Sheet (All 55 Artboards, Zero Boxes)
+  // SLIDE 05: Borderless Print Index (All 55 Artboards, Zero Boxes)
   // =========================================================================
   const allThumbs = ASSETS.map((a, idx) => `
     <div class="item">
       <div class="art">${slot(a.id)}</div>
-      <div class="num cond">${String(idx + 1).padStart(2, '0')}</div>
+      <div class="num">${String(idx + 1).padStart(2, '0')}</div>
     </div>
   `).join('');
 
   const catalogHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas {
-      width: 1280px; height: 720px; padding: 28px 44px 24px;
-      display: flex; flex-direction: column; background: #EDE6D8;
+      width: 1280px; height: 720px; padding: 26px 46px 26px;
+      display: flex; flex-direction: column; background: #EFE8DC;
     }
+    .top {
+      padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(43, 20, 41, 0.2);
+      display: flex; justify-content: space-between; align-items: baseline;
+    }
+    .top-title { font-size: 28px; color: #2B1429; }
+    .top-title em { font-style: italic; color: #B8324A; }
+    .top-meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E6A; }
     .grid {
       flex: 1; min-height: 0;
       display: grid;
@@ -783,21 +683,14 @@ async function renderShowcaseGraphics(browser) {
     }
     .art { flex: 1; width: 100%; min-height: 0; padding: 2px 3px; overflow: hidden; }
     .art .vec-slot, .art .vec-slot svg { overflow: hidden; }
-    .num { font-size: 8px; color: #8C6470; margin-top: 3px; letter-spacing: 0.14em; }
-    .ftr {
-      margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(43, 20, 41, 0.22);
-      display: flex; justify-content: space-between; align-items: baseline;
-    }
-    .ftr-title { font-size: 26px; color: #2B1429; }
-    .ftr-title em { font-style: italic; color: #B8324A; }
-    .ftr-meta { font-size: 10.5px; letter-spacing: 0.2em; color: #6B5E68; }
+    .num { font-size: 9px; color: #8A6E7A; margin-top: 3px; letter-spacing: 0.08em; }
   </style></head><body>
     <div class="canvas">
-      <div class="grid">${allThumbs}</div>
-      <div class="ftr">
-        <div class="ftr-title serif">Complete Archive — <em>55 Master Artboards</em></div>
-        <div class="ftr-meta cond">05 / 55 SVG · 55 EPS · 55 Transparent PNG (165 Files Total)</div>
+      <div class="top">
+        <div class="top-title serif">Index — <em>All 55 Artboards</em></div>
+        <div class="top-meta">55 SVG · 55 EPS · 55 Transparent PNG (165 files)</div>
       </div>
+      <div class="grid">${allThumbs}</div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
