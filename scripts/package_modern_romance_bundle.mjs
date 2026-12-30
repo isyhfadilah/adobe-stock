@@ -262,7 +262,7 @@ async function renderShowcaseGraphics(browser) {
   const baseCss = `
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; overflow: hidden; }
-    .pill { display: inline-block; padding: 8px 18px; border-radius: 999px; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; }
+    .pill { display: inline-block; padding: 8px 18px; border-radius: 999px; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; flex-shrink: 0; }
     .card { background: #ffffff; border-radius: 20px; display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 12px 30px rgba(43,20,41,0.12); border: 2px solid #EDE0CE; }
     .card img { width: 92%; height: 92%; object-fit: contain; }
     .card.bleed img { width: 100%; height: 100%; object-fit: cover; }
@@ -336,8 +336,8 @@ async function renderShowcaseGraphics(browser) {
   const p2Ids = ['S121', 'S123', 'S128', 'S131', 'S132', 'S141', 'S143', 'S156'];
   await snap('02_preview_editorial_heroes_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
     body { width: 1280px; height: 720px; background: ${C.cream}; padding: 36px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
-    .hdr h2 { font-size: 34px; font-weight: 900; color: ${C.plum}; }
+    .hdr { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 22px; }
+    .hdr h2 { font-size: 29px; font-weight: 900; color: ${C.plum}; white-space: nowrap; }
     .hdr h2 span { color: ${C.crimson}; }
     .grid { flex: 1; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr); gap: 20px; }
   </style></head><body>
@@ -372,8 +372,8 @@ async function renderShowcaseGraphics(browser) {
   const p4Ids = ['S129', 'S139', 'S164', 'S170', 'S175', 'S135'];
   await snap('04_preview_packs_templates_banners_1280x720.png', 1280, 720, `<!DOCTYPE html><html><head><style>${baseCss}
     body { width: 1280px; height: 720px; background: ${C.cream}; padding: 36px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
-    .hdr h2 { font-size: 34px; font-weight: 900; color: ${C.plum}; }
+    .hdr { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 22px; }
+    .hdr h2 { font-size: 27px; font-weight: 900; color: ${C.plum}; white-space: nowrap; }
     .hdr h2 span { color: ${C.coral}; }
     .grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 22px; }
   </style></head><body>
@@ -478,10 +478,13 @@ function createZip() {
 }
 
 async function main() {
-  console.log(`Packaging Modern Romance Mega Bundle (${ASSETS.length} master assets)...`);
-  ensureDirs();
-  copyVectors();
-  writeDocs();
+  const showcaseOnly = process.argv.includes('--showcase-only');
+  console.log(`Packaging Modern Romance Mega Bundle (${ASSETS.length} master assets)${showcaseOnly ? ' [SHOWCASE ONLY]' : ''}...`);
+  if (!showcaseOnly) {
+    ensureDirs();
+    copyVectors();
+    writeDocs();
+  }
 
   const browser = await puppeteer.launch({
     executablePath: CHROME_PATH,
@@ -491,14 +494,18 @@ async function main() {
   });
 
   try {
-    await renderTransparentPngs(browser);
+    if (!showcaseOnly) {
+      await renderTransparentPngs(browser);
+    }
     await renderShowcaseGraphics(browser);
   } finally {
     await browser.close();
   }
 
-  writeProductCopy();
-  createZip();
+  if (!showcaseOnly) {
+    writeProductCopy();
+    createZip();
+  }
   console.log('=== MODERN ROMANCE GUMROAD MEGA BUNDLE PACKAGING COMPLETE ===');
 }
 
