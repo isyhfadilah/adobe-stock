@@ -505,47 +505,84 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 02_preview_editorial_heroes_1280x720.png');
 
   // =========================================================================
-  // SLIDE 03: Full-Width Print & Digital Showcase (Top Bar + 4 Clean Real-World Pieces)
+  // SLIDE 03: Dynamic Asymmetric Editorial Desk Spread (Multi-Depth, Varied Scale)
   // =========================================================================
   const printSpreadHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EAE1D4; padding: 38px 52px 44px; display: flex; flex-direction: column; }
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EAE1D4; }
     .sun {
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
-      background: linear-gradient(115deg, rgba(255,253,248,0.48) 0%, rgba(255,253,248,0) 52%, rgba(43,20,41,0.07) 100%);
+      background: linear-gradient(120deg, rgba(255,253,248,0.52) 0%, rgba(255,253,248,0) 50%, rgba(43,20,41,0.08) 100%);
     }
-    .top-bar {
-      position: relative; z-index: 10; display: flex; justify-content: space-between; align-items: baseline;
-      padding-bottom: 20px; margin-bottom: 26px; border-bottom: 1.5px solid rgba(43, 20, 41, 0.16);
+    /* Subtle architectural rose-sand mat on right-bottom behind phone */
+    .desk-mat {
+      position: absolute; right: 0; bottom: 0; width: 470px; height: 430px;
+      background: #E4D3CB; z-index: 1;
     }
-    .top-bar h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.025em; color: #2B1429; }
-    .top-bar h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
-    .top-bar span { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E68; }
 
-    .stage {
-      flex: 1; position: relative; z-index: 10;
-      display: grid; grid-template-columns: 280px 1fr 250px; gap: 34px; align-items: center;
+    .hdr-block {
+      position: absolute; left: 54px; top: 46px; width: 320px; z-index: 20;
     }
+    .hdr-k { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #C4314B; margin-bottom: 8px; }
+    .hdr-block h2 { font-size: 50px; font-weight: 700; line-height: 0.96; letter-spacing: -0.025em; color: #2B1429; }
+    .hdr-block h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
+    .hdr-block p { font-size: 15px; line-height: 1.5; color: #5A4D57; margin-top: 12px; }
+
+    /* 1. Minimal Web Browser Hero Mockup — anchored lower-left, bleeding slightly off edge */
+    .browser {
+      position: absolute; left: 48px; bottom: 38px; width: 420px; height: 280px;
+      background: #2B1429; border-radius: 10px; overflow: hidden; z-index: 11;
+      box-shadow: 0 26px 50px rgba(25, 10, 24, 0.24);
+      display: flex; flex-direction: column;
+    }
+    .b-bar {
+      height: 26px; background: #1D0D1C; padding: 0 12px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .b-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(250,243,232,0.28); }
+    .b-body { flex: 1; position: relative; overflow: hidden; }
+    .b-text {
+      position: absolute; left: 22px; top: 50%; transform: translateY(-50%); z-index: 5;
+      color: #FAF3E8; max-width: 175px;
+    }
+    .b-text h3 { font-size: 22px; font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+    .b-text span { display: inline-block; margin-top: 10px; font-size: 9px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #2B1429; background: #F4B942; padding: 4px 10px; }
+
+    /* 2. Framed Bauhaus Wall Art Print — upper center, gentle organic angle */
     .wall-frame {
-      width: 280px; height: 390px; background: #2B1429; padding: 14px;
+      position: absolute; left: 430px; top: 44px; width: 255px; height: 335px;
+      background: #2B1429; padding: 13px; z-index: 10; transform: rotate(-2.5deg);
       box-shadow: 0 24px 48px rgba(43, 20, 41, 0.2);
     }
-    .wall-mat { width: 100%; height: 100%; background: #FAF5EC; padding: 18px; display: flex; align-items: center; justify-content: center; }
+    .wall-mat { width: 100%; height: 100%; background: #FAF5EC; padding: 16px; display: flex; align-items: center; justify-content: center; }
 
-    .mid-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
-    .sq-card {
-      aspect-ratio: 1 / 1; background: #FCF8F0; padding: 22px;
-      box-shadow: 0 22px 44px rgba(43, 20, 41, 0.16);
+    /* 3. Square Café Menu Card — foreground center-bottom, overlapping dynamically */
+    .menu-card {
+      position: absolute; left: 545px; bottom: 42px; width: 280px; height: 280px;
+      background: #FCF8F0; z-index: 15; padding: 22px; transform: rotate(2.5deg);
+      box-shadow: 0 26px 52px rgba(43, 20, 41, 0.22);
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
       border: 1px solid rgba(43, 20, 41, 0.08);
     }
-    .sq-art { width: 180px; height: 168px; }
+    .menu-art { width: 180px; height: 165px; }
 
+    /* 4. Small Wedding Save-the-Date Card — upper-right tucked behind phone */
+    .wed-card {
+      position: absolute; left: 725px; top: 76px; width: 225px; height: 265px;
+      background: #FFFFFF; z-index: 9; padding: 18px; transform: rotate(4deg);
+      box-shadow: 0 20px 42px rgba(43, 20, 41, 0.16);
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      border: 1px solid rgba(43, 20, 41, 0.08);
+    }
+    .wed-art { width: 155px; height: 165px; }
+
+    /* 5. Tall Smartphone Vertical Story — prominent right anchor */
     .phone {
-      width: 250px; height: 505px; background: #2B1429; border-radius: 34px; padding: 11px;
-      box-shadow: 0 28px 54px rgba(25, 10, 24, 0.26);
+      position: absolute; right: 48px; top: 72px; width: 256px; height: 548px;
+      background: #2B1429; border-radius: 36px; padding: 11px; z-index: 14;
+      box-shadow: 0 30px 58px rgba(25, 10, 24, 0.28);
     }
     .phone-screen {
-      width: 100%; height: 100%; background: #FAF3E8; border-radius: 24px; overflow: hidden;
+      width: 100%; height: 100%; background: #FAF3E8; border-radius: 26px; overflow: hidden;
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
       padding: 13px 18px 26px;
     }
@@ -554,42 +591,56 @@ async function renderShowcaseGraphics(browser) {
       font-size: 10px; font-weight: 700; color: #2B1429; padding: 0 4px;
     }
     .notch { width: 58px; height: 13px; background: #2B1429; border-radius: 99px; }
-    .phone-art { width: 182px; height: 228px; }
+    .phone-art { width: 188px; height: 238px; }
   </style></head><body>
     <div class="canvas">
       <div class="sun"></div>
-      <div class="top-bar">
+      <div class="desk-mat"></div>
+
+      <div class="hdr-block">
+        <div class="hdr-k">Print · Web · Social</div>
         <h2 class="serif">In <em>print</em> &amp; digital</h2>
-        <span>Wall art · Café menus · Wedding cards · Vertical stories</span>
+        <p>Web hero banners, wall art, café menus, wedding invites &amp; vertical stories.</p>
       </div>
-      <div class="stage">
-        <div class="wall-frame">
-          <div class="wall-mat">${slot('S171')}</div>
-        </div>
-        <div class="mid-stack">
-          <div class="sq-card">
-            <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#C4314B;">Patisserie Menu</div>
-            <div class="sq-art">${slot('S128')}</div>
-            <div class="serif" style="font-size:21px; font-weight:700; color:#2B1429;">Morning Espresso</div>
-          </div>
-          <div class="sq-card" style="background:#FFFFFF;">
-            <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">June 24 · Paris</div>
-            <div class="sq-art">${slot('S166')}</div>
-            <div class="serif" style="font-size:21px; font-weight:700; color:#2B1429;">Save the Date</div>
+
+      <div class="browser">
+        <div class="b-bar"><span class="b-dot"></span><span class="b-dot"></span><span class="b-dot"></span></div>
+        <div class="b-body">
+          ${slot('S135')}
+          <div class="b-text">
+            <h3 class="serif">Valentine<br/>Collection</h3>
+            <span>Shop Now</span>
           </div>
         </div>
-        <div class="phone">
-          <div class="phone-screen">
-            <div class="status-bar">
-              <span>9:41</span>
-              <span class="notch"></span>
-              <span>5G</span>
-            </div>
-            <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
-            <div class="phone-art">${slot('S121')}</div>
-            <div style="text-align:center;">
-              <div class="serif" style="font-size:24px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B;">with love</span></div>
-            </div>
+      </div>
+
+      <div class="wall-frame">
+        <div class="wall-mat">${slot('S171')}</div>
+      </div>
+
+      <div class="wed-card">
+        <div style="font-size:9px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">June 24 · Paris</div>
+        <div class="wed-art">${slot('S166')}</div>
+        <div class="serif" style="font-size:19px; font-weight:700; color:#2B1429;">Save the Date</div>
+      </div>
+
+      <div class="menu-card">
+        <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#C4314B;">Patisserie Menu</div>
+        <div class="menu-art">${slot('S128')}</div>
+        <div class="serif" style="font-size:22px; font-weight:700; color:#2B1429;">Morning Espresso</div>
+      </div>
+
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="status-bar">
+            <span>9:41</span>
+            <span class="notch"></span>
+            <span>5G</span>
+          </div>
+          <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
+          <div class="phone-art">${slot('S121')}</div>
+          <div style="text-align:center;">
+            <div class="serif" style="font-size:24px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B;">with love</span></div>
           </div>
         </div>
       </div>
@@ -602,50 +653,91 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 03_preview_couples_pets_wedding_1280x720.png');
 
   // =========================================================================
-  // SLIDE 04: Split Spotlight — Dark Plum Templates Left + Borderless Icons Right
+  // SLIDE 04: Asymmetric Editorial Bento — Icons & Social Frames (Zero Table Dividers)
   // =========================================================================
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; display: flex; }
-    .left-dark {
-      width: 600px; height: 720px; background: #241122; color: #FAF3E8;
-      padding: 46px 48px 42px; display: flex; flex-direction: column; justify-content: space-between;
+    .canvas {
+      width: 1280px; height: 720px; position: relative; overflow: hidden;
+      background: #F5EFE6; padding: 36px 44px;
+      display: grid;
+      grid-template-columns: 390px 1fr 1fr;
+      grid-template-rows: 265px 1fr;
+      gap: 20px;
     }
-    .left-dark h2 { font-size: 46px; font-weight: 700; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
-    .left-dark h2 em { font-style: normal; font-weight: 700; color: #F28CA2; }
-    .left-dark p { font-size: 15px; line-height: 1.5; color: rgba(250, 243, 232, 0.74); margin-top: 10px; }
-    .banner-box {
-      width: 100%; height: 245px; overflow: hidden;
-      border: 1.5px solid rgba(250, 243, 232, 0.22); margin-top: 18px;
+    .bento { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+
+    /* Top-left dark plum editorial title block */
+    .b-title {
+      background: #2B1429; color: #FAF3E8; padding: 34px 36px;
+      flex-direction: column; align-items: flex-start; justify-content: space-between;
     }
-    .stories-row {
-      width: 100%; height: 235px; background: #FAF3E8; padding: 14px 18px;
-      display: flex; align-items: center; justify-content: center;
+    .b-k { font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #F28CA2; }
+    .b-title h2 { font-size: 46px; font-weight: 700; line-height: 0.96; letter-spacing: -0.025em; margin-top: 10px; }
+    .b-title h2 em { font-style: normal; font-weight: 700; color: #F4B942; }
+    .b-title p { font-size: 15px; line-height: 1.5; color: rgba(250, 243, 232, 0.78); }
+
+    /* Top-right wide borderless icon strip (spans 2 cols) */
+    .b-icons-wide {
+      grid-column: 2 / 4; background: #FFFFFF; padding: 20px 30px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+      border: 1px solid rgba(43, 20, 41, 0.08);
+    }
+    .b-cap {
+      position: absolute; bottom: 10px; right: 16px;
+      font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8A7682;
     }
 
-    .right-light {
-      flex: 1; height: 720px; background: #F5EFE6;
-      padding: 46px 50px 42px; display: flex; flex-direction: column; justify-content: space-between;
+    /* Bottom-left tall blush panel for 9:16 Story Frames */
+    .b-stories {
+      background: #EEDAD6; padding: 22px 24px 32px;
     }
-    .rl-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A68; }
-    .icon-sheet { width: 100%; height: 190px; display: flex; align-items: center; justify-content: center; }
-    .divider { height: 1px; background: rgba(43, 20, 41, 0.14); width: 100%; }
+
+    /* Bottom-center warm cream panel for 1:1 Social Carousels */
+    .b-carousels {
+      background: #FFFFFF; padding: 20px 22px 32px;
+      border: 1px solid rgba(43, 20, 41, 0.08);
+    }
+
+    /* Bottom-right warm sand panel for Hand Gestures + Web Banner stacked */
+    .b-right-stack {
+      display: grid; grid-template-rows: 1fr 165px; gap: 18px; background: transparent;
+    }
+    .b-gestures { background: #EFE4DC; padding: 14px 18px 26px; position: relative; display: flex; align-items: center; justify-content: center; }
+    .b-banner { background: #2B1429; overflow: hidden; position: relative; }
   </style></head><body>
     <div class="canvas">
-      <div class="left-dark">
+      <div class="bento b-title">
         <div>
-          <h2 class="serif">Icons <em>&amp;</em> Frames</h2>
-          <p>12 modular sets of 6 icons (72 elements), 9:16 stories, 1:1 carousels, and 16:9 web banners.</p>
+          <div class="b-k">Modular Kits &amp; Social</div>
+          <h2 class="serif">Icons <em>&amp;</em><br/>Frames</h2>
         </div>
-        <div class="banner-box">${slot('S135')}</div>
-        <div class="stories-row">${slot('S170')}</div>
+        <p>12 modular 6-in-1 icon sets (72 elements), 9:16 story frames, 1:1 carousels &amp; 16:9 banners.</p>
       </div>
-      <div class="right-light">
-        <div class="rl-kicker">Borderless Modular Icon Sets &amp; Carousels</div>
-        <div class="icon-sheet">${slot('S129')}</div>
-        <div class="divider"></div>
-        <div class="icon-sheet">${slot('S164')}</div>
-        <div class="divider"></div>
-        <div class="icon-sheet">${slot('S175')}</div>
+
+      <div class="bento b-icons-wide">
+        <div style="width:100%;height:100%;">${slot('S129')}</div>
+        <div style="width:100%;height:100%;">${slot('S164')}</div>
+        <span class="b-cap">Patisserie &amp; Cute Pets · 6-in-1 Packs</span>
+      </div>
+
+      <div class="bento b-stories">
+        ${slot('S170')}
+        <span class="b-cap" style="color:#6E525A;">9:16 Story Frames</span>
+      </div>
+
+      <div class="bento b-carousels">
+        ${slot('S175')}
+        <span class="b-cap">1:1 Social Carousels</span>
+      </div>
+
+      <div class="b-right-stack">
+        <div class="b-gestures">
+          ${slot('S139')}
+          <span class="b-cap">Hand Gestures · 6 Icons</span>
+        </div>
+        <div class="b-banner">
+          ${slot('S135')}
+        </div>
       </div>
     </div>
     ${grainSvg(1280, 720)}
@@ -656,7 +748,7 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 04_preview_packs_templates_banners_1280x720.png');
 
   // =========================================================================
-  // SLIDE 05: Borderless Print Index (All 55 Artboards, Zero Boxes)
+  // SLIDE 05: Editorial Split Archive Index — Deep Plum Spec Sidebar + 55 Artboards
   // =========================================================================
   const allThumbs = ASSETS.map((a, idx) => `
     <div class="item">
@@ -667,38 +759,69 @@ async function renderShowcaseGraphics(browser) {
 
   const catalogHtml = `<!DOCTYPE html><html><head><style>${baseCss}
     .canvas {
-      width: 1280px; height: 720px; padding: 26px 46px 26px;
-      display: flex; flex-direction: column; background: #EFE8DC;
+      width: 1280px; height: 720px; display: flex; background: #F5EFE6;
     }
-    .top {
-      padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid rgba(43, 20, 41, 0.2);
-      display: flex; justify-content: space-between; align-items: baseline;
+    .side {
+      width: 260px; height: 720px; background: #2B1429; color: #FAF3E8;
+      padding: 44px 32px 38px; display: flex; flex-direction: column; justify-content: space-between;
+      flex-shrink: 0;
     }
-    .top-title { font-size: 28px; font-weight: 700; color: #2B1429; letter-spacing: -0.02em; }
-    .top-title em { font-style: normal; font-weight: 700; color: #C4314B; }
-    .top-meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E6A; }
+    .big-55 { font-size: 98px; font-weight: 700; line-height: 0.88; letter-spacing: -0.04em; color: #F4B942; }
+    .side-h { font-size: 28px; font-weight: 700; line-height: 1.05; color: #FAF3E8; margin-top: 10px; }
+    .side-sub { font-size: 13px; color: #F28CA2; margin-top: 6px; letter-spacing: 0.04em; }
+
+    .cat-list { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(250, 243, 232, 0.16); }
+    .cat-list li { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: rgba(250, 243, 232, 0.82); }
+    .cat-list b { font-size: 16px; color: #F4B942; font-weight: 700; }
+
+    .side-foot {
+      padding-top: 20px; border-top: 1px solid rgba(250, 243, 232, 0.16);
+      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(250, 243, 232, 0.72); line-height: 1.7;
+    }
+
+    .main {
+      flex: 1; padding: 26px 32px 24px; display: flex; flex-direction: column; min-width: 0;
+    }
     .grid {
       flex: 1; min-height: 0;
       display: grid;
       grid-template-columns: repeat(11, minmax(0, 1fr));
       grid-template-rows: repeat(5, minmax(0, 1fr));
-      column-gap: 14px; row-gap: 10px;
+      column-gap: 10px; row-gap: 10px;
     }
     .item {
       position: relative; display: flex; flex-direction: column;
       align-items: center; justify-content: center;
       min-height: 0; min-width: 0;
     }
-    .art { flex: 1; width: 100%; min-height: 0; padding: 2px 3px; overflow: hidden; }
+    .art { flex: 1; width: 100%; min-height: 0; padding: 2px; overflow: hidden; }
     .art .vec-slot, .art .vec-slot svg { overflow: hidden; }
-    .num { font-size: 9px; color: #8A6E7A; margin-top: 3px; letter-spacing: 0.08em; }
+    .num { font-size: 8.5px; font-weight: 700; color: #8A6E7A; margin-top: 3px; letter-spacing: 0.06em; }
   </style></head><body>
     <div class="canvas">
-      <div class="top">
-        <div class="top-title serif">Index — <em>All 55 Artboards</em></div>
-        <div class="top-meta">55 SVG · 55 EPS · 55 Transparent PNG (165 files)</div>
+      <div class="side">
+        <div>
+          <div class="big-55 serif">55</div>
+          <div class="side-h serif">Complete<br/>Index</div>
+          <div class="side-sub">120+ editable elements</div>
+          <ul class="cat-list">
+            <li><span>Hero Scenes</span><b>26</b></li>
+            <li><span>Couples &amp; Pets</span><b>07</b></li>
+            <li><span>6-in-1 Icon Packs</span><b>12</b></li>
+            <li><span>Frames &amp; Banners</span><b>10</b></li>
+          </ul>
+        </div>
+        <div class="side-foot">
+          55 SVG Editable<br/>
+          55 EPS 8.64MP<br/>
+          55 PNG 3000px<br/>
+          <span style="color:#F4B942;">165 Files Total</span>
+        </div>
       </div>
-      <div class="grid">${allThumbs}</div>
+      <div class="main">
+        <div class="grid">${allThumbs}</div>
+      </div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
