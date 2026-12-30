@@ -393,69 +393,64 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 00_thumbnail_square_1200x1200.png (1200x1200)');
 
   // =========================================================================
-  // SLIDE 01: Main Cover (1280x720 @2x) — Asymmetric Editorial Stage Poster
+  // SLIDE 01: Main Cover (1280x720 @2x) — Panoramic Magazine Masthead + 5-Hero Parade
   // =========================================================================
   await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 2 });
   const coverHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F5EFE6; }
-    /* Light warm rose-sand right stage so all cream ground shadows blend 100% naturally — zero white pancakes, zero dead voids */
-    .rose-stage {
-      position: absolute; left: 468px; right: 0; top: 0; bottom: 0;
-      background: #EEDAD6; z-index: 1;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F5EFE6; display: flex; flex-direction: column; }
+    .top-zone {
+      height: 248px; padding: 44px 58px 28px; display: flex; justify-content: space-between; align-items: flex-end;
+      border-bottom: 4px solid #2B1429; z-index: 10; background: #F5EFE6;
     }
-    .plum-edge {
-      position: absolute; left: 462px; top: 0; width: 6px; height: 720px;
-      background: #2B1429; z-index: 2;
+    .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: #C4314B; margin-bottom: 8px; }
+    .h-main { font-size: 86px; font-weight: 700; line-height: 0.94; letter-spacing: -0.03em; color: #2B1429; }
+    .h-main span { color: #C4314B; }
+    .top-right { text-align: right; display: flex; flex-direction: column; gap: 6px; padding-bottom: 6px; }
+    .tr-lead { font-size: 17px; color: #564854; max-width: 340px; line-height: 1.45; }
+    .tr-specs { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #2B1429; margin-top: 6px; }
+
+    /* Panoramic warm rose-sand stage — 5 large upright heroes with varied scale */
+    .stage {
+      flex: 1; background: #EEDAD6; position: relative; overflow: hidden;
     }
+    .el-letter { position: absolute; left: 36px; bottom: 58px; width: 215px; height: 260px; z-index: 10; }
+    .el-scooter { position: absolute; left: 242px; bottom: 52px; width: 265px; height: 220px; z-index: 12; }
+    .el-couple { position: absolute; left: 485px; bottom: 48px; width: 315px; height: 340px; z-index: 15; }
+    .el-macaron { position: absolute; right: 248px; bottom: 56px; width: 245px; height: 270px; z-index: 12; }
+    .el-cake { position: absolute; right: 34px; bottom: 52px; width: 235px; height: 280px; z-index: 11; }
+    .el-bouquet { position: absolute; right: 410px; top: 18px; width: 145px; height: 185px; z-index: 9; transform: rotate(8deg); }
+    .el-choco { position: absolute; left: 340px; top: 22px; width: 145px; height: 135px; z-index: 9; transform: rotate(-7deg); }
 
-    .title-col {
-      position: absolute; left: 54px; top: 58px; bottom: 54px; width: 375px;
-      display: flex; flex-direction: column; justify-content: space-between; z-index: 15;
+    .foot-bar {
+      position: absolute; left: 58px; right: 58px; bottom: 16px; z-index: 20;
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #6B525A;
     }
-    .kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #C4314B; margin-bottom: 14px; }
-    .h1 { font-size: 98px; font-weight: 700; line-height: 0.9; letter-spacing: -0.03em; color: #2B1429; }
-    .h2 { font-size: 98px; font-weight: 700; line-height: 0.92; letter-spacing: -0.03em; color: #C4314B; margin-top: 2px; }
-    .lead { font-size: 17px; line-height: 1.55; color: #564854; margin-top: 24px; max-width: 345px; }
-
-    .specs {
-      display: flex; gap: 26px; padding-top: 22px; border-top: 1.5px solid rgba(43, 20, 41, 0.18);
-    }
-    .sp-n { font-size: 32px; font-weight: 700; color: #2B1429; line-height: 1; }
-    .sp-l { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #7C6C78; margin-top: 5px; }
-
-    /* Balanced, lush 3-over-3 editorial showcase on warm rose-sand — zero voids */
-    .el-letter { position: absolute; left: 495px; top: 48px; width: 225px; height: 260px; z-index: 10; }
-    .el-bouquet { position: absolute; left: 745px; top: 38px; width: 235px; height: 280px; z-index: 11; transform: rotate(-4deg); }
-    .el-macaron { position: absolute; right: 34px; top: 44px; width: 265px; height: 275px; z-index: 12; }
-
-    .el-scooter { position: absolute; left: 488px; bottom: 42px; width: 275px; height: 225px; z-index: 14; }
-    .el-couple { position: absolute; left: 745px; bottom: 38px; width: 275px; height: 275px; z-index: 15; }
-    .el-cake { position: absolute; right: 36px; bottom: 42px; width: 245px; height: 265px; z-index: 14; }
   </style></head><body>
     <div class="canvas">
-      <div class="rose-stage"></div>
-      <div class="plum-edge"></div>
-
-      <div class="title-col">
+      <div class="top-zone">
         <div>
           <div class="kicker">Valentine &amp; Wedding Vector Set</div>
-          <div class="h1 serif">Modern</div>
-          <div class="h2 serif">Romance</div>
-          <p class="lead">Flat vector scenes, icon packs, and social frames for greeting cards, cafés, invitations, and packaging.</p>
+          <div class="h-main serif">Modern <span>Romance</span></div>
         </div>
-        <div class="specs">
-          <div><div class="sp-n serif">55</div><div class="sp-l">Artboards</div></div>
-          <div><div class="sp-n serif">120+</div><div class="sp-l">Elements</div></div>
-          <div><div class="sp-n serif">SVG·EPS</div><div class="sp-l">+ 3000px PNG</div></div>
+        <div class="top-right">
+          <div class="tr-lead">Flat vector scenes, icon packs, and social frames for cards, cafés, invitations &amp; print.</div>
+          <div class="tr-specs">55 Artboards · 120+ Elements · SVG · EPS · PNG</div>
         </div>
       </div>
-
-      <div class="el-letter shadow-soft">${slot('S121')}</div>
-      <div class="el-bouquet shadow-soft">${slot('S123')}</div>
-      <div class="el-macaron shadow-soft">${slot('S127')}</div>
-      <div class="el-scooter shadow-soft">${slot('S143')}</div>
-      <div class="el-couple shadow-soft">${slot('S136')}</div>
-      <div class="el-cake shadow-soft">${slot('S166')}</div>
+      <div class="stage">
+        <div class="el-choco shadow-soft">${slot('S126')}</div>
+        <div class="el-bouquet shadow-soft">${slot('S123')}</div>
+        <div class="el-letter shadow-soft">${slot('S121')}</div>
+        <div class="el-scooter shadow-soft">${slot('S143')}</div>
+        <div class="el-couple shadow-soft">${slot('S136')}</div>
+        <div class="el-macaron shadow-soft">${slot('S127')}</div>
+        <div class="el-cake shadow-soft">${slot('S166')}</div>
+        <div class="foot-bar">
+          <span>Editable Named Layers</span>
+          <span>Figma · Illustrator · Canva · 300 DPI Print</span>
+        </div>
+      </div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
@@ -465,48 +460,42 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 01_cover_hero_1280x720.png');
 
   // =========================================================================
-  // SLIDE 02: Open Storybook Spread — Soft Blush Horizon + Free-Floating Scenes
+  // SLIDE 02: Asymmetric 2-Column Editorial Spotlight (Giant Hero + 2x2 Free-Floating Cast)
   // =========================================================================
   const heroesHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #F5EFE6; }
-    .top-band {
-      position: absolute; left: 0; right: 0; top: 0; height: 245px;
-      background: #EEDAD6; z-index: 1;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; display: flex; }
+    .left-spot {
+      width: 540px; height: 720px; background: #F5EFE6; padding: 52px 50px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      border-right: 1.5px solid rgba(43, 20, 41, 0.14); position: relative;
     }
-    .hdr {
-      position: absolute; top: 40px; left: 60px; right: 60px; z-index: 15;
-      display: flex; justify-content: space-between; align-items: flex-end;
+    .spot-art { width: 420px; height: 340px; margin: 0 auto; }
+    .spot-h2 { font-size: 52px; font-weight: 700; line-height: 0.98; letter-spacing: -0.025em; color: #2B1429; }
+    .spot-h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
+    .spot-p { font-size: 16px; line-height: 1.55; color: #5E4E58; margin-top: 14px; max-width: 400px; }
+
+    .right-cast {
+      flex: 1; height: 720px; background: #EFE4DC; padding: 48px 52px;
+      display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 30px 36px;
     }
-    .hdr h2 { font-size: 54px; font-weight: 700; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
-    .hdr h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
-    .hdr p { font-size: 16px; line-height: 1.5; color: #5E4A52; max-width: 390px; text-align: right; }
-
-    /* 7 free-floating tight-cropped scenes crossing the blush/ivory horizon */
-    .el-latte { position: absolute; left: 56px; top: 158px; width: 270px; height: 235px; z-index: 10; }
-    .el-dinner { position: absolute; left: 365px; top: 145px; width: 270px; height: 255px; z-index: 11; }
-    .el-paris { position: absolute; left: 675px; top: 138px; width: 255px; height: 265px; z-index: 10; }
-    .el-perfume { position: absolute; right: 54px; top: 162px; width: 265px; height: 230px; z-index: 11; }
-
-    .el-bath { position: absolute; left: 82px; bottom: 32px; width: 325px; height: 255px; z-index: 12; }
-    .el-cats { position: absolute; left: 485px; bottom: 32px; width: 285px; height: 250px; z-index: 13; }
-    .el-car { position: absolute; right: 72px; bottom: 34px; width: 335px; height: 245px; z-index: 12; }
+    .cast-cell { display: flex; align-items: center; justify-content: center; }
+    .cast-box { width: 290px; height: 265px; }
   </style></head><body>
     <div class="canvas">
-      <div class="top-band"></div>
-
-      <div class="hdr">
-        <h2 class="serif">Scenes <em>&amp;</em> Objects</h2>
-        <p>26 standalone illustrations — Parisian cafés, bouquets, candlelight dinners, spa evenings, pets &amp; weddings.</p>
+      <div class="left-spot">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">26 Standalone Scenes</div>
+        <div class="spot-art shadow-soft">${slot('S156')}</div>
+        <div>
+          <h2 class="spot-h2 serif">Scenes <em>&amp;</em> Objects</h2>
+          <p class="spot-p">Parisian cafés, candlelight dinners, bouquets, spa evenings, cute pets, and wedding scenes — zero background boxes.</p>
+        </div>
       </div>
-
-      <div class="el-latte shadow-soft">${slot('S128')}</div>
-      <div class="el-dinner shadow-soft">${slot('S131')}</div>
-      <div class="el-paris shadow-soft">${slot('S141')}</div>
-      <div class="el-perfume shadow-soft">${slot('S132')}</div>
-
-      <div class="el-bath shadow-soft">${slot('S156')}</div>
-      <div class="el-cats shadow-soft">${slot('S161')}</div>
-      <div class="el-car shadow-soft">${slot('S168')}</div>
+      <div class="right-cast">
+        <div class="cast-cell"><div class="cast-box shadow-soft">${slot('S128')}</div></div>
+        <div class="cast-cell"><div class="cast-box shadow-soft">${slot('S141')}</div></div>
+        <div class="cast-cell"><div class="cast-box shadow-soft">${slot('S161')}</div></div>
+        <div class="cast-cell"><div class="cast-box shadow-soft">${slot('S168')}</div></div>
+      </div>
     </div>
     ${grainSvg(1280, 720)}
     ${TIGHT_CROP_SCRIPT}
@@ -516,94 +505,91 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 02_preview_editorial_heroes_1280x720.png');
 
   // =========================================================================
-  // SLIDE 03: In Use — Framed Wall Print + Folded Café Card + Phone Story
+  // SLIDE 03: Full-Width Print & Digital Showcase (Top Bar + 4 Clean Real-World Pieces)
   // =========================================================================
   const printSpreadHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EAE1D4; }
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #EAE1D4; padding: 38px 52px 44px; display: flex; flex-direction: column; }
     .sun {
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
       background: linear-gradient(115deg, rgba(255,253,248,0.48) 0%, rgba(255,253,248,0) 52%, rgba(43,20,41,0.07) 100%);
     }
-    .left-note {
-      position: absolute; left: 58px; top: 56px; bottom: 56px; width: 290px;
-      display: flex; flex-direction: column; justify-content: space-between; z-index: 20;
+    .top-bar {
+      position: relative; z-index: 10; display: flex; justify-content: space-between; align-items: baseline;
+      padding-bottom: 20px; margin-bottom: 26px; border-bottom: 1.5px solid rgba(43, 20, 41, 0.16);
     }
-    .left-note h2 { font-size: 54px; font-weight: 700; line-height: 0.96; color: #2B1429; letter-spacing: -0.025em; }
-    .left-note h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
-    .left-note p { font-size: 16px; line-height: 1.55; color: #5A4D57; margin-top: 18px; }
-    .left-foot { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #7E6F7A; }
+    .top-bar h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.025em; color: #2B1429; }
+    .top-bar h2 em { font-style: normal; font-weight: 700; color: #C4314B; }
+    .top-bar span { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #6E5E68; }
 
-    /* 1. Framed Bauhaus Wall Art Print — clean separation, zero overlap */
+    .stage {
+      flex: 1; position: relative; z-index: 10;
+      display: grid; grid-template-columns: 280px 1fr 250px; gap: 34px; align-items: center;
+    }
     .wall-frame {
-      position: absolute; left: 348px; top: 64px; width: 260px; height: 346px;
-      background: #2B1429; padding: 13px; z-index: 10;
+      width: 280px; height: 390px; background: #2B1429; padding: 14px;
       box-shadow: 0 24px 48px rgba(43, 20, 41, 0.2);
     }
-    .wall-mat {
-      width: 100%; height: 100%; background: #FAF5EC; padding: 18px;
-      display: flex; align-items: center; justify-content: center;
-    }
+    .wall-mat { width: 100%; height: 100%; background: #FAF5EC; padding: 18px; display: flex; align-items: center; justify-content: center; }
 
-    /* 2. Square Café Menu Card — cleanly separated from wall frame */
-    .menu-card {
-      position: absolute; left: 626px; bottom: 54px; width: 298px; height: 298px;
-      background: #FCF8F0; z-index: 14; padding: 24px;
-      box-shadow: 0 24px 48px rgba(43, 20, 41, 0.18);
+    .mid-stack { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+    .sq-card {
+      aspect-ratio: 1 / 1; background: #FCF8F0; padding: 22px;
+      box-shadow: 0 22px 44px rgba(43, 20, 41, 0.16);
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
       border: 1px solid rgba(43, 20, 41, 0.08);
     }
-    .menu-art { width: 195px; height: 180px; }
+    .sq-art { width: 180px; height: 168px; }
 
-    /* 3. Realistic Minimal Smartphone Story Frame with subtle notch & status bar */
     .phone {
-      position: absolute; right: 56px; top: 64px; width: 268px; height: 560px;
-      background: #2B1429; border-radius: 36px; padding: 12px; z-index: 12;
-      box-shadow: 0 30px 58px rgba(25, 10, 24, 0.28);
+      width: 250px; height: 505px; background: #2B1429; border-radius: 34px; padding: 11px;
+      box-shadow: 0 28px 54px rgba(25, 10, 24, 0.26);
     }
     .phone-screen {
-      width: 100%; height: 100%; background: #FAF3E8; border-radius: 26px; overflow: hidden;
+      width: 100%; height: 100%; background: #FAF3E8; border-radius: 24px; overflow: hidden;
       display: flex; flex-direction: column; align-items: center; justify-content: space-between;
-      padding: 14px 20px 28px; position: relative;
+      padding: 13px 18px 26px;
     }
     .status-bar {
       width: 100%; display: flex; justify-content: space-between; align-items: center;
       font-size: 10px; font-weight: 700; color: #2B1429; padding: 0 4px;
     }
-    .notch { width: 64px; height: 14px; background: #2B1429; border-radius: 99px; }
-    .phone-art { width: 198px; height: 248px; }
+    .notch { width: 58px; height: 13px; background: #2B1429; border-radius: 99px; }
+    .phone-art { width: 182px; height: 228px; }
   </style></head><body>
     <div class="canvas">
       <div class="sun"></div>
-
-      <div class="left-note">
-        <div>
-          <h2 class="serif">In <em>print</em><br/>&amp; digital</h2>
-          <p>Wall art prints, café menus, greeting cards, and vertical stories — clean paths ready for print or screen.</p>
+      <div class="top-bar">
+        <h2 class="serif">In <em>print</em> &amp; digital</h2>
+        <span>Wall art · Café menus · Wedding cards · Vertical stories</span>
+      </div>
+      <div class="stage">
+        <div class="wall-frame">
+          <div class="wall-mat">${slot('S171')}</div>
         </div>
-        <div class="left-foot">300 DPI print · Scalable SVG &amp; EPS</div>
-      </div>
-
-      <div class="wall-frame">
-        <div class="wall-mat">${slot('S171')}</div>
-      </div>
-
-      <div class="menu-card">
-        <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#C4314B;">Patisserie Menu</div>
-        <div class="menu-art">${slot('S128')}</div>
-        <div class="serif" style="font-size:24px; font-weight:700; color:#2B1429; letter-spacing:-0.01em;">Morning Espresso</div>
-      </div>
-
-      <div class="phone">
-        <div class="phone-screen">
-          <div class="status-bar">
-            <span>9:41</span>
-            <span class="notch"></span>
-            <span>5G</span>
+        <div class="mid-stack">
+          <div class="sq-card">
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#C4314B;">Patisserie Menu</div>
+            <div class="sq-art">${slot('S128')}</div>
+            <div class="serif" style="font-size:21px; font-weight:700; color:#2B1429;">Morning Espresso</div>
           </div>
-          <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68; margin-top:6px;">February 14</div>
-          <div class="phone-art">${slot('S121')}</div>
-          <div style="text-align:center;">
-            <div class="serif" style="font-size:26px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B; font-weight:700;">with love</span></div>
+          <div class="sq-card" style="background:#FFFFFF;">
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">June 24 · Paris</div>
+            <div class="sq-art">${slot('S166')}</div>
+            <div class="serif" style="font-size:21px; font-weight:700; color:#2B1429;">Save the Date</div>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="status-bar">
+              <span>9:41</span>
+              <span class="notch"></span>
+              <span>5G</span>
+            </div>
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:#8C5A68;">February 14</div>
+            <div class="phone-art">${slot('S121')}</div>
+            <div style="text-align:center;">
+              <div class="serif" style="font-size:24px; font-weight:700; color:#2B1429; line-height:1.08;">Send a note<br/><span style="color:#C4314B;">with love</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -616,40 +602,50 @@ async function renderShowcaseGraphics(browser) {
   console.log('[SHOWCASE] Rendered 03_preview_couples_pets_wedding_1280x720.png');
 
   // =========================================================================
-  // SLIDE 04: Icons & Templates — Clean Two-Row Editorial Showcase on Plum
+  // SLIDE 04: Split Spotlight — Dark Plum Templates Left + Borderless Icons Right
   // =========================================================================
   const setsPosterHtml = `<!DOCTYPE html><html><head><style>${baseCss}
-    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; background: #241122; color: #FAF3E8; padding: 42px 54px 44px; display: flex; flex-direction: column; }
-    .hdr { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 28px; }
-    .hdr h2 { font-size: 46px; font-weight: 700; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
-    .hdr h2 em { font-style: normal; font-weight: 700; color: #F28CA2; }
-    .hdr p { font-size: 15px; color: rgba(250, 243, 232, 0.72); }
-
-    .rows { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 22px; min-height: 0; }
-    .sheet {
-      background: #F6EFE4; padding: 18px 18px 28px; position: relative;
+    .canvas { width: 1280px; height: 720px; position: relative; overflow: hidden; display: flex; }
+    .left-dark {
+      width: 600px; height: 720px; background: #241122; color: #FAF3E8;
+      padding: 46px 48px 42px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .left-dark h2 { font-size: 46px; font-weight: 700; line-height: 1; color: #FAF3E8; letter-spacing: -0.025em; }
+    .left-dark h2 em { font-style: normal; font-weight: 700; color: #F28CA2; }
+    .left-dark p { font-size: 15px; line-height: 1.5; color: rgba(250, 243, 232, 0.74); margin-top: 10px; }
+    .banner-box {
+      width: 100%; height: 245px; overflow: hidden;
+      border: 1.5px solid rgba(250, 243, 232, 0.22); margin-top: 18px;
+    }
+    .stories-row {
+      width: 100%; height: 235px; background: #FAF3E8; padding: 14px 18px;
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.34);
     }
-    .sheet.bleed { padding: 0; overflow: hidden; border: 1.5px solid rgba(250, 243, 232, 0.24); }
-    .cap {
-      position: absolute; bottom: 8px; left: 16px;
-      font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #7C6A75;
+
+    .right-light {
+      flex: 1; height: 720px; background: #F5EFE6;
+      padding: 46px 50px 42px; display: flex; flex-direction: column; justify-content: space-between;
     }
-    .cap.light { color: rgba(250, 243, 232, 0.72); z-index: 5; }
+    .rl-kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A68; }
+    .icon-sheet { width: 100%; height: 190px; display: flex; align-items: center; justify-content: center; }
+    .divider { height: 1px; background: rgba(43, 20, 41, 0.14); width: 100%; }
   </style></head><body>
     <div class="canvas">
-      <div class="hdr">
-        <h2 class="serif">Icons <em>&amp;</em> Frames</h2>
-        <p>12 modular sets of 6 icons (72 elements) · 9:16 stories · 1:1 carousels · 16:9 banners</p>
+      <div class="left-dark">
+        <div>
+          <h2 class="serif">Icons <em>&amp;</em> Frames</h2>
+          <p>12 modular sets of 6 icons (72 elements), 9:16 stories, 1:1 carousels, and 16:9 web banners.</p>
+        </div>
+        <div class="banner-box">${slot('S135')}</div>
+        <div class="stories-row">${slot('S170')}</div>
       </div>
-      <div class="rows">
-        <div class="sheet">${slot('S129')}<span class="cap">Patisserie · 6 icons</span></div>
-        <div class="sheet">${slot('S139')}<span class="cap">Gestures · 6 icons</span></div>
-        <div class="sheet">${slot('S164')}<span class="cap">Pets · 6 icons</span></div>
-        <div class="sheet">${slot('S170')}<span class="cap">9:16 Story frames</span></div>
-        <div class="sheet">${slot('S175')}<span class="cap">1:1 Social carousels</span></div>
-        <div class="sheet bleed">${slot('S135')}<span class="cap light">16:9 Web banner</span></div>
+      <div class="right-light">
+        <div class="rl-kicker">Borderless Modular Icon Sets &amp; Carousels</div>
+        <div class="icon-sheet">${slot('S129')}</div>
+        <div class="divider"></div>
+        <div class="icon-sheet">${slot('S164')}</div>
+        <div class="divider"></div>
+        <div class="icon-sheet">${slot('S175')}</div>
       </div>
     </div>
     ${grainSvg(1280, 720)}
