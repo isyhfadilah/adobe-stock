@@ -5,7 +5,7 @@ import puppeteer from 'puppeteer-core';
 const root = process.cwd();
 const out = path.join(root, '06_branding', '12_social-kit', 'ready-to-post');
 const photos = path.join(root, '06_branding', '11_photo-source');
-const bundle = path.join(root, '05_bundles', 'ramadan_eid_lebaran_mega_kit', 'staging', '03_PNG_Transparent_3000px', '02_Element_Sets_Clipart');
+const bundle = path.join(root, '05_bundles', 'ramadan_eid_lebaran_mega_kit', 'staging', '03_PNG_Transparent_3000px', '01_Hero_Illustrations');
 fs.mkdirSync(out, { recursive: true });
 const data = (p) => `data:${p.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg'};base64,${fs.readFileSync(p).toString('base64')}`;
 const img = (p, style) => `<img src="${data(p)}" style="${style}"/>`;
@@ -17,15 +17,15 @@ const slides = [
   },
   {
     name: '01-intro-02.png',
-    html: page(img(path.join(bundle, 'S53_lebaran_savory_feast_dishes_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S51_ketupat_opor_ayam_lebaran_feast_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
   },
   {
     name: '02-detail-01.png',
-    html: page(img(path.join(bundle, 'S17_eid_ketupat_lebaran_festive_elements_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S52_beef_rendang_banana_leaf_platter_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
   },
   {
     name: '02-detail-02.png',
-    html: page(img(path.join(bundle, 'S41_lebaran_hampers_cookies_thr_elements_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S55_lebaran_dining_table_feast_flatlay_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
   },
   {
     name: '03-personal.png',
