@@ -24,10 +24,6 @@ const slides = [
     html: page(img(path.join(bundle, 'S52_beef_rendang_banana_leaf_platter_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
   },
   {
-    name: '02-detail-02.png',
-    html: page(img(path.join(bundle, 'S55_lebaran_dining_table_feast_flatlay_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
-  },
-  {
     name: '03-personal.png',
     html: page(img(path.join(photos, 'Aisyah-22.21.51.jpeg'), 'position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 35%'), '#d7d0c4')
   },
@@ -42,3 +38,8 @@ try {
     await p.screenshot({ path: path.join(out, slide.name), type: 'png' });
   }
 } finally { await browser.close(); }
+fs.copyFileSync(path.join(root, '06_branding', '03_png', 'Retro-Studio.png'), path.join(out, '02-retro-studio.png'));
+for (const stale of ['01-intro-03.png', '02-detail-01.png', '02-detail-02.png']) {
+  const file = path.join(out, stale);
+  if (fs.existsSync(file)) fs.unlinkSync(file);
+}
