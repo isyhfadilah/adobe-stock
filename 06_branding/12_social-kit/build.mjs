@@ -17,15 +17,15 @@ const slides = [
   },
   {
     name: '01-intro-02.png',
-    html: page(img(path.join(bundle, 'S53_lebaran_savory_feast_dishes_set_vector.png'), 'position:absolute;inset:105px 36px;width:calc(100% - 72px);height:calc(100% - 210px);object-fit:contain'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S53_lebaran_savory_feast_dishes_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
   },
   {
     name: '02-detail-01.png',
-    html: page(img(path.join(bundle, 'S17_eid_ketupat_lebaran_festive_elements_set_vector.png'), 'position:absolute;inset:105px 36px;width:calc(100% - 72px);height:calc(100% - 210px);object-fit:contain'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S17_eid_ketupat_lebaran_festive_elements_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
   },
   {
     name: '02-detail-02.png',
-    html: page(img(path.join(bundle, 'S41_lebaran_hampers_cookies_thr_elements_set_vector.png'), 'position:absolute;inset:105px 36px;width:calc(100% - 72px);height:calc(100% - 210px);object-fit:contain'), '#f4e9d7')
+    html: page(img(path.join(bundle, 'S41_lebaran_hampers_cookies_thr_elements_set_vector.png'), 'position:absolute;inset:75px 0;width:100%;height:calc(100% - 150px);object-fit:cover;object-position:center'), '#f4e9d7')
   },
   {
     name: '03-personal.png',
