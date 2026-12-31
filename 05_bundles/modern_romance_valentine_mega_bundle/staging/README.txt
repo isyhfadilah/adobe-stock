@@ -12,14 +12,14 @@ Wedding, Anniversary, Patisserie, Self-Care, and Brand campaigns seamlessly.
 --------------------------------------------------------------------------------
 WHAT'S INCLUDED (165 TOTAL FILES)
 --------------------------------------------------------------------------------
-1. 01_SVG_Editable/ (55 Pure Editable SVGs — 3000x2000px)
+1. 01_SVG_Editable/ (55 Editable Vector SVGs)
    - Best for: Figma, Adobe Illustrator, Affinity Designer, CorelDRAW, Canva.
-   - 100% named semantic <g id="..."> layers (0 unnamed groups, 0 raster images,
-     0 locked fonts, 0 patterns). Click any element to recolor or move instantly.
+   - Organized, clearly labeled layers with clean vector paths. Click any element
+     to recolor, resize, or move freely.
 
-2. 02_EPS_Vector/ (55 Pure PostScript EPS Files — 8.64 MP / 3600x2400pt)
+2. 02_EPS_Vector/ (55 Print-Ready PostScript EPS Files)
    - Best for: Adobe Illustrator (CS6+), CorelDRAW, Affinity, Print Houses.
-   - 100% pure Bézier vector paths, 0 embedded bitmaps, print-ready at 300 DPI.
+   - Pure vector curves with zero embedded bitmaps, ready for 300 DPI print.
 
 3. 03_PNG_Transparent_3000px/ (55 High-Res PNGs — 3000x2000px)
    - Best for: Canva, PowerPoint, Keynote, Procreate, Social Media drag-and-drop.
