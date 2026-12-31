@@ -74,7 +74,7 @@ Sedikit sisi personal di antara postingan karya. Aku pengin akun ini tetap teras
 
 Kalau baru mampir, hi 👋 Kamu paling suka lihat apa dari akun seorang desainer?
 
-**Alt text:** Potret candid Aisyah memakai outer merah dan ransel krem, tersenyum sambil memejamkan satu mata.
+**Alt text:** Selfie Aisyah memakai outer merah dan ransel krem, tersenyum sambil memejamkan satu mata.
 
 **Hashtag:** `#independentdesigner #desainerindonesia #personalbrand #designlife #creativecommunity`
 
