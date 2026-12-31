@@ -1,6 +1,6 @@
 # Instagram launch plan · @isyhfadilah
 
-Plan mulai **Kamis, 7 Januari 2027**. Frekuensi awal satu unggahan feed per minggu, pukul **19.00 WIB** sebagai slot uji coba. Jadwal ini belum dijadwalkan di Instagram; cek Insights setelah beberapa unggahan lalu sesuaikan jamnya.
+Plan mulai **hari ini, Kamis 31 Desember 2026**. Frekuensi awal satu unggahan feed per minggu, pukul **19.00 WIB** sebagai slot uji coba. Jadwal ini belum dijadwalkan di Instagram; cek Insights setelah beberapa unggahan lalu sesuaikan jamnya.
 
 Semua materi feed berukuran 1080 × 1350 px. Unggahan pertama dan kedua berupa carousel. Unggahan ketiga berupa satu foto. File ada di `ready-to-post/` dan bisa dibuka satu per satu untuk preview. Tidak ada postingan lama yang perlu dihapus atau dirombak.
 
@@ -8,13 +8,13 @@ Semua materi feed berukuran 1080 × 1350 px. Unggahan pertama dan kedua berupa c
 
 | Tanggal | Pilar | Format | Tujuan | File |
 |---|---|---|---|---|
-| Kamis, 7 Jan 2027 · 19.00 WIB | Kenalan | Carousel 3 slide | Memperkenalkan Aisyah dan arah akun | `01-intro-01.png`–`01-intro-03.png` |
-| Kamis, 14 Jan 2027 · 19.00 WIB | Karya | Carousel 2 slide | Menunjukkan detail dari Ramadan & Eid Collection tanpa mengulang cover lama | `02-detail-01.png`–`02-detail-02.png` |
-| Kamis, 21 Jan 2027 · 19.00 WIB | Personal | Foto tunggal | Menyeimbangkan feed karya dengan sisi personal | `03-personal.png` |
+| Kamis, 31 Des 2026 · 19.00 WIB | Kenalan | Carousel 3 slide | Memperkenalkan Aisyah dan arah akun | `01-intro-01.png`–`01-intro-03.png` |
+| Kamis, 7 Jan 2027 · 19.00 WIB | Karya | Carousel 2 slide | Menunjukkan detail dari Ramadan & Eid Collection tanpa mengulang cover lama | `02-detail-01.png`–`02-detail-02.png` |
+| Kamis, 14 Jan 2027 · 19.00 WIB | Personal | Foto tunggal | Menyeimbangkan feed karya dengan sisi personal | `03-personal.png` |
 
 ## Post 01 · Hi, aku Aisyah
 
-**Tanggal/jam:** Kamis, 7 Januari 2027, 19.00 WIB  
+**Tanggal/jam:** Kamis, 31 Desember 2026, 19.00 WIB  
 **Format:** Carousel 3 slide  
 **Tujuan:** Menandai arah baru akun secara hangat dan personal.  
 **Cover:** Potret asli Aisyah.  
@@ -39,7 +39,7 @@ Senang akhirnya mulai membuka sudut kecil ini. Kamu lagi bikin apa akhir-akhir i
 
 ## Post 02 · Little details, big festive energy
 
-**Tanggal/jam:** Kamis, 14 Januari 2027, 19.00 WIB  
+**Tanggal/jam:** Kamis, 7 Januari 2027, 19.00 WIB  
 **Format:** Carousel 2 slide  
 **Tujuan:** Menunjukkan isi koleksi lewat katalog aset dan contoh aplikasi yang berbeda dari cover Ramadan & Eid yang sudah tayang.  
 **CTA:** Tanya jenis aset yang paling mereka suka.  
@@ -62,7 +62,7 @@ Kamu lebih sering pakai ilustrasi utama, icon kecil, atau pattern?
 
 ## Post 03 · The person behind the work
 
-**Tanggal/jam:** Kamis, 21 Januari 2027, 19.00 WIB  
+**Tanggal/jam:** Kamis, 14 Januari 2027, 19.00 WIB  
 **Format:** Foto tunggal  
 **Tujuan:** Menjaga akun terasa seperti ruang personal seorang desainer, bukan katalog produk.  
 **CTA:** Ajak audiens menyapa atau berbagi hal yang ingin mereka lihat di akun ini.  
