@@ -14,7 +14,6 @@ const common = `*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1
 const photo60 = path.join(source, 'Aisyah-22.21.60.jpeg');
 const photo51 = path.join(source, 'Aisyah-22.21.51.jpeg');
 const previewElements = path.join(listing, '03_preview_element_sets_1280x720.png');
-const previewUse = path.join(listing, '04_preview_lebaran_feast_culture_1280x720.png');
 const previewCatalog = path.join(listing, '05_preview_full_catalog_30_assets_1280x720.png');
 
 const slides = [
