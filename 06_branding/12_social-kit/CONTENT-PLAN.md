@@ -36,27 +36,25 @@ Senang kamu mampir. Kamu paling suka lihat karya desain yang seperti apa?
 
 **Hashtag:** `#independentdesigner #desainerindonesia #desainvisual #illustration #designlife`
 
-## Post 02 · Detail kecil Ramadan & Eid
+## Post 02 · Retro-Studio
 
 **Tanggal:** Kamis, 7 Januari 2027 · 19.00 WIB  
-**Format:** Carousel 2 slide  
-**Urutan visual:** ilustrasi rendang; ilustrasi meja makan Lebaran.  
-**Tujuan:** menampilkan detail lain dari koleksi yang belum jadi cover unggahan lama.  
-**CTA:** tanya elemen mana yang paling menarik perhatian.  
-**Catatan:** ini unggahan lanjutan yang menyorot karya lain dari bundle. Tidak mengubah atau mengulang cover Ramadan & Eid yang sudah terbit.
+**Format:** Satu gambar  
+**Visual:** artwork Retro-Studio utuh, tanpa headline atau bingkai tambahan.  
+**Tujuan:** memperkenalkan arah ilustrasi retro dan menunjukkan salah satu eksplorasi identitas visual Aisyah.  
+**CTA:** tanya detail visual apa yang paling menarik perhatian.
 
 **Caption**
 
-Beberapa detail lain dari Ramadan & Eid Collection-ku: rendang dan suasana meja makan Lebaran.
+Eksperimen visual untuk identitas desainku: ilustrasi editorial, warna retro, dan suasana meja kerja.
 
-Aku suka gimana bentuk dan warnanya bisa berdiri sendiri, tapi tetap terasa satu set. Mana yang paling menarik perhatianmu?
+Aku pengin membawa rasa yang lebih berani dan personal ke feed ini. Detail mana yang paling duluan menarik perhatianmu?
 
 **Alt text**
 
-1. Ilustrasi vektor rendang di atas daun pisang dengan potongan ketupat.
-2. Ilustrasi vektor hidangan Lebaran yang disusun di atas tampah bundar.
+Satu ilustrasi retro editorial: seorang desainer berhijab sedang menggambar di meja, dikelilingi tanaman, bunga, matahari, dan laptop.
 
-**Hashtag:** `#ramadandesign #eidillustration #vectorillustration #illustratordaily #desainindonesia`
+**Hashtag:** `#independentdesigner #retroillustration #vectorillustration #desainerindonesia #visualidentity`
 
 ## Post 03 · Potongan keseharian
 
@@ -88,6 +86,5 @@ Kalau baru mampir, hi 👋 Kamu paling suka lihat apa dari akun seorang desainer
 
 - [01 · foto pembuka](ready-to-post/01-intro-01.png)
 - [01 · ilustrasi](ready-to-post/01-intro-02.png)
-- [02 · ketupat](ready-to-post/02-detail-01.png)
-- [02 · hampers dan cookies](ready-to-post/02-detail-02.png)
+- [02 · Retro-Studio](ready-to-post/02-retro-studio.png)
 - [03 · foto personal](ready-to-post/03-personal.png)
