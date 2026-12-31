@@ -483,7 +483,7 @@ async function renderShowcaseGraphics(browser) {
   </style></head><body>
     <div class="canvas">
       <div class="left-spot">
-        <div style="font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">26 Standalone Scenes</div>
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">26 Hero Scenes</div>
         <div class="spot-art shadow-soft">${slot('S156')}</div>
         <div>
           <h2 class="spot-h2 serif">Scenes <em>&amp;</em> Objects</h2>
@@ -775,10 +775,13 @@ async function renderShowcaseGraphics(browser) {
     .cat-list b { font-size: 16px; color: #F4B942; font-weight: 700; }
 
     .side-foot {
-      padding-top: 20px; border-top: 1px solid rgba(250, 243, 232, 0.16);
-      font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
-      color: rgba(250, 243, 232, 0.72); line-height: 1.7;
+      padding-top: 18px; border-top: 1px solid rgba(250, 243, 232, 0.16);
+      display: flex; flex-direction: column; gap: 8px;
     }
+    .sf-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 12.5px; color: rgba(250, 243, 232, 0.78); letter-spacing: 0.03em; }
+    .sf-row b { font-size: 14px; color: #FAF3E8; font-weight: 700; }
+    .sf-row.total { margin-top: 6px; padding-top: 8px; border-top: 1px solid rgba(250, 243, 232, 0.14); color: #F4B942; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: 11.5px; }
+    .sf-row.total b { color: #F4B942; font-size: 15px; }
 
     .main {
       flex: 1; padding: 26px 32px 24px; display: flex; flex-direction: column; min-width: 0;
@@ -808,15 +811,15 @@ async function renderShowcaseGraphics(browser) {
           <ul class="cat-list">
             <li><span>Hero Scenes</span><b>26</b></li>
             <li><span>Couples &amp; Pets</span><b>07</b></li>
-            <li><span>6-in-1 Icon Packs</span><b>12</b></li>
+            <li><span>Icon Sets (6-in-1)</span><b>12</b></li>
             <li><span>Frames &amp; Banners</span><b>10</b></li>
           </ul>
         </div>
         <div class="side-foot">
-          55 SVG Editable<br/>
-          55 EPS Vector<br/>
-          55 PNG 3000px<br/>
-          <span style="color:#F4B942;">165 Files Total</span>
+          <div class="sf-row"><span>SVG · Editable</span><b>55</b></div>
+          <div class="sf-row"><span>EPS · Print-Ready</span><b>55</b></div>
+          <div class="sf-row"><span>PNG · 3000px</span><b>55</b></div>
+          <div class="sf-row total"><span>Total Files</span><b>165</b></div>
         </div>
       </div>
       <div class="main">
