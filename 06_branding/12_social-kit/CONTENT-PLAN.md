@@ -41,22 +41,22 @@ Senang akhirnya mulai membuka sudut kecil ini. Kamu lagi bikin apa akhir-akhir i
 
 **Tanggal/jam:** Kamis, 14 Januari 2027, 19.00 WIB  
 **Format:** Carousel 2 slide  
-**Tujuan:** Menunjukkan keputusan visual dan isi koleksi lewat elemen yang berbeda dari cover Ramadan & Eid yang sudah tayang.  
-**CTA:** Tanya elemen mana yang paling mereka suka.  
+**Tujuan:** Menunjukkan isi koleksi lewat katalog aset dan contoh aplikasi yang berbeda dari cover Ramadan & Eid yang sudah tayang.  
+**CTA:** Tanya jenis aset yang paling mereka suka.  
 **Catatan:** Ini unggahan baru yang menyorot isi kit; bukan repost atau pengganti postingan lama. Pastikan link Gumroad di bio masih aktif sebelum menyebut atau menambahkan CTA belanja.
 
 **Caption**
 
-Salah satu hal yang kusuka dari Ramadan & Eid Collection ini: elemennya bisa berdiri sendiri, tapi tetap terasa satu keluarga visual.
+Ramadan & Eid Collection ini punya 30 artboards: ilustrasi utama, elemen kecil, frame, dan pattern.
 
-Di carousel ini ada detail ketupat, lentera, dan elemen suasana Lebaran. Aku pengin tiap bagian punya karakternya sendiri, tapi tetap enak dipakai bareng.
+Aku suka lihat satu set aset bergerak dari icon kecil ke contoh layout yang lebih lengkap. Warnanya masih satu keluarga, tapi tiap bagian bisa dipakai dengan caranya sendiri.
 
-Kamu paling suka detail dekorasinya atau elemen makanannya?
+Kamu lebih sering pakai ilustrasi utama, icon kecil, atau pattern?
 
 **Alt text**
 
-1. Lembar preview elemen vektor Ramadan dan Lebaran, termasuk ketupat, lentera, ikon bedug, dan perlengkapan jamuan.
-2. Lembar ilustrasi bertema budaya Lebaran dengan mobil mudik, perlengkapan minum, dan hidangan.
+1. Katalog berisi 30 artboards Ramadan dan Lebaran, dari ilustrasi utama hingga aset kecil seperti ketupat, lentera, makanan, frame, dan pattern.
+2. Contoh aplikasi aset koleksi pada kartu ucapan, kemasan, dan materi cetak bertema Idulfitri.
 
 **Hashtag:** `#ramadandesign #eidillustration #vectorillustration #illustratordaily #desainindonesia`
 
