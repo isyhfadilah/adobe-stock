@@ -4,7 +4,6 @@ import puppeteer from 'puppeteer-core';
 
 const root = process.cwd();
 const out = path.join(root, '06_branding', '12_social-kit', 'ready-to-post');
-const brand = path.join(root, '06_branding', '05_identity');
 const source = path.join(root, '06_branding', '11_photo-source');
 const listing = path.join(root, '05_bundles', 'ramadan_eid_lebaran_mega_kit', 'gumroad_listing');
 fs.mkdirSync(out, { recursive: true });
