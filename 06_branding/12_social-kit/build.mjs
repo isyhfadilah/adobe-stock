@@ -20,10 +20,6 @@ const slides = [
     html: page(img(path.join(bundle, 'S51_ketupat_opor_ayam_lebaran_feast_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
   },
   {
-    name: '02-detail-01.png',
-    html: page(img(path.join(bundle, 'S52_beef_rendang_banana_leaf_platter_hero_vector.png'), 'position:absolute;width:1300px;height:auto;left:-110px;top:240px'), '#f4e9d7')
-  },
-  {
     name: '03-personal.png',
     html: page(img(path.join(photos, 'Aisyah-22.21.51.jpeg'), 'position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 35%'), '#d7d0c4')
   },
