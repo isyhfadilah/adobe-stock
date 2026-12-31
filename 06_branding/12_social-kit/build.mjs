@@ -5,7 +5,6 @@ import puppeteer from 'puppeteer-core';
 const root = process.cwd();
 const out = path.join(root, '06_branding', '12_social-kit', 'ready-to-post');
 const photos = path.join(root, '06_branding', '11_photo-source');
-const bundle = path.join(root, '05_bundles', 'ramadan_eid_lebaran_mega_kit', 'staging', '03_PNG_Transparent_3000px', '01_Hero_Illustrations');
 fs.mkdirSync(out, { recursive: true });
 const data = (p) => `data:${p.toLowerCase().endsWith('.png') ? 'image/png' : 'image/jpeg'};base64,${fs.readFileSync(p).toString('base64')}`;
 const img = (p, style) => `<img src="${data(p)}" style="${style}"/>`;
