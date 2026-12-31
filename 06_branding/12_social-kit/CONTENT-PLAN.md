@@ -16,7 +16,7 @@ Jadwal ini belum dimasukkan ke Instagram. File final ada satu-satu di folder `re
 
 **Tanggal:** Kamis, 31 Desember 2026 · 19.00 WIB  
 **Format:** Carousel 2 slide  
-**Urutan visual:** foto asli Aisyah di meja; ilustrasi makanan Lebaran dari bundle.  
+**Urutan visual:** foto asli Aisyah di meja; ilustrasi opor ayam dan ketupat dari bundle.  
 **Tujuan:** mengenalkan Aisyah dan menunjukkan bahwa feed akan berisi karya serta keseharian.  
 **CTA:** ajak orang kenalan lewat komentar.  
 **Cover:** foto Aisyah. Boleh dipin setelah tayang.
@@ -32,7 +32,7 @@ Senang kamu mampir. Kamu paling suka lihat karya desain yang seperti apa?
 **Alt text**
 
 1. Foto Aisyah berhijab hitam duduk di meja dengan buku catatan terbuka dan keyboard.
-2. Satu lembar ilustrasi vektor berisi beberapa hidangan Lebaran dengan outline gelap dan warna hangat.
+2. Ilustrasi vektor semangkuk opor ayam dengan ketupat dan pelengkap.
 
 **Hashtag:** `#independentdesigner #desainerindonesia #desainvisual #illustration #designlife`
 
@@ -40,21 +40,21 @@ Senang kamu mampir. Kamu paling suka lihat karya desain yang seperti apa?
 
 **Tanggal:** Kamis, 7 Januari 2027 · 19.00 WIB  
 **Format:** Carousel 2 slide  
-**Urutan visual:** set ilustrasi ketupat; set hampers dan cookies.  
+**Urutan visual:** ilustrasi rendang; ilustrasi meja makan Lebaran.  
 **Tujuan:** menampilkan detail lain dari koleksi yang belum jadi cover unggahan lama.  
 **CTA:** tanya elemen mana yang paling menarik perhatian.  
 **Catatan:** ini unggahan lanjutan yang menyorot karya lain dari bundle. Tidak mengubah atau mengulang cover Ramadan & Eid yang sudah terbit.
 
 **Caption**
 
-Beberapa detail lain dari Ramadan & Eid Collection-ku: ketupat, cookies, dan isi hampers.
+Beberapa detail lain dari Ramadan & Eid Collection-ku: rendang dan suasana meja makan Lebaran.
 
 Aku suka gimana bentuk dan warnanya bisa berdiri sendiri, tapi tetap terasa satu set. Mana yang paling menarik perhatianmu?
 
 **Alt text**
 
-1. Kumpulan ilustrasi vektor ketupat dan elemen dekorasi Lebaran berwarna hijau, emas, dan cokelat.
-2. Kumpulan ilustrasi vektor hampers, kue, dan elemen kecil untuk suasana Lebaran.
+1. Ilustrasi vektor rendang di atas daun pisang dengan potongan ketupat.
+2. Ilustrasi vektor hidangan Lebaran yang disusun di atas tampah bundar.
 
 **Hashtag:** `#ramadandesign #eidillustration #vectorillustration #illustratordaily #desainindonesia`
 
