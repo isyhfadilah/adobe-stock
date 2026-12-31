@@ -27,7 +27,8 @@ const slides = [
 
 const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, args: ['--no-sandbox'] });
 try {
-  const page = await browser.newPage({ viewport: { width: 1080, height: 1350, deviceScaleFactor: 1 } });
+  const page = await browser.newPage();
+  await page.setViewport({ width: 1080, height: 1350, deviceScaleFactor: 1 });
   for (const slide of slides) {
     await page.setContent(`<!doctype html><html><head><meta charset="utf-8"><style>${common}</style></head><body>${slide.html}</body></html>`, { waitUntil: 'load' });
     await page.screenshot({ path: path.join(out, slide.name), type: 'png' });
