@@ -372,7 +372,7 @@ async function renderShowcaseGraphics(browser) {
     <div class="hdr">
       <div class="t1 serif">Modern</div>
       <div class="t2 serif">Romance</div>
-      <div class="sub">55 artboards · 120+ vector elements</div>
+      <div class="sub">55 artboards · 120+ elements</div>
     </div>
 
     <div class="el-bouquet sh-soft">${slot('S123')}</div>
@@ -430,12 +430,12 @@ async function renderShowcaseGraphics(browser) {
     <div class="canvas">
       <div class="top-zone">
         <div>
-          <div class="kicker">Valentine &amp; Wedding Vector Set</div>
+          <div class="kicker">Valentine &amp; Wedding</div>
           <div class="h-main serif">Modern <span>Romance</span></div>
         </div>
         <div class="top-right">
-          <div class="tr-lead">Flat vector scenes, icon packs, and social frames for cards, cafés, invitations &amp; print.</div>
-          <div class="tr-specs">55 Artboards · 120+ Elements · SVG · EPS · PNG</div>
+          <div class="tr-specs" style="font-size:15px; margin-top:0;">55 Artboards · 120+ Elements</div>
+          <div class="tr-lead" style="font-size:15px;">SVG · EPS · 3000px Transparent PNG</div>
         </div>
       </div>
       <div class="stage">
@@ -447,8 +447,8 @@ async function renderShowcaseGraphics(browser) {
         <div class="el-macaron shadow-soft">${slot('S127')}</div>
         <div class="el-cake shadow-soft">${slot('S166')}</div>
         <div class="foot-bar">
-          <span>Organized Vector Layers · Commercial License</span>
-          <span>Figma · Illustrator · Canva · 300 DPI Print</span>
+          <span>Figma · Illustrator · Canva</span>
+          <span>Commercial License</span>
         </div>
       </div>
     </div>
@@ -486,8 +486,8 @@ async function renderShowcaseGraphics(browser) {
         <div style="font-size:12px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#8C5A68;">26 Hero Scenes</div>
         <div class="spot-art shadow-soft">${slot('S156')}</div>
         <div>
-          <h2 class="spot-h2 serif">Scenes <em>&amp;</em> Objects</h2>
-          <p class="spot-p">Parisian cafés, candlelight dinners, bouquets, spa evenings, cute pets, and weddings — isolated on transparent backgrounds.</p>
+          <h2 class="spot-h2 serif">Standalone <em>Scenes</em></h2>
+          <p class="spot-p">Cafés, bouquets, dinners, travel, spa, pets &amp; weddings. Transparent backgrounds.</p>
         </div>
       </div>
       <div class="right-cast">
@@ -598,9 +598,8 @@ async function renderShowcaseGraphics(browser) {
       <div class="desk-mat"></div>
 
       <div class="hdr-block">
-        <div class="hdr-k">Print · Web · Social</div>
         <h2 class="serif">In <em>print</em> &amp; digital</h2>
-        <p>Web hero banners, wall art, café menus, wedding invites &amp; vertical stories.</p>
+        <p>Web banners, wall art, menus, invites &amp; stories.</p>
       </div>
 
       <div class="browser">
@@ -708,26 +707,25 @@ async function renderShowcaseGraphics(browser) {
     <div class="canvas">
       <div class="bento b-title">
         <div>
-          <div class="b-k">Icons &amp; Social Templates</div>
-          <h2 class="serif">Icons <em>&amp;</em><br/>Frames</h2>
+          <h2 class="serif" style="margin-top:0;">Icons <em>&amp;</em><br/>Frames</h2>
         </div>
-        <p>12 icon sets (72 elements), 9:16 story frames, 1:1 carousels, and 16:9 web banners.</p>
+        <p>12 icon sets (72 icons), 9:16 stories, 1:1 carousels &amp; 16:9 banners.</p>
       </div>
 
       <div class="bento b-icons-wide">
         <div style="width:100%;height:100%;">${slot('S129')}</div>
         <div style="width:100%;height:100%;">${slot('S164')}</div>
-        <span class="b-cap">Patisserie &amp; Cute Pets · 6-in-1 Packs</span>
+        <span class="b-cap">Patisserie &amp; Pets · 12 Icons</span>
       </div>
 
       <div class="bento b-stories">
         ${slot('S170')}
-        <span class="b-cap" style="color:#6E525A;">9:16 Story Frames</span>
+        <span class="b-cap" style="color:#6E525A;">9:16 Stories</span>
       </div>
 
       <div class="bento b-carousels">
         ${slot('S175')}
-        <span class="b-cap">1:1 Social Carousels</span>
+        <span class="b-cap">1:1 Carousels</span>
       </div>
 
       <div class="b-right-stack">
