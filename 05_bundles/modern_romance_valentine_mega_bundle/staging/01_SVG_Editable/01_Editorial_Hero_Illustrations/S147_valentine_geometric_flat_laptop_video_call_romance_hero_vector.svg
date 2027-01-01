@@ -59,6 +59,9 @@
         <path d="M -85 112 C -85 35, 85 35, 85 112 Z" fill="#2D7A62"/>
         <circle cx="0" cy="-18" r="52" fill="#D69676"/>
         <path d="M -52 -24 C -48 -82, 42 -84, 54 -28 C 22 -38, -22 -42, -52 -24 Z" fill="#2B1429"/>
+        <circle cx="-18" cy="-14" r="6" fill="#2B1429"/>
+        <circle cx="18" cy="-14" r="6" fill="#2B1429"/>
+        <path d="M -12 4 Q 0 15 12 4" fill="none" stroke="#2B1429" stroke-width="5" stroke-linecap="round"/>
         <g id="heart_01" transform="translate(92.0,-68.0) rotate(0) scale(0.280)">
     <path d="M 0 -22 C 0 -62, -52 -78, -76 -42 C -98 -8, -72 42, 0 88 Z" fill="#D6334E"/>
     <path d="M 0 -22 C 0 -62, 52 -78, 76 -42 C 98 -8, 72 42, 0 88 Z" fill="#E56B4E"/>
