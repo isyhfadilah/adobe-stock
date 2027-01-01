@@ -36,9 +36,12 @@
       <circle cx="0" cy="-352" r="76" fill="#D69676"/>
       <!-- Styled Geometric Hair -->
       <path d="M -78 -355 C -82 -435, 32 -455, 72 -395 C 45 -378, -12 -382, -32 -345 C -46 -320, -68 -325, -78 -355 Z" fill="#2B1429"/>
-      <!-- Subtle Smiling Eye & Blush Cheek -->
-      <circle cx="32" cy="-355" r="7" fill="#2B1429"/>
-      <circle cx="42" cy="-332" r="14" fill="#F28CA2" opacity="0.65"/>
+      <!-- Both Eyes, Rosy Cheeks & Gentle Smile (Front-Facing) -->
+      <circle cx="-24" cy="-354" r="7" fill="#2B1429"/>
+      <circle cx="24" cy="-354" r="7" fill="#2B1429"/>
+      <circle cx="-40" cy="-332" r="13" fill="#F28CA2" opacity="0.6"/>
+      <circle cx="40" cy="-332" r="13" fill="#F28CA2" opacity="0.6"/>
+      <path d="M -14 -330 Q 0 -316 14 -330" fill="none" stroke="#2B1429" stroke-width="6" stroke-linecap="round"/>
     </g>
 
     <!-- RIGHT CHARACTER (Partner in Coral Coat & Cream Beret Holding Rose) -->
@@ -80,9 +83,12 @@
       <path d="M -68 -355 C -48 -405, 48 -405, 74 -352 C 42 -362, 12 -375, -18 -365 C -42 -356, -58 -342, -68 -355 Z" fill="#2B1429"/>
       <path d="M -78 -382 C -58 -452, 68 -452, 88 -388 C 52 -372, -38 -368, -78 -382 Z" fill="#D6334E"/>
       <circle cx="8" cy="-436" r="14" fill="#F4B942"/>
-      <!-- Smiling Eye & Blush Cheek -->
-      <circle cx="-30" cy="-338" r="7" fill="#2B1429"/>
-      <circle cx="-38" cy="-315" r="14" fill="#F28CA2" opacity="0.72"/>
+      <!-- Both Eyes, Rosy Cheeks & Gentle Smile (Front-Facing) -->
+      <circle cx="-24" cy="-336" r="7" fill="#2B1429"/>
+      <circle cx="24" cy="-336" r="7" fill="#2B1429"/>
+      <circle cx="-38" cy="-315" r="13" fill="#F28CA2" opacity="0.7"/>
+      <circle cx="38" cy="-315" r="13" fill="#F28CA2" opacity="0.7"/>
+      <path d="M -13 -313 Q 0 -300 13 -313" fill="none" stroke="#2B1429" stroke-width="6" stroke-linecap="round"/>
     </g>
 
     <!-- LARGE SCULPTED GEOMETRIC UMBRELLA DOME (Top Layer Over Couple) -->
